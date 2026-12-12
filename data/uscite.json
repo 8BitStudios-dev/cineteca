@@ -140,7 +140,7 @@
       {
         "name": "America Ferrera",
         "character": "Mom (Carmen) (voice)",
-        "profile": "/7q9uUWnaIjveX8DTU2lcA7mA3dp.jpg"
+        "profile": "/wbh7DIXy2ZOPcufeK2HUlYXP3YT.jpg"
       },
       {
         "name": "Paula Pell",
@@ -1642,7 +1642,7 @@
     "runtime": 151,
     "plot": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
     "poster": "/6uOkzW0gF1ANWz2flhwXfTUQuLY.jpg",
-    "backdrop": "/vEfc6KRianTgAw66NXxNtHX0zap.jpg",
+    "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
     "trailer": "https://www.youtube.com/watch?v=tdhPMRtwRik"
   },
   {
@@ -2470,38 +2470,6 @@
     "poster": "/qy5ytiCeyR9uW5HsLDOFaOQ8yEr.jpg",
     "backdrop": "/m8s442rSiRc6tXxmxeqs7UWTP2D.jpg",
     "trailer": "https://www.youtube.com/watch?v=T1SAZTIZnrQ"
-  },
-  {
-    "tmdbId": 1793631,
-    "title": "Angelo Duro",
-    "originalTitle": "Angelo Duro",
-    "release": "2027-01-06",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Italia"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Gennaro Nunziante",
-    "genres": [
-      "Commedia"
-    ],
-    "cast": [
-      "Angelo Duro"
-    ],
-    "castDetail": [
-      {
-        "name": "Angelo Duro",
-        "character": "",
-        "profile": "/tSf2YzSAtPQMWEfa13L5nx9X5iB.jpg"
-      }
-    ],
-    "runtime": 0,
-    "plot": "Nuovo film con Angelo Duro.",
-    "poster": null,
-    "backdrop": "/zKyVnBrdO4kX3xWQbcdmFBPquU6.jpg",
-    "trailer": null
   },
   {
     "tmdbId": 1421967,
