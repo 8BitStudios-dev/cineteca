@@ -12,7 +12,7 @@ const Store = (() => {
 
   let catalog = [];
   let storicoSale = [];
-  let spettacoli = new Map();
+  let spettacoli = Programmazione.indicizza();
   let state = { movies: {}, updatedAt: null };
   const listeners = new Set();
 
@@ -138,8 +138,9 @@ const Store = (() => {
       cast:      m.cast      || [],
       releaseDate: m.release ? new Date(`${m.release}T00:00:00`) : null
     }));
-    if (datiSale) {
-      spettacoli = Programmazione.indicizza(datiSale);
+    const nuovoIndice = Programmazione.indicizza(datiSale);
+    if (nuovoIndice.verifica && nuovoIndice.verifica >= (spettacoli.verifica || '')) {
+      spettacoli = nuovoIndice;
       storicoSale = Programmazione.storia(datiSale);
     }
     ultimoCatalogo = filmJSON;
@@ -313,7 +314,8 @@ const Store = (() => {
     return cambiato;
   }
 
-  return { localeOk: () => locale, inProgrammazione: m => Programmazione.stato(m, spettacoli) === 'in-sala', init, refresh, all, tutti, byId, userState, aggiungi, disfaAggiunta, haFilm, idDiTmdb,
+  return { localeOk: () => locale, statoSale: m => Programmazione.stato(m, spettacoli),
+           inProgrammazione: m => ['in-sala','in-verifica'].includes(Programmazione.stato(m, spettacoli)), init, refresh, all, tutti, byId, userState, aggiungi, disfaAggiunta, haFilm, idDiTmdb,
            scarta, riammetti, scartato, quantiScartati,
            toggleSeen, toggleFav, toggleRewatch, togglePronto, rimuovi, ripristina, spostaIn, setRating, setNote, subscribe,
            stato, fondi, quantiToccati, riparaArchivio };

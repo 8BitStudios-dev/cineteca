@@ -25,12 +25,21 @@ const Programmazione = (() => {
         if (titolo && voce.finoAl > (finoAl.get(titolo) || '')) finoAl.set(titolo, voce.finoAl);
       }
     }
-    return finoAl;
+    // Il raccoglitore pubblica un cartellone giornaliero solo dopo aver
+    // verificato tutte e quattro le sale. La mezzanotte non è una verifica.
+    const verifica = [...finoAl.values()].sort().at(-1);
+    return { finoAl, verifica };
   }
 
   function stato(film, indice, giorno = oggi()) {
-    if ([film.title, film.originalTitle].some(t => (indice.get(chiave(t)) || '') >= giorno)) return 'in-sala';
+    const { finoAl, verifica } = indice;
+    const presente = [film.title, film.originalTitle].some(t => (finoAl.get(chiave(t)) || '') >= giorno);
+    if (presente) return 'in-sala';
     if (dataValida(film.release) && film.release > giorno) return 'in-uscita';
+    if (verifica && verifica < giorno) {
+      const inCartellone = [film.title, film.originalTitle].some(t => finoAl.get(chiave(t)) === verifica);
+      if (inCartellone || (dataValida(film.release) && film.release > verifica)) return 'in-verifica';
+    }
     return null;
   }
 

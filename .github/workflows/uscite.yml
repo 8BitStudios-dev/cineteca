@@ -4,6 +4,7 @@ on:
     - cron: '35 4 * * *'
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - tools/uscite.py
 permissions:

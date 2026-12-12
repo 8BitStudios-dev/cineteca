@@ -48,6 +48,14 @@ def tmdb(percorso, **parametri):
         return json.load(risposta)
 
 
+def titoli_cartellone(sale, oggi):
+    # La raccolta delle uscite può precedere gli orari del giorno.
+    # Conserva i candidati dell'ultimo cartellone. La PWA distingue gli orari in attesa.
+    voci = [voce for sala in sale.values() for voce in sala]
+    riferimento = min(oggi, max((v["finoAl"] for v in voci), default=oggi))
+    return {v["titolo"] for v in voci if v["finoAl"] >= riferimento}
+
+
 def raccogli():
     oggi = datetime.now(ZoneInfo("Europe/Rome")).date()
     fine = oggi + timedelta(days=60)
@@ -60,7 +68,7 @@ def raccogli():
         if pagina >= dati["total_pages"]:
             break
     sale = json.loads((ROOT / "data/programmazione.json").read_text())["sale"]
-    titoli = {voce["titolo"] for sala in sale.values() for voce in sala if voce["finoAl"] >= oggi.isoformat()}
+    titoli = titoli_cartellone(sale, oggi.isoformat())
     in_sala = set()
     for titolo in sorted(titoli):
         risultati = tmdb("search/movie", query=titolo, region="IT")["results"]

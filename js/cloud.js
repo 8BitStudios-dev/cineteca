@@ -28,7 +28,7 @@ const Cloud = (() => {
     const cloud = {
       assente: 'Supabase non disponibile. Ricarica quando sei online.',
       attesa: 'Verifica accesso',
-      scollegato: 'Solo su questo dispositivo. Accedi da Per te.',
+      scollegato: 'Le modifiche restano in questo browser. Accedi con lo stesso account sugli altri dispositivi.',
       invio: 'Sincronizzazione in corso',
       collegato: 'Sincronizzato con Supabase',
       errore: 'Sincronizzazione non riuscita'
@@ -45,7 +45,9 @@ const Cloud = (() => {
     led.title = testo.join(' · ');
     led.setAttribute('aria-label', 'Cineteca · ' + led.title);
     info.querySelector('p').textContent = testo.join('\n');
-    info.querySelector('button').hidden = !utente || offline() || stato === 'invio';
+    const azione = info.querySelector('button');
+    azione.textContent = utente ? 'Sincronizza ora' : 'Accedi';
+    azione.hidden = offline() || (!utente && stato !== 'scollegato') || stato === 'invio';
   }
   if (led) {
     function apri(visibile) {
@@ -60,7 +62,14 @@ const Cloud = (() => {
     document.addEventListener('keydown', e => {
       if (e.key === 'Escape' && !info.hidden) { apri(false); led.focus(); }
     });
-    info.querySelector('button').addEventListener('click', () => { led.focus(); scarica(); });
+    info.querySelector('button').addEventListener('click', e => {
+      if (utente) { led.focus(); scarica(); return; }
+      e.stopPropagation();
+      apri(false);
+      document.querySelector('.tab[data-view="perte"]').click();
+      guscio.querySelector('[data-acc-pannello]').hidden = false;
+      guscio.querySelector('[data-acc-email]').focus();
+    });
     window.addEventListener('offline', () => {
       if (utente) segnala('offline');
       else aggiornaLed();

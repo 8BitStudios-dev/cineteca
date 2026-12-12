@@ -1683,7 +1683,19 @@ main{ max-width:var(--maxw); margin-inline:auto; padding:0 var(--pad) 96px; }
 #credito-offerte,.fonte-offerte { color:var(--ink-2); font-size:13px; line-height:1.45; }
 .disponibile { display:grid; gap:5px; margin-top:9px; font-size:13px; line-height:1.4; font-weight:550; }
 .is-list .disponibile { flex-basis:100%; }
-.disponibile span { display:block; }
+.logo-servizio { display:block; width:30px; height:30px; border-radius:8px; flex:none; }
+#servizi button:has(.logo-servizio) { padding:7px; border-radius:14px; }
+#servizi [aria-pressed=true] .logo-servizio { outline:2px solid var(--bg); }
+.disponibile > div { display:flex; align-items:center; gap:6px; min-width:0; overflow-wrap:anywhere; }
+.disponibile small { font-size:inherit; }
+.disponibile .attesa-offerta { color:var(--ink-2); font-weight:450; }
+.attesa-offerta svg { width:16px; height:16px; flex:none; }
+.d-section .disponibile > div { flex-wrap:wrap; padding-block:3px; }
+.d-section .disponibile small { margin-left:auto; font-size:13px; }
+@media(max-width:600px) {
+  .card .logo-servizio { width:25px; height:25px; border-radius:7px; }
+  .card .disponibile > div { gap:4px; }
+}
 .disponibile a,.fonte-offerte a { color:var(--accent); text-underline-offset:3px; }
 .disponibile .prezzo-basso { color:var(--good); font-weight:750; }
 .d-section .disponibile { font-size:15px; }
