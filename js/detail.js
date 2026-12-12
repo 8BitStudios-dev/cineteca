@@ -56,7 +56,7 @@ const Detail = (() => {
       dataNonIT && { t: m.releaseFonte === 'US' ? 'data USA, non confermata in Italia'
                                                 : 'data internazionale, non confermata in Italia', avviso: true },
       (() => { const p = F.prevendita(m); return p && { t: `🎫 ${p.testo}`, prev: true, urgente: p.urgente }; })(),
-      { t: m.statoCinema === 'in-sala' ? 'In sala' : F.attesa(m.releaseDate) },
+      { t: m.statoCinema === 'in-sala' ? 'In sala' : m.statoCinema === 'in-verifica' ? 'In attesa degli orari di oggi' : F.attesa(m.releaseDate) },
       F.durata(m.runtime) && { t: F.durata(m.runtime) },
       ...m.genres.map(g => ({ t: g })),
       m.countries.length && { t: m.countries.join(' · ') },

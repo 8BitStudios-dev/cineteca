@@ -77,6 +77,13 @@ test('Il passaggio a Da vedere è automatico e non altera i record sincronizzati
   await Store.refresh();
   assert.equal(Store.byId('m').lista, 'cinema');
   b.cambiaOra('2026-12-09T23:00:00Z');
+  assert.equal(Store.byId('m').lista, 'cinema');
+  assert.equal(Store.byId('m').statoCinema, 'in-verifica');
+  assert.equal(Store.byId('m').avvisoSale, null);
+  assert.equal(Store.byId('tmdb-1').lista, 'cinema');
+  assert.equal(JSON.stringify(Store.stato()), prima);
+  b.cambiaDati({ sale: { 'uci-bicocca': [{ titolo: 'Altro', finoAl: '2026-12-10' }] } });
+  await Store.refresh();
   assert.equal(Store.byId('m').lista, 'casa');
   assert.equal(Store.byId('tmdb-1').lista, 'casa');
   assert.equal(Store.byId('v').user.seen, true);
@@ -212,4 +219,16 @@ test('Una scrittura locale fallita viene segnalata fino al salvataggio successiv
   localStorage.setItem = () => {};
   Store.riammetti(808);
   assert.equal(Store.localeOk(), true);
+});
+
+test('Un cartellone scaduto non annuncia proiezioni né sposta i film prima della verifica', () => {
+  const { Programmazione: p } = browser();
+  const indice = p.indicizza({ sale: { 'uci-bicocca': [
+    { titolo: 'Behemoth! Una vita. Da ricomporre.', finoAl: '2026-12-12' }
+  ] } });
+  const oggi = '2026-12-13';
+  assert.equal(p.stato({ title: 'Behemoth! - Una vita. Da ricomporre.' }, indice, oggi), 'in-verifica');
+  assert.equal(p.stato({ title: 'Prima di oggi', release: oggi }, indice, oggi), 'in-verifica');
+  assert.equal(p.stato({ title: 'Già fuori', release: '2026-11-12' }, indice, oggi), null);
+  assert.equal(p.stato({ title: 'Futuro', release: '2026-12-16' }, indice, oggi), 'in-uscita');
 });

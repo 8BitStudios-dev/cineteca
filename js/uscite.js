@@ -33,14 +33,15 @@ const Uscite = (() => {
       pronto: ricerca ? 'Nessun altro film nel catalogo Scopri.' : 'Hai esaminato tutte le uscite disponibili.' };
     let gruppo;
     const html = disponibili.slice(0, limite).map(m => {
-      const periodo = Store.inProgrammazione(m) ? 'In sala oggi' : m.release
+      const orari = Store.statoSale(m) === 'in-verifica' ? 'Orari in attesa' : 'In sala oggi';
+      const periodo = Store.inProgrammazione(m) ? orari : m.release
         ? new Date(m.release + 'T12:00:00').toLocaleDateString('it-IT', {month:'long',year:'numeric'})
         : 'Da definire';
       const intestazione = periodo !== gruppo && !ricerca
         ? `<h3 class="mese">${F.esc(periodo)}</h3>` : '';
       gruppo = periodo;
       const immagine = F.poster(m, 'w342');
-      const data = Store.inProgrammazione(m) ? 'In sala oggi' : m.release ? F.dataLunga(new Date(m.release + 'T00:00:00')) : 'Data da definire';
+      const data = Store.inProgrammazione(m) ? orari : m.release ? F.dataLunga(new Date(m.release + 'T00:00:00')) : 'Data da definire';
       const lista = Store.inProgrammazione(m) || m.release > oggi ? 'cinema' : 'casa';
       const presentazione = presentazioni[`tmdb-${m.tmdbId}`];
       const trama = presentazione?.trama || m.plot || '';

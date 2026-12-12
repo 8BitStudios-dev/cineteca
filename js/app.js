@@ -54,7 +54,7 @@
     films.sort((a, b) => {
       if (filtro.sort === 'release') {
         if (!q && filtro.status === 'cinema') {
-          const sala = Number(b.statoCinema === 'in-sala') - Number(a.statoCinema === 'in-sala');
+          const sala = Number(a.statoCinema === 'in-uscita') - Number(b.statoCinema === 'in-uscita');
           if (sala) return sala;
         }
         if (!a.release || !b.release) return Number(!!b.release) - Number(!!a.release);
@@ -82,6 +82,7 @@
     if (m.user.pronto && !m.user.seen) return null;
     const g = F.giorniA(m.releaseDate);
     if (m.lista === 'cinema' && m.statoCinema === 'in-sala') return { testo: 'IN SALA', live: true };
+    if (m.lista === 'cinema' && m.statoCinema === 'in-verifica') return { testo: 'ORARI IN ATTESA', hot: false };
     if (g === null) return { testo: 'TBA', hot: false };
     if (g === 0)    return { testo: 'OGGI', hot: true };
     if (g > 0)      return { testo: F.distanza(m.release), hot: g <= 30 };
@@ -276,7 +277,7 @@
 
   let selezione = '';
   const percorso = $('#percorsi');
-  const periodo = m => m.statoCinema === 'in-sala' ? 'ora' : m.release?.slice(0, 7) || '';
+  const periodo = m => m.statoCinema !== 'in-uscita' ? 'ora' : m.release?.slice(0, 7) || '';
   const categorie = [
     ['Brividi', ['Horror', 'Thriller']], ['Altri mondi', ['Fantasy', 'Fantascienza']],
     ['Azione', ['Azione', 'Avventura']], ['Storie di vita', ['Dramma', 'Romance']],
@@ -289,7 +290,7 @@
     const cinema = filtro.status === 'cinema';
     const gruppi = cinema
       ? [...new Set(films.map(periodo))].sort((a,b) => a === 'ora' ? -1 : b === 'ora' ? 1 : a.localeCompare(b))
-        .map(k => [k === 'ora' ? 'In sala' : F.meseAnno(new Date(k + '-01T12:00:00')), films.filter(m => periodo(m) === k)])
+        .map(k => [k === 'ora' ? (films.some(m => m.statoCinema === 'in-verifica') ? 'Orari in attesa' : 'In sala') : F.meseAnno(new Date(k + '-01T12:00:00')), films.filter(m => periodo(m) === k)])
       : categorie.map(([nome, generi]) => [nome, films.filter(m => m.genres.some(g => generi.includes(g)))])
         .filter(([,lista]) => lista.length);
     const attivi = gruppi.find(([nome]) => nome === selezione);
@@ -299,11 +300,11 @@
       const m = lista.slice().sort((a,b) => (a.release || '').localeCompare(b.release || ''))[0];
       const img = nome && (cinema ? F.poster(m,'w185') : F.backdrop(m,'w780') || F.poster(m));
       const etichetta = cinema && nome ? `${nome} · ${lista.length} film` : nome || 'Tutti';
-      const quando = cinema && nome && nome !== 'In sala' ? F.distanza(m.release) : '';
+      const quando = cinema && nome && m.statoCinema === 'in-uscita' ? F.distanza(m.release) : '';
       return `<button aria-label="${F.esc(etichetta)}" data-gruppo="${F.esc(nome)}" aria-pressed="${nome === selezione}">
         ${img ? `<img alt="" loading="lazy" src="${F.esc(img)}">` : ''}
         <b>${F.esc(nome || 'Tutti')}</b><span>${quando || lista.length + ' film'}</span>
-        ${cinema && nome && lista.length > 1 ? `<i>${lista.length}</i>` : ''}
+        ${cinema && quando && lista.length > 1 ? `<i>${lista.length}</i>` : ''}
       </button>`;
     }).join('');
     if (percorso.dataset.filtro !== filtro.status) percorso.scrollLeft = 0;
