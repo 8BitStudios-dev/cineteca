@@ -17,32 +17,55 @@ const Divano = (() => {
     return { inclusi, gratis, noleggi, minimo:noleggi[0]?.[1] ?? null };
   }
 
+  // Loghi del catalogo italiano JustWatch, inclusi i canali venduti a parte.
+  const loghi = new Map(Object.entries({
+    'Prime Video':'amazonprimevideo', 'Amazon Video':'amazon', 'Apple TV Store':'itunes',
+    'Disney+':'disneyplus', Netflix:'netflix', 'Sky Go':'skygo', NOW:'nowtv',
+    'HBO Max':'max', 'HBO Max Amazon Channel':'amazonhbomax', Timvision:'timvision',
+    'Rakuten TV':'wuaki', CHILI:'chili', 'Paramount+':'paramountplus',
+    'Paramount+ Amazon Channel':'amazonparamountplus', 'CG TV STREAMING':'cgtv',
+    'iWonder Full Amazon channel':'amazoniwonderfull', 'MGM Plus Amazon Channel':'amazonmgmplus'
+  }));
+  function logo(servizio, esteso = false) {
+    const n = nome(servizio);
+    const file = loghi.get(n);
+    const etichetta = F.esc(n);
+    if (!file) return etichetta;
+    return `<img class="logo-servizio" width="30" height="30" src="assets/servizi/${file}.webp" alt="${esteso ? '' : etichetta}" title="${etichetta}">${esteso ? etichetta : ''}`;
+  }
+
   function mostra(m, esteso = false) {
     const o = offerte(m);
-    const cerca = 'https://www.justwatch.com/it/cerca?q=' + encodeURIComponent(m.title);
-    const link = /^https:\/\/(www\.justwatch\.com\/it\/film\/|www\.themoviedb\.org\/movie\/)/.test(m.offerte?.url) ? m.offerte.url : cerca;
     const righe = [];
-    if (o) {
-      if (o.gratis.length) righe.push('Gratis · ' + o.gratis.join(', '));
-      if (o.inclusi.length) {
-        const visibili = esteso ? o.inclusi : o.inclusi.slice(0, 2);
-        righe.push('Incluso · ' + visibili.join(', ') + (visibili.length < o.inclusi.length ? ' +' + (o.inclusi.length - visibili.length) : ''));
-      }
+    function gruppo(tipo, servizi) {
+      if (!servizi.length) return;
       if (esteso) {
-        for (const [servizio, cent] of o.noleggi) righe.push('Noleggio · ' + nome(servizio) + (cent ? ' · ' + prezzo(cent) : ''));
-      } else if (o.noleggi.length) {
-        righe.push('Noleggio ' + (o.minimo ? 'da ' + prezzo(o.minimo) : '') + ' · ' + nome(o.noleggi[0][0]));
+        for (const s of servizi) righe.push(`<div>${logo(s, true)}<small>${tipo}</small></div>`);
+      } else {
+        const altri = servizi.length - 2;
+        righe.push(`<div>${servizi.slice(0, 2).map(s => logo(s)).join('')}${altri > 0 ? '+' + altri : ''} <small>${tipo}</small></div>`);
       }
     }
-    const basso = o?.minimo != null && o.minimo <= 99;
-    const testo = righe.map(r => `<span class="${basso && r.startsWith('Noleggio') && r.includes(prezzo(o.minimo)) ? 'prezzo-basso' : ''}">${F.esc(r)}</span>`).join('');
+    if (o) {
+      gruppo('Gratis', o.gratis);
+      gruppo('Incluso', o.inclusi);
+      for (const [s, cent] of esteso ? o.noleggi : o.noleggi.slice(0, 1)) {
+        const costo = cent ? (esteso ? ' ' : ' da ') + prezzo(cent) : '';
+        const basso = cent != null && cent <= 99;
+        righe.push(`<div class="${basso ? 'prezzo-basso' : ''}">${logo(s, esteso)}<small>Noleggio${costo}</small></div>`);
+      }
+    }
+    const attesa = `<div class="attesa-offerta"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>${o ? 'Ancora non disponibile' : 'Da verificare'}</div>`;
+    const testo = `<div class="disponibile">${righe.join('') || attesa}</div>`;
+    if (!esteso) return testo;
+    const cerca = 'https://www.justwatch.com/it/cerca?q=' + encodeURIComponent(m.title);
+    const link = /^https:\/\/(www\.justwatch\.com\/it\/film\/|www\.themoviedb\.org\/movie\/)/.test(m.offerte?.url) ? m.offerte.url : cerca;
     const fonte = link.includes('themoviedb.org') ? 'TMDB · JustWatch' : 'JustWatch';
-    const vai = `<a href="${F.esc(link)}" target="_blank" rel="noopener">${righe.length ? fonte : 'Cerca su ' + fonte} ↗</a>`;
-    if (!esteso) return `<div class="disponibile">${testo || vai}</div>`;
+    const vai = `<a href="${F.esc(link)}" target="_blank" rel="noopener">${fonte} ↗</a>`;
     const verifica = o ? ' · Verifica del ' + F.dataBreve(new Date(m.offerte.verifica)) : '';
     return `<section class="d-section"><h4>Dove vederlo in Italia</h4>
-      <div class="disponibile">${testo || 'Disponibilità da verificare.'}</div>
+      ${testo}
       <p class="fonte-offerte">${vai}${verifica}. Prezzi e piani possono cambiare.</p></section>`;
   }
-  return { offerte, mostra };
+  return { offerte, mostra, logo };
 })();

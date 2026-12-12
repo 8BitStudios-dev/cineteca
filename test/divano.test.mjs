@@ -27,9 +27,21 @@ test('La rassegna scade dopo 168 ore anche se resta nella cache', () => {
 test('Prezzo più basso, offerte senza prezzo e scadenza', () => {
   const ora = Date.now();
   const m = { title:'Film', offerte:{ verifica:new Date(ora).toISOString(), inclusi:['Netflix'], noleggi:{A:null,B:399,C:99} } };
-  assert.match(Divano.mostra(m), /prezzo-basso.*0,99.*C/);
-  assert.match(Divano.mostra(m), /Incluso · Netflix/);
+  assert.match(Divano.mostra(m), /prezzo-basso.*C.*0,99/);
+  assert.match(Divano.mostra(m), /alt="Netflix".*Incluso/);
   assert.equal(Divano.offerte(m, ora + 48*3600000), null);
   m.offerte.noleggi = {A:null};
   assert.doesNotMatch(Divano.mostra(m), /€|prezzo-basso/);
+});
+
+test('Le schede distinguono assenza di offerte e dati mancanti o scaduti', () => {
+  const film = { title: 'Film', offerte: { verifica: new Date().toISOString() } };
+  assert.match(Divano.mostra(film), /Ancora non disponibile/);
+  assert.doesNotMatch(Divano.mostra(film), /JustWatch/);
+  film.offerte.verifica = '2020-01-01T10:00:00Z';
+  assert.match(Divano.mostra(film), /Da verificare/);
+  assert.match(Divano.mostra({}), /Da verificare/);
+  assert.match(Divano.logo('Amazon Prime Video'), /alt="Prime Video"/);
+  assert.notEqual(Divano.logo('HBO Max'), Divano.logo('HBO Max Amazon Channel'));
+  assert.equal(Divano.logo('Nuovo servizio'), 'Nuovo servizio');
 });

@@ -263,7 +263,7 @@
       }
     }
     if (!gruppi.has(servizio)) servizio = '';
-    const html = [...gruppi.keys()].map(k => `<button data-servizio="${F.esc(k)}" aria-pressed="${servizio === k}">${F.esc(k || 'Tutti i servizi')}</button>`).join('');
+    const html = [...gruppi.keys()].map(k => `<button data-servizio="${F.esc(k)}" aria-pressed="${servizio === k}">${Divano.logo(k || 'Tutti i servizi')}</button>`).join('');
     if (servizi.innerHTML !== html) servizi.innerHTML = html;
     return gruppi.get(servizio);
   }
