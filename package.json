@@ -2,7 +2,7 @@
   "name": "cineteca",
   "private": true,
   "type": "module",
-  "description": "Biblioteca cinematografica personale — sito statico, dati aggiornati da GitHub Actions e da una routine mattutina di Claude Code",
+  "description": "Biblioteca cinematografica personale — sito statico, dati aggiornati da GitHub Actions e da una routine di Claude Code due volte a settimana",
   "scripts": {
     "rassegna": "node tools/notizie.mjs",
     "enrich": "node tools/enrich.mjs",
