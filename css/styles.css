@@ -1701,7 +1701,9 @@ main{ max-width:var(--maxw); margin-inline:auto; padding:0 var(--pad) 96px; }
 
 /* La spia è parte del logo, tutta la firma è toccabile. */
 #stato-dati { position:relative; min-height:44px; color:var(--ink); --spia:#92a1b9; }
-#stato-dati i { position:absolute; left:15px; top:27px; width:10px; height:10px; border-radius:50%;
+.brand-info { display:grid; justify-items:start; gap:4px; }
+.brand-stato { display:flex; align-items:center; gap:6px; font-size:11px; font-weight:600; color:var(--ink-2); }
+.brand-stato::before { content:""; width:9px; height:9px; border-radius:50%;
   background:var(--spia); box-shadow:0 0 0 2px var(--bg),0 0 10px var(--spia); }
 #stato-dati[data-stato=collegato] { --spia:#16ce83; }
 #stato-dati:is([data-stato=invio],[data-stato=attesa]) { --spia:#30adff; }
@@ -1713,3 +1715,8 @@ main{ max-width:var(--maxw); margin-inline:auto; padding:0 var(--pad) 96px; }
 #dati-info p { white-space:pre-line; color:var(--ink-2); font-size:14px; line-height:1.6; margin-top:8px; }
 #dati-info button { margin-top:12px; }
 #dati-info button[hidden] { display:none; }
+@media(max-width:350px) {
+  .topbar .stats-link span { display:none; }
+  .topbar .stats-link svg { display:block; }
+  .topbar .stats-link { width:44px; padding:0; }
+}

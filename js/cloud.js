@@ -36,6 +36,10 @@ const Cloud = (() => {
     const sync = offline() && utente ? 'Sincronizzazione sospesa' : cloud[stato];
     led.dataset.stato = locale === false ? 'errore' : offline() ? 'offline' :
       !locale ? 'attesa' : stato;
+    led.querySelector('.brand-stato').textContent = {
+      assente: 'Senza cloud', attesa: 'Verifica', scollegato: 'Solo locale',
+      invio: 'Sincronizzo', collegato: 'Sincronizzato', offline: 'Offline', errore: 'Errore'
+    }[led.dataset.stato];
     const testo = [rete, copia, sync];
     if (ultima && utente) testo.push('Ultima conferma ' + ultima);
     led.title = testo.join(' · ');
