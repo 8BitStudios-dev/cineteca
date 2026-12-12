@@ -1698,3 +1698,18 @@ main{ max-width:var(--maxw); margin-inline:auto; padding:0 var(--pad) 96px; }
 #esclusi summary { padding:12px 0; color:var(--ink-2); }
 #esclusi p { display:flex; align-items:center; justify-content:space-between; gap:12px; }
 #esclusi a { color:var(--accent); }
+
+/* La spia è parte del logo, tutta la firma è toccabile. */
+#stato-dati { position:relative; min-height:44px; color:var(--ink); --spia:#92a1b9; }
+#stato-dati i { position:absolute; left:15px; top:27px; width:10px; height:10px; border-radius:50%;
+  background:var(--spia); box-shadow:0 0 0 2px var(--bg),0 0 10px var(--spia); }
+#stato-dati[data-stato=collegato] { --spia:#16ce83; }
+#stato-dati:is([data-stato=invio],[data-stato=attesa]) { --spia:#30adff; }
+#stato-dati:is([data-stato=offline],[data-stato=assente]) { --spia:#ffa12a; }
+#stato-dati[data-stato=errore] { --spia:#ff465c; }
+#dati-info { position:absolute; top:calc(100% - 5px); left:var(--pad); z-index:2;
+  width:min(300px,calc(100vw - 2 * var(--pad))); padding:18px; border-radius:18px;
+  background:var(--bg-2); box-shadow:var(--shadow); font-size:15px; }
+#dati-info p { white-space:pre-line; color:var(--ink-2); font-size:14px; line-height:1.6; margin-top:8px; }
+#dati-info button { margin-top:12px; }
+#dati-info button[hidden] { display:none; }

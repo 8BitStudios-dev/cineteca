@@ -17,11 +17,18 @@ const Store = (() => {
   const listeners = new Set();
 
   /* ── persistenza ─────────────────────────────────────── */
+  let locale = null;
   function load() {
     try {
       const raw = localStorage.getItem(KEY);
+      if (!raw) {
+        localStorage.setItem(KEY + ':test', '1');
+        localStorage.removeItem?.(KEY + ':test');
+      }
       if (raw) state = { ...state, ...JSON.parse(raw) };
+      locale = true;
     } catch (err) {
+      locale = false;
       console.warn('Stato locale illeggibile, riparto da zero.', err);
     }
   }
@@ -30,7 +37,9 @@ const Store = (() => {
     state.updatedAt = new Date().toISOString();
     try {
       localStorage.setItem(KEY, JSON.stringify(state));
+      locale = true;
     } catch (err) {
+      locale = false;
       console.warn('Salvataggio fallito (quota o modalità privata).', err);
     }
     listeners.forEach(fn => fn());
@@ -304,7 +313,7 @@ const Store = (() => {
     return cambiato;
   }
 
-  return { inProgrammazione: m => Programmazione.stato(m, spettacoli) === 'in-sala', init, refresh, all, tutti, byId, userState, aggiungi, disfaAggiunta, haFilm, idDiTmdb,
+  return { localeOk: () => locale, inProgrammazione: m => Programmazione.stato(m, spettacoli) === 'in-sala', init, refresh, all, tutti, byId, userState, aggiungi, disfaAggiunta, haFilm, idDiTmdb,
            scarta, riammetti, scartato, quantiScartati,
            toggleSeen, toggleFav, toggleRewatch, togglePronto, rimuovi, ripristina, spostaIn, setRating, setNote, subscribe,
            stato, fondi, quantiToccati, riparaArchivio };

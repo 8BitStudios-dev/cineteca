@@ -196,3 +196,20 @@ test('Supabase rilegge una modifica concorrente prima di salvare e mantiene i vo
   await Cloud.scarica();
   assert.equal(tentativi, 2);
 });
+
+test('Una scrittura locale fallita viene segnalata fino al salvataggio successivo', async () => {
+  const localStorage = { getItem: () => '{"schema":2,"movies":{}}', setItem() {} };
+  const Store = vm.runInNewContext(storeJS + '\nStore', {
+    localStorage,
+    fetch: async () => ({ ok: true, json: async () => ({ movies: [] }) }),
+    Programmazione: browser().Programmazione
+  });
+  await Store.init();
+  assert.equal(Store.localeOk(), true);
+  localStorage.setItem = () => { throw new Error('Spazio esaurito'); };
+  Store.scarta(808);
+  assert.equal(Store.localeOk(), false);
+  localStorage.setItem = () => {};
+  Store.riammetti(808);
+  assert.equal(Store.localeOk(), true);
+});

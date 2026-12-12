@@ -12,6 +12,60 @@
 
 const Cloud = (() => {
   const pronto = typeof window.supabase !== 'undefined' && typeof SUPABASE_URL !== 'undefined';
+  const led = document.getElementById('stato-dati');
+  const info = document.getElementById('dati-info');
+  let stato = pronto ? 'attesa' : 'assente';
+  let utente = null;
+  let ultima = '';
+  const offline = () => window.navigator?.onLine === false;
+
+  function aggiornaLed() {
+    if (!led) return;
+    const locale = Store.localeOk();
+    const rete = offline() ? 'Offline' : 'Online';
+    const copia = locale === false ? 'Salvataggio locale non riuscito' :
+      locale ? 'Memoria locale disponibile' : 'Verifica memoria locale';
+    const cloud = {
+      assente: 'Supabase non disponibile. Ricarica quando sei online.',
+      attesa: 'Verifica accesso',
+      scollegato: 'Solo su questo dispositivo. Accedi da Per te.',
+      invio: 'Sincronizzazione in corso',
+      collegato: 'Sincronizzato con Supabase',
+      errore: 'Sincronizzazione non riuscita'
+    };
+    const sync = offline() && utente ? 'Sincronizzazione sospesa' : cloud[stato];
+    led.dataset.stato = locale === false ? 'errore' : offline() ? 'offline' :
+      !locale ? 'attesa' : stato;
+    const testo = [rete, copia, sync];
+    if (ultima && utente) testo.push('Ultima conferma ' + ultima);
+    led.title = testo.join(' · ');
+    led.setAttribute('aria-label', 'Cineteca · ' + led.title);
+    info.querySelector('p').textContent = testo.join('\n');
+    info.querySelector('button').hidden = !utente || offline() || stato === 'invio';
+  }
+  if (led) {
+    function apri(visibile) {
+      info.hidden = !visibile;
+      led.setAttribute('aria-expanded', String(visibile));
+      if (visibile) aggiornaLed();
+    }
+    led.addEventListener('click', () => apri(info.hidden));
+    document.addEventListener('click', e => {
+      if (!info.contains(e.target) && !led.contains(e.target)) apri(false);
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && !info.hidden) { apri(false); led.focus(); }
+    });
+    info.querySelector('button').addEventListener('click', () => { led.focus(); scarica(); });
+    window.addEventListener('offline', () => {
+      if (utente) segnala('offline');
+      else aggiornaLed();
+    });
+    window.addEventListener('online', aggiornaLed);
+    document.addEventListener('DOMContentLoaded', aggiornaLed);
+    Store.subscribe(aggiornaLed);
+    aggiornaLed();
+  }
   if (!pronto) {
     document.getElementById('account').textContent = 'Solo su questo dispositivo · sincronizzazione non disponibile';
     console.warn('[cloud] Supabase non disponibile: la cineteca resta solo locale.');
@@ -21,11 +75,10 @@ const Cloud = (() => {
   const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
   const TABELLA = 'cineteca_states';
 
-  let utente = null;
   let coda = Promise.resolve();
   let fusione = false;
   let timerPush = null;
-  let stato = 'scollegato';    // scollegato | collegato | invio | errore
+  let revisione = 0;
 
   const guscio = document.getElementById('account');
 
@@ -38,6 +91,7 @@ const Cloud = (() => {
     timerPush = null;
     coda = coda.then(async () => {
       if (utente?.id !== id) return;
+      if (offline()) return segnala('offline');
       segnala('invio');
       for (let tentativo = 0; tentativo < 3; tentativo++) {
         const { data: riga, error } = await sb.from(TABELLA)
@@ -62,6 +116,7 @@ const Cloud = (() => {
         const campi = ['movies', 'extra', 'scartati', 'riammessi', 'titoliEsclusi'];
         if (campi.every(k => uguali(locale[k] || {}, remoto[k] || {}))) return segnala('collegato');
         const data = { ...remoto, ...locale };
+        const inviata = revisione;
         const scrittura = riga
           ? sb.from(TABELLA).update({ data }).eq('user_id', id).eq('updated_at', riga.updated_at)
           : sb.from(TABELLA).insert({ user_id: id, data });
@@ -69,7 +124,7 @@ const Cloud = (() => {
         if (utente?.id !== id) return;
         if (esito.error?.code === '23505') continue;
         if (esito.error) throw esito.error;
-        if (esito.data) return segnala('collegato');
+        if (esito.data) return segnala(inviata === revisione ? 'collegato' : 'invio');
       }
       throw new Error('Modifiche simultanee. Riprova la sincronizzazione.');
     }).catch(err => {
@@ -80,6 +135,8 @@ const Cloud = (() => {
 
   function programmaInvio() {
     clearTimeout(timerPush);
+    revisione++;
+    segnala(offline() ? 'offline' : 'invio');
     timerPush = setTimeout(scarica, 350);
   }
 
@@ -107,6 +164,7 @@ const Cloud = (() => {
 
   /* ── interfaccia ─────────────────────────────────────── */
   const ETICHETTE = {
+    offline: 'Offline · sincronizzazione sospesa',
     scollegato: 'Non sincronizzato',
     collegato:  'Sincronizzato',
     invio:      'Sincronizzo…',
@@ -115,7 +173,9 @@ const Cloud = (() => {
 
   let messaggio = '';
   function segnala(nuovo, msg = '') {
-    stato = nuovo;
+    stato = utente && offline() ? 'offline' : nuovo;
+    if (stato === 'collegato') ultima = new Date().toLocaleString('it-IT', {dateStyle:'short', timeStyle:'short'});
+    aggiornaLed();
     messaggio = msg;
     render();
   }
@@ -208,6 +268,7 @@ const Cloud = (() => {
     if (!document.hidden || timerPush) scarica();
   });
   sb.auth.onAuthStateChange((_evento, sessione) => {
+    if (utente?.id !== sessione?.user?.id) ultima = '';
     utente = sessione?.user || null;
     if (utente) { messaggio = ''; programmaInvio(); }
     else { clearTimeout(timerPush); segnala('scollegato'); }
