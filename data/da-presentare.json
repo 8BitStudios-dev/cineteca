@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-12T02:50:20.222Z",
+  "preparato": "2026-12-13T09:17:32.086Z",
   "ritratto": {
     "generi": [
       "Avventura (14)",
@@ -275,6 +275,38 @@
       "impronta": "Robbe'|0|Agostino Di Cio"
     },
     {
+      "id": "tmdb-1260649",
+      "tmdbId": 1260649,
+      "imdbId": "tt26735127",
+      "origine": "trailer",
+      "titolo": "Jumanji: Open World",
+      "titoloOriginale": "Jumanji: Open World",
+      "anno": "2026",
+      "uscitaItalia": "2026-12-25",
+      "regia": "Jake Kasdan",
+      "generi": [
+        "Avventura",
+        "Commedia",
+        "Fantasy"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 121,
+      "tagline": null,
+      "cast": [
+        "Dwayne Johnson (Dr. Smolder Bravestone)",
+        "Kevin Hart (Franklin 'Mouse' Finbar)",
+        "Jack Black (Professor Sheldon 'Shelly' Oberon)",
+        "Karen Gillan (Ruby Roundhouse)",
+        "Alex Wolff (Spencer Gilpin)",
+        "Morgan Turner (Martha Kaply)"
+      ],
+      "tramaTmdb": null,
+      "motivi": [],
+      "impronta": "Jumanji: Open World|0|Jake Kasdan"
+    },
+    {
       "id": "tmdb-1300926",
       "tmdbId": 1300926,
       "imdbId": "tt32557122",
@@ -300,48 +332,14 @@
       "cast": [
         "Jason Sudeikis (Red (voice))",
         "Josh Gad (Chuck (voice))",
-        "Danny McBride (Bomb (voice))",
         "Rachel Bloom (Silver (voice))",
         "Emma Myers (June (voice))",
-        "Walker Scobell (Glider (voice))"
+        "Walker Scobell (Glider (voice))",
+        "Danny McBride (Bomb (voice))"
       ],
       "tramaTmdb": "Red affronta la sua sfida più grande: sopravvivere alla paternità… salvando al contempo il mondo.",
       "motivi": [],
       "impronta": "Angry Birds 3 - Terremoto in famiglia|97|John Rice"
-    },
-    {
-      "id": "tmdb-1401586",
-      "tmdbId": 1401586,
-      "imdbId": "tt16744566",
-      "origine": "trailer",
-      "titolo": "Sonic 4 - Il film",
-      "titoloOriginale": "Sonic the Hedgehog 4",
-      "anno": "2027",
-      "uscitaItalia": "2027-03-18",
-      "regia": "Jeff Fowler",
-      "generi": [
-        "Commedia",
-        "Azione",
-        "Famiglia",
-        "Fantascienza"
-      ],
-      "paesi": [
-        "USA",
-        "Giappone"
-      ],
-      "durata": null,
-      "tagline": null,
-      "cast": [
-        "Ben Schwartz (Sonic (voice))",
-        "Jim Carrey (Dr. Robotnik)",
-        "Colleen O'Shaughnessey (Tails (voice))",
-        "Kristen Bell (Amy Rose (voice))",
-        "Idris Elba (Knuckles (voice))",
-        "Keanu Reeves (Shadow (voice))"
-      ],
-      "tramaTmdb": "Proprio quando la vita a Green Hills sembra tornata alla normalità, un misterioso riccio armato di martello di nome Amy arriva per lanciare un avvertimento: l'acerrimo nemico di Sonic, il Dr. Robotnik, è vivo e sta progettando di riscrivere la storia per governare il mondo. Ora tocca a Sonic e ai suoi amici, insieme a Shadow, intraprendere un emozionante viaggio ad alta velocità nel tempo per fermare Robotnik e la sua nuova creazione apparentemente inarrestabile.",
-      "motivi": [],
-      "impronta": "Sonic 4 - Il film|467|Jeff Fowler"
     },
     {
       "id": "tmdb-1400336",
@@ -406,37 +404,38 @@
       "impronta": "Un'altra notte violenta e silenziosa|600|Tommy Wirkola"
     },
     {
-      "id": "tmdb-515042",
-      "tmdbId": 515042,
-      "imdbId": "tt7775622",
+      "id": "tmdb-10674",
+      "tmdbId": 10674,
+      "imdbId": "tt0120762",
       "origine": "scoperta",
-      "titolo": "Free Solo - Sfida estrema",
-      "titoloOriginale": "Free Solo",
-      "anno": "2019",
-      "uscitaItalia": "2019-02-21",
-      "regia": "Jimmy Chin",
+      "titolo": "Mulan",
+      "titoloOriginale": "Mulan",
+      "anno": "1998",
+      "uscitaItalia": "1998-12-04",
+      "regia": "Tony Bancroft",
       "generi": [
-        "Documentario",
+        "Animazione",
+        "Famiglia",
         "Avventura"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 100,
+      "durata": 88,
       "tagline": null,
       "cast": [
-        "Alex Honnold (Self)",
-        "Tommy Caldwell (Self)",
-        "Jimmy Chin (Self)",
-        "Sanni McCandless (Self)",
-        "Mikey Schaefer (Self)",
-        "Cheyne Lempe (Self)"
+        "Ming-Na Wen (Mulan (voice))",
+        "Eddie Murphy (Mushu (voice))",
+        "BD Wong (Shang (voice))",
+        "Miguel Ferrer (Shan-Yu (voice))",
+        "Harvey Fierstein (Yao (voice))",
+        "Freda Foh Shen (Fa Li (voice))"
       ],
-      "tramaTmdb": "Segui Alex Honnold mentre prova a diventare la prima persona ad aver mai scalato in solitaria la parete di oltre 900 metri di El Capitan, da molti ritenuto impossibile. Senza corde o attrezzatura di sicurezza, Alex tenta la più grande impresa nella storia dell'arrampicata su roccia.",
+      "tramaTmdb": "Ispirato a un'antica leggenda popolare cinese, è la storia di Mulan, unica figlia della famiglia Fa che vive in un piccolo villaggio della Cina. Quando il feroce capo degli Unni Shan-Yu minaccia di invadere il paese, il saggio imperatore diffonde un proclama con cui chiede a ogni famiglia di mandare un uomo a combattere nell'armata imperiale. Per impedire al padre, anziano e malato, di partire, Mulan si traveste da uomo e si unisce all'esercito. Con l'aiuto di Cri-Cri, il suo grillo portafortuna, e di Mushu, un minuscolo dragone che vuole riconquistare il ruolo di genio protettore della famigl",
       "motivi": [
         "avventura: il tuo terreno"
       ],
-      "impronta": "Free Solo - Sfida estrema|283|Jimmy Chin"
+      "impronta": "Mulan|600|Tony Bancroft"
     }
   ]
 }
