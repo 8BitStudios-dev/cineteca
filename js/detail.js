@@ -9,7 +9,7 @@ const Detail = (() => {
   let lastFocus = null;
 
   /* ── apertura / chiusura ─────────────────────────────── */
-  function open(id) {
+  function open(id, offerte = false) {
     currentId = id;
     lastFocus = document.activeElement;
     render();
@@ -17,6 +17,14 @@ const Detail = (() => {
     document.body.classList.add('is-locked');
     sheet.querySelector('.sheet-panel').scrollTop = 0;
     sheet.querySelector('.sheet-close').focus();
+    if (offerte) {
+      const sezione = body.querySelector('.fonte-offerte')?.closest('section');
+      if (sezione) {
+        sezione.tabIndex = -1;
+        sezione.focus({preventScroll:true});
+        sezione.scrollIntoView({block:'center'});
+      }
+    }
   }
 
   function close() {

@@ -1,9 +1,9 @@
 /* Offerte italiane. I prezzi sono in centesimi e riguardano solo il noleggio. */
 const Divano = (() => {
   const euro = new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'EUR' });
-  const nomi = { 'Disney Plus':'Disney+', 'Amazon Prime Video':'Prime Video',
+  const nomi = { 'Apple TV Plus':'Apple TV', 'Apple TV+':'Apple TV', 'Apple iTunes':'Apple TV Store', 'Disney Plus':'Disney+', 'Amazon Prime Video':'Prime Video',
     'Amazon Prime Video with Ads':'Prime Video', 'Paramount Plus':'Paramount+', 'Now TV':'NOW' };
-  const nome = n => nomi[n] || n;
+  const nome = n => Object.hasOwn(nomi, n) ? nomi[n] : n;
   const elenco = v => [...new Set(v.map(nome))];
   const prezzo = cent => euro.format(cent / 100);
   function offerte(m, ora = Date.now()) {
@@ -19,7 +19,7 @@ const Divano = (() => {
 
   // Loghi del catalogo italiano JustWatch, inclusi i canali venduti a parte.
   const loghi = new Map(Object.entries({
-    'Prime Video':'amazonprimevideo', 'Amazon Video':'amazon', 'Apple TV Store':'itunes',
+    'Prime Video':'amazonprimevideo', 'Amazon Video':'amazon', 'Apple TV Store':'itunes', 'Apple TV':'appletvplus',
     'Disney+':'disneyplus', Netflix:'netflix', 'Sky Go':'skygo', NOW:'nowtv',
     'HBO Max':'max', 'HBO Max Amazon Channel':'amazonhbomax', Timvision:'timvision',
     'Rakuten TV':'wuaki', CHILI:'chili', 'Paramount+':'paramountplus',
@@ -34,30 +34,68 @@ const Divano = (() => {
     return `<img class="logo-servizio" width="30" height="30" src="assets/servizi/${file}.webp" alt="${esteso ? '' : etichetta}" title="${etichetta}">${esteso ? etichetta : ''}`;
   }
 
-  function mostra(m, esteso = false) {
-    const o = offerte(m);
-    const righe = [];
-    function gruppo(tipo, servizi) {
-      if (!servizi.length) return;
-      if (esteso) {
-        for (const s of servizi) righe.push(`<div>${logo(s, true)}<small>${tipo}</small></div>`);
-      } else {
-        const altri = servizi.length - 2;
-        righe.push(`<div>${servizi.slice(0, 2).map(s => logo(s)).join('')}${altri > 0 ? '+' + altri : ''} <small>${tipo}</small></div>`);
+  function filtri(o) {
+    if (!o) return [];
+    const servizi = new Set(o.inclusi);
+    if (o.noleggi.some(([n]) => nome(n) === 'Apple TV Store')) servizi.add('Apple TV');
+    if (o.gratis.length) servizi.add('Gratis');
+    if (o.noleggi.length) servizi.add('Noleggio');
+    if (o.minimo != null && o.minimo <= 99) servizi.add('Fino a 0,99 €');
+    return [...servizi];
+  }
+
+  // Una sola proposta in griglia, con priorità al filtro attivo.
+  function sintesi(m, o, filtro) {
+    let tipo = 'attesa', titolo = o ? 'Ancora non disponibile' : 'Da verificare';
+    let servizi = [], costo = '';
+    if (o) {
+      const apple = filtro === 'Apple TV';
+      const noleggi = apple ? o.noleggi.filter(([n]) => nome(n) === 'Apple TV Store') : o.noleggi;
+      const soloNoleggio = filtro === 'Noleggio' || filtro === 'Fino a 0,99 €';
+      const incluso = o.inclusi.includes(filtro);
+      if (o.gratis.length && !apple && !incluso && !soloNoleggio) {
+        tipo = 'stream'; titolo = 'Gratis'; servizi = o.gratis;
+      } else if (incluso || (o.inclusi.length && !soloNoleggio && !apple)) {
+        tipo = 'stream'; titolo = 'Incluso'; servizi = incluso ? [filtro] : o.inclusi;
+      } else if (noleggi.length) {
+        const [n, cent] = noleggi[0];
+        tipo = cent && cent <= 99 ? 'promo' : 'noleggio';
+        titolo = 'Noleggio';
+        costo = cent ? (apple ? '' : 'da ') + prezzo(cent) : '';
+        servizi = [nome(n)];
       }
     }
+    const icone = {
+      stream:'<path d="M8 5l11 7-11 7Z"/>',
+      noleggio:'<path d="M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4zM15 5v3m0 3v2m0 3v3"/>',
+      attesa:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'
+    };
+    const icona = icone[tipo] || icone.noleggio;
+    const label = [m.title, titolo, costo, ...servizi, 'Apri disponibilità'].filter(Boolean).join(' · ');
+    const marchi = servizi.slice(0,2).map(s => loghi.has(s) ? logo(s) :
+      `<b title="${F.esc(s)}">${F.esc(s.slice(0,2))}</b>`).join('');
+    return `<button class="offerta offerta-${tipo}" data-open="${F.esc(m.id || '')}" data-offerta aria-label="${F.esc(label)}">
+      <svg aria-hidden="true" viewBox="0 0 24 24">${icona}</svg>
+      <span>${titolo}${costo ? `<strong>${costo}</strong>` : ''}</span>
+      <span class="marchi">${marchi}</span>
+    </button>`;
+  }
+
+  function mostra(m, esteso = false, filtro = '') {
+    const o = offerte(m);
+    if (!esteso) return sintesi(m, o, filtro);
+    const righe = [];
     if (o) {
-      gruppo('Gratis', o.gratis);
-      gruppo('Incluso', o.inclusi);
-      for (const [s, cent] of esteso ? o.noleggi : o.noleggi.slice(0, 1)) {
-        const costo = cent ? (esteso ? ' ' : ' da ') + prezzo(cent) : '';
+      for (const [tipo, servizi] of [['Gratis',o.gratis], ['Incluso',o.inclusi]]) {
+        for (const s of servizi) righe.push(`<div>${logo(s, true)}<small>${tipo}</small></div>`);
+      }
+      for (const [s, cent] of o.noleggi) {
         const basso = cent != null && cent <= 99;
-        righe.push(`<div class="${basso ? 'prezzo-basso' : ''}">${logo(s, esteso)}<small>Noleggio${costo}</small></div>`);
+        righe.push(`<div class="${basso ? 'prezzo-basso' : ''}">${logo(s, true)}<small>Noleggio${cent ? ' ' + prezzo(cent) : ''}</small></div>`);
       }
     }
     const attesa = `<div class="attesa-offerta"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>${o ? 'Ancora non disponibile' : 'Da verificare'}</div>`;
     const testo = `<div class="disponibile">${righe.join('') || attesa}</div>`;
-    if (!esteso) return testo;
     const cerca = 'https://www.justwatch.com/it/cerca?q=' + encodeURIComponent(m.title);
     const link = /^https:\/\/(www\.justwatch\.com\/it\/film\/|www\.themoviedb\.org\/movie\/)/.test(m.offerte?.url) ? m.offerte.url : cerca;
     const fonte = link.includes('themoviedb.org') ? 'TMDB · JustWatch' : 'JustWatch';
@@ -67,5 +105,5 @@ const Divano = (() => {
       ${testo}
       <p class="fonte-offerte">${vai}${verifica}. Prezzi e piani possono cambiare.</p></section>`;
   }
-  return { offerte, mostra, logo };
+  return { offerte, mostra, logo, filtri };
 })();
