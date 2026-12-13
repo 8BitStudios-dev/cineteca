@@ -86,7 +86,7 @@
     if (g === null) return { testo: 'TBA', hot: false };
     if (g === 0)    return { testo: 'OGGI', hot: true };
     if (g > 0)      return { testo: F.distanza(m.release), hot: g <= 30 };
-    return { testo: 'USCITO', hot: false };
+    return null;
   }
 
   /* Angolo in alto a destra: un voto solo, scelto per quanto ci si
@@ -167,7 +167,7 @@
           m.releaseFonte === 'US' || m.releaseFonte === 'globale'
             ? '<span class="stimata" title="Data non ancora confermata per l\'Italia">≈</span>' : ''
           } · ${F.esc(m.genres[0] || '—')}${F.durata(m.runtime) ? ` · ${F.durata(m.runtime)}` : ''}</p>
-        ${m.lista === 'casa' && !m.user.seen ? Divano.mostra(m) : ''}
+        ${m.lista === 'casa' && !m.user.seen ? Divano.mostra(m, false, servizi.hidden ? '' : servizio) : ''}
       </div>
     </div>`;
   }
@@ -251,19 +251,15 @@
     if (servizi.hidden) return films;
     const gruppi = new Map([['', films]]);
     for (const m of films) {
-      const o = Divano.offerte(m);
-      if (!o) continue;
-      const chiavi = [...o.inclusi];
-      if (o.gratis.length) chiavi.push('Gratis');
-      if (o.noleggi.length) chiavi.push('Noleggio');
-      if (o.minimo != null && o.minimo <= 99) chiavi.push('Fino a 0,99 €');
-      for (const nome of chiavi) {
+      for (const nome of Divano.filtri(Divano.offerte(m))) {
         if (!gruppi.has(nome)) gruppi.set(nome, []);
         gruppi.get(nome).push(m);
       }
     }
     if (!gruppi.has(servizio)) servizio = '';
-    const html = [...gruppi.keys()].map(k => `<button data-servizio="${F.esc(k)}" aria-pressed="${servizio === k}">${Divano.logo(k || 'Tutti i servizi')}</button>`).join('');
+    const ordine = ['', 'Apple TV', 'Netflix', 'Prime Video', 'Disney+', 'HBO Max', 'Noleggio', 'Gratis', 'Fino a 0,99 €'];
+    const posizione = k => ordine.includes(k) ? ordine.indexOf(k) : ordine.length;
+    const html = [...gruppi.keys()].sort((a,b) => posizione(a) - posizione(b) || a.localeCompare(b)).map(k => `<button data-servizio="${F.esc(k)}" aria-pressed="${servizio === k}">${Divano.logo(k || 'Tutti i servizi', k === 'Apple TV')}</button>`).join('');
     if (servizi.innerHTML !== html) servizi.innerHTML = html;
     return gruppi.get(servizio);
   }
@@ -388,7 +384,7 @@
   /* ── eventi ──────────────────────────────────────────── */
   document.addEventListener('click', e => {
     const open = e.target.closest('[data-open]');
-    if (open) return Detail.open(open.dataset.open);
+    if (open) return Detail.open(open.dataset.open, open.hasAttribute('data-offerta'));
 
     const status = e.target.closest('[data-status]');
     if (status) return cambiaLista(status.dataset.status);

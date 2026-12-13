@@ -1732,3 +1732,35 @@ main{ max-width:var(--maxw); margin-inline:auto; padding:0 var(--pad) 96px; }
   .topbar .stats-link svg { display:block; }
   .topbar .stats-link { width:44px; padding:0; }
 }
+
+/* Un'unica riga allineata al piede di ciascuna scheda. */
+#servizi [data-servizio="Apple TV"] { display:flex; align-items:center; gap:7px; padding-right:12px; white-space:nowrap; }
+.grid:not(.is-list) .card-meta:has(.offerta) { flex:1; display:flex; flex-direction:column; }
+.grid:not(.is-list) .card-meta:has(.offerta) p { margin-bottom:11px; }
+.is-list .card-meta:has(.offerta) p { flex:0 1 auto; }
+.offerta {
+  --tinta:var(--ink-2);
+  width:100%; min-height:46px; margin-top:auto; padding:6px 9px;
+  display:flex; align-items:center; gap:7px; border-radius:14px;
+  text-align:left; font-size:12px; font-weight:600; line-height:1.24;
+  color:var(--ink); background:var(--panel-2);
+  background:linear-gradient(115deg,color-mix(in srgb,var(--tinta) 12%,transparent),var(--panel-2));
+}
+.offerta-stream,.offerta-promo { --tinta:var(--good); }
+.offerta-noleggio { --tinta:var(--accent); }
+.offerta-attesa { color:var(--ink-2); font-weight:500; }
+.offerta svg { color:var(--tinta); flex:none; width:17px; height:17px; stroke-width:1.9; stroke-linejoin:round; }
+.offerta-stream svg { fill:currentColor; }
+.offerta strong { display:block; font-size:13px; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.offerta-promo strong { color:var(--good); }
+.offerta .marchi { margin-left:auto; display:flex; align-items:center; }
+.marchi .logo-servizio,.marchi b { display:grid; place-items:center; width:26px; height:26px; border-radius:50%; box-shadow:0 0 0 1.5px var(--bg); background:white; color:#152139; }
+.marchi > * + * { margin-left:-6px; }
+.is-list .offerta { flex:0 1 210px; }
+.offerta:focus-visible { outline:2px solid var(--accent); }
+@media(hover:hover) { .offerta:hover { box-shadow:inset 0 0 0 1px var(--tinta); } }
+@media(max-width:380px) {
+  .offerta { padding-inline:6px; gap:4px; font-size:11px; }
+  .offerta svg { width:14px; }
+  .marchi .logo-servizio,.marchi b { width:22px; height:22px; }
+}
