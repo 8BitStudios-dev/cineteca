@@ -743,7 +743,7 @@
     "runtime": 127,
     "plot": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’avventura che lo cambierà per sempre.",
     "poster": "/kexE91G0PoN3EnAfnHFTasiHnqR.jpg",
-    "backdrop": "/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+    "backdrop": "/1ZEuaTo0pwpg3Gnzs52vwq3CeSX.jpg",
     "trailer": "https://www.youtube.com/watch?v=I6tMFYT9s7E"
   },
   {
@@ -810,7 +810,7 @@
       {
         "name": "Ben Kingsley",
         "character": "High Priest Caiaphas (voice)",
-        "profile": "/k3Dmu49B2akwDvgqy52MOxznI59.jpg"
+        "profile": "/vQtBqpF2HDdzbfXHDzR4u37i1Ac.jpg"
       },
       {
         "name": "Mark Hamill",
@@ -2694,7 +2694,7 @@
     "runtime": 146,
     "plot": "Nel leggendario regno di Orïsha, dove la magia un tempo scorreva potente, una giovane eroina intraprende un viaggio destinato a cambiare il destino del suo popolo. Determinata a riportare in vita l'antico potere che è stato brutalmente strappato alla sua gente, unirà le forze con il fratello e con il principe e la principessa del regno, sfidando il tirannico sovrano che ha imposto il suo dominio con il ferro e il sangue.",
     "poster": "/2Sh2uCJNwlaMxYqBO0Yu8Yd5DeE.jpg",
-    "backdrop": "/iJHHwaFZumvMLx96apZPNhhIb1A.jpg",
+    "backdrop": "/IaYrR6ZYJ0sjrQO4plGYv4yk1B.jpg",
     "trailer": "https://www.youtube.com/watch?v=u3dLSUCCte0"
   },
   {
@@ -3450,84 +3450,6 @@
     "poster": "/flnb7COkqD4dZNZiCacNkai22vz.jpg",
     "backdrop": "/1KUzZMCBOtInUFoGUEJJsQyQKVi.jpg",
     "trailer": "https://www.youtube.com/watch?v=KrmkNoxS6t4"
-  },
-  {
-    "tmdbId": 1401586,
-    "title": "Sonic 4 - Il film",
-    "originalTitle": "Sonic the Hedgehog 4",
-    "release": "2027-03-18",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "USA",
-      "Giappone"
-    ],
-    "fonteIt": null,
-    "saga": "Sonic - Collezione",
-    "director": "Jeff Fowler",
-    "genres": [
-      "Commedia",
-      "Azione",
-      "Famiglia",
-      "Fantascienza"
-    ],
-    "cast": [
-      "Ben Schwartz",
-      "Jim Carrey",
-      "Colleen O'Shaughnessey",
-      "Kristen Bell",
-      "Idris Elba",
-      "Keanu Reeves",
-      "James Marsden",
-      "Tika Sumpter"
-    ],
-    "castDetail": [
-      {
-        "name": "Ben Schwartz",
-        "character": "Sonic (voice)",
-        "profile": "/hWEQe66jXUAGVhbU5dy8s0IrrAQ.jpg"
-      },
-      {
-        "name": "Jim Carrey",
-        "character": "Dr. Robotnik",
-        "profile": "/y3U9QfPN6sJaGl6l68xjwWj28ig.jpg"
-      },
-      {
-        "name": "Colleen O'Shaughnessey",
-        "character": "Tails (voice)",
-        "profile": "/y3Kl5tCX1XD6uyL9wefTRbEXTwj.jpg"
-      },
-      {
-        "name": "Kristen Bell",
-        "character": "Amy Rose (voice)",
-        "profile": "/rP74dJXl7EjinGM0shQtUOlH5s2.jpg"
-      },
-      {
-        "name": "Idris Elba",
-        "character": "Knuckles (voice)",
-        "profile": "/be1bVF7qGX91a6c5WeRPs5pKXln.jpg"
-      },
-      {
-        "name": "Keanu Reeves",
-        "character": "Shadow (voice)",
-        "profile": "/8RZLOyYGsoRe9p44q3xin9QkMHv.jpg"
-      },
-      {
-        "name": "James Marsden",
-        "character": "Tom Wachowski",
-        "profile": "/lf7OnfKZnMgNh9b98764tqSocGK.jpg"
-      },
-      {
-        "name": "Tika Sumpter",
-        "character": "Maddie Wachowski",
-        "profile": "/1zTXufyuQFPXVthryH7KVoZAfb7.jpg"
-      }
-    ],
-    "runtime": 0,
-    "plot": "Proprio quando la vita a Green Hills sembra tornata alla normalità, un misterioso riccio armato di martello di nome Amy arriva per lanciare un avvertimento: l'acerrimo nemico di Sonic, il Dr. Robotnik, è vivo e sta progettando di riscrivere la storia per governare il mondo. Ora tocca a Sonic e ai suoi amici, insieme a Shadow, intraprendere un emozionante viaggio ad alta velocità nel tempo per fermare Robotnik e la sua nuova creazione apparentemente inarrestabile.",
-    "poster": "/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
-    "backdrop": "/2My6vTecuabZhyIQh9VFBvpz97x.jpg",
-    "trailer": "https://www.youtube.com/watch?v=yASiKR3CqU0"
   },
   {
     "tmdbId": 1545621,
