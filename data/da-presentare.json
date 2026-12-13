@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-13T09:17:32.086Z",
+  "preparato": "2026-12-13T19:48:38.298Z",
   "ritratto": {
     "generi": [
       "Avventura (14)",
@@ -62,7 +62,7 @@
       "Barbie (2023), Greta Gerwig",
       "The Whale (2023), Darren Aronofsky",
       "The Menu (2022), Mark Mylod",
-      "Super Mario Bros. Il Film (2023), Michael Jelenic",
+      "Super Mario Bros. Il Film (2023), Aaron Horvath",
       "La sirenetta (2023), Rob Marshall",
       "C'è ancora domani (2023), Paola Cortellesi",
       "Wonka (2023), Paul King",
@@ -342,6 +342,40 @@
       "impronta": "Angry Birds 3 - Terremoto in famiglia|97|John Rice"
     },
     {
+      "id": "tmdb-1401586",
+      "tmdbId": 1401586,
+      "imdbId": "tt16744566",
+      "origine": "trailer",
+      "titolo": "Sonic 4 - Il film",
+      "titoloOriginale": "Sonic the Hedgehog 4",
+      "anno": "2027",
+      "uscitaItalia": "2027-03-18",
+      "regia": "Jeff Fowler",
+      "generi": [
+        "Commedia",
+        "Azione",
+        "Famiglia",
+        "Fantascienza"
+      ],
+      "paesi": [
+        "USA",
+        "Giappone"
+      ],
+      "durata": null,
+      "tagline": null,
+      "cast": [
+        "Ben Schwartz (Sonic (voice))",
+        "Jim Carrey (Dr. Robotnik)",
+        "Colleen O'Shaughnessey (Tails (voice))",
+        "Kristen Bell (Amy Rose (voice))",
+        "Idris Elba (Knuckles (voice))",
+        "Keanu Reeves (Shadow (voice))"
+      ],
+      "tramaTmdb": "Proprio quando la vita a Green Hills sembra tornata alla normalità, un misterioso riccio armato di martello di nome Amy arriva per lanciare un avvertimento: l'acerrimo nemico di Sonic, il Dr. Robotnik, è vivo e sta progettando di riscrivere la storia per governare il mondo. Ora tocca a Sonic e ai suoi amici, insieme a Shadow, intraprendere un emozionante viaggio ad alta velocità nel tempo per fermare Robotnik e la sua nuova creazione apparentemente inarrestabile.",
+      "motivi": [],
+      "impronta": "Sonic 4 - Il film|467|Jeff Fowler"
+    },
+    {
       "id": "tmdb-1400336",
       "tmdbId": 1400336,
       "imdbId": "tt34966140",
@@ -371,37 +405,6 @@
       "tramaTmdb": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
       "motivi": [],
       "impronta": "Ti presento i Fotter|209|John Hamburg"
-    },
-    {
-      "id": "tmdb-1078446",
-      "tmdbId": 1078446,
-      "imdbId": "tt32432428",
-      "origine": "trailer",
-      "titolo": "Un'altra notte violenta e silenziosa",
-      "titoloOriginale": "Violent Night 2",
-      "anno": "2026",
-      "uscitaItalia": "2026-12-03",
-      "regia": "Tommy Wirkola",
-      "generi": [
-        "Azione",
-        "Commedia"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 110,
-      "tagline": "Babbo Natale è tornato",
-      "cast": [
-        "David Harbour (Santa Claus)",
-        "Jared Harris (Mason)",
-        "Daniela Melchior (Erica)",
-        "Kristen Bell (Mrs. Claus)",
-        "Joe Pantoliano (Hartman)",
-        "Maxwell Jacob Friedman (Denny)"
-      ],
-      "tramaTmdb": "Il non proprio bonario San Nicola torna in azione per fermare uno spietato boss della criminalità che sta seminando il terrore tra i negozianti del centro commerciale Silver Bell Mall. Ma quando Babbo Natale perde di vista il vero spirito del Natale, si ritrova nel cuore di una vivace comunità che anima il centro commerciale e che ha disperatamente bisogno del suo aiuto. Privato dei suoi poteri magici, dovrà trovare un nuovo modo per affrontare i criminali che minacciano il mall, mentre il tempo stringe. Per riuscirci dovrà ritrovare la fiducia nella bontà delle persone e chiedere l'aiuto dell",
-      "motivi": [],
-      "impronta": "Un'altra notte violenta e silenziosa|600|Tommy Wirkola"
     },
     {
       "id": "tmdb-10674",

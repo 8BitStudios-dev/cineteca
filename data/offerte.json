@@ -11,7 +11,7 @@
       "Timvision": 499
     },
     "url": "https://www.justwatch.com/it/film/elio",
-    "verifica": "2026-12-12T14:22:01+00:00"
+    "verifica": "2026-12-13T19:48:21+00:00"
   },
   "1022789": {
     "gratis": [],
@@ -26,7 +26,7 @@
       "Timvision": 399
     },
     "url": "https://www.justwatch.com/it/film/inside-out-2",
-    "verifica": "2026-12-12T14:22:04+00:00"
+    "verifica": "2026-12-13T19:48:24+00:00"
   },
   "1022888": {
     "gratis": [],
@@ -38,7 +38,7 @@
       "Timvision": 399
     },
     "url": "https://www.justwatch.com/it/film/ti-auguro-ogni-bene",
-    "verifica": "2026-12-12T14:22:09+00:00"
+    "verifica": "2026-12-13T19:48:29+00:00"
   },
   "1058424": {
     "gratis": [],
@@ -46,6 +46,20 @@
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/hope-2026",
     "verifica": "2026-12-12T14:22:20+00:00"
+  },
+  "1084242": {
+    "gratis": [],
+    "inclusi": [
+      "Disney Plus"
+    ],
+    "noleggi": {
+      "Amazon Video": null,
+      "Apple TV Store": null,
+      "Rakuten TV": null,
+      "Timvision": null
+    },
+    "url": "https://www.themoviedb.org/movie/1084242-zootopia-2/watch?locale=IT",
+    "verifica": "2026-12-13T19:48:06+00:00"
   },
   "1084244": {
     "gratis": [],
@@ -60,7 +74,7 @@
       "Timvision": 499
     },
     "url": "https://www.justwatch.com/it/film/toy-story-5",
-    "verifica": "2026-12-12T14:21:45+00:00"
+    "verifica": "2026-12-13T19:48:03+00:00"
   },
   "1101383": {
     "gratis": [],
@@ -76,7 +90,7 @@
       "Timvision": 499
     },
     "url": "https://www.justwatch.com/it/film/flowervale-street",
-    "verifica": "2026-12-12T14:22:57+00:00"
+    "verifica": "2026-12-13T19:47:57+00:00"
   },
   "1102883": {
     "gratis": [],
@@ -91,7 +105,7 @@
       "Rakuten TV": 799
     },
     "url": "https://www.justwatch.com/it/film/mother-mary",
-    "verifica": "2026-12-12T14:21:52+00:00"
+    "verifica": "2026-12-13T19:48:09+00:00"
   },
   "1127384": {
     "gratis": [],
@@ -103,14 +117,14 @@
       "Timvision": 399
     },
     "url": "https://www.justwatch.com/it/film/deep-water-2026",
-    "verifica": "2026-12-12T14:21:38+00:00"
+    "verifica": "2026-12-13T19:47:56+00:00"
   },
   "1153576": {
     "gratis": [],
     "inclusi": [],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/street-fighter-2026",
-    "verifica": "2026-12-12T14:22:18+00:00"
+    "verifica": "2026-12-13T19:48:36+00:00"
   },
   "1159559": {
     "gratis": [],
@@ -123,7 +137,7 @@
     ],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/scream-7",
-    "verifica": "2026-12-12T14:21:55+00:00"
+    "verifica": "2026-12-13T19:48:11+00:00"
   },
   "1198994": {
     "gratis": [],
@@ -138,7 +152,7 @@
       "Timvision": 399
     },
     "url": "https://www.justwatch.com/it/film/send-help",
-    "verifica": "2026-12-12T14:21:56+00:00"
+    "verifica": "2026-12-13T19:48:13+00:00"
   },
   "1208348": {
     "gratis": [],
@@ -153,7 +167,7 @@
       "Timvision": 399
     },
     "url": "https://www.justwatch.com/it/film/rental-family-nelle-vite-degli-altri",
-    "verifica": "2026-12-12T14:21:55+00:00"
+    "verifica": "2026-12-13T19:48:12+00:00"
   },
   "1215532": {
     "gratis": [],
@@ -165,7 +179,18 @@
       "Timvision": 399
     },
     "url": "https://www.justwatch.com/it/film/hopper-il-segreto-della-marmotta",
-    "verifica": "2026-12-12T14:21:52+00:00"
+    "verifica": "2026-12-13T19:48:08+00:00"
+  },
+  "1226863": {
+    "gratis": [],
+    "inclusi": [],
+    "noleggi": {
+      "Amazon Video": null,
+      "Apple TV Store": null,
+      "CHILI": null
+    },
+    "url": "https://www.themoviedb.org/movie/1226863-the-super-mario-galaxy-movie/watch?locale=IT",
+    "verifica": "2026-12-13T19:48:08+00:00"
   },
   "1234821": {
     "gratis": [],
@@ -180,7 +205,24 @@
       "Rakuten TV": 499
     },
     "url": "https://www.justwatch.com/it/film/jurassic-world-4",
-    "verifica": "2026-12-12T14:23:05+00:00"
+    "verifica": "2026-12-13T19:48:17+00:00"
+  },
+  "1236153": {
+    "gratis": [],
+    "inclusi": [
+      "Amazon Prime Video",
+      "Timvision",
+      "MGM Plus Amazon Channel",
+      "Amazon Prime Video with Ads"
+    ],
+    "noleggi": {
+      "Amazon Video": null,
+      "Apple TV Store": null,
+      "CHILI": null,
+      "Rakuten TV": null
+    },
+    "url": "https://www.themoviedb.org/movie/1236153-mercy/watch?locale=IT",
+    "verifica": "2026-12-13T19:48:14+00:00"
   },
   "1255833": {
     "gratis": [],
@@ -192,7 +234,7 @@
       "Timvision": 1299
     },
     "url": "https://www.justwatch.com/it/film/whalefall",
-    "verifica": "2026-12-12T14:23:06+00:00"
+    "verifica": "2026-12-13T19:48:37+00:00"
   },
   "1273221": {
     "gratis": [],
@@ -205,7 +247,7 @@
       "Apple TV Store": 499
     },
     "url": "https://www.justwatch.com/it/film/scary-movie-6",
-    "verifica": "2026-12-12T14:23:00+00:00"
+    "verifica": "2026-12-13T19:48:07+00:00"
   },
   "1281331": {
     "gratis": [],
@@ -216,7 +258,7 @@
       "Rakuten TV": 999
     },
     "url": "https://www.justwatch.com/it/film/the-social-reckoning",
-    "verifica": "2026-12-12T14:23:05+00:00"
+    "verifica": "2026-12-13T19:48:30+00:00"
   },
   "1283515": {
     "gratis": [],
@@ -225,28 +267,39 @@
     ],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/verity",
-    "verifica": "2026-12-12T14:22:10+00:00"
+    "verifica": "2026-12-13T19:48:31+00:00"
   },
   "1287520": {
     "gratis": [],
     "inclusi": [],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/november-1963",
-    "verifica": "2026-12-12T14:21:31+00:00"
+    "verifica": "2026-12-13T19:47:47+00:00"
+  },
+  "1291595": {
+    "gratis": [],
+    "inclusi": [],
+    "noleggi": {
+      "Amazon Video": null,
+      "Apple TV Store": null,
+      "Rakuten TV": null
+    },
+    "url": "https://www.themoviedb.org/movie/1291595-insidious-out-of-the-further/watch?locale=IT",
+    "verifica": "2026-12-13T19:47:58+00:00"
   },
   "1300968": {
     "gratis": [],
     "inclusi": [],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/the-hunger-games-sunrise-on-the-reaping",
-    "verifica": "2026-12-12T14:23:03+00:00"
+    "verifica": "2026-12-13T19:47:42+00:00"
   },
   "1317149": {
     "gratis": [],
     "inclusi": [],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/i-swear",
-    "verifica": "2026-12-12T14:21:34+00:00"
+    "verifica": "2026-12-13T19:47:50+00:00"
   },
   "1325734": {
     "gratis": [],
@@ -261,7 +314,7 @@
       "Rakuten TV": 799
     },
     "url": "https://www.justwatch.com/it/film/the-drama",
-    "verifica": "2026-12-12T14:22:59+00:00"
+    "verifica": "2026-12-13T19:48:06+00:00"
   },
   "1327819": {
     "gratis": [],
@@ -275,11 +328,12 @@
       "Rakuten TV": 399
     },
     "url": "https://www.justwatch.com/it/film/hoppers",
-    "verifica": "2026-12-12T14:23:01+00:00"
+    "verifica": "2026-12-13T19:48:09+00:00"
   },
   "1329016": {
     "gratis": [],
     "inclusi": [
+      "HBO Max",
       "HBO Max Amazon Channel",
       "iWonder Full Amazon channel"
     ],
@@ -289,21 +343,21 @@
       "Rakuten TV": 799
     },
     "url": "https://www.justwatch.com/it/film/tony-2026",
-    "verifica": "2026-12-12T14:23:03+00:00"
+    "verifica": "2026-12-13T19:48:15+00:00"
   },
   "1375441": {
     "gratis": [],
     "inclusi": [],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/primetime",
-    "verifica": "2026-12-12T14:22:10+00:00"
+    "verifica": "2026-12-13T19:48:32+00:00"
   },
   "1381071": {
     "gratis": [],
     "inclusi": [],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/godzilla-minus-zero",
-    "verifica": "2026-12-12T14:22:16+00:00"
+    "verifica": "2026-12-13T19:48:36+00:00"
   },
   "1384216": {
     "gratis": [],
@@ -312,7 +366,7 @@
     ],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/the-dog-stars",
-    "verifica": "2026-12-12T14:21:41+00:00"
+    "verifica": "2026-12-13T19:47:59+00:00"
   },
   "1390382": {
     "gratis": [],
@@ -324,14 +378,14 @@
       "Rakuten TV": 499
     },
     "url": "https://www.justwatch.com/it/film/couture",
-    "verifica": "2026-12-12T14:21:42+00:00"
+    "verifica": "2026-12-13T19:47:59+00:00"
   },
   "1400336": {
     "gratis": [],
     "inclusi": [],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/ti-presento-i-fotter",
-    "verifica": "2026-12-12T14:21:29+00:00"
+    "verifica": "2026-12-13T19:47:45+00:00"
   },
   "1400837": {
     "gratis": [],
@@ -343,7 +397,7 @@
       "Rakuten TV": 999
     },
     "url": "https://www.justwatch.com/it/film/mammina",
-    "verifica": "2026-12-12T14:21:44+00:00"
+    "verifica": "2026-12-13T19:48:02+00:00"
   },
   "1400940": {
     "gratis": [],
@@ -356,14 +410,21 @@
       "Timvision": 1299
     },
     "url": "https://www.justwatch.com/it/film/clayface",
-    "verifica": "2026-12-12T14:21:58+00:00"
+    "verifica": "2026-12-13T19:48:16+00:00"
+  },
+  "1408208": {
+    "gratis": [],
+    "inclusi": [],
+    "noleggi": {},
+    "url": "https://www.justwatch.com/it/film/exit-8",
+    "verifica": "2026-12-13T19:47:52+00:00"
   },
   "1422011": {
     "gratis": [],
     "inclusi": [],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/it-ends",
-    "verifica": "2026-12-12T14:22:12+00:00"
+    "verifica": "2026-12-13T19:48:33+00:00"
   },
   "1423191": {
     "gratis": [],
@@ -374,14 +435,14 @@
       "Rakuten TV": 499
     },
     "url": "https://www.justwatch.com/it/film/resident-evil-2026",
-    "verifica": "2026-12-12T14:21:43+00:00"
+    "verifica": "2026-12-13T19:48:01+00:00"
   },
   "1430077": {
     "gratis": [],
     "inclusi": [],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/hokum",
-    "verifica": "2026-12-12T14:21:39+00:00"
+    "verifica": "2026-12-13T19:47:56+00:00"
   },
   "1452168": {
     "gratis": [],
@@ -390,7 +451,7 @@
     ],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/behemoth-una-vita-da-ricomporre",
-    "verifica": "2026-12-12T14:21:30+00:00"
+    "verifica": "2026-12-13T19:47:45+00:00"
   },
   "1472638": {
     "gratis": [],
@@ -404,21 +465,21 @@
       "Timvision": 399
     },
     "url": "https://www.justwatch.com/it/film/buen-camino-2025",
-    "verifica": "2026-12-12T14:21:46+00:00"
+    "verifica": "2026-12-13T19:48:03+00:00"
   },
   "1477712": {
     "gratis": [],
     "inclusi": [],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/ice-cream-man",
-    "verifica": "2026-12-12T14:22:13+00:00"
+    "verifica": "2026-12-13T19:48:34+00:00"
   },
   "1499546": {
     "gratis": [],
     "inclusi": [],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/succedera-questa-notte",
-    "verifica": "2026-12-12T14:21:32+00:00"
+    "verifica": "2026-12-13T19:47:49+00:00"
   },
   "1503762": {
     "gratis": [],
@@ -430,7 +491,7 @@
       "Rakuten TV": 999
     },
     "url": "https://www.justwatch.com/it/film/sense-and-sensibility-2026",
-    "verifica": "2026-12-12T14:23:06+00:00"
+    "verifica": "2026-12-13T19:48:32+00:00"
   },
   "1517606": {
     "gratis": [],
@@ -440,56 +501,56 @@
     ],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/notte-prima-degli-esami-3-0",
-    "verifica": "2026-12-12T14:21:53+00:00"
+    "verifica": "2026-12-13T19:48:11+00:00"
   },
   "1538497": {
     "gratis": [],
     "inclusi": [],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/hexe-il-regno-delle-streghe",
-    "verifica": "2026-12-12T14:21:27+00:00"
+    "verifica": "2026-12-13T19:47:43+00:00"
   },
   "1544126": {
     "gratis": [],
     "inclusi": [],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/il-rumore-delle-cose-nuove",
-    "verifica": "2026-12-12T14:21:26+00:00"
+    "verifica": "2026-12-13T19:47:40+00:00"
   },
   "1567605": {
     "gratis": [],
     "inclusi": [],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/scrooge-e-gli-spiriti-del-natale",
-    "verifica": "2026-12-12T14:21:27+00:00"
+    "verifica": "2026-12-13T19:47:41+00:00"
   },
   "1583853": {
     "gratis": [],
     "inclusi": [],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/se-domani-non-torno",
-    "verifica": "2026-12-12T14:21:26+00:00"
+    "verifica": "2026-12-13T19:47:39+00:00"
   },
   "1632190": {
     "gratis": [],
     "inclusi": [],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/il-mio-nemico-immaginario",
-    "verifica": "2026-12-12T14:21:37+00:00"
+    "verifica": "2026-12-13T19:47:54+00:00"
   },
   "1684016": {
     "gratis": [],
     "inclusi": [],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/katy-perry-the-lifetimes-tour-live-from-paris",
-    "verifica": "2026-12-12T14:21:44+00:00"
+    "verifica": "2026-12-13T19:48:02+00:00"
   },
   "1708090": {
     "gratis": [],
     "inclusi": [],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/la-notte-delle-fragole-2026",
-    "verifica": "2026-12-12T14:21:28+00:00"
+    "verifica": "2026-12-13T19:47:43+00:00"
   },
   "335977": {
     "gratis": [],
@@ -504,7 +565,7 @@
       "Timvision": 399
     },
     "url": "https://www.justwatch.com/it/film/indiana-jones-5",
-    "verifica": "2026-12-12T14:23:05+00:00"
+    "verifica": "2026-12-13T19:48:26+00:00"
   },
   "396535": {
     "gratis": [],
@@ -519,7 +580,7 @@
       "CHILI": 299
     },
     "url": "https://www.justwatch.com/it/film/train-to-busan",
-    "verifica": "2026-12-12T14:21:42+00:00"
+    "verifica": "2026-12-13T19:48:01+00:00"
   },
   "402431": {
     "gratis": [],
@@ -531,7 +592,7 @@
       "Rakuten TV": 399
     },
     "url": "https://www.justwatch.com/it/film/wicked-2024",
-    "verifica": "2026-12-12T14:22:05+00:00"
+    "verifica": "2026-12-13T19:48:23+00:00"
   },
   "466420": {
     "gratis": [],
@@ -550,7 +611,7 @@
       "Rakuten TV": 399
     },
     "url": "https://www.justwatch.com/it/film/killers-of-the-flower-moon",
-    "verifica": "2026-12-12T14:22:07+00:00"
+    "verifica": "2026-12-13T19:48:27+00:00"
   },
   "574475": {
     "gratis": [],
@@ -564,7 +625,7 @@
       "Timvision": 399
     },
     "url": "https://www.justwatch.com/it/film/final-destination-bloodlines",
-    "verifica": "2026-12-12T14:22:00+00:00"
+    "verifica": "2026-12-13T19:48:19+00:00"
   },
   "575265": {
     "gratis": [],
@@ -577,7 +638,7 @@
     ],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/mission-impossible-8",
-    "verifica": "2026-12-12T14:23:04+00:00"
+    "verifica": "2026-12-13T19:48:19+00:00"
   },
   "614934": {
     "gratis": [],
@@ -592,7 +653,7 @@
       "Timvision": 399
     },
     "url": "https://www.justwatch.com/it/film/elvis",
-    "verifica": "2026-12-12T14:22:08+00:00"
+    "verifica": "2026-12-13T19:48:27+00:00"
   },
   "671": {
     "gratis": [],
@@ -610,7 +671,7 @@
       "Timvision": 399
     },
     "url": "https://www.justwatch.com/it/film/harry-potter-and-the-philosophers-stone",
-    "verifica": "2026-12-12T14:21:58+00:00"
+    "verifica": "2026-12-13T19:48:17+00:00"
   },
   "718821": {
     "gratis": [],
@@ -625,7 +686,7 @@
       "Timvision": 399
     },
     "url": "https://www.justwatch.com/it/film/twisters",
-    "verifica": "2026-12-12T14:22:02+00:00"
+    "verifica": "2026-12-13T19:48:21+00:00"
   },
   "791177": {
     "gratis": [],
@@ -646,14 +707,14 @@
       "Timvision": 499
     },
     "url": "https://www.justwatch.com/it/film/bones-and-all",
-    "verifica": "2026-12-12T14:22:08+00:00"
+    "verifica": "2026-12-13T19:48:29+00:00"
   },
   "791523": {
     "gratis": [],
     "inclusi": [],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/wildwood",
-    "verifica": "2026-12-12T14:23:07+00:00"
+    "verifica": "2026-12-13T19:48:34+00:00"
   },
   "808": {
     "gratis": [],
@@ -672,7 +733,7 @@
       "Rakuten TV": 399
     },
     "url": "https://www.justwatch.com/it/film/shrek",
-    "verifica": "2026-12-12T14:21:32+00:00"
+    "verifica": "2026-12-13T19:47:49+00:00"
   },
   "83533": {
     "gratis": [],
@@ -687,7 +748,7 @@
       "Timvision": 499
     },
     "url": "https://www.justwatch.com/it/film/avatar-3",
-    "verifica": "2026-12-12T14:22:58+00:00"
+    "verifica": "2026-12-13T19:48:05+00:00"
   },
   "840464": {
     "gratis": [],
@@ -697,7 +758,7 @@
     ],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/greenland-migration",
-    "verifica": "2026-12-12T14:23:01+00:00"
+    "verifica": "2026-12-13T19:48:12+00:00"
   },
   "858035": {
     "gratis": [],
@@ -721,7 +782,7 @@
       "Timvision": 399
     },
     "url": "https://www.justwatch.com/it/film/joker-folie-a-deux",
-    "verifica": "2026-12-12T14:22:03+00:00"
+    "verifica": "2026-12-13T19:48:22+00:00"
   },
   "936075": {
     "gratis": [],
@@ -732,7 +793,7 @@
       "Rakuten TV": 499
     },
     "url": "https://www.justwatch.com/it/film/michael-2025-0",
-    "verifica": "2026-12-12T14:22:57+00:00"
+    "verifica": "2026-12-13T19:48:04+00:00"
   },
   "937287": {
     "gratis": [],
@@ -747,14 +808,14 @@
       "Rakuten TV": 399
     },
     "url": "https://www.justwatch.com/it/film/challengers",
-    "verifica": "2026-12-12T14:22:02+00:00"
+    "verifica": "2026-12-13T19:48:22+00:00"
   },
   "947493": {
     "gratis": [],
     "inclusi": [],
     "noleggi": {},
     "url": "https://www.justwatch.com/it/film/il-corsetto",
-    "verifica": "2026-12-12T14:21:36+00:00"
+    "verifica": "2026-12-13T19:47:53+00:00"
   },
   "967847": {
     "gratis": [],
@@ -765,7 +826,7 @@
       "Rakuten TV": 399
     },
     "url": "https://www.justwatch.com/it/film/ghostbusters-minaccia-glaciale",
-    "verifica": "2026-12-12T14:22:05+00:00"
+    "verifica": "2026-12-13T19:48:24+00:00"
   },
   "969681": {
     "gratis": [],
@@ -776,7 +837,7 @@
       "Rakuten TV": 499
     },
     "url": "https://www.justwatch.com/it/film/spider-man-4",
-    "verifica": "2026-12-12T14:23:03+00:00"
+    "verifica": "2026-12-13T19:47:39+00:00"
   },
   "976573": {
     "gratis": [],
@@ -790,6 +851,6 @@
       "Timvision": 399
     },
     "url": "https://www.justwatch.com/it/film/elemental",
-    "verifica": "2026-12-12T14:22:06+00:00"
+    "verifica": "2026-12-13T19:48:26+00:00"
   }
 }

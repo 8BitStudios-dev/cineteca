@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-13T09:17:20.773Z",
+  "preparato": "2026-12-13T19:48:38.216Z",
   "ritratto": {
     "generi": [
       "Avventura (14)",
@@ -62,7 +62,7 @@
       "Barbie (2023), Greta Gerwig",
       "The Whale (2023), Darren Aronofsky",
       "The Menu (2022), Mark Mylod",
-      "Super Mario Bros. Il Film (2023), Michael Jelenic",
+      "Super Mario Bros. Il Film (2023), Aaron Horvath",
       "La sirenetta (2023), Rob Marshall",
       "C'è ancora domani (2023), Paola Cortellesi",
       "Wonka (2023), Paul King",
@@ -179,7 +179,7 @@
     {
       "id": "tmdb-808",
       "tmdbId": 808,
-      "imdbId": null,
+      "imdbId": "tt0126029",
       "titolo": "Shrek",
       "titoloOriginale": "Shrek",
       "anno": "2026",
@@ -197,7 +197,7 @@
         "USA"
       ],
       "durata": 89,
-      "tagline": null,
+      "tagline": "La più bella favola mai raccontata",
       "cast": [
         "Mike Myers (Shrek / Blind Mouse (voice))",
         "Eddie Murphy (Donkey (voice))",
@@ -214,7 +214,7 @@
     {
       "id": "tmdb-1408208",
       "tmdbId": 1408208,
-      "imdbId": null,
+      "imdbId": "tt35222590",
       "titolo": "Exit 8",
       "titoloOriginale": "８番出口",
       "anno": "2026",
@@ -229,7 +229,7 @@
         "Giappone"
       ],
       "durata": 95,
-      "tagline": null,
+      "tagline": "Turn back.",
       "cast": [
         "Kazunari Ninomiya (Lost Man)",
         "河内大和 (Walking Man)",
@@ -242,38 +242,6 @@
       ],
       "tramaTmdb": "Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui. Poi esci dall'uscita 8. Ma anche una sola svista lo riporterà al punto di partenza. Riuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito?",
       "impronta": "Exit 8|455|川村元気"
-    },
-    {
-      "id": "tmdb-574475",
-      "tmdbId": 574475,
-      "imdbId": "tt9619824",
-      "titolo": "Final Destination - Bloodlines",
-      "titoloOriginale": null,
-      "anno": "2025",
-      "uscitaItalia": "2025-05-15",
-      "lista": "casa",
-      "regia": "Zach Lipovsky",
-      "generi": [
-        "Horror",
-        "Mistero"
-      ],
-      "paesi": [
-        "United States"
-      ],
-      "durata": 110,
-      "tagline": "Una famiglia con la morte nel sangue.",
-      "cast": [
-        "Kaitlyn Santa Juana (Stefani Reyes)",
-        "Teo Briones (Charlie Reyes)",
-        "Rya Kihlstedt (Darlene Campbell)",
-        "Richard Harmon (Erik)",
-        "Owen Patrick Joyner (Bobby)",
-        "Anna Lore (Julia)",
-        "Alex Zahara (Uncle Howard)",
-        "April Telek (Aunt Brenda)"
-      ],
-      "tramaTmdb": "Tormentata da un violento incubo ricorrente, Stefanie torna a casa dal college per rintracciare l'unica persona in grado di interrompere un ciclo mortale che coinvolge i membri della sua famiglia, e salvarli dalla macabra fine che inevitabilmente li attende.",
-      "impronta": "Final Destination - Bloodlines|258|Zach Lipovsky"
     },
     {
       "id": "tmdb-1022787",
@@ -309,78 +277,6 @@
       ],
       "tramaTmdb": "Elio, un piccolo fanatico dello spazio con un'immaginazione viva, si trova in una disavventura cosmica in cui deve creare nuovi legami con forme di vita aliene eccentriche, affrontare una crisi di proporzioni intergalattiche e in qualche modo scoprire chi è veramente destinato a essere.",
       "impronta": "Elio|287|Madeline Sharafian"
-    },
-    {
-      "id": "tmdb-1226863",
-      "tmdbId": 1226863,
-      "imdbId": "tt28650488",
-      "titolo": "Super Mario Galaxy - Il film",
-      "titoloOriginale": null,
-      "anno": "2026",
-      "uscitaItalia": "2026-04-01",
-      "lista": "casa",
-      "regia": "Michael Jelenic",
-      "generi": [
-        "Famiglia",
-        "Commedia",
-        "Avventura",
-        "Fantasy",
-        "Animazione"
-      ],
-      "paesi": [
-        "Giappone",
-        "United States"
-      ],
-      "durata": 105,
-      "tagline": "La galassia ti attende.",
-      "cast": [
-        "Chris Pratt (Mario (voice))",
-        "Charlie Day (Luigi (voice))",
-        "Anya Taylor-Joy (Princess Peach (voice))",
-        "Jack Black (Bowser (voice))",
-        "Keegan-Michael Key (Toad (voice))",
-        "Benny Safdie (Bowser Jr. (voice))",
-        "Donald Glover (Yoshi (voice))",
-        "Glen Powell (Fox McCloud (voice))"
-      ],
-      "tramaTmdb": "Mario e Luigi, i gemelli idraulici, applicano il loro motto \"Let's-a-go\" per risolvere i problemi di ogni giorno nella loro nuova casa del Regno dei Funghi. Mentre sono impegnati ad aiutare la Principessa Peach e a riportare sulla retta via Bowser, rimpicciolito e imprigionato, incontrano un nuovo compagno: Yoshi. La festa di compleanno della Principessa Peach dà luogo a un'avventura galattica, che vede i due fratelli lanciarsi nello spazio per fermare i loschi piani di Bowser Jr. e salvare la principessa Rosalinda.",
-      "impronta": "Super Mario Galaxy - Il film|521|Michael Jelenic"
-    },
-    {
-      "id": "tmdb-502356",
-      "tmdbId": 502356,
-      "imdbId": "tt6718170",
-      "titolo": "Super Mario Bros. Il Film",
-      "titoloOriginale": null,
-      "anno": "2023",
-      "uscitaItalia": "2023-04-05",
-      "lista": "visto",
-      "regia": "Michael Jelenic",
-      "generi": [
-        "Famiglia",
-        "Commedia",
-        "Avventura",
-        "Fantasy",
-        "Animazione"
-      ],
-      "paesi": [
-        "Giappone",
-        "United States"
-      ],
-      "durata": 92,
-      "tagline": "Not all heroes wear capes. Some wear overalls.",
-      "cast": [
-        "Chris Pratt (Mario (voice))",
-        "Anya Taylor-Joy (Princess Peach (voice))",
-        "Charlie Day (Luigi (voice))",
-        "Jack Black (Bowser (voice))",
-        "Keegan-Michael Key (Toad (voice))",
-        "Seth Rogen (Donkey Kong (voice))",
-        "Fred Armisen (Cranky Kong (voice))",
-        "Sebastian Maniscalco (Spike (voice))"
-      ],
-      "tramaTmdb": "Un idraulico di Brooklyn di nome Mario viaggia attraverso il Regno dei Funghi con una principessa di nome Peach e un fungo antropomorfo di nome Toad per trovare il fratello di Mario, Luigi, e salvare il mondo da uno spietato mostro sputafuoco di nome Bowser.",
-      "impronta": "Super Mario Bros. Il Film|258|Michael Jelenic"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-13T09:17:25.820Z",
+  "preparato": "2026-12-13T19:47:34.405Z",
   "gusti": {
     "generi": [
       "Avventura",
@@ -34,15 +34,112 @@
   },
   "articoli": [
     {
-      "link": "https://variety.com/2026/film/box-office/box-office-zero-ad-hunger-games-sunrise-on-the-reaping-1236973111/",
+      "link": "https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/",
       "fonte": "Variety",
       "lingua": "en",
-      "data": "2026-12-12T16:44:29.000Z",
-      "titolo": "Box Office: ‘Zero A.D.: The Birth of Christ’ Lands at No. 1 With $6.28 Million, Overtaking ‘The Hunger Games: Sunrise on the Reaping’ on Friday",
-      "sommario": "The box office reign of “The Hunger Games: Sunrise on the Reaping” has come to an end. Angel Studios’ biblical drama “Zero A.D.: The Birth of Christ” overtook the dystopian prequel for the top spot on Friday, unseating it for the first time since its release. The new release brought in around $6.28 million from […]",
+      "data": "2026-12-13T15:57:55.000Z",
+      "titolo": "Box Office: ‘Zero A. D.: The Birth of Christ’ Beats ‘Hunger Games: Sunrise on the Reaping’ With $14 Million Debut",
+      "sommario": "In a box office twist, the Angel Studios biblical drama “Zero A. D.: The Birth of Christ” opened to $14 million from 3,400 theaters and narrowly triumphed over Lionsgate’s “The Hunger Games: Sunrise on the Reaping” to claim the No. 1 spot in North America. “Sunrise on the Reaping,” now in its fourth weekend of […]",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Hunger Games - L'alba sulla mietitura (in libreria)"
+      ],
+      "radar": null
+    },
+    {
+      "link": "https://variety.com/2026/film/news/robert-pattinson-james-bond-christina-ricci-misogynistic-1236973531/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-13T18:49:17.000Z",
+      "titolo": "Robert Pattinson’s James Bond Casting Is a ‘Real Win for the Ladies’ Because ‘He’s the Least Misogynistic Man I Could Imagine,’ Says Christina Ricci",
+      "sommario": "Turns out, Christina Ricci isn’t the biggest fan of James Bond. The “Yellowjackets” actress attributed her indifference to the franchise to its “misogyny,” though she’s still thrilled for Robert Pattinson, who’ll take over as 007 in Denis Villeneuve’s forthcoming film. On a recent episode of the “Shut Up Evan” podcast,",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Denis Villeneuve",
+        "Robert Pattinson"
+      ],
+      "radar": "regia di Denis Villeneuve, di cui hai visto 3 film"
+    },
+    {
+      "link": "https://deadline.com/2026/12/indie-film-box-office-the-debut-best-limited-opening-2026-1237249119/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-13T17:24:17.000Z",
+      "titolo": "Jesse Eisenberg’s ‘The Debut’ Bows To Best Limited Opening Of 2026 — Specialty Box Office",
+      "sommario": "Jesse Eisenberg’s The Debut from A24 opened to a hefty $539k on just five screens in New York and LA for a super $108K per screen average, the biggest of 2026 by a long shot and among the decade’s top. It’s the indie studio’s second best limited opening since Marty Supreme hit $864k on six […]",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Marty Supreme (in libreria, visto)",
+        "The Debut - La grande occasione"
+      ],
+      "radar": null
+    },
+    {
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/zero-ad-box-office-opening-hunger-games-dunesday-1236775588/",
+      "fonte": "Hollywood Reporter",
+      "lingua": "en",
+      "data": "2026-12-13T16:50:06.000Z",
+      "titolo": "‘Zero A. D.: The Birth of Christ’ Delivers $14M for Angel’s First Box Office No. 1",
+      "sommario": "'Hunger Games: Sunrise on the Reaping' ended its three-week stretch on top as the industry awaits next weekend's \"Dunesday.\"",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Hunger Games - L'alba sulla mietitura (in libreria)",
+        "Ti presento i Fotter",
+        "The Debut - La grande occasione"
+      ],
+      "radar": null
+    },
+    {
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/universal-first-studio-2-billion-2026-domestic-box-office-1236775592/",
+      "fonte": "Hollywood Reporter",
+      "lingua": "en",
+      "data": "2026-12-13T16:00:00.000Z",
+      "titolo": "Universal Becomes First Studio to Cross $2B at 2026 Domestic Box Office",
+      "sommario": "The studio reached the threshold for just the second time in its history, thanks to hits like 'The Odyssey,' 'The Super Mario Galaxy Movie' and 'Obsession.'",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Super Mario Galaxy - Il film (in libreria)"
+      ],
+      "radar": null
+    },
+    {
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/dunesday-box-office-avengers-dune-theaters-1236774843/",
+      "fonte": "Hollywood Reporter",
+      "lingua": "en",
+      "data": "2026-12-13T14:46:30.000Z",
+      "titolo": "Theaters Brace for Dunesday Box Office Chaos: “We’ve Never Seen Anything Like This”",
+      "sommario": "Cinema chains are manning battle stations as they prepare for record-setting crowds twice as big as Barbenheimer: \"It will be the biggest weekend, effectively, ever.\"",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Dune - Parte tre (in libreria)",
+        "Avengers: Doomsday"
+      ],
+      "radar": null
+    },
+    {
+      "link": "https://www.hollywoodreporter.com/movies/movie-features/julianne-moore-second-timers-oscars-club-1236775223/",
+      "fonte": "Hollywood Reporter",
+      "lingua": "en",
+      "data": "2026-12-13T17:30:00.000Z",
+      "titolo": "Why the Second Oscar Is Often Better Than the First",
+      "sommario": "‘The Debut’ star Julianne Moore is a favorite for a repeat best actress prize. It would come in a familiar tradition of sophomore strength.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "The Debut - La grande occasione"
+      ],
+      "radar": null
+    },
+    {
+      "link": "https://deadline.com/2026/12/the-dog-stars-script-read-the-screenplay-mark-l-smith-1237246416/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-11T23:30:00.000Z",
+      "titolo": "‘The Dog Stars’: Read The Screenplay That Got Ridley Scott And Mark L. Smith On The Same Page",
+      "sommario": "Deadline’s Read the Screenplay series spotlighting the scripts behind the most talked-about films of awards season continues with The Dog Stars, which teamed director Ridley Scott with The Revenant and The Boys in the Boat screenwriter Mark L. Smith in an adaptation of Peter Heller’s 2012 bestseller. The pic starring J",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "The Dog Stars - Le Stelle Dopo la Fine (in libreria)",
+        "Ridley Scott"
       ],
       "radar": null
     },
@@ -60,16 +157,15 @@
       "radar": "c'è Ryan Gosling, che hai visto 3 volte"
     },
     {
-      "link": "https://deadline.com/2026/12/the-dog-stars-script-read-the-screenplay-mark-l-smith-1237246416/",
-      "fonte": "Deadline",
+      "link": "https://variety.com/2026/film/features/jordan-firstman-guitarricadelafuente-gay-club-kid-conservative-la-bola-negra-1236965954/",
+      "fonte": "Variety",
       "lingua": "en",
-      "data": "2026-12-11T23:30:00.000Z",
-      "titolo": "‘The Dog Stars’: Read The Screenplay That Got Ridley Scott And Mark L. Smith On The Same Page",
-      "sommario": "Deadline’s Read the Screenplay series spotlighting the scripts behind the most talked-about films of awards season continues with The Dog Stars, which teamed director Ridley Scott with The Revenant and The Boys in the Boat screenwriter Mark L. Smith in an adaptation of Peter Heller’s 2012 bestseller. The pic starring J",
-      "sezioneProvvisoria": "notizia",
+      "data": "2026-12-13T14:00:00.000Z",
+      "titolo": "Jordan Firstman and Guitarricadelafuente on Coming Out as Gay, ‘Club Kid’ Conservative Claims and Queer Cinema’s ‘Monumental Year’",
+      "sommario": "This interview is part of Variety and CNN’s Actors on Actors series. Watch the full video interview now at CNN.com/Watch (or on the CNN app) and on Variety’s YouTube channel, starting at 4 p.m. ET. “You really think you have right-chair energy?” Jordan Firstman teases Guitarricadelafuente as the Spanish singer-turned-a",
+      "sezioneProvvisoria": "approfondimento",
       "soggetti": [
-        "The Dog Stars - Le Stelle Dopo la Fine (in libreria)",
-        "Ridley Scott"
+        "Club Kid"
       ],
       "radar": null
     },
@@ -88,32 +184,6 @@
       "radar": null
     },
     {
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/alien-oscar-history-flashback-1236775211/",
-      "fonte": "Hollywood Reporter",
-      "lingua": "en",
-      "data": "2026-12-12T20:00:00.000Z",
-      "titolo": "The Year ‘Alien’ Made Oscar Horror History",
-      "sommario": "H.R. Giger’s fusion of organic forms and industrial machinery helped define Ridley Scott’s film and earn it the highest VFX honor.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Ridley Scott"
-      ],
-      "radar": "regia di Ridley Scott, di cui hai visto un film"
-    },
-    {
-      "link": "https://www.slashfilm.com/2342419/marvel-cameos-break-internet-avengers-doomsday/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-12T16:10:00.000Z",
-      "titolo": "10 Marvel Cameos That Would Break The Internet In Avengers: Doomsday",
-      "sommario": "Avengers: Doomsday is bound to have plenty of surprise cameos, and these are the appearances that would probably send the internet into a frenzy.",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": [
-        "Avengers: Doomsday"
-      ],
-      "radar": "fantascienza e avventura: il tuo terreno"
-    },
-    {
       "link": "https://deadline.com/2026/12/oscar-ballots-out-irwin-winkler-interview-notes-on-season-1237247314/",
       "fonte": "Deadline",
       "lingua": "en",
@@ -127,16 +197,38 @@
       "radar": null
     },
     {
-      "link": "https://www.slashfilm.com/2344059/skyler-gisondo-romantic-comedy-christmas-feast-of-the-seven-fishes/",
-      "fonte": "/Film",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/alien-oscar-history-flashback-1236775211/",
+      "fonte": "Hollywood Reporter",
       "lingua": "en",
-      "data": "2026-12-12T17:00:00.000Z",
-      "titolo": "Skyler Gisondo's Overlooked Romantic Comedy Is The Perfect Christmas Watch",
-      "sommario": "Superman and Primetime actor Skyler Gisondo once starred in a romantic comedy set at Christmastime that was overlooked upon release but is worth checking out.",
+      "data": "2026-12-12T20:00:00.000Z",
+      "titolo": "The Year ‘Alien’ Made Oscar Horror History",
+      "sommario": "H.R. Giger’s fusion of organic forms and industrial machinery helped define Ridley Scott’s film and earn it the highest VFX honor.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Primetime (in libreria)"
+        "Ridley Scott"
       ],
+      "radar": "regia di Ridley Scott, di cui hai visto un film"
+    },
+    {
+      "link": "https://deadline.com/2026/12/jean-smart-outsider-the-family-stone-sequel-set-1237249170/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-13T18:22:27.000Z",
+      "titolo": "Jean Smart On Being “The Outsider” On ‘The Family Stone’ Sequel Set: “A Big Fat Love Fest”",
+      "sommario": "More than 20 years later, the cast of The Family Stone has welcomed a new member into their onscreen brood. Discussing her role in the upcoming sequel The Families Stone, Jean Smart praised her co-stars as “all exceptional performers and people,” noting the experience has been “really fun” joining them for the followup",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [],
+      "radar": null
+    },
+    {
+      "link": "https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-13T16:00:00.000Z",
+      "titolo": "Universal Crosses $2 Billion at the Domestic Box Office, Becoming First Studio to Reach Milestone in 2026",
+      "sommario": "Universal has officially surpassed $2 billion at the domestic box office, becoming the first studio to reach the milestone in 2026 with less than a month until the new year. This is the second time the studio has hit that number; the first came in 2015, thanks to a slate bolstered by titles like “Jurassic […]",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [],
       "radar": null
     },
     {
@@ -153,17 +245,6 @@
       "radar": "c'è Sam Worthington, che hai visto 2 volte"
     },
     {
-      "link": "https://variety.com/2026/film/festivals/cannes-winner-dreamed-adventure-hainan-island-film-festival-1236973133/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-12T17:51:29.000Z",
-      "titolo": "Cannes Winner ‘The Dreamed Adventure’ Tops Hainan Island Festival as Trine Dyrholm Takes Acting Prize",
-      "sommario": "Valeska Grisebach’s “The Dreamed Adventure,” winner of the Jury Prize at Cannes in May, took best picture and best scriptwriter at the 8th Hainan Island International Film Festival’s Golden Coconut Awards, handed out at an open-air seaside ceremony on Dec. 12. Danish actress Trine Dyrholm won best actress for “The Gues",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
       "link": "https://deadline.com/gallery/2026-hollywood-media-deaths-photo-gallery-obituaries/",
       "fonte": "Deadline",
       "lingua": "en",
@@ -173,36 +254,6 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Look Back"
-      ],
-      "radar": null
-    },
-    {
-      "link": "https://deadline.com/2026/12/david-harbour-kristen-bell-violent-night-2-broadway-kids-1237248756/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-11T22:32:46.000Z",
-      "titolo": "David Harbour On Reuniting With Kristen Bell In ‘Violent Night 2’ After They Were “Broadway Kids Together”",
-      "sommario": "When it came to casting his Mrs. Claus in Violent Night 2, David Harbour chose an actress with whom he has real history. The 2x Golden Globe nominee recently noted that he’s known Kristen Bell “for a long time” before starring together in the Christmas action comedy sequel, which premieres Dec. 4 in theaters, having […",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Un'altra notte violenta e silenziosa"
-      ],
-      "radar": null
-    },
-    {
-      "link": "https://deadline.com/2026/12/indie-films-opening-the-debut-ink-george-michael-faith-tour-1237248525/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-11T21:00:00.000Z",
-      "titolo": "‘The Debut’, ‘Ink’, George Michael Concert Film Lead Indie-Fueled Weekend Ahead Of “Dunesday” – Specialty Preview",
-      "sommario": "The Debut, Tender Loving Care, Ink and Rose join concert film George Michael: The Faith Tour, Godzilla Minus Zero/Minus Color and the return of micro-budget slapstick Hundreds of Beavers in another indie-centric weekend ahead of the Avengers: Doomsday/Dune: Part Three juggernaut on December 18. Qualifying runs start fo",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Dune - Parte tre (in libreria)",
-        "Godzilla Minus Zero (in libreria)",
-        "Avengers: Doomsday",
-        "The Debut - La grande occasione",
-        "Tender Loving Care"
       ],
       "radar": null
     },
@@ -218,19 +269,6 @@
       "radar": null
     },
     {
-      "link": "https://www.slashfilm.com/2344237/danny-boyle-ink-controversial-ai-decision-margaret-thatcher/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-12T02:40:11.000Z",
-      "titolo": "Danny Boyle's Ink Makes A Controversial AI Decision That Could Overshadow The Movie",
-      "sommario": "Ink director Danny Boyle used AI in a couple questionable ways in the making of the movie, undercutting the film's important and relevant message.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Danny Boyle"
-      ],
-      "radar": "regia di Danny Boyle, di cui hai visto un film"
-    },
-    {
       "link": "https://www.hollywoodreporter.com/movies/movie-features/how-the-lives-of-others-oscars-gold-1236769981/",
       "fonte": "Hollywood Reporter",
       "lingua": "en",
@@ -242,12 +280,34 @@
       "radar": null
     },
     {
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/quentin-tarantino-real-men-cast-hollywood-1236775315/",
-      "fonte": "Hollywood Reporter",
+      "link": "https://variety.com/2026/film/festivals/amelie-star-audrey-tautou-animated-feature-china-1236973362/",
+      "fonte": "Variety",
       "lingua": "en",
-      "data": "2026-12-12T04:29:22.000Z",
-      "titolo": "Quentin Tarantino Says It’s Hard to Find “Real Men” to Cast in Modern Hollywood",
-      "sommario": "\"I could throw rocks all day and I'm not going to get a Jim Brown. I'm not going to get a Charles Bronson. I'm not going to get them,\" the Oscar winner said.",
+      "data": "2026-12-13T12:42:26.000Z",
+      "titolo": "‘Amelie’ Star Audrey Tautou Writing Animated Feature, Eyes Chinese Collaborators",
+      "sommario": "Audrey Tautou is writing the screenplay for an animated feature and is open to working with Chinese producers and directors, the “Amelie” star said at a masterclass at the 8th Hainan Island International Film Festival in Sanya. Tautou, the festival’s ambassador and on her first trip to Hainan, said she had only just st",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [],
+      "radar": null
+    },
+    {
+      "link": "https://www.slashfilm.com/2341917/top-gun-cameo-real-navy-admiral-viper-pete-pettigrew/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-13T18:00:00.000Z",
+      "titolo": "Top Gun Features A Cameo From The Real Navy Admiral Who Inspired Viper",
+      "sommario": "The real-life Navy admiral and pilot who inspired Tom Skerrit's Top Gun character Mike 'Viper' Mitchell has a cameo in the film.",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": [],
+      "radar": null
+    },
+    {
+      "link": "https://www.slashfilm.com/2331433/best-western-movies-based-books-ranked/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-13T16:10:00.000Z",
+      "titolo": "10 Best Western Movies Based On Books, Ranked",
+      "sommario": "There are plenty of classic Westerns that have garnered acclaim in the history of cinema, but these are the best in the genre that are based on books.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [],
       "radar": null
@@ -275,36 +335,12 @@
       "radar": null
     },
     {
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/devon-sawa-rico-nasty-gasoline-weezer-fishbone-merendino-1236775205/",
-      "fonte": "Hollywood Reporter",
-      "lingua": "en",
-      "data": "2026-12-11T23:47:11.000Z",
-      "titolo": "Devon Sawa, Rico Nasty Join ‘Gasoline’ From ‘SLC Punk!’ Director James Merendino (Exclusive)",
-      "sommario": "Weezer's Brian Bell and Fishbone's Angelo Moore will also have roles in the feature that is set in the 1990s punk rock scene and stars Tanner Buchanan and Peyton Elizabeth Lee.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
       "link": "https://www.everyeye.it/articoli/anteprima-incubo-resident-evil-veronica-trailer-svela-claire-steve-alfred-ashford-67931.html",
       "fonte": "Everyeye",
       "lingua": "it",
       "data": "2026-12-12T18:41:00.000Z",
       "titolo": "Il nuovo incubo di Resident Evil Veronica: il trailer svela Claire, Steve, Alfred Ashford",
       "sommario": "Il remake di Code Veronica si mostra ai Game Awards 2026: atmosfere cupe, nuovi dettagli sulla protagonista e un'ambientazione devastata dal Virus T.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Resident Evil (in libreria)"
-      ],
-      "radar": null
-    },
-    {
-      "link": "https://www.cineblog.it/post/resident-evil-veronica-remake-capcom",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-12T22:44:47.000Z",
-      "titolo": "Resident Evil Veronica, Capcom annuncia il remake con Claire, Steve e Alfred Ashford",
-      "sommario": "Capcom ha ufficialmente svelato il remake di Resident Evil Veronica con Claire Redfield, Steve Burnside e Alfred Ashford. Uscita prevista autunno 2027.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Resident Evil (in libreria)"
@@ -337,6 +373,60 @@
         "Avatar (in libreria, visto)",
         "Avatar: La via dell'acqua (in libreria, visto)",
         "James Cameron"
+      ],
+      "radar": null
+    },
+    {
+      "link": "https://www.cineblog.it/post/resident-evil-veronica-remake-capcom",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-12T22:44:47.000Z",
+      "titolo": "Resident Evil Veronica, Capcom annuncia il remake con Claire, Steve e Alfred Ashford",
+      "sommario": "Capcom ha ufficialmente svelato il remake di Resident Evil Veronica con Claire Redfield, Steve Burnside e Alfred Ashford. Uscita prevista autunno 2027.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Resident Evil (in libreria)"
+      ],
+      "radar": null
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/quando-esce-espansione-resident-evil-requiem-916611.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-13T18:12:00.000Z",
+      "titolo": "Quando esce l'espansione di Resident Evil Requiem?",
+      "sommario": "Capcom ha finalmente svelato la data d'uscita ufficiale di Echoes of Spencer, la tanto attesa espansione di Resident Evil Requiem. È ormai da quasi un anno che i videogiocatori stanno aspettando l'espansione di Resident Evil Reuqiem e i dettagli tanto attesi sono arrivati proprio in occasione degli ultimi Game Awards ,",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Resident Evil (in libreria)"
+      ],
+      "radar": null
+    },
+    {
+      "link": "https://www.screenweek.it/dune-parte-tre-il-videomapping-illumina-il-golfo-di-napoli/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-13T12:26:23.000Z",
+      "titolo": "Dune - Parte Tre: Il videomapping illumina il Golfo di Napoli",
+      "sommario": "Uno schermo d’acqua e Castel dell’Ovo al centro di uno show immersivo dedicato a Dune - Parte Tre di Denis Villeneuve.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Dune - Parte tre (in libreria)",
+        "Dune (in libreria, visto)",
+        "Denis Villeneuve"
+      ],
+      "radar": null
+    },
+    {
+      "link": "https://fumettologica.it/2026/12/spider-man-beyond-the-spider-verse-trailer-record/",
+      "fonte": "Fumettologica",
+      "lingua": "it",
+      "data": "2026-12-09T14:12:18.000Z",
+      "titolo": "Il nuovo film animato di Spider-Man ha già battuto un record",
+      "sommario": "Il trailer di Spider-Man: Beyond the Spider-Verse ha totalizzato 272,5 milioni di visualizzazioni nelle prime 24 ore, stabilendo un nuovo record per un film d’animazione. Il nuovo film animato di Spider-Man ha già battuto un record leggi l’articolo su Fumettologica .",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Spider-Man: Brand New Day (in libreria)"
       ],
       "radar": null
     },
@@ -396,16 +486,64 @@
       "radar": null
     },
     {
-      "link": "https://fumettologica.it/2026/12/spider-man-beyond-the-spider-verse-trailer-record/",
+      "link": "https://fumettologica.it/2026/12/dune-parte-tre-recensione-film/",
       "fonte": "Fumettologica",
       "lingua": "it",
-      "data": "2026-12-09T14:12:18.000Z",
-      "titolo": "Il nuovo film animato di Spider-Man ha già battuto un record",
-      "sommario": "Il trailer di Spider-Man: Beyond the Spider-Verse ha totalizzato 272,5 milioni di visualizzazioni nelle prime 24 ore, stabilendo un nuovo record per un film d’animazione. Il nuovo film animato di Spider-Man ha già battuto un record leggi l’articolo su Fumettologica .",
+      "data": "2026-12-11T10:28:49.000Z",
+      "titolo": "Dune: Parte tre è una lezione di cinema spettacolare",
+      "sommario": "Con il terzo capitolo di Dune, scritto insieme al fumettista Brian K. Vaughan, Denis Villeneuve conferma il suo talento nel coniugare spettacolo e racconto. Dune: Parte tre è una lezione di cinema spettacolare leggi l’articolo su Fumettologica .",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Spider-Man: Brand New Day (in libreria)"
+        "Dune - Parte tre (in libreria)",
+        "Dune (in libreria, visto)",
+        "Denis Villeneuve"
       ],
+      "radar": null
+    },
+    {
+      "link": "https://www.screenweek.it/sonic-4-il-film-trailer-ufficiale-del-nuovo-capitolo/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-09T17:02:34.000Z",
+      "titolo": "Sonic 4 - Il film: trailer ufficiale del nuovo capitolo",
+      "sommario": "",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Sonic 4 - Il film"
+      ],
+      "radar": null
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/assassinio-a-venezia-dove-e-stato-girato-il-palazzo-del-film-non-si-trova-dove-credi",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-13T19:45:17.000Z",
+      "titolo": "Assassinio a Venezia, dove è stato girato? Il palazzo del film non si trova dove credi",
+      "sommario": "Scopri dove è stato girato Assassinio a Venezia: dai luoghi iconici della città lagunare al palazzo degli omicidi ricostruito negli studi di Londra.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [],
+      "radar": null
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/di-cosa-parla-una-storia-piu-grande-di-noi-trama-e-cast-della-fiction-di-rai-1-con-fiorello-ambientata-nel-1920",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-13T18:30:00.000Z",
+      "titolo": "Di cosa parla Una storia più grande di noi: trama e cast della fiction di Rai 1 con Fiorello, ambientata nel 1920",
+      "sommario": "Fiorello e Pession nella miniserie Rai 1 “Una storia più grande di noi”: di cosa parla lo sceneggiato.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [],
+      "radar": null
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/zelig-on-tutto-sulla-nuova-edizione-ospiti-cast-e-novita-dello-show-comico-stasera-su-italia-1",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-13T14:06:51.000Z",
+      "titolo": "Zelig On, tutto sulla nuova edizione: ospiti, cast e novità dello show comico stasera su Italia 1",
+      "sommario": "Scopri tutto su Zelig On: Paolo Ruffini e Lodovica Comello alla conduzione, gli ospiti Paolo Cevoli e Max Cavallari e i comici della nuova edizione su Italia 1.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [],
       "radar": null
     },
     {
@@ -418,6 +556,19 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Resident Evil (in libreria)"
+      ],
+      "radar": null
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/michael-caine-lascia-agli-eredi-un-patrimonio-milionario-a-chi-andra-tutto-e-cosa-ricevera",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-13T10:57:56.000Z",
+      "titolo": "Michael Caine lascia agli eredi un patrimonio milionario: a chi andrà tutto e cosa riceverà",
+      "sommario": "Michael Caine è morto a 93 anni: il patrimonio stimato tra film, libri, ristoranti, un Rolex da record e milioni di sterline. A chi andrà l'eredità?",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Michael Caine"
       ],
       "radar": null
     },
@@ -435,18 +586,25 @@
       "radar": null
     },
     {
-      "link": "https://fumettologica.it/2026/12/dune-parte-tre-recensione-film/",
-      "fonte": "Fumettologica",
+      "link": "https://www.everyeye.it/notizie/judas-vero-erede-bioshock-trailer-game-awards-divide-fan-916555.html",
+      "fonte": "Everyeye",
       "lingua": "it",
-      "data": "2026-12-11T10:28:49.000Z",
-      "titolo": "Dune: Parte tre è una lezione di cinema spettacolare",
-      "sommario": "Con il terzo capitolo di Dune, scritto insieme al fumettista Brian K. Vaughan, Denis Villeneuve conferma il suo talento nel coniugare spettacolo e racconto. Dune: Parte tre è una lezione di cinema spettacolare leggi l’articolo su Fumettologica .",
+      "data": "2026-12-13T07:46:00.000Z",
+      "titolo": "Judas è il vero erede di BioShock? Il trailer dei Game Awards divide i fan",
+      "sommario": "Il nuovo progetto di Ken Levine richiama BioShock, ma punta a distinguersi: al centro, un'avventura plasmata da alleanze e rapporti tra personaggi. Ai The Game Awards 2026 i fan di BioShock hanno avuto parecchio di cui discutere: tra il remake del primo capitolo e la presentazione di BioShock Memento Mori , l’attenzion",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": [],
+      "radar": null
+    },
+    {
+      "link": "https://www.cineblog.it/post/game-awards-2026-trailer-dominanti",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-13T15:29:57.000Z",
+      "titolo": "The Game Awards 2026: i trailer che hanno dominato la notte",
+      "sommario": "I The Game Awards 2026 hanno svelato i trailer più attesi: GTA VI vince 8 premi, The Witcher 4 con Ciri al 2028, BioShock remake e nuovi annunci.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Dune - Parte tre (in libreria)",
-        "Dune (in libreria, visto)",
-        "Denis Villeneuve"
-      ],
+      "soggetti": [],
       "radar": null
     },
     {
@@ -463,15 +621,39 @@
       "radar": null
     },
     {
-      "link": "https://www.everyeye.it/notizie/judas-vero-erede-bioshock-trailer-game-awards-divide-fan-916555.html",
+      "link": "https://www.everyeye.it/notizie/evento-natale-fortnite-infinito-trailer-data-uscita-skin-gratis-916520.html",
       "fonte": "Everyeye",
       "lingua": "it",
-      "data": "2026-12-13T07:46:00.000Z",
-      "titolo": "Judas è il vero erede di BioShock? Il trailer dei Game Awards divide i fan",
-      "sommario": "Il nuovo progetto di Ken Levine richiama BioShock, ma punta a distinguersi: al centro, un'avventura plasmata da alleanze e rapporti tra personaggi. Ai The Game Awards 2026 i fan di BioShock hanno avuto parecchio di cui discutere: tra il remake del primo capitolo e la presentazione di BioShock Memento Mori , l’attenzion",
-      "sezioneProvvisoria": "curiosita",
+      "data": "2026-12-12T16:02:00.000Z",
+      "titolo": "Evento di Natale di Fortnite Infinito: trailer, data d'uscita e skin gratis",
+      "sommario": "Epic Games ha finalmente annunciato l'evento natalizio di Fortnite Infinito, Mezz'Inverno, svelando diversi dettagli. C'era grande attesa per l'edizione 2027 di Mezz'Inverno , l'ormai celebre evento a tema natalizio di Fortnite che torna anche a pochi giorni dal debutto dell'aggiornamento Infinito . Prosegui la lettura",
+      "sezioneProvvisoria": "notizia",
       "soggetti": [],
       "radar": null
+    },
+    {
+      "link": "https://movieplayer.it/news/knight-seven-kingdoms-2-trailer-nuova-avventura-dunk-egg_172404/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-11T12:00:35.000Z",
+      "titolo": "A Knight of the Seven Kingdoms 2, il trailer anticipa la data delle nuove avventure di Dunk ed Egg",
+      "sommario": "HBO Max ha pubblicato il primo teaser della seconda stagione, che porterà i due protagonisti lontano dal torneo di Ashford: la storia farà un salto temporale di un anno e mezzo e introdurrà nuovi personaggi, una disputa territoriale e una siccità destinata a mettere in difficoltà tutti. Dunk ed Egg non hanno ancora fin",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [],
+      "radar": null
+    },
+    {
+      "link": "https://www.cineblog.it/post/five-decembers-film-guadagnino-chalamet",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-12T15:21:39.000Z",
+      "titolo": "Guadagnino e Chalamet di nuovo insieme per Five Decembers",
+      "sommario": "L'annuncio è arrivato l'11 dicembre 2026 e ha subito polarizzato l'attenzione del settore: Luca Guadagnino e Timothée Chalamet si ritrovano insieme per Fiv",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Timothée Chalamet"
+      ],
+      "radar": "c'è Timothée Chalamet, che hai visto 4 volte"
     },
     {
       "link": "https://www.badtaste.it/articoli/ballando-con-le-stelle-loretta-goggi-si-candida-svela-il-ruolo-che-vorrebbe-nel-cast-di-milly-carlucci",
@@ -524,30 +706,6 @@
       "radar": null
     },
     {
-      "link": "https://www.everyeye.it/notizie/evento-natale-fortnite-infinito-trailer-data-uscita-skin-gratis-916520.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-12T16:02:00.000Z",
-      "titolo": "Evento di Natale di Fortnite Infinito: trailer, data d'uscita e skin gratis",
-      "sommario": "Epic Games ha finalmente annunciato l'evento natalizio di Fortnite Infinito, Mezz'Inverno, svelando diversi dettagli. C'era grande attesa per l'edizione 2027 di Mezz'Inverno , l'ormai celebre evento a tema natalizio di Fortnite che torna anche a pochi giorni dal debutto dell'aggiornamento Infinito . Prosegui la lettura",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://www.cineblog.it/post/five-decembers-film-guadagnino-chalamet",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-12T15:21:39.000Z",
-      "titolo": "Guadagnino e Chalamet di nuovo insieme per Five Decembers",
-      "sommario": "L'annuncio è arrivato l'11 dicembre 2026 e ha subito polarizzato l'attenzione del settore: Luca Guadagnino e Timothée Chalamet si ritrovano insieme per Fiv",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Timothée Chalamet"
-      ],
-      "radar": "c'è Timothée Chalamet, che hai visto 4 volte"
-    },
-    {
       "link": "https://www.cineblog.it/post/final-fantasy-vii-rebirth-requisiti-pc",
       "fonte": "Cineblog",
       "lingua": "it",
@@ -556,123 +714,6 @@
       "sommario": "Square Enix pubblica i requisiti ufficiali per Final Fantasy VII Rebirth su PC: 155 GB di SSD, Ryzen 5 5600 o i7-8700 consigliati, Windows 11 obbligatorio.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/sorpresa-the-game-awards-capcom-annuncia-ace-attorney-916423.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-11T22:42:00.000Z",
-      "titolo": "Sorpresa ai The Game Awards: Capcom annuncia il nuovo Ace Attorney",
-      "sommario": "Durante i TGA 2026 ci sono stati tantissimi ritorni, compreso quello di Ace Attorney, di cui è stato svelato il nuovo gioco, Next Chapter. Ormai lo si può dire: ai The Game Awards 2026 abbiamo visto una Capcom scatenata, che durante tutto l'evento ha sfornato un annuncio dopo l'altro, incluso il non proprio fluidissimo",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/brenda-lodigiani-presenta-il-nuovo-oscar-della-comicita-italiana-nomination-categorie-e-protagonisti",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-11T16:03:53.000Z",
-      "titolo": "Brenda Lodigiani presenta il nuovo Oscar della comicità italiana: nomination, categorie e protagonisti",
-      "sommario": "Il P.I.C. debutta il 21 dicembre su TV8 e Sky: Brenda Lodigiani conduce il premio dedicato alla comicità italiana, con la Gialappa's Band e una giuria d'eccezione.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://movieplayer.it/news/knight-seven-kingdoms-2-trailer-nuova-avventura-dunk-egg_172404/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-11T12:00:35.000Z",
-      "titolo": "A Knight of the Seven Kingdoms 2, il trailer anticipa la data delle nuove avventure di Dunk ed Egg",
-      "sommario": "HBO Max ha pubblicato il primo teaser della seconda stagione, che porterà i due protagonisti lontano dal torneo di Ashford: la storia farà un salto temporale di un anno e mezzo e introdurrà nuovi personaggi, una disputa territoriale e una siccità destinata a mettere in difficoltà tutti. Dunk ed Egg non hanno ancora fin",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/8-castlevania-storia-classifica-definitiva-capolavori-konami-911133.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-11T20:22:00.000Z",
-      "titolo": "I 8 Castlevania che hanno fatto la storia: la classifica definitiva dei capolavori Konami",
-      "sommario": "La leggendaria serie Konami ha compiuto 40 anni, caratterizzati da opere memorabili: vi dico quali son le più belle in assoluto. Castlevania ha compiuto 40 anni: sono passati ben 4 decenni dalla prima volta che abbiamo messo piede nel castello di Dracula assieme ai Belmont armati di frusta Vampire Killer . I festeggiam",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://www.cineblog.it/post/kingdom-hearts-4-mondi-disney-confermati",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-12T12:27:16.000Z",
-      "titolo": "Kingdom Hearts 4, Square Enix annuncia i mondi Disney: le scelte creative e le assenze che dividono i fan",
-      "sommario": "Square Enix ufficializza i mondi Disney di Kingdom Hearts 4. Scopri quali universi sono confermati, le scelte creative e il dibattito sulle esclusioni.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/the-witcher-4-trailer-tga-2026-game-no-916376.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-11T16:40:00.000Z",
-      "titolo": "The Witcher 4: il trailer dei TGA 2026 è in game o no?",
-      "sommario": "Scopriamo se il bellissimo filmato di The Witcher 4 mostrato sul palco dei The Game Awards 2026 era in game oppure no. Tra i momenti migliori dei The Game Awards 2026 spicca senza dubbio alcuno l'arrivo del trailer di The Witcher 4 , che ha lasciato a bocca aperta i giocatori di tutto il mondo. Ma il materiale mostrato",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://movieplayer.it/news/james-cameron-firma-accordo-skydance-arrivo-due-nuovi-colossal-cinema_172403/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-11T11:00:06.000Z",
-      "titolo": "James Cameron firma un accordo con Skydance: in arrivo almeno due nuovi colossal per il cinema",
-      "sommario": "Il regista di Titanic e Avatar ha siglato un accordo esclusivo con la società di David Ellison attraverso la sua casa di produzione Lightstorm: l'intesa comprende cinema e televisione e prevede che Cameron diriga due nuovi film-evento, oltre a sviluppare e produrre progetti destinati anche allo streaming. James Cameron",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Avatar: Fuoco e cenere (in libreria)",
-        "Avatar (in libreria, visto)",
-        "Avatar: La via dell'acqua (in libreria, visto)",
-        "James Cameron"
-      ],
-      "radar": null
-    },
-    {
-      "link": "https://www.cineblog.it/post/the-duskbloods-prezzo-edizioni",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-12T00:29:37.000Z",
-      "titolo": "FromSoftware annuncia The Duskbloods: edizioni speciali e l’esclusiva per Switch 2",
-      "sommario": "Scopri The Duskbloods prezzo ufficiale: Standard Edition a €69,99, Digital Deluxe a €79,99 e dettagli sulla Collector's Edition esclusiva FromSoftware.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/premi-vinto-gta-6-game-awards-record-assoluto-916268.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-11T09:21:00.000Z",
-      "titolo": "Quanti premi ha vinto GTA 6 ai Game Awards, è un record assoluto?",
-      "sommario": "Il successo di GTA 6 ai The Game Awards riporta al centro il tema dei record, tra premi conquistati e primati ancora imbattuti. I The Game Awards si sono conclusi e, come prevedibile, Grand Theft Auto 6 si è rivelato protagonista assoluto della scena. Il titolo Rockstar Games ha conquistato una quantità piuttosto corpo",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://www.cineblog.it/post/spider-man-beyond-spider-verse-giugno-2027",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-09T22:44:11.000Z",
-      "titolo": "Spider-Man: Beyond the Spider-Verse, il trailer anticipa il finale della trilogia animata a giugno 2027",
-      "sommario": "Spider-Man: Beyond the Spider-Verse arriva il 16 giugno 2027 in Italia. Il trailer di dicembre 2026 svela il finale della trilogia animata su Miles Morales con tecnologia",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Spider-Man: Brand New Day (in libreria)"
-      ],
       "radar": null
     },
     {
@@ -742,13 +783,141 @@
       "radar": null
     },
     {
-      "link": "https://www.screenweek.it/sonic-4-il-film-trailer-ufficiale-del-nuovo-capitolo/",
+      "link": "https://www.everyeye.it/notizie/sorpresa-the-game-awards-capcom-annuncia-ace-attorney-916423.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-11T22:42:00.000Z",
+      "titolo": "Sorpresa ai The Game Awards: Capcom annuncia il nuovo Ace Attorney",
+      "sommario": "Durante i TGA 2026 ci sono stati tantissimi ritorni, compreso quello di Ace Attorney, di cui è stato svelato il nuovo gioco, Next Chapter. Ormai lo si può dire: ai The Game Awards 2026 abbiamo visto una Capcom scatenata, che durante tutto l'evento ha sfornato un annuncio dopo l'altro, incluso il non proprio fluidissimo",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [],
+      "radar": null
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/brenda-lodigiani-presenta-il-nuovo-oscar-della-comicita-italiana-nomination-categorie-e-protagonisti",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-11T16:03:53.000Z",
+      "titolo": "Brenda Lodigiani presenta il nuovo Oscar della comicità italiana: nomination, categorie e protagonisti",
+      "sommario": "Il P.I.C. debutta il 21 dicembre su TV8 e Sky: Brenda Lodigiani conduce il premio dedicato alla comicità italiana, con la Gialappa's Band e una giuria d'eccezione.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [],
+      "radar": null
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/8-castlevania-storia-classifica-definitiva-capolavori-konami-911133.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-11T20:22:00.000Z",
+      "titolo": "I 8 Castlevania che hanno fatto la storia: la classifica definitiva dei capolavori Konami",
+      "sommario": "La leggendaria serie Konami ha compiuto 40 anni, caratterizzati da opere memorabili: vi dico quali son le più belle in assoluto. Castlevania ha compiuto 40 anni: sono passati ben 4 decenni dalla prima volta che abbiamo messo piede nel castello di Dracula assieme ai Belmont armati di frusta Vampire Killer . I festeggiam",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [],
+      "radar": null
+    },
+    {
+      "link": "https://www.screenweek.it/mars-attacks-30-anni-fa-tim-burton-distruggeva-il-sogno-americano/",
       "fonte": "ScreenWeek",
       "lingua": "it",
-      "data": "2026-12-09T17:02:34.000Z",
-      "titolo": "Sonic 4 - Il film: trailer ufficiale del nuovo capitolo",
-      "sommario": "",
+      "data": "2026-12-13T08:00:58.000Z",
+      "titolo": "Mars Attacks! 30 anni fa Tim Burton distruggeva il sogno americano",
+      "sommario": "Dalle figurine degli anni Sessanta all'amore per i B-movie, come Tim Burton ha trasformato un'invasione aliena in una satira delle contraddizioni della società americana.",
       "sezioneProvvisoria": "notizia",
+      "soggetti": [],
+      "radar": null
+    },
+    {
+      "link": "https://www.cineblog.it/post/kingdom-hearts-4-mondi-disney-confermati",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-12T12:27:16.000Z",
+      "titolo": "Kingdom Hearts 4, Square Enix annuncia i mondi Disney: le scelte creative e le assenze che dividono i fan",
+      "sommario": "Square Enix ufficializza i mondi Disney di Kingdom Hearts 4. Scopri quali universi sono confermati, le scelte creative e il dibattito sulle esclusioni.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [],
+      "radar": null
+    },
+    {
+      "link": "https://www.cineblog.it/post/scarpe-rotte-film-roberta-torre",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-13T10:21:05.000Z",
+      "titolo": "Scarpe rotte, Roberta Torre adatta Ginzburg tra memoria e quotidiano",
+      "sommario": "Scarpe Rotte è il nuovo film di Roberta Torre presentato alle Notti Veneziane 2026, che si ispira liberamente alla biografia di Natalia Ginzburg attraverso due donne e la",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [],
+      "radar": null
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/the-witcher-4-trailer-tga-2026-game-no-916376.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-11T16:40:00.000Z",
+      "titolo": "The Witcher 4: il trailer dei TGA 2026 è in game o no?",
+      "sommario": "Scopriamo se il bellissimo filmato di The Witcher 4 mostrato sul palco dei The Game Awards 2026 era in game oppure no. Tra i momenti migliori dei The Game Awards 2026 spicca senza dubbio alcuno l'arrivo del trailer di The Witcher 4 , che ha lasciato a bocca aperta i giocatori di tutto il mondo. Ma il materiale mostrato",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [],
+      "radar": null
+    },
+    {
+      "link": "https://movieplayer.it/news/james-cameron-firma-accordo-skydance-arrivo-due-nuovi-colossal-cinema_172403/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-11T11:00:06.000Z",
+      "titolo": "James Cameron firma un accordo con Skydance: in arrivo almeno due nuovi colossal per il cinema",
+      "sommario": "Il regista di Titanic e Avatar ha siglato un accordo esclusivo con la società di David Ellison attraverso la sua casa di produzione Lightstorm: l'intesa comprende cinema e televisione e prevede che Cameron diriga due nuovi film-evento, oltre a sviluppare e produrre progetti destinati anche allo streaming. James Cameron",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Avatar: Fuoco e cenere (in libreria)",
+        "Avatar (in libreria, visto)",
+        "Avatar: La via dell'acqua (in libreria, visto)",
+        "James Cameron"
+      ],
+      "radar": null
+    },
+    {
+      "link": "https://www.cineblog.it/post/the-duskbloods-prezzo-edizioni",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-12T00:29:37.000Z",
+      "titolo": "FromSoftware annuncia The Duskbloods: edizioni speciali e l’esclusiva per Switch 2",
+      "sommario": "Scopri The Duskbloods prezzo ufficiale: Standard Edition a €69,99, Digital Deluxe a €79,99 e dettagli sulla Collector's Edition esclusiva FromSoftware.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [],
+      "radar": null
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/premi-vinto-gta-6-game-awards-record-assoluto-916268.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-11T09:21:00.000Z",
+      "titolo": "Quanti premi ha vinto GTA 6 ai Game Awards, è un record assoluto?",
+      "sommario": "Il successo di GTA 6 ai The Game Awards riporta al centro il tema dei record, tra premi conquistati e primati ancora imbattuti. I The Game Awards si sono conclusi e, come prevedibile, Grand Theft Auto 6 si è rivelato protagonista assoluto della scena. Il titolo Rockstar Games ha conquistato una quantità piuttosto corpo",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [],
+      "radar": null
+    },
+    {
+      "link": "https://www.cineblog.it/post/spider-man-beyond-spider-verse-giugno-2027",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-09T22:44:11.000Z",
+      "titolo": "Spider-Man: Beyond the Spider-Verse, il trailer anticipa il finale della trilogia animata a giugno 2027",
+      "sommario": "Spider-Man: Beyond the Spider-Verse arriva il 16 giugno 2027 in Italia. Il trailer di dicembre 2026 svela il finale della trilogia animata su Miles Morales con tecnologia",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Spider-Man: Brand New Day (in libreria)"
+      ],
+      "radar": null
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/gta-6-scovare-rarissima-truffade-thrax-come-registrarla-914794.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-12T13:42:00.000Z",
+      "titolo": "GTA 6: dove scovare la rarissima Truffade Thrax e come registrarla",
+      "sommario": "La supercar più rara e veloce di GTA 6 richiede pazienza e strategie diverse: ecco perché aggiungerla alla collezione non è semplice. La Truffade Thrax è una delle auto più rare di Grand Theft Auto 6 , se non la più difficile da trovare. Si tratta della supercar più veloce del gioco, ma ottenerla e registrarla è tutt’a",
+      "sezioneProvvisoria": "approfondimento",
       "soggetti": [],
       "radar": null
     },
@@ -770,17 +939,6 @@
       "data": "2026-12-11T18:24:23.000Z",
       "titolo": "The Witcher 4, CD Projekt presenta il trailer ai The Game Awards 2026: confermato il doppiaggio italiano",
       "sommario": "CD Projekt RED ha ufficialmente confermato che The Witcher 4 avrà doppiaggio e sottotitoli italiani completi, annunciato durante i The Game Awards 2026.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://www.screenweek.it/mars-attacks-30-anni-fa-tim-burton-distruggeva-il-sogno-americano/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-13T08:00:58.000Z",
-      "titolo": "Mars Attacks! 30 anni fa Tim Burton distruggeva il sogno americano",
-      "sommario": "Dalle figurine degli anni Sessanta all'amore per i B-movie, come Tim Burton ha trasformato un'invasione aliena in una satira delle contraddizioni della società americana.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [],
       "radar": null
@@ -821,6 +979,17 @@
       "radar": "fantascienza e avventura: il tuo terreno"
     },
     {
+      "link": "https://www.cineblog.it/post/quasimodo-anima-parigi-netflix-richet",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-12T15:26:40.000Z",
+      "titolo": "Quasimodo. L’anima di Parigi, il clamoroso passo falso di Richet su Netflix",
+      "sommario": "Quasimodo l'anima di Parigi su Netflix è il nuovo film di Jean-François Richet con Vincent Cassel che delude nonostante il budget di 30 milioni e la trasformazione fisica",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [],
+      "radar": null
+    },
+    {
       "link": "https://www.cineblog.it/post/lord-of-the-rings-legolas-game-crystal-dynamics",
       "fonte": "Cineblog",
       "lingua": "it",
@@ -832,13 +1001,35 @@
       "radar": null
     },
     {
-      "link": "https://www.everyeye.it/notizie/gta-6-scovare-rarissima-truffade-thrax-come-registrarla-914794.html",
-      "fonte": "Everyeye",
+      "link": "https://www.screenweek.it/il-corsetto-e-uno-di-quei-gioelli-che-non-potete-assolutamente-perdervi/",
+      "fonte": "ScreenWeek",
       "lingua": "it",
-      "data": "2026-12-12T13:42:00.000Z",
-      "titolo": "GTA 6: dove scovare la rarissima Truffade Thrax e come registrarla",
-      "sommario": "La supercar più rara e veloce di GTA 6 richiede pazienza e strategie diverse: ecco perché aggiungerla alla collezione non è semplice. La Truffade Thrax è una delle auto più rare di Grand Theft Auto 6 , se non la più difficile da trovare. Si tratta della supercar più veloce del gioco, ma ottenerla e registrarla è tutt’a",
-      "sezioneProvvisoria": "approfondimento",
+      "data": "2026-12-11T12:20:13.000Z",
+      "titolo": "Il Corsetto è uno di quei gioielli che non potete assolutamente perdervi",
+      "sommario": "Arriva in sala il film di Louis Clichy, un magnifico coming of age capace di commuovere, far ridere e riflettere assieme.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [],
+      "radar": null
+    },
+    {
+      "link": "https://www.screenweek.it/il-caso-marie-claire-donne-sotto-accusa-per-i-loro-diritti/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-11T07:29:45.000Z",
+      "titolo": "Il caso Marie-Claire, donne sotto accusa per i loro diritti",
+      "sommario": "Ricostruendo il processo di Bobigny, Lauriane Escaffre e Yvo Muller ci ricordano che il femminismo è inscindibile dalla lotta di classe.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [],
+      "radar": null
+    },
+    {
+      "link": "https://www.screenweek.it/madoka-magica-il-risveglio-di-walpurgis-dante-tiziano-e-il-futurismo-nel-nuovo-film-di-shaft/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-10T21:32:14.000Z",
+      "titolo": "Madoka Magica - Il risveglio di Walpurgis, Dante, Tiziano e il Futurismo nel nuovo film di SHAFT",
+      "sommario": "Mitsutoshi Kubota, Kazuki Kawata e Tatsuya Ishikawa raccontano a Lucca Comics & Games i riferimenti europei del nuovo film, e come si custodisce lo stile SHAFT a cinquant'anni dalla nascita dello studio.",
+      "sezioneProvvisoria": "notizia",
       "soggetti": [],
       "radar": null
     },
@@ -906,17 +1097,6 @@
       "radar": null
     },
     {
-      "link": "https://www.cineblog.it/post/quasimodo-anima-parigi-netflix-richet",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-12T15:26:40.000Z",
-      "titolo": "Quasimodo. L’anima di Parigi, il clamoroso passo falso di Richet su Netflix",
-      "sommario": "Quasimodo l'anima di Parigi su Netflix è il nuovo film di Jean-François Richet con Vincent Cassel che delude nonostante il budget di 30 milioni e la trasformazione fisica",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
       "link": "https://www.badtaste.it/recensioni/il-corsetto-la-recensione-una-gabbia-di-ferro-per-liberare-il-proprio-spirito",
       "fonte": "BadTaste",
       "lingua": "it",
@@ -945,173 +1125,6 @@
       "data": "2026-12-11T02:52:00.000Z",
       "titolo": "Warrants: annunciato ai TGA il nuovo spin-off single player di Ready or Not",
       "sommario": "Ai The Game Awards 2026 abbiamo scoperto Warrants: A Ready or Not Story, lo spin-off single player del noto sparatutto. Fra le sorprese dei The Game Awards 2026 c'è sicuramente Warrants: A Ready or Not Story , un gioco ambientato nello stesso universo del noto sparatutto tattico in prima persona, ma con un'impostazione",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/lords-of-the-fallen-2-tga-draghi-sangue-azione-trailer-svela-data-uscita-916235.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-11T02:35:00.000Z",
-      "titolo": "Lords of the Fallen 2 ai TGA: draghi, sangue e azione nel trailer che svela la nuova data d'uscita",
-      "sommario": "Il trailr di Lords of the Fallen 2 mostrato ai The Game Awards 2026 fissa la data d'uscita e svela i bonus delle varie edizioni. Come ampiamente anticipato, anche Lords of the Fallen 2 è stato fra i protagonisti dei TGA di questa notte, dov'è tornato a mostrarsi con un breve ma intenso trailer che svela edizioni e data",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/atomic-heart-the-cube-mostra-esplosivo-trailer-tga-2026-916231.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-11T02:14:00.000Z",
-      "titolo": "Atomic Heart The CUBE si mostra in un esplosivo trailer ai TGA 2026",
-      "sommario": "Ai The Game Awards 2026 abbiamo visto di nuovo in azione anche Atomic Heart The CUBE, lo sparatutto che strizza l'occhio a Destiny. Se già nei vecchi trailer si ipotizzava che Atomic Heart The CUBE potesse davvero essere un potenziale erede di Destiny 2 , il trailer mostrato in occasione della cerimonia dei Game Awards",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/kingdom-hearts-4-casa-fantasmi-zootropolis-trailer-tga-916228.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-11T01:57:00.000Z",
-      "titolo": "Kingdom Hearts 4: La casa dei fantasmi e Zootropolis nel nuovo trailer dei TGA",
-      "sommario": "Square Enix torna a mostrare Kingdom Hearts 4 ai The Game Awards 2026 con due nuovi mondi Disney e la conferma della finestra di lancio. Il viaggio di Sora tra i mondi Disney si arricchisce di nuove destinazioni. Nel corso dei The Game Awards 2026 , Square Enix ha presentato un nuovo trailer di Kingdom Hearts 4 , mostr",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/the-witcher-4-ciri-torna-combattere-trailer-tga-uscita-confermata-2028-916226.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-11T01:42:00.000Z",
-      "titolo": "The Witcher 4: Ciri torna a combattere nel trailer dei TGA, uscita confermata nel 2028",
-      "sommario": "Il nuovo trailer di The Witcher 4 mostra il gioco in tempo reale e rilancia l'interesse per atmosfere e direzione narrativa dell'atteso GDR. Proprio come promesso con il teaser diffuso nei giorni scorsi, CD Projekt RED è tornata a mostrare in azione The Witcher 4 . Lo Story Trailer che potete gustarvi in apertura ci ri",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/personaggio-interpreta-lady-gaga-the-witcher-4-916290.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-11T10:25:00.000Z",
-      "titolo": "Che personaggio interpreta Lady Gaga in The Witcher 4?",
-      "sommario": "The Witcher 4 sorprende ai The Game Awards con una novità che amplia il cast e accende la curiosità sul ruolo dei nuovi personaggi nella storia. Fra le più grandi sorprese dei The Game Awards , The Witcher 4 ha preso il sopravvento, con un nuovo trailer che tenta di regalarci uno spiraglio di luce circa quella che sarà",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://www.badtaste.it/recensioni/trinity-recensione-serie-netflix",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-10T16:47:06.000Z",
-      "titolo": "Trinity, la recensione: Richard Madden e Gugu Mbatha-Raw non tengono a galla un thriller annacquato",
-      "sommario": "La serie Netflix, nonostante un cast di alto livello e un creatore esperto come Jed Mercurio, non riesce a creare tensione e interesse",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Gugu Mbatha-Raw"
-      ],
-      "radar": null
-    },
-    {
-      "link": "https://www.screenweek.it/il-corsetto-e-uno-di-quei-gioelli-che-non-potete-assolutamente-perdervi/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-11T12:20:13.000Z",
-      "titolo": "Il Corsetto è uno di quei gioielli che non potete assolutamente perdervi",
-      "sommario": "Arriva in sala il film di Louis Clichy, un magnifico coming of age capace di commuovere, far ridere e riflettere assieme.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://www.screenweek.it/il-caso-marie-claire-donne-sotto-accusa-per-i-loro-diritti/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-11T07:29:45.000Z",
-      "titolo": "Il caso Marie-Claire, donne sotto accusa per i loro diritti",
-      "sommario": "Ricostruendo il processo di Bobigny, Lauriane Escaffre e Yvo Muller ci ricordano che il femminismo è inscindibile dalla lotta di classe.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://www.screenweek.it/madoka-magica-il-risveglio-di-walpurgis-dante-tiziano-e-il-futurismo-nel-nuovo-film-di-shaft/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-10T21:32:14.000Z",
-      "titolo": "Madoka Magica - Il risveglio di Walpurgis, Dante, Tiziano e il Futurismo nel nuovo film di SHAFT",
-      "sommario": "Mitsutoshi Kubota, Kazuki Kawata e Tatsuya Ishikawa raccontano a Lucca Comics & Games i riferimenti europei del nuovo film, e come si custodisce lo stile SHAFT a cinquant'anni dalla nascita dello studio.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://movieplayer.it/news/rossella-izzo-morta-doppiatrice-simona_172392/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-10T11:21:33.000Z",
-      "titolo": "È morta Rossella Izzo, storica doppiatrice e sorella gemella di Simona",
-      "sommario": "Rossella Izzo si è spenta a 73 anni al Policlinico Umberto I di Roma, dove era ricoverata dopo una caduta. Dal doppiaggio alla regia, una carriera lunga oltre cinquant'anni. Lutto nel mondo del cinema e dello spettacolo italiano. È morta a 73 anni Rossella Izzo, storica doppiatrice, dialoghista e regista, nonché sorell",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/leredita-fabio-conquista-un-montepremi-da-record-alla-ghigliottina-liorni-fa-portare-lo-spumante",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-10T07:15:02.000Z",
-      "titolo": "L'Eredità, Fabio conquista un montepremi da record alla Ghigliottina: Liorni fa portare lo spumante",
-      "sommario": "Nella puntata de L'Eredità del 9 dicembre, Fabio conquista un montepremi da record alla Ghigliottina: la parola vincente e la festa con Marco Liorni e le Professoresse.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://movieplayer.it/news/francesca-manzini-intervista-cancellata-belve_172379/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-09T14:31:02.000Z",
-      "titolo": "Belve, Francesca Manzini commenta l'intervista cancellata: \"Il silenzio è elegante\"",
-      "sommario": "L'imitatrice ha commentato la decisione di non trasmettere la sua intervista a Francesca Fagnani. In passato era successo anche ad Anna Pettinelli, Elettra Lamborghini e altri ospiti Poche parole, ma sufficienti a far capire che non ha intenzione di alimentare discussioni. È questa la reazione di Francesca Manzini dopo",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/umbreon-ex-valore-attuale-prezzo-record-914210.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-09T22:42:00.000Z",
-      "titolo": "Carte Pokemon: Umbreon-ex, ecco il valore attuale rispetto al suo prezzo record",
-      "sommario": "La carta simbolo di Evoluzioni Prismatiche resta tra le più ambite: il suo valore riflette le oscillazioni del mercato collezionistico. Tra le espansioni del GCC Pokémon più apprezzate dell'era Scarlatto e Violetto (quella che ha preceduto l'attuale Megaevoluzione) c'è senz'altro Evoluzioni Prismatiche , lanciata sul m",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://www.badtaste.it/interviste/rider-dade-e-la-sua-milano-banlieue-volevamo-creare-un-immaginario-nuovo",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-10T16:46:17.000Z",
-      "titolo": "Rider, Dade e la sua Milano banlieue: “Volevamo creare un immaginario nuovo”",
-      "sommario": "Alla 25ª edizione del Festival del Cinema di Porretta Terme abbiamo intervistato il co-regista di Rider. Tanti i temi toccati: dal rapporto con Milano ai riferimenti dietro al film, passando per cosa significa, per un musicista, imparare a fare cinema.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [],
-      "radar": null
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/gta-6-infrange-record-sfida-gta-5-tutt-altro-vinta-913521.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-09T20:02:00.000Z",
-      "titolo": "GTA 6 infrange ogni record, ma la sfida con GTA 5 è tutt'altro che vinta",
-      "sommario": "GTA 6 registra vendite e ricavi da record, ma resta da capire se nel lungo periodo riuscirà a superare GTA 5, forte di 235 milioni di copie vendute. L’ arrivo di GTA 6 ha colpito anche Call of Duty e i risultati commerciali dell’ultima fatica targata Rockstar Games stanno raggiungendo dimensioni difficili da confrontar",
       "sezioneProvvisoria": "notizia",
       "soggetti": [],
       "radar": null
