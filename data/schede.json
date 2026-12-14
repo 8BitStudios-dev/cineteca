@@ -1054,29 +1054,28 @@
     "scritta": "2026-09-12"
   },
   "tmdb-1022787": {
-    "trama": "Elio Solís ha undici anni, i genitori non ci sono più e vive con la zia Olga, ufficiale dell'aeronautica che ha rimandato i propri sogni per occuparsi di lui. Il ragazzo passa le giornate a guardare il cielo e a lanciare messaggi nel vuoto, con un'idea fissa: farsi rapire dagli alieni, perché forse da qualche parte, là fuori, qualcuno lo capirebbe.\n\nQuando per un equivoco viene scambiato per l'ambasciatore della Terra presso una comunità di civiltà aliene, Elio si ritrova nel Comuniverso, tra creature bizzarre e diplomatici fin troppo seri. Una commedia di fantascienza per tutta la famiglia che usa lo spazio come specchio della solitudine e del bisogno di appartenere.",
-    "perche": "Se Wall-E e Up ti hanno ricordato che Pixar sa parlare di solitudine travestita da avventura, qui c'è la stessa corda, con un tono più buffo alla E.T. e Lilo & Stitch. Un film leggero ma con un nucleo vero, adatto a una serata in cui vuoi fantascienza senza fatica.",
+    "trama": "Elio è un ragazzino con la testa tra le stelle: fanatico dello spazio, sogna che qualcuno là fuori lo venga a prendere, perché sulla Terra si sente fuori posto. Vive con la zia Olga, che fa il possibile per tenerlo con i piedi per terra, ma lui non smette di mandare segnali al cosmo.\n\nUna notte qualcuno risponde. Elio si ritrova tra forme di vita aliene, scambiato per l'ambasciatore della Terra, e deve legare con creature eccentriche, tra cui un piccolo alieno di nome Glordon, mentre una crisi di dimensioni intergalattiche incombe. Il film Pixar mescola fantascienza e commedia in un racconto sulla solitudine e sul bisogno di appartenere, con un protagonista che deve scoprire chi è davvero.",
+    "perche": "È un Pixar più piccolo e intimo che ambizioso, e la parte migliore è l'idea dell'infanzia sola che chiama l'universo. Se ti è piaciuto E.T. di Spielberg, il sentimento è quello, con più colore e meno melodramma. Non aspettarti i toni di Project Hail Mary: qui la fantascienza è un modo per parlare di solitudine, non un rompicapo.",
     "vibes": [
       "E.T. l'extra-terrestre",
-      "Wall-E",
-      "Lilo & Stitch",
+      "WALL•E",
       "Il gigante di ferro"
     ],
     "dopo": [
       {
-        "tipo": "film",
-        "titolo": "E.T. l'extra-terrestre",
-        "perche": "Il bambino solo e il contatto con l'alieno: il modello emotivo di questo tipo di storie."
+        "tipo": "libro",
+        "titolo": "Contact",
+        "perche": "Il romanzo di Carl Sagan sul primo contatto: più adulto, ma la stessa meraviglia verso lo spazio."
       },
       {
         "tipo": "film",
-        "titolo": "Wall-E",
-        "perche": "Un altro Pixar che racconta la solitudine con la fantascienza."
+        "titolo": "Il gigante di ferro",
+        "perche": "L'animazione sull'amicizia tra un ragazzino e una creatura venuta da fuori."
       }
     ],
-    "nota": null,
-    "impronta": "Elio|287|Domee Shi",
-    "scritta": "2026-11-30"
+    "nota": "Alla regia, con Madeline Sharafian, compaiono Domee Shi e Adrian Molina.",
+    "impronta": "Elio|287|Madeline Sharafian",
+    "scritta": "2026-12-14"
   },
   "tmdb-1234821": {
     "trama": "Cinque anni dopo la liberazione dei dinosauri nel mondo, l'entusiasmo è finito: l'aria e il clima del pianeta non fanno per loro, i sopravvissuti si sono concentrati in una fascia equatoriale attorno alle vecchie isole della InGen, e la gente ha smesso di fermarsi a guardarli. Una casa farmaceutica scopre però che nel sangue delle tre creature più grandi di quella biosfera — una di terra, una di mare, una di cielo — c'è la chiave di un farmaco per il cuore che varrebbe miliardi.\n\nServe qualcuno disposto a entrare in acque proibite e prelevare campioni da animali vivi. Zora Bennett recluta il capitano Duncan Kincaid e il paleontologo Henry Loomis, e la spedizione finisce esattamente dove nessuno doveva più tornare. Gareth Edwards, che sa filmare le cose enormi meglio di quasi chiunque, riporta la saga al registro dell'avventura marina e del cinema di mostri, su una sceneggiatura di David Koepp.",
@@ -3012,5 +3011,120 @@
     "nota": "Klara e il sole è il primo romanzo di Kazuo Ishiguro uscito dopo il Nobel per la letteratura del 2017.",
     "impronta": "Klara e il sole|412|Taika Waititi",
     "scritta": "2026-11-09"
+  },
+  "tmdb-1583853": {
+    "trama": "Giulia è la figlia che ogni genitore vorrebbe: studia, disegna, sogna di vivere in una brughiera, colleziona scatole e regala sorrisi dolcissimi. Poi, una sera, scompare: un femminicidio la porta via, e lascia una famiglia di fronte a un dolore senza misura.\n\nIl film di Paola Randi segue il padre, Gino Cecchettin, interpretato da Filippo Timi, mentre rifiuta il silenzio e sceglie di parlare. Ripercorre la storia di un padre, i giorni della gioia e quelli del lutto, e prova a ricostruire chi fosse Giulia e che cosa abbia insegnato a chi le stava intorno. Non è un thriller né un film di cronaca: è un racconto civile, che parte da una vicenda reale e si interroga sulle radici culturali della violenza e sul bisogno di ascoltare i giovani, costruendo relazioni fondate su empatia e rispetto.",
+    "perche": "Va visto sapendo cosa è: un film civile e doloroso, non un intrattenimento. Se C'è ancora domani ti ha colpito per il tema, qui il registro è più sobrio e diretto. Chi ha sentito addosso il lutto genitoriale di Hamnet ritroverà un dolore simile, ma ancorato a una storia reale e recente.",
+    "vibes": [
+      "C'è ancora domani",
+      "Hamnet - Nel nome del figlio"
+    ],
+    "dopo": [
+      {
+        "tipo": "libro",
+        "titolo": "Cara Giulia",
+        "perche": "Il libro di Gino Cecchettin con Marco Franzoso da cui nasce il film: la lettera alla figlia."
+      },
+      {
+        "tipo": "film",
+        "titolo": "C'è ancora domani",
+        "perche": "Altra storia di violenza di genere, in chiave diversa: Paola Cortellesi tra memoria e dramma."
+      }
+    ],
+    "nota": "Il film nasce dal libro scritto da Gino Cecchettin insieme a Marco Franzoso, che dà voce al padre di Giulia.",
+    "impronta": "Se domani non torno|882|Paola Randi",
+    "scritta": "2026-12-14"
+  },
+  "tmdb-1567605": {
+    "trama": "Ebenezer Scrooge è un uomo anziano e avaro che ha chiuso il cuore agli altri, a partire dal suo impiegato Bob Cratchit. Quella notte lo visita il fantasma del suo ex socio in affari, Jacob Marley, con un avvertimento: lo attendono tre spiriti, quelli del Natale passato, presente e ancora da venire.\n\nNel racconto, che Ti West riporta sullo schermo con Johnny Depp nel ruolo del protagonista e Ian McKellen in quello di Marley, quelle apparizioni lo costringono a rivedere ciò che è stato e a misurarsi con una seconda possibilità di felicità. I dati non dicono quanto il regista di X e Pearl spinga sul lato inquietante della storia: la tagline gioca sull'idea di essere abbandonati dai fantasmi, e lascia intravedere un tono tra commedia e fantasy.",
+    "perche": "Il vero motivo di curiosità è Ti West, tra i nomi più singolari dell'horror recente alle prese con un classico natalizio. Se hai amato i film di genere con una forte identità visiva, vale un tentativo. Il limite è la commedia: non è chiaro quanto resti del suo lato più cupo, quindi meglio non aspettarsi un horror.",
+    "vibes": [
+      "A Christmas Carol",
+      "Nightmare Before Christmas"
+    ],
+    "dopo": [
+      {
+        "tipo": "libro",
+        "titolo": "Canto di Natale",
+        "perche": "Il racconto di Charles Dickens del 1843 da cui nasce tutto: breve e ancora molto attuale."
+      },
+      {
+        "tipo": "film",
+        "titolo": "Pearl",
+        "perche": "Un altro film di West che rilegge una storia classica con il suo sguardo personale."
+      }
+    ],
+    "nota": "Alla regia c'è Ti West, noto per gli horror X e Pearl, qui alle prese con il racconto di Dickens.",
+    "impronta": "Scrooge e gli spiriti del Natale|279|Ti West",
+    "scritta": "2026-12-14"
+  },
+  "tmdb-1538497": {
+    "trama": "Billie Doe è un'adolescente impulsiva e non convenzionale che vive in periferia, finché scopre di avere abilità magiche. Il potere la trascina in un luogo che non conosceva: Hexe, un regno abitato da streghe, dove incontra anche la regina Celeste, con la voce di Jodie Foster.\n\nCon la madre Alice, più cauta di lei, Billie indaga sui segreti di famiglia legati a quel mondo. Il film d'animazione di Jason Hand mescola avventura, fantasy e commedia per un pubblico familiare, con le voci di Hailee Steinfeld, Rashida Jones e Jodie Foster. Dai dati disponibili non emergono altri dettagli sul tono o sullo stile: la promessa è un racconto di formazione magico, dove il rapporto tra una figlia e una madre fa da filo conduttore.",
+    "perche": "Va premesso che è un film d'animazione per famiglie, quindi lontano dal tuo terreno abituale di thriller e dramma di prestigio. Può funzionare se hai voglia di qualcosa di leggero in compagnia, o se ti incuriosisce il cast di voci con Jodie Foster. Altrimenti è un titolo da lasciar passare senza rimpianti.",
+    "vibes": [
+      "Red",
+      "Kiki - Consegne a domicilio"
+    ],
+    "dopo": [
+      {
+        "tipo": "film",
+        "titolo": "Kiki - Consegne a domicilio",
+        "perche": "Il classico Ghibli su una giovane strega che cresce: tono più delicato, stessa idea di crescita."
+      },
+      {
+        "tipo": "film",
+        "titolo": "Red",
+        "perche": "Pixar su una ragazza, i poteri e il rapporto con la madre: il parallelo più vicino."
+      }
+    ],
+    "nota": "",
+    "impronta": "Hexe - Il regno delle streghe|236|Jason Hand",
+    "scritta": "2026-12-14"
+  },
+  "tmdb-808": {
+    "trama": "Shrek è un orco che vuole solo una cosa: stare da solo nella sua palude. Ma il perfido Lord Farquaad, tiranno della terra di Duloc, ha bandito tutte le creature delle fiabe, e un giorno la palude si riempie di profughi: fate, lupi, porcellini, un burattino che parla.\n\nPer riavere la sua casa, Shrek accetta un patto: dovrà liberare una principessa tenuta prigioniera in un castello sorvegliato da un drago, e riportarla a Farquaad. Al suo fianco, suo malgrado, c'è Ciuchino, un asino che non smette mai di parlare. Il film di Andrew Adamson prende in giro le fiabe classiche, con i loro cavalieri e i loro lieto fine, con un umorismo che si rivolge ai bambini e agli adulti insieme. Ne esce una storia d'avventura che ribalta le convenzioni del genere.",
+    "perche": "È una commedia d'animazione, quindi non il tuo terreno principale, ma resta uno dei film che hanno cambiato un genere. Se ti piace il fantasy quando si prende in giro da solo, è un buon recupero in sala. Ha lo stesso gusto per la fiaba rovesciata di La storia fantastica, con un ritmo più veloce.",
+    "vibes": [
+      "La storia fantastica",
+      "Il gatto con gli stivali: l'ultimo desiderio"
+    ],
+    "dopo": [
+      {
+        "tipo": "libro",
+        "titolo": "Shrek!",
+        "perche": "L'albo illustrato di William Steig del 1990 da cui è tratto il film: molto più breve e strano."
+      },
+      {
+        "tipo": "film",
+        "titolo": "La storia fantastica",
+        "perche": "La fiaba parodistica di Rob Reiner, un riferimento comune per l'umorismo del film."
+      }
+    ],
+    "nota": "Tratto dall'albo illustrato di William Steig, fu il primo vincitore dell'Oscar per il miglior film d'animazione.",
+    "impronta": "Shrek|423|Andrew Adamson",
+    "scritta": "2026-12-14"
+  },
+  "tmdb-1408208": {
+    "trama": "Un uomo percorre un corridoio sterile della metropolitana, uno di quelli che si attraversano ogni giorno senza guardarsi intorno. Solo che questo non finisce: le mattonelle, i cartelli, le luci al neon si ripetono uguali, e l'unica via d'uscita è l'uscita numero 8.\n\nLe regole sono poche e rigorose: non trascurare nulla che sia fuori dall'ordinario; se scopri un'anomalia, torna subito indietro; se non ne trovi, prosegui. Una sola svista basta a riportarlo al punto di partenza. Il film giapponese di Genki Kawamura, con Kazunari Ninomiya nel ruolo dell'uomo smarrito, trasforma un gioco di attenzione in un'esperienza di ansia e di sospetto, dove il banale diventa minaccioso e ogni dettaglio può nascondere un pericolo.",
+    "perche": "È un horror a camera ristretta, con un'idea chiara e una durata di soli 95 minuti. Se ti ha preso Backrooms, qui trovi la stessa angoscia da spazio liminale, ma con regole da seguire come in un puzzle. Il limite possibile è la ripetitività, perché la premessa vive tutta di tensione e di sottrazione.",
+    "vibes": [
+      "Backrooms",
+      "Cube - Il cubo"
+    ],
+    "dopo": [
+      {
+        "tipo": "videogioco",
+        "titolo": "The Exit 8",
+        "perche": "Il gioco indie di Kotake Create da cui nasce il film: lo stesso corridoio, giocato in prima persona."
+      },
+      {
+        "tipo": "film",
+        "titolo": "Cube - Il cubo",
+        "perche": "Il classico del 1997 su persone chiuse in un luogo senza logica: stessa claustrofobia."
+      }
+    ],
+    "nota": "Adattamento del videogioco indie The Exit 8 di Kotake Create.",
+    "impronta": "Exit 8|455|川村元気",
+    "scritta": "2026-12-14"
   }
 }
