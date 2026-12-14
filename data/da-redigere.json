@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-14T06:17:54.435Z",
+  "preparato": "2026-12-14T22:06:32.898Z",
   "ritratto": {
     "generi": [
       "Avventura (14)",
@@ -77,5 +77,74 @@
       "Blade Runner 2049 (2017), Denis Villeneuve"
     ]
   },
-  "film": []
+  "film": [
+    {
+      "id": "tmdb-1022787",
+      "tmdbId": 1022787,
+      "imdbId": "tt4900148",
+      "titolo": "Elio",
+      "titoloOriginale": null,
+      "anno": "2025",
+      "uscitaItalia": "2025-06-18",
+      "lista": "casa",
+      "regia": "Domee Shi",
+      "generi": [
+        "Animazione",
+        "Avventura",
+        "Fantascienza",
+        "Famiglia",
+        "Commedia"
+      ],
+      "paesi": [
+        "United States"
+      ],
+      "durata": 98,
+      "tagline": "L'universo ha chiamato ...il numero sbagliato.",
+      "cast": [
+        "Yonas Kibreab (Elio / Other Elio (voice))",
+        "Remy Edgerly (Glordon (voice))",
+        "Zoe Saldaña (Olga Solís (voice))",
+        "Brad Garrett (Lord Grigon (voice))",
+        "Brandon Moon (Ambassador Helix (voice))",
+        "Jameela Jamil (Ambassador Questa (voice))",
+        "Young Dylan (Bryce (voice))",
+        "Jake T. Getman (Caleb (voice))"
+      ],
+      "tramaTmdb": "Elio, un piccolo fanatico dello spazio con un'immaginazione viva, si trova in una disavventura cosmica in cui deve creare nuovi legami con forme di vita aliene eccentriche, affrontare una crisi di proporzioni intergalattiche e in qualche modo scoprire chi è veramente destinato a essere.",
+      "impronta": "Elio|287|Domee Shi"
+    },
+    {
+      "id": "tmdb-858024",
+      "tmdbId": 858024,
+      "imdbId": "tt14905854",
+      "titolo": "Hamnet - Nel nome del figlio",
+      "titoloOriginale": null,
+      "anno": "2026",
+      "uscitaItalia": "2026-02-05",
+      "lista": "visto",
+      "regia": "Chloé Zhao",
+      "generi": [
+        "Dramma",
+        "Romance"
+      ],
+      "paesi": [
+        "Gran Bretagna",
+        "United States"
+      ],
+      "durata": 126,
+      "tagline": "Tieni il cuore aperto.",
+      "cast": [
+        "Jessie Buckley (Agnes)",
+        "Paul Mescal (Will)",
+        "Emily Watson (Mary)",
+        "Joe Alwyn (Bartholomew)",
+        "Jacobi Jupe (Hamnet)",
+        "Noah Jupe (Hamlet)",
+        "Olivia Lynes (Judith)",
+        "Justine Mitchell (Joan)"
+      ],
+      "tramaTmdb": "In un bosco, una giovane donna dorme rannicchiata nella culla formata dalla radice emersa di un albero secolare: è vestita di rosso cupo, accompagnata da un falco che risponde ai suoi richiami, conosce erbe e pozioni, si dice non sia nata da sua madre ma da una donna venuta da lontano. Si chiama Agnes e quando Will la vede se ne innamora subito. Will è il giovane William Shakespeare, che riesce a sposarla nonostante l’ostilità delle famiglie e ad avere con lei tre figli, Susannah e i gemelli Judith e Hamnet. Ma un lutto li colpisce, quando il drammaturgo lavora già a Londra, e Hamnet diventa Hamlet.",
+      "impronta": "Hamnet - Nel nome del figlio|606|Chloé Zhao"
+    }
+  ]
 }

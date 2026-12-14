@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-14T06:18:01.505Z",
+  "preparato": "2026-12-14T22:06:34.752Z",
   "ritratto": {
     "generi": [
       "Avventura (14)",
@@ -79,35 +79,106 @@
   },
   "film": [
     {
-      "id": "tmdb-1400336",
-      "tmdbId": 1400336,
-      "imdbId": "tt34966140",
+      "id": "tmdb-1090869",
+      "tmdbId": 1090869,
+      "imdbId": "tt32328070",
       "origine": "trailer",
-      "titolo": "Ti presento i Fotter",
-      "titoloOriginale": "Focker In-Law",
-      "anno": "2026",
-      "uscitaItalia": "2026-11-26",
-      "regia": "John Hamburg",
+      "titolo": "Il Signore degli Anelli - La caccia a Gollum",
+      "titoloOriginale": "The Lord of the Rings: The Hunt for Gollum",
+      "anno": "2027",
+      "uscitaItalia": "2027-12-15",
+      "regia": "Andy Serkis",
       "generi": [
+        "Fantasy",
+        "Avventura",
+        "Azione"
+      ],
+      "paesi": [
+        "Nuova Zelanda",
+        "Regno Unito",
+        "USA"
+      ],
+      "durata": null,
+      "tagline": null,
+      "cast": [
+        "Andy Serkis (Gollum / Sméagol)",
+        "Ian McKellen (Gandalf)",
+        "Kate Winslet (Marigol)",
+        "Jamie Dornan (Strider)",
+        "Leo Woodall (Halvard)",
+        "Lee Pace (Thranduil)"
+      ],
+      "tramaTmdb": "Ambientata tra gli eventi de Lo Hobbit e quelli de Il Signore degli Anelli, la storia segue Gandalf e Aragorn nella ricerca di Gollum, nella speranza di scoprire ciò che sa sull'Anello trovato da Bilbo Baggins.",
+      "motivi": [
+        "c'è Anya Taylor-Joy, che hai visto 2 volte"
+      ],
+      "impronta": "Il Signore degli Anelli - La caccia a Gollum|210|Andy Serkis"
+    },
+    {
+      "id": "tmdb-1421967",
+      "tmdbId": 1421967,
+      "imdbId": "tt29122074",
+      "origine": "trailer",
+      "titolo": "Cambiare l'acqua ai fiori",
+      "titoloOriginale": "Changer l'Eau des Fleurs",
+      "anno": "2027",
+      "uscitaItalia": "2027-01-06",
+      "regia": "Jean-Pierre Jeunet",
+      "generi": [
+        "Dramma"
+      ],
+      "paesi": [
+        "Francia",
+        "Italia",
+        "Belgio"
+      ],
+      "durata": 132,
+      "tagline": null,
+      "cast": [
+        "Leïla Bekhti (Violette Toussaint)",
+        "Matthias Schoenaerts (Philippe Toussaint)",
+        "Melvil Poupaud (Julien Seul)",
+        "Anouk Grinberg (Célia)",
+        "Sergio Castellitto (Sasha)",
+        "Alban Lenoir (Swan Letellier)"
+      ],
+      "tramaTmdb": "Violette Toussaint è la guardiana di un cimitero. Passanti e clienti abituali vanno a riscaldarsi nella sua casa, dove risate e lacrime si mescolano tra una tazza di caffè e l'altra. La sua routine quotidiana è scandita dalle loro confidenze. Un giorno, un uomo bussa alla sua porta. Si chiama Julien Seul ed è un commissario di polizia che ha delle domande su una coppia che riposa nel cimitero. La sua indagine ha inizio e i legami tra i vivi e i morti vengono alla luce, e alcune anime che si pensavano oscure si rivelano luminose.",
+      "motivi": [
+        "dramma, il tuo terreno"
+      ],
+      "impronta": "Cambiare l'acqua ai fiori|534|Jean-Pierre Jeunet"
+    },
+    {
+      "id": "tmdb-1391239",
+      "tmdbId": 1391239,
+      "imdbId": "tt34718200",
+      "origine": "trailer",
+      "titolo": "The Debut - La grande occasione",
+      "titoloOriginale": "The Debut",
+      "anno": "2027",
+      "uscitaItalia": "2027-01-01",
+      "regia": "Jesse Eisenberg",
+      "generi": [
+        "Musica",
         "Commedia",
-        "Romance"
+        "Dramma"
       ],
       "paesi": [
         "USA"
       ],
       "durata": 105,
-      "tagline": null,
+      "tagline": "Certe cose succedono quando meno te lo aspetti",
       "cast": [
-        "Ben Stiller (Greg Focker)",
-        "Robert De Niro (Jack Byrnes)",
-        "Ariana Grande (Olivia Jones)",
-        "Skyler Gisondo (Henry Focker)",
-        "Teri Polo (Pam Byrnes-Focker)",
-        "Beanie Feldstein (Samantha Focker)"
+        "Julianne Moore (Mona Friedman)",
+        "Paul Giamatti (Jerry Blankenbuehler)",
+        "Halle Bailey (Stef Mercer)",
+        "Colton Ryan (Zachary Feldman)",
+        "Eldar İsgəndərov (Piotr)",
+        "K. Todd Freeman (Martin Reed)"
       ],
-      "tramaTmdb": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
+      "tramaTmdb": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica.",
       "motivi": [],
-      "impronta": "Ti presento i Fotter|209|John Hamburg"
+      "impronta": "The Debut - La grande occasione|380|Jesse Eisenberg"
     }
   ]
 }
