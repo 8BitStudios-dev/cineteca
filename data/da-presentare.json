@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-14T01:20:02.479Z",
+  "preparato": "2026-12-14T06:18:01.505Z",
   "ritratto": {
     "generi": [
       "Avventura (14)",
@@ -79,335 +79,35 @@
   },
   "film": [
     {
-      "id": "tmdb-1003596",
-      "tmdbId": 1003596,
-      "imdbId": "tt21357150",
+      "id": "tmdb-1400336",
+      "tmdbId": 1400336,
+      "imdbId": "tt34966140",
       "origine": "trailer",
-      "titolo": "Avengers: Doomsday",
-      "titoloOriginale": "Avengers: Doomsday",
+      "titolo": "Ti presento i Fotter",
+      "titoloOriginale": "Focker In-Law",
       "anno": "2026",
-      "uscitaItalia": "2026-12-16",
-      "regia": "Joe Russo",
-      "generi": [
-        "Fantascienza",
-        "Azione",
-        "Avventura"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 151,
-      "tagline": null,
-      "cast": [
-        "Robert Downey Jr. (Victor von Doom  / Doctor Doom)",
-        "Chris Evans (Steve Rogers)",
-        "Chris Hemsworth (Thor)",
-        "Pedro Pascal (Reed Richards / Mister Fantastic)",
-        "Paul Rudd (Scott Lang / Ant-Man)",
-        "Anthony Mackie (Sam Wilson / Captain America)"
-      ],
-      "tramaTmdb": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
-      "motivi": [
-        "fantascienza e avventura: il tuo terreno"
-      ],
-      "impronta": "Avengers: Doomsday|384|Joe Russo"
-    },
-    {
-      "id": "tmdb-1452168",
-      "tmdbId": 1452168,
-      "imdbId": "tt36415529",
-      "origine": "trailer",
-      "titolo": "Behemoth! - Una vita. Da ricomporre.",
-      "titoloOriginale": "Behemoth!",
-      "anno": "2026",
-      "uscitaItalia": "2026-12-03",
-      "regia": "Tony Gilroy",
-      "generi": [
-        "Musica",
-        "Dramma"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 127,
-      "tagline": null,
-      "cast": [
-        "Pedro Pascal (Alex Serian)",
-        "Olivia Wilde (Carol Spedding)",
-        "Eva Victor (Nadia Hynes)",
-        "Will Arnett (Andy Serian)",
-        "Erik Griffin (Bobby Royster)",
-        "Kaya Ralls (Bronte)"
-      ],
-      "tramaTmdb": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’avventura che lo cambierà per sempre.",
-      "motivi": [
-        "dramma, il tuo terreno"
-      ],
-      "impronta": "Behemoth! - Una vita. Da ricomporre.|276|Tony Gilroy"
-    },
-    {
-      "id": "tmdb-1599230",
-      "tmdbId": 1599230,
-      "imdbId": "tt37363222",
-      "origine": "trailer",
-      "titolo": "Elsinore",
-      "titoloOriginale": "Elsinore",
-      "anno": "2026",
-      "uscitaItalia": "2026-12-24",
-      "regia": "Simon Stone",
-      "generi": [
-        "Dramma"
-      ],
-      "paesi": [
-        "Italia",
-        "Regno Unito",
-        "USA"
-      ],
-      "durata": 111,
-      "tagline": null,
-      "cast": [
-        "Andrew Scott (Ian Charleson)",
-        "Olivia Colman (Margaret Johnson)",
-        "Billie Piper (Patsy)",
-        "Johnny Flynn (Richard Eyre)",
-        "Luke Thompson (Georgie Randall)",
-        "David Dawson (Derek Jarman)"
-      ],
-      "tramaTmdb": null,
-      "motivi": [
-        "dramma, il tuo terreno"
-      ],
-      "impronta": "Elsinore|0|Simon Stone"
-    },
-    {
-      "id": "tmdb-1145110",
-      "tmdbId": 1145110,
-      "imdbId": "tt28228084",
-      "origine": "trailer",
-      "titolo": "किंग",
-      "titoloOriginale": "किंग",
-      "anno": "2026",
-      "uscitaItalia": "2026-12-24",
-      "regia": "Siddharth Anand",
-      "generi": [
-        "Azione",
-        "Thriller"
-      ],
-      "paesi": [
-        "India"
-      ],
-      "durata": 197,
-      "tagline": null,
-      "cast": [
-        "शाहरुख़ ख़ान",
-        "Suhana Khan",
-        "Deepika Padukone",
-        "Abhishek Bachchan",
-        "रानी मुखर्जी",
-        "अनिल कपूर"
-      ],
-      "tramaTmdb": null,
-      "motivi": [
-        "thriller, il tuo terreno"
-      ],
-      "impronta": "किंग|0|Siddharth Anand"
-    },
-    {
-      "id": "tmdb-1372443",
-      "tmdbId": 1372443,
-      "imdbId": "tt30093348",
-      "origine": "trailer",
-      "titolo": "Cuore di un campione",
-      "titoloOriginale": "Mr. Irrelevant",
-      "anno": "2026",
-      "uscitaItalia": "2026-12-25",
-      "regia": "Jonathan Levine",
-      "generi": [
-        "Dramma"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 125,
-      "tagline": null,
-      "cast": [
-        "David Corenswet (John Tuggle)",
-        "Isabel May (Katie)",
-        "Michael Shannon (Bill Parcells)",
-        "David Krumholtz (Whitey Horai)",
-        "Greg Hatton (Ron Faye)",
-        "Tandi Wright (Anita Faye)"
-      ],
-      "tramaTmdb": "Ultimo giocatore scelto dai New York Giants nel draft NFL del 1983, John Tuggle smentisce ogni pronostico dentro e fuori dal campo, lottando per l'allenatore Bill Parcells, per il suo nuovo amore e per la squadra, e dimostrando che una speranza straordinaria e la perseveranza possono superare anche le sfide più difficili.",
-      "motivi": [
-        "dramma, il tuo terreno"
-      ],
-      "impronta": "Cuore di un campione|323|Jonathan Levine"
-    },
-    {
-      "id": "tmdb-1288438",
-      "tmdbId": 1288438,
-      "imdbId": "tt32561550",
-      "origine": "trailer",
-      "titolo": "Godzilla x Kong: Supernova",
-      "titoloOriginale": "Godzilla x Kong: Supernova",
-      "anno": "2027",
-      "uscitaItalia": "2027-03-25",
-      "regia": "Grant Sputore",
-      "generi": [
-        "Fantascienza",
-        "Azione",
-        "Avventura"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": null,
-      "tagline": null,
-      "cast": [
-        "Kaitlyn Dever (Jesse Portman)",
-        "Jack O'Connell (John Portman)",
-        "Dan Stevens (Trapper)",
-        "Sam Neill",
-        "Matthew Modine (E.D.N. General Fulton)",
-        "Delroy Lindo (Monarch Director Conway)"
-      ],
-      "tramaTmdb": "Godzilla e Kong affrontano una crisi proveniente da oltre le stelle nella più epica avventura del Monsterverse di sempre. Quando alcune meteore cristalline precipitano sulla Terra, Jesse, una neoassunta della Monarch, scopre che rappresentano il primo segnale di una minaccia cosmica ben più pericolosa. Le alleanze, tanto tra umani quanto tra Titani, vengono messe alla prova quando Jesse convince i suoi superiori, tra cui Trapper, veterinario specializzato nella cura dei Titani, a unire le forze con Godzilla e Kong per scongiurare un imminente cataclisma globale. Ma quando Kong viene infettato ",
-      "motivi": [
-        "fantascienza e avventura: il tuo terreno"
-      ],
-      "impronta": "Godzilla x Kong: Supernova|600|Grant Sputore"
-    },
-    {
-      "id": "tmdb-1869792",
-      "tmdbId": 1869792,
-      "imdbId": "tt53093506",
-      "origine": "trailer",
-      "titolo": "Robbe'",
-      "titoloOriginale": "Robbe'",
-      "anno": "2027",
-      "uscitaItalia": "2027-01-02",
-      "regia": "Agostino Di Cio",
-      "generi": [
-        "Dramma"
-      ],
-      "paesi": [],
-      "durata": 18,
-      "tagline": null,
-      "cast": [
-        "Roberto Vicario",
-        "Giovanni Mancini",
-        "Simona Ianigro",
-        "Rosanna Postorino",
-        "Giovanni Finizio",
-        "Isabella Grasso"
-      ],
-      "tramaTmdb": null,
-      "motivi": [
-        "dramma, il tuo terreno"
-      ],
-      "impronta": "Robbe'|0|Agostino Di Cio"
-    },
-    {
-      "id": "tmdb-1260649",
-      "tmdbId": 1260649,
-      "imdbId": "tt26735127",
-      "origine": "trailer",
-      "titolo": "Jumanji: Open World",
-      "titoloOriginale": "Jumanji: Open World",
-      "anno": "2026",
-      "uscitaItalia": "2026-12-25",
-      "regia": "Jake Kasdan",
-      "generi": [
-        "Avventura",
-        "Commedia",
-        "Fantasy"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 121,
-      "tagline": null,
-      "cast": [
-        "Dwayne Johnson (Dr. Smolder Bravestone)",
-        "Kevin Hart (Franklin 'Mouse' Finbar)",
-        "Jack Black (Professor Sheldon 'Shelly' Oberon)",
-        "Karen Gillan (Ruby Roundhouse)",
-        "Alex Wolff (Spencer Gilpin)",
-        "Morgan Turner (Martha Kaply)"
-      ],
-      "tramaTmdb": null,
-      "motivi": [],
-      "impronta": "Jumanji: Open World|0|Jake Kasdan"
-    },
-    {
-      "id": "tmdb-1300926",
-      "tmdbId": 1300926,
-      "imdbId": "tt32557122",
-      "origine": "trailer",
-      "titolo": "Angry Birds 3 - Terremoto in famiglia",
-      "titoloOriginale": "The Angry Birds Movie 3",
-      "anno": "2027",
-      "uscitaItalia": "2027-01-01",
-      "regia": "John Rice",
-      "generi": [
-        "Avventura",
-        "Animazione",
-        "Commedia",
-        "Famiglia"
-      ],
-      "paesi": [
-        "Finlandia",
-        "Giappone",
-        "USA"
-      ],
-      "durata": 96,
-      "tagline": null,
-      "cast": [
-        "Jason Sudeikis (Red (voice))",
-        "Josh Gad (Chuck (voice))",
-        "Rachel Bloom (Silver (voice))",
-        "Emma Myers (June (voice))",
-        "Walker Scobell (Glider (voice))",
-        "Danny McBride (Bomb (voice))"
-      ],
-      "tramaTmdb": "Red affronta la sua sfida più grande: sopravvivere alla paternità… salvando al contempo il mondo.",
-      "motivi": [],
-      "impronta": "Angry Birds 3 - Terremoto in famiglia|97|John Rice"
-    },
-    {
-      "id": "tmdb-1401586",
-      "tmdbId": 1401586,
-      "imdbId": "tt16744566",
-      "origine": "trailer",
-      "titolo": "Sonic 4 - Il film",
-      "titoloOriginale": "Sonic the Hedgehog 4",
-      "anno": "2027",
-      "uscitaItalia": "2027-03-18",
-      "regia": "Jeff Fowler",
+      "uscitaItalia": "2026-11-26",
+      "regia": "John Hamburg",
       "generi": [
         "Commedia",
-        "Azione",
-        "Famiglia",
-        "Fantascienza"
+        "Romance"
       ],
       "paesi": [
-        "USA",
-        "Giappone"
+        "USA"
       ],
-      "durata": null,
+      "durata": 105,
       "tagline": null,
       "cast": [
-        "Ben Schwartz (Sonic (voice))",
-        "Jim Carrey (Dr. Robotnik)",
-        "Colleen O'Shaughnessey (Tails (voice))",
-        "Kristen Bell (Amy Rose (voice))",
-        "Idris Elba (Knuckles (voice))",
-        "Keanu Reeves (Shadow (voice))"
+        "Ben Stiller (Greg Focker)",
+        "Robert De Niro (Jack Byrnes)",
+        "Ariana Grande (Olivia Jones)",
+        "Skyler Gisondo (Henry Focker)",
+        "Teri Polo (Pam Byrnes-Focker)",
+        "Beanie Feldstein (Samantha Focker)"
       ],
-      "tramaTmdb": "Proprio quando la vita a Green Hills sembra tornata alla normalità, un misterioso riccio armato di martello di nome Amy arriva per lanciare un avvertimento: l'acerrimo nemico di Sonic, il Dr. Robotnik, è vivo e sta progettando di riscrivere la storia per governare il mondo. Ora tocca a Sonic e ai suoi amici, insieme a Shadow, intraprendere un emozionante viaggio ad alta velocità nel tempo per fermare Robotnik e la sua nuova creazione apparentemente inarrestabile.",
+      "tramaTmdb": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
       "motivi": [],
-      "impronta": "Sonic 4 - Il film|467|Jeff Fowler"
+      "impronta": "Ti presento i Fotter|209|John Hamburg"
     }
   ]
 }
