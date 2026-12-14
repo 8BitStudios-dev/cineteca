@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-13T19:48:38.298Z",
+  "preparato": "2026-12-14T01:20:02.479Z",
   "ritratto": {
     "generi": [
       "Avventura (14)",
@@ -245,6 +245,40 @@
       "impronta": "Cuore di un campione|323|Jonathan Levine"
     },
     {
+      "id": "tmdb-1288438",
+      "tmdbId": 1288438,
+      "imdbId": "tt32561550",
+      "origine": "trailer",
+      "titolo": "Godzilla x Kong: Supernova",
+      "titoloOriginale": "Godzilla x Kong: Supernova",
+      "anno": "2027",
+      "uscitaItalia": "2027-03-25",
+      "regia": "Grant Sputore",
+      "generi": [
+        "Fantascienza",
+        "Azione",
+        "Avventura"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": null,
+      "tagline": null,
+      "cast": [
+        "Kaitlyn Dever (Jesse Portman)",
+        "Jack O'Connell (John Portman)",
+        "Dan Stevens (Trapper)",
+        "Sam Neill",
+        "Matthew Modine (E.D.N. General Fulton)",
+        "Delroy Lindo (Monarch Director Conway)"
+      ],
+      "tramaTmdb": "Godzilla e Kong affrontano una crisi proveniente da oltre le stelle nella più epica avventura del Monsterverse di sempre. Quando alcune meteore cristalline precipitano sulla Terra, Jesse, una neoassunta della Monarch, scopre che rappresentano il primo segnale di una minaccia cosmica ben più pericolosa. Le alleanze, tanto tra umani quanto tra Titani, vengono messe alla prova quando Jesse convince i suoi superiori, tra cui Trapper, veterinario specializzato nella cura dei Titani, a unire le forze con Godzilla e Kong per scongiurare un imminente cataclisma globale. Ma quando Kong viene infettato ",
+      "motivi": [
+        "fantascienza e avventura: il tuo terreno"
+      ],
+      "impronta": "Godzilla x Kong: Supernova|600|Grant Sputore"
+    },
+    {
       "id": "tmdb-1869792",
       "tmdbId": 1869792,
       "imdbId": "tt53093506",
@@ -374,71 +408,6 @@
       "tramaTmdb": "Proprio quando la vita a Green Hills sembra tornata alla normalità, un misterioso riccio armato di martello di nome Amy arriva per lanciare un avvertimento: l'acerrimo nemico di Sonic, il Dr. Robotnik, è vivo e sta progettando di riscrivere la storia per governare il mondo. Ora tocca a Sonic e ai suoi amici, insieme a Shadow, intraprendere un emozionante viaggio ad alta velocità nel tempo per fermare Robotnik e la sua nuova creazione apparentemente inarrestabile.",
       "motivi": [],
       "impronta": "Sonic 4 - Il film|467|Jeff Fowler"
-    },
-    {
-      "id": "tmdb-1400336",
-      "tmdbId": 1400336,
-      "imdbId": "tt34966140",
-      "origine": "trailer",
-      "titolo": "Ti presento i Fotter",
-      "titoloOriginale": "Focker In-Law",
-      "anno": "2026",
-      "uscitaItalia": "2026-11-26",
-      "regia": "John Hamburg",
-      "generi": [
-        "Commedia",
-        "Romance"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 105,
-      "tagline": null,
-      "cast": [
-        "Ben Stiller (Greg Focker)",
-        "Robert De Niro (Jack Byrnes)",
-        "Ariana Grande (Olivia Jones)",
-        "Skyler Gisondo (Henry Focker)",
-        "Teri Polo (Pam Byrnes-Focker)",
-        "Beanie Feldstein (Samantha Focker)"
-      ],
-      "tramaTmdb": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
-      "motivi": [],
-      "impronta": "Ti presento i Fotter|209|John Hamburg"
-    },
-    {
-      "id": "tmdb-10674",
-      "tmdbId": 10674,
-      "imdbId": "tt0120762",
-      "origine": "scoperta",
-      "titolo": "Mulan",
-      "titoloOriginale": "Mulan",
-      "anno": "1998",
-      "uscitaItalia": "1998-12-04",
-      "regia": "Tony Bancroft",
-      "generi": [
-        "Animazione",
-        "Famiglia",
-        "Avventura"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 88,
-      "tagline": null,
-      "cast": [
-        "Ming-Na Wen (Mulan (voice))",
-        "Eddie Murphy (Mushu (voice))",
-        "BD Wong (Shang (voice))",
-        "Miguel Ferrer (Shan-Yu (voice))",
-        "Harvey Fierstein (Yao (voice))",
-        "Freda Foh Shen (Fa Li (voice))"
-      ],
-      "tramaTmdb": "Ispirato a un'antica leggenda popolare cinese, è la storia di Mulan, unica figlia della famiglia Fa che vive in un piccolo villaggio della Cina. Quando il feroce capo degli Unni Shan-Yu minaccia di invadere il paese, il saggio imperatore diffonde un proclama con cui chiede a ogni famiglia di mandare un uomo a combattere nell'armata imperiale. Per impedire al padre, anziano e malato, di partire, Mulan si traveste da uomo e si unisce all'esercito. Con l'aiuto di Cri-Cri, il suo grillo portafortuna, e di Mushu, un minuscolo dragone che vuole riconquistare il ruolo di genio protettore della famigl",
-      "motivi": [
-        "avventura: il tuo terreno"
-      ],
-      "impronta": "Mulan|600|Tony Bancroft"
     }
   ]
 }
