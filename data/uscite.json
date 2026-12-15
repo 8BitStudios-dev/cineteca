@@ -1,5 +1,689 @@
 [
   {
+    "tmdbId": 438631,
+    "title": "Dune",
+    "originalTitle": "Dune",
+    "release": "2021-09-16",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "USA"
+    ],
+    "fonteIt": null,
+    "saga": "Dune - Collezione",
+    "director": "Denis Villeneuve",
+    "genres": [
+      "Fantascienza",
+      "Avventura"
+    ],
+    "cast": [
+      "Timothée Chalamet",
+      "Rebecca Ferguson",
+      "Oscar Isaac",
+      "Jason Momoa",
+      "Stellan Skarsgård",
+      "Stephen McKinley Henderson",
+      "Josh Brolin",
+      "Javier Bardem"
+    ],
+    "castDetail": [
+      {
+        "name": "Timothée Chalamet",
+        "character": "Paul Atreides",
+        "profile": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+      },
+      {
+        "name": "Rebecca Ferguson",
+        "character": "Lady Jessica Atreides",
+        "profile": "/lJloTOheuQSirSLXNA3JHsrMNfH.jpg"
+      },
+      {
+        "name": "Oscar Isaac",
+        "character": "Duke Leto Atreides",
+        "profile": "/dW5U5yrIIPmMjRThR9KT2xH6nTz.jpg"
+      },
+      {
+        "name": "Jason Momoa",
+        "character": "Duncan Idaho",
+        "profile": "/rsdpJXHtKDq4oAlWQyF01N4neBV.jpg"
+      },
+      {
+        "name": "Stellan Skarsgård",
+        "character": "Baron Vladimir Harkonnen",
+        "profile": "/mW7xmtGV4y79kQGn0zkKVGDMAmw.jpg"
+      },
+      {
+        "name": "Stephen McKinley Henderson",
+        "character": "Thufir Hawat",
+        "profile": "/z2weSPo4sdMNj47tP5o0me41r2z.jpg"
+      },
+      {
+        "name": "Josh Brolin",
+        "character": "Gurney Halleck",
+        "profile": "/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
+      },
+      {
+        "name": "Javier Bardem",
+        "character": "Stilgar",
+        "profile": "/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg"
+      }
+    ],
+    "runtime": 156,
+    "plot": "Paul Atreides, un brillante e dotato giovane nato per un grande destino oltre la sua comprensione, deve viaggiare sul pianeta più pericoloso dell'universo per garantire il futuro della sua famiglia e del suo popolo. Mentre forze malevole esplodono in conflitti per la riserva esclusiva del pianeta della risorsa più preziosa esistente, \"la spezia\", una merce capace di sbloccare il massimo potenziale dell'umanità, soltanto chi riesce a superare la propria paura sopravvivrà.",
+    "poster": "/zolKD2yscZd86GviNa6pBPc6N9o.jpg",
+    "backdrop": "/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
+    "trailer": "https://www.youtube.com/watch?v=tVbbaQDN5zs"
+  },
+  {
+    "tmdbId": 414906,
+    "title": "The Batman",
+    "originalTitle": "The Batman",
+    "release": "2022-03-03",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "USA"
+    ],
+    "fonteIt": null,
+    "saga": "The Batman - Collezione",
+    "director": "Matt Reeves",
+    "genres": [
+      "Crime",
+      "Mistero",
+      "Thriller"
+    ],
+    "cast": [
+      "Robert Pattinson",
+      "Zoë Kravitz",
+      "Jeffrey Wright",
+      "Colin Farrell",
+      "Paul Dano",
+      "John Turturro",
+      "Andy Serkis",
+      "Peter Sarsgaard"
+    ],
+    "castDetail": [
+      {
+        "name": "Robert Pattinson",
+        "character": "Bruce Wayne / The Batman",
+        "profile": "/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
+      },
+      {
+        "name": "Zoë Kravitz",
+        "character": "Selina Kyle",
+        "profile": "/n0mhAgmY6eJQmA7kaugsTZEJgHo.jpg"
+      },
+      {
+        "name": "Jeffrey Wright",
+        "character": "Lt. James Gordon",
+        "profile": "/yGcuHGW4glqRpOPxgiCvjcren7F.jpg"
+      },
+      {
+        "name": "Colin Farrell",
+        "character": "Oz / The Penguin",
+        "profile": "/5FdalJbrbZ5UCsED5rFrXpvbqJa.jpg"
+      },
+      {
+        "name": "Paul Dano",
+        "character": "The Riddler",
+        "profile": "/hGWZBC5dNrQJkcJ0JuhGp07eG6n.jpg"
+      },
+      {
+        "name": "John Turturro",
+        "character": "Carmine Falcone",
+        "profile": "/6O9W9cJW0kCqMzYeLupV9oH0ftn.jpg"
+      },
+      {
+        "name": "Andy Serkis",
+        "character": "Alfred",
+        "profile": "/eNGqhebQ4cDssjVeNFrKtUvweV5.jpg"
+      },
+      {
+        "name": "Peter Sarsgaard",
+        "character": "District Attorney Gil Colson",
+        "profile": "/5UANyM4co2nwYPgSEmGeNlZRm7V.jpg"
+      }
+    ],
+    "runtime": 176,
+    "plot": "Quando un killer prende di mira l’élite di Gotham con una serie di malvagi stratagemmi, una scia di indizi criptici spinge il più grande detective del mondo a indagare nei bassifondi, incontrando personaggi come Selina Kyle alias Catwoman, Oswald Cobblepot alias il Pinguino, Carmine Falcone e Edward Nashton alias l’Enigmista. Mentre le prove iniziano a condurlo più vicino alla soluzione e la portata dei piani del malfattore diventa chiara, Batman deve stringere nuove alleanze, smascherare il colpevole e rendere giustizia all’abuso di potere e alla corruzione che da tempo affliggono Gotham City.",
+    "poster": "/kfrNjwHRw0ORsPx8Scr3JJQuy1I.jpg",
+    "backdrop": "/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
+    "trailer": "https://www.youtube.com/watch?v=JKjSqs5czLA"
+  },
+  {
+    "tmdbId": 361743,
+    "title": "Top Gun: Maverick",
+    "originalTitle": "Top Gun: Maverick",
+    "release": "2022-05-25",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "USA"
+    ],
+    "fonteIt": null,
+    "saga": "Top Gun - Collezione",
+    "director": "Joseph Kosinski",
+    "genres": [
+      "Azione",
+      "Dramma"
+    ],
+    "cast": [
+      "Tom Cruise",
+      "Miles Teller",
+      "Jennifer Connelly",
+      "Bashir Salahuddin",
+      "Jon Hamm",
+      "Charles Parnell",
+      "Monica Barbaro",
+      "Lewis Pullman"
+    ],
+    "castDetail": [
+      {
+        "name": "Tom Cruise",
+        "character": "Capt. Pete 'Maverick' Mitchell",
+        "profile": "/maf8PhSvDCdEwjEMbYfGpojR5RP.jpg"
+      },
+      {
+        "name": "Miles Teller",
+        "character": "Lt. Bradley 'Rooster' Bradshaw",
+        "profile": "/kDf3sW3USjEBDQ3Ua7lbwOfwty6.jpg"
+      },
+      {
+        "name": "Jennifer Connelly",
+        "character": "Penny Benjamin",
+        "profile": "/bpILtSl6z5xc6YOAiPnDBlXDYMJ.jpg"
+      },
+      {
+        "name": "Bashir Salahuddin",
+        "character": "Wo-1. Bernie 'Hondo' Coleman",
+        "profile": "/ZL5MRzjd6kWkvQXqh5mgPY1CKP.jpg"
+      },
+      {
+        "name": "Jon Hamm",
+        "character": "Adm. Beau 'Cyclone' Simpson",
+        "profile": "/mrXE5fZbEDPc7BEE5G21J6qrwzi.jpg"
+      },
+      {
+        "name": "Charles Parnell",
+        "character": "Adm. Solomon 'Warlock' Bates",
+        "profile": "/wLywO5xtR97YKtkYb57hXEFpL7j.jpg"
+      },
+      {
+        "name": "Monica Barbaro",
+        "character": "Lt. Natasha 'Phoenix' Trace",
+        "profile": "/yLhKN6jFrL8LOzXCUxolYMzFe86.jpg"
+      },
+      {
+        "name": "Lewis Pullman",
+        "character": "Lt. Robert 'Bob' Floyd",
+        "profile": "/ws3WR1F2DfjtLLbK8XOGHEZbX1A.jpg"
+      }
+    ],
+    "runtime": 131,
+    "plot": "Dopo più di trent’anni di servizio nella Marina, il capitano Pete “Maverick” Mitchell si ritrova a essere quello che sognava, un pilota collaudatore che può spingersi oltre ogni limite, schivando l’avanzamento di carriera che metterebbe un freno alla sua libertà. Quando viene richiamato a addestrare i migliori allievi Top Gun per una missione di altissima specializzazione, Maverick incontra il tenente Bradley Bradshaw, nome in codice “Rooster”, figlio del compianto “Goose”. Alle prese con un futuro incerto e con i fantasmi del passato, Maverick deve confrontarsi con le sue paure più profonde, fino alla missione che richiederà il sacrificio ultimo di quelli che sceglieranno di parteciparvi.",
+    "poster": "/ygjXVgEALlUA5U8Ov5DhSJqJjUe.jpg",
+    "backdrop": "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+    "trailer": "https://www.youtube.com/watch?v=95j_EVjYI_M"
+  },
+  {
+    "tmdbId": 19995,
+    "title": "Avatar",
+    "originalTitle": "Avatar",
+    "release": "2022-09-22",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "USA",
+      "Regno Unito"
+    ],
+    "fonteIt": null,
+    "saga": "Avatar - Collezione",
+    "director": "James Cameron",
+    "genres": [
+      "Fantascienza",
+      "Azione",
+      "Avventura"
+    ],
+    "cast": [
+      "Sam Worthington",
+      "Zoe Saldaña",
+      "Sigourney Weaver",
+      "Stephen Lang",
+      "Michelle Rodriguez",
+      "Giovanni Ribisi",
+      "Joel David Moore",
+      "CCH Pounder"
+    ],
+    "castDetail": [
+      {
+        "name": "Sam Worthington",
+        "character": "Jake Sully",
+        "profile": "/vM1WIfYQ1HUBtlVPwB9Hp9fLcn8.jpg"
+      },
+      {
+        "name": "Zoe Saldaña",
+        "character": "Neytiri",
+        "profile": "/vQBwmsSOAd0JDaEcZ5p43J9xzsY.jpg"
+      },
+      {
+        "name": "Sigourney Weaver",
+        "character": "Dr. Grace Augustine",
+        "profile": "/wTSnfktNBLd6kwQxgvkqYw6vEon.jpg"
+      },
+      {
+        "name": "Stephen Lang",
+        "character": "Colonel Miles Quaritch",
+        "profile": "/gnO5VfkDgA2fsHweD0622LUY3Hu.jpg"
+      },
+      {
+        "name": "Michelle Rodriguez",
+        "character": "Trudy Chacon",
+        "profile": "/wVcbrae4eRqGMFZz8Eh52Dl1biP.jpg"
+      },
+      {
+        "name": "Giovanni Ribisi",
+        "character": "Parker Selfridge",
+        "profile": "/8EAiS9D3YtGOrwNM0OrwmDpWK7s.jpg"
+      },
+      {
+        "name": "Joel David Moore",
+        "character": "Norm Spellman",
+        "profile": "/mMVhVglj6BZFuvqAXnEibce08k7.jpg"
+      },
+      {
+        "name": "CCH Pounder",
+        "character": "Mo'at",
+        "profile": "/yLOU0qA5MwJyoKMc0e4HyZz4oFV.jpg"
+      }
+    ],
+    "runtime": 162,
+    "plot": "Jake Sully è un marine costretto su una sedia a rotelle che accetta di trasferirsi sul pianeta Pandora in sostituzione del fratello morto, la cui missione era quella di esplorare il pianeta. Essendo l'atmosfera del pianeta tossica per gli umani sono stati creati degli esseri simili ai nativi Na'vi che possono essere 'guidati' dagli umani. Pandora è un enorme giacimento di un minerale prezioso per la Terra dove le fonti di energia sono azzerate. Gli indigeni Na'vi non hanno intenzione di essere colonizzati. Il compito iniziale dell'avatar di Jake sarà quello di conoscerne usi e costumi e di farsi accettare all'interno delle comunità indigene. Jake conosce così Neytiri, una guerriera Na'vi figlia del capo tribù. Da lei impara a divenire un guerriero molto diverso dal marine che è stato e se ne innamora ricambiato.",
+    "poster": "/cu6CTvQqVvaTUmWNGWydpf7EzmV.jpg",
+    "backdrop": "/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
+    "trailer": "https://www.youtube.com/watch?v=sBLr5IEJ2ZM"
+  },
+  {
+    "tmdbId": 76600,
+    "title": "Avatar: La via dell'acqua",
+    "originalTitle": "Avatar: The Way of Water",
+    "release": "2022-12-14",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "USA"
+    ],
+    "fonteIt": null,
+    "saga": "Avatar - Collezione",
+    "director": "James Cameron",
+    "genres": [
+      "Azione",
+      "Avventura",
+      "Fantascienza"
+    ],
+    "cast": [
+      "Sam Worthington",
+      "Zoe Saldaña",
+      "Sigourney Weaver",
+      "Stephen Lang",
+      "Kate Winslet",
+      "Cliff Curtis",
+      "Joel David Moore",
+      "CCH Pounder"
+    ],
+    "castDetail": [
+      {
+        "name": "Sam Worthington",
+        "character": "Jake Sully",
+        "profile": "/vM1WIfYQ1HUBtlVPwB9Hp9fLcn8.jpg"
+      },
+      {
+        "name": "Zoe Saldaña",
+        "character": "Neytiri",
+        "profile": "/vQBwmsSOAd0JDaEcZ5p43J9xzsY.jpg"
+      },
+      {
+        "name": "Sigourney Weaver",
+        "character": "Kiri",
+        "profile": "/wTSnfktNBLd6kwQxgvkqYw6vEon.jpg"
+      },
+      {
+        "name": "Stephen Lang",
+        "character": "Colonel Miles Quaritch",
+        "profile": "/gnO5VfkDgA2fsHweD0622LUY3Hu.jpg"
+      },
+      {
+        "name": "Kate Winslet",
+        "character": "Ronal",
+        "profile": "/cPRq7uH3PIFcHilP15BrMKunink.jpg"
+      },
+      {
+        "name": "Cliff Curtis",
+        "character": "Tonowari",
+        "profile": "/dfaElGoyJWseFWxXwEMLL9WTi7V.jpg"
+      },
+      {
+        "name": "Joel David Moore",
+        "character": "Norm Spellman",
+        "profile": "/mMVhVglj6BZFuvqAXnEibce08k7.jpg"
+      },
+      {
+        "name": "CCH Pounder",
+        "character": "Mo'at",
+        "profile": "/yLOU0qA5MwJyoKMc0e4HyZz4oFV.jpg"
+      }
+    ],
+    "runtime": 190,
+    "plot": "Jake vive felicemente la sua vita insieme a Neytiri ma Pandora nasconde ancora numerosi misteri. Quando una vecchia, familiare minaccia torna ad affacciarsi per terminare quel che era stato iniziato un tempo, Jake dovrà nuovamente collaborare con l'esercito dei Na'vi per proteggere il loro incredibile pianeta. In veste di patriarca si ritroverà a dover combattere una dura guerra contro gli umani. Jake e Neytiri saranno pertanto costretti a lasciare la loro casa ed esplorare varie regioni di Pandora...",
+    "poster": "/idul2fSUPkk0EHP92EzmES6KGW4.jpg",
+    "backdrop": "/8rpDcsfLJypbO6vREc0547VKqEv.jpg",
+    "trailer": "https://www.youtube.com/watch?v=MLp7-KB-xdk"
+  },
+  {
+    "tmdbId": 693134,
+    "title": "Dune - Parte due",
+    "originalTitle": "Dune: Part Two",
+    "release": "2024-02-28",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "USA"
+    ],
+    "fonteIt": null,
+    "saga": "Dune - Collezione",
+    "director": "Denis Villeneuve",
+    "genres": [
+      "Fantascienza",
+      "Avventura"
+    ],
+    "cast": [
+      "Timothée Chalamet",
+      "Zendaya",
+      "Rebecca Ferguson",
+      "Javier Bardem",
+      "Josh Brolin",
+      "Austin Butler",
+      "Florence Pugh",
+      "Dave Bautista"
+    ],
+    "castDetail": [
+      {
+        "name": "Timothée Chalamet",
+        "character": "Paul Atreides",
+        "profile": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+      },
+      {
+        "name": "Zendaya",
+        "character": "Chani",
+        "profile": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
+      },
+      {
+        "name": "Rebecca Ferguson",
+        "character": "Jessica",
+        "profile": "/lJloTOheuQSirSLXNA3JHsrMNfH.jpg"
+      },
+      {
+        "name": "Javier Bardem",
+        "character": "Stilgar",
+        "profile": "/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg"
+      },
+      {
+        "name": "Josh Brolin",
+        "character": "Gurney Halleck",
+        "profile": "/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
+      },
+      {
+        "name": "Austin Butler",
+        "character": "Feyd-Rautha",
+        "profile": "/atdAs4pFGjUQ4m2W8kJYly7N6cC.jpg"
+      },
+      {
+        "name": "Florence Pugh",
+        "character": "Princess Irulan",
+        "profile": "/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
+      },
+      {
+        "name": "Dave Bautista",
+        "character": "Beast Rabban",
+        "profile": "/snk6JiXOOoRjPtHU5VMoy6qbd32.jpg"
+      }
+    ],
+    "runtime": 167,
+    "plot": "Paul Atreides si unisce a Chani e ai Fremen mentre è sul sentiero di guerra per vendicarsi dei cospiratori che hanno annientato la sua famiglia. Di fronte a una scelta tra l'amore della sua vita e il destino dell'universo conosciuto, Paul si sforza di prevenire un terribile futuro che solo lui può prevedere.",
+    "poster": "/nhdQxDCI64rMgypYZpsF7UvbdJA.jpg",
+    "backdrop": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+    "trailer": "https://www.youtube.com/watch?v=Q9LIrwAFLeA"
+  },
+  {
+    "tmdbId": 83533,
+    "title": "Avatar: Fuoco e cenere",
+    "originalTitle": "Avatar: Fire and Ash",
+    "release": "2025-12-19",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "USA"
+    ],
+    "fonteIt": null,
+    "saga": "Avatar - Collezione",
+    "director": "James Cameron",
+    "genres": [
+      "Fantascienza",
+      "Avventura",
+      "Fantasy"
+    ],
+    "cast": [
+      "Sam Worthington",
+      "Zoe Saldaña",
+      "Sigourney Weaver",
+      "Stephen Lang",
+      "Oona Chaplin",
+      "Jack Champion",
+      "Kate Winslet",
+      "Cliff Curtis"
+    ],
+    "castDetail": [
+      {
+        "name": "Sam Worthington",
+        "character": "Jake",
+        "profile": "/vM1WIfYQ1HUBtlVPwB9Hp9fLcn8.jpg"
+      },
+      {
+        "name": "Zoe Saldaña",
+        "character": "Neytiri",
+        "profile": "/vQBwmsSOAd0JDaEcZ5p43J9xzsY.jpg"
+      },
+      {
+        "name": "Sigourney Weaver",
+        "character": "Kiri",
+        "profile": "/wTSnfktNBLd6kwQxgvkqYw6vEon.jpg"
+      },
+      {
+        "name": "Stephen Lang",
+        "character": "Quaritch",
+        "profile": "/gnO5VfkDgA2fsHweD0622LUY3Hu.jpg"
+      },
+      {
+        "name": "Oona Chaplin",
+        "character": "Varang",
+        "profile": "/uYnBSVKcFgw48Wxts01Dh5Gxlar.jpg"
+      },
+      {
+        "name": "Jack Champion",
+        "character": "Spider",
+        "profile": "/7qgRRgap16cVI85WsBdzFLOzYiP.jpg"
+      },
+      {
+        "name": "Kate Winslet",
+        "character": "Ronal",
+        "profile": "/cPRq7uH3PIFcHilP15BrMKunink.jpg"
+      },
+      {
+        "name": "Cliff Curtis",
+        "character": "Tonowari",
+        "profile": "/dfaElGoyJWseFWxXwEMLL9WTi7V.jpg"
+      }
+    ],
+    "runtime": 197,
+    "plot": "In seguito alla devastante guerra contro la RDA e alla perdita del loro figlio maggiore, Jake Sully e Neytiri affrontano una nuova minaccia su Pandora: il Popolo della Cenere, una tribù Na'vi violenta e assetata di potere guidata dagli spietati Varang. La famiglia di Jake deve lottare per la propria sopravvivenza e per il futuro di Pandora in un conflitto che li spinge ai loro limiti emotivi e fisici.",
+    "poster": "/kvivMhuEuzXuaj0UMjAAmrXVvWn.jpg",
+    "backdrop": "/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg",
+    "trailer": "https://www.youtube.com/watch?v=J00FN6ZF31k"
+  },
+  {
+    "tmdbId": 1317288,
+    "title": "Marty Supreme",
+    "originalTitle": "Marty Supreme",
+    "release": "2026-01-22",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "USA"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Josh Safdie",
+    "genres": [
+      "Dramma",
+      "Thriller"
+    ],
+    "cast": [
+      "Timothée Chalamet",
+      "Gwyneth Paltrow",
+      "Odessa A'zion",
+      "Kevin O'Leary",
+      "Tyler, The Creator",
+      "Fran Drescher",
+      "Abel Ferrara",
+      "Emory Cohen"
+    ],
+    "castDetail": [
+      {
+        "name": "Timothée Chalamet",
+        "character": "Marty Mauser",
+        "profile": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+      },
+      {
+        "name": "Gwyneth Paltrow",
+        "character": "Kay Stone",
+        "profile": "/r4wbWWEEjmtRFZ0GU10XbLTgp47.jpg"
+      },
+      {
+        "name": "Odessa A'zion",
+        "character": "Rachel Mizler",
+        "profile": "/5Q0Z5O3nkZH5JvueTyc2q0anw2B.jpg"
+      },
+      {
+        "name": "Kevin O'Leary",
+        "character": "Milton Rockwell",
+        "profile": "/eUDfTddvXHOAZR5Sh1hs3IVF5mb.jpg"
+      },
+      {
+        "name": "Tyler, The Creator",
+        "character": "Wally",
+        "profile": "/xZj0YBXwS5qYhDqA3pG8oQYsn6j.jpg"
+      },
+      {
+        "name": "Fran Drescher",
+        "character": "Rebecca Mauser",
+        "profile": "/6IQlygYDyxuIRD5j9lPluknYoJp.jpg"
+      },
+      {
+        "name": "Abel Ferrara",
+        "character": "Ezra Mishkin",
+        "profile": "/wdOxXWyxE3HjrtdeOJvc9xB5eUv.jpg"
+      },
+      {
+        "name": "Emory Cohen",
+        "character": "Ira Mizler",
+        "profile": "/mtummZcNxmcJQ1JIoQUcV3Fwb3.jpg"
+      }
+    ],
+    "runtime": 149,
+    "plot": "Marty Mauser (Timothée Chalamet) è un venditore di scarpe con un’irrefrenabile ossessione per il ping pong che si muove nella New York degli anni ’50 fra truffe, scommesse, passioni proibite e sogni di gloria. Un’esistenza rocambolesca per un personaggio larger than life, eccentrico e ambiziosissimo, smodato e leggendario.",
+    "poster": "/et9WEOYIel2xTEPL1xwBkifgO2V.jpg",
+    "backdrop": "/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
+    "trailer": "https://www.youtube.com/watch?v=nEZq1gcyoD0"
+  },
+  {
+    "tmdbId": 1226863,
+    "title": "Super Mario Galaxy - Il film",
+    "originalTitle": "The Super Mario Galaxy Movie",
+    "release": "2026-04-01",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "Giappone",
+      "USA"
+    ],
+    "fonteIt": null,
+    "saga": "Super Mario - Collezione",
+    "director": "Michael Jelenic",
+    "genres": [
+      "Famiglia",
+      "Commedia",
+      "Avventura",
+      "Fantasy",
+      "Animazione"
+    ],
+    "cast": [
+      "Chris Pratt",
+      "Charlie Day",
+      "Anya Taylor-Joy",
+      "Jack Black",
+      "Keegan-Michael Key",
+      "Benny Safdie",
+      "Donald Glover",
+      "Glen Powell"
+    ],
+    "castDetail": [
+      {
+        "name": "Chris Pratt",
+        "character": "Mario (voice)",
+        "profile": "/cRH6HPAQ98PlOwwEvhYO4CM9lwu.jpg"
+      },
+      {
+        "name": "Charlie Day",
+        "character": "Luigi (voice)",
+        "profile": "/c0HNhjChGybnHa4eoLyqO4dDu1j.jpg"
+      },
+      {
+        "name": "Anya Taylor-Joy",
+        "character": "Princess Peach (voice)",
+        "profile": "/qYNofOjlRke2MlJVihmJmEdQI4v.jpg"
+      },
+      {
+        "name": "Jack Black",
+        "character": "Bowser (voice)",
+        "profile": "/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
+      },
+      {
+        "name": "Keegan-Michael Key",
+        "character": "Toad (voice)",
+        "profile": "/xmdzYXP9j87a43FSiL138nLesuS.jpg"
+      },
+      {
+        "name": "Benny Safdie",
+        "character": "Bowser Jr. (voice)",
+        "profile": "/u10A5DpUYRB1zMF7YoGYcyvhois.jpg"
+      },
+      {
+        "name": "Donald Glover",
+        "character": "Yoshi (voice)",
+        "profile": "/jqVkQfeeEmdga1G0jpBwwXXwwSK.jpg"
+      },
+      {
+        "name": "Glen Powell",
+        "character": "Fox McCloud (voice)",
+        "profile": "/7eG0GB1GY3RXI7Tg3GoKrLO9mPW.jpg"
+      }
+    ],
+    "runtime": 105,
+    "plot": "Mario e Luigi, i gemelli idraulici, applicano il loro motto \"Let's-a-go\" per risolvere i problemi di ogni giorno nella loro nuova casa del Regno dei Funghi. Mentre sono impegnati ad aiutare la Principessa Peach e a riportare sulla retta via Bowser, rimpicciolito e imprigionato, incontrano un nuovo compagno: Yoshi. La festa di compleanno della Principessa Peach dà luogo a un'avventura galattica, che vede i due fratelli lanciarsi nello spazio per fermare i loschi piani di Bowser Jr. e salvare la principessa Rosalinda.",
+    "poster": "/pxH7Hqg8dSROSunEQyUPLtTeEQy.jpg",
+    "backdrop": "/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
+    "trailer": "https://www.youtube.com/watch?v=9BqzYJ1rHbw"
+  },
+  {
     "tmdbId": 969681,
     "title": "Spider-Man: Brand New Day",
     "originalTitle": "Spider-Man: Brand New Day",
@@ -72,14 +756,14 @@
     "runtime": 144,
     "plot": "Sono trascorsi quattro anni dagli eventi di No Way Home e Peter è ormai un adulto che vive completamente da solo, essendosi volontariamente cancellato dalla vita e dai ricordi di coloro che ama. Combattendo il crimine in una New York che non conosce più il suo nome, si è dedicato interamente alla protezione della sua città. Uno Spider-Man a tempo pieno. Ma con l'intensificarsi delle richieste, la pressione innesca una sorprendente evoluzione fisica che minaccia la sua stessa esistenza, mentre, una strana nuova serie di crimini, dà origine a una delle minacce più potenti che abbia mai affrontato.",
     "poster": "/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
-    "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+    "backdrop": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
     "trailer": "https://www.youtube.com/watch?v=W2OheZ8Pj74"
   },
   {
-    "tmdbId": 791523,
-    "title": "Wildwood - I segreti del bosco proibito",
-    "originalTitle": "Wildwood",
-    "release": "2026-10-22",
+    "tmdbId": 1101383,
+    "title": "La fine di Oak Street",
+    "originalTitle": "The End of Oak Street",
+    "release": "2026-08-12",
     "releaseFonte": "IT",
     "suggeribile": false,
     "countries": [
@@ -87,144 +771,451 @@
     ],
     "fonteIt": null,
     "saga": null,
-    "director": "Travis Knight",
+    "director": "David Robert Mitchell",
     "genres": [
-      "Animazione",
-      "Fantasy",
+      "Fantascienza",
+      "Mistero",
+      "Thriller"
+    ],
+    "cast": [
+      "Anne Hathaway",
+      "Ewan McGregor",
+      "Maisy Stella",
+      "Christian Convery",
+      "Jordan Alexa Davis",
+      "P.J. Byrne",
+      "Hudson Meek",
+      "Anne Gee Byrd"
+    ],
+    "castDetail": [
+      {
+        "name": "Anne Hathaway",
+        "character": "Denise Platt",
+        "profile": "/s6tflSD20MGz04ZR2R1lZvhmC4Y.jpg"
+      },
+      {
+        "name": "Ewan McGregor",
+        "character": "Greg Platt",
+        "profile": "/q2UDxfwWnmXTB7khOUF3J9puBVP.jpg"
+      },
+      {
+        "name": "Maisy Stella",
+        "character": "Audrey Platt",
+        "profile": "/dlnP0Yzbr9EEbVg6M0PQVQ7pwUF.jpg"
+      },
+      {
+        "name": "Christian Convery",
+        "character": "Brian Platt",
+        "profile": "/tOR2tSrvHPVDltE4jBDEva3GNqY.jpg"
+      },
+      {
+        "name": "Jordan Alexa Davis",
+        "character": "Jeannette Christiansen",
+        "profile": "/itz31u3sG9hAlwuFZ6FWz1KhY1R.jpg"
+      },
+      {
+        "name": "P.J. Byrne",
+        "character": "Mel Jacobs",
+        "profile": "/1JVBaxRy3OxkHymD3nwBd5kVWWL.jpg"
+      },
+      {
+        "name": "Hudson Meek",
+        "character": "Kaden Tucker",
+        "profile": "/29S5mIoO18vNbOs0qrLC2XRVNlV.jpg"
+      },
+      {
+        "name": "Anne Gee Byrd",
+        "character": "Mrs. Huddleston",
+        "profile": "/yNqUNepmVQ462yoTnZOWVbudKeG.jpg"
+      }
+    ],
+    "runtime": 99,
+    "plot": "Quando un misterioso evento cosmico strappa Oak Street dalla periferia e trasporta l’intero quartiere in un luogo sconosciuto, la famiglia Platt si rende presto conto che la propria sopravvivenza dipende dalla capacità di restare uniti cercando di orientarsi in un ambiente ormai irriconoscibile.",
+    "poster": "/3sBzqJcVjl4VKb9ULS569IIiUwu.jpg",
+    "backdrop": "/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
+    "trailer": "https://www.youtube.com/watch?v=TR9hY0wbFsk"
+  },
+  {
+    "tmdbId": 1423191,
+    "title": "Resident Evil",
+    "originalTitle": "Resident Evil",
+    "release": "2026-09-17",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "USA",
+      "Germania",
+      "Francia"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Zach Cregger",
+    "genres": [
+      "Horror",
+      "Fantascienza",
       "Avventura"
     ],
     "cast": [
-      "Peyton Elizabeth Lee",
-      "Jacob Tremblay",
-      "Carey Mulligan",
-      "Mahershala Ali",
-      "Richard E. Grant",
-      "Angela Bassett",
-      "Awkwafina",
-      "Amandla Stenberg"
+      "Austin Abrams",
+      "Zach Cherry",
+      "Kali Reis",
+      "Paul Walter Hauser",
+      "Will Merrick",
+      "Andrea Miltner",
+      "Karel Dobrý",
+      "Zoé Bellas"
     ],
     "castDetail": [
       {
-        "name": "Peyton Elizabeth Lee",
-        "character": "Prue McKeel (voice)",
-        "profile": "/hnEl4HxqGNGHCJ7Y8l3dJ21WHeG.jpg"
+        "name": "Austin Abrams",
+        "character": "Bryan",
+        "profile": "/nvbJNwyhIICUFcS4lhxj9mGvL5z.jpg"
       },
       {
-        "name": "Jacob Tremblay",
-        "character": "Curtis Mehlberg (voice)",
-        "profile": "/h8CXDp86Y36CUENF4SXJq5ZRTsf.jpg"
+        "name": "Zach Cherry",
+        "character": "Carl",
+        "profile": "/fT3Wv8ef0Vn0daHWAObCp2Bd4Y.jpg"
       },
       {
-        "name": "Carey Mulligan",
-        "character": "Alexandra (voice)",
-        "profile": "/iwVHhqoz5b62FR0SDpZ7wfsuTBI.jpg"
+        "name": "Kali Reis",
+        "character": "Maxine",
+        "profile": "/ruLDXHnKA4aHEQCcFGDAJ7bLTdt.jpg"
       },
       {
-        "name": "Mahershala Ali",
-        "character": "Brenden (voice)",
-        "profile": "/9ZmSejm5lnUVY5IJ1iNx2QEjnHb.jpg"
+        "name": "Paul Walter Hauser",
+        "character": "Paul",
+        "profile": "/hXjjbYg1Ah8mFf5ZcaakyXzDKMx.jpg"
       },
       {
-        "name": "Richard E. Grant",
-        "character": "Owl Rex (voice)",
-        "profile": "/92oaBntIXhndCxUXaGywUyILIIE.jpg"
+        "name": "Will Merrick",
+        "character": "Dave",
+        "profile": "/zqyH01TJ9WW6TaAULCG2ChSbNwI.jpg"
       },
       {
-        "name": "Angela Bassett",
-        "character": "The General (voice)",
-        "profile": "/tKnuviliyeKNGlo26IU5gIrJAtd.jpg"
+        "name": "Andrea Miltner",
+        "character": "Pedestrian",
+        "profile": "/oBdyio9RROvtUgauXJH6kE2dWEY.jpg"
       },
       {
-        "name": "Awkwafina",
-        "character": "Septima (voice)",
-        "profile": "/l5AKkg3H1QhMuXmTTmq1EyjyiRb.jpg"
+        "name": "Karel Dobrý",
+        "character": "Farmer",
+        "profile": "/mcvTqsqIPTVZiT4saALPljNUQ5B.jpg"
       },
       {
-        "name": "Amandla Stenberg",
-        "character": "Niamh (voice)",
-        "profile": "/r6aPdJnGV2ZZkg6G55WOCicR39f.jpg"
+        "name": "Zoé Bellas",
+        "character": "Birdie",
+        "profile": "/3nw4EhStA4IcJQxz4Yevm25u5ov.jpg"
       }
     ],
-    "runtime": 132,
-    "plot": "Wildwood, nei dintorni di Portland, è un posto da cui tenersi lontani e che dovrebbe rimanere nascosto a tutti. Prue McKeel, tuttavia, è costretta a raggiungerlo dopo che il fratellino Mac è stato rapito da uno stormo di corvi e trasportato nei meandri della foresta. Insieme allo sfortunato compagno di classe Curtis, Prue corre a salvare Mac da un pericolo che sembra uscito dalle pagine di una favola.",
-    "poster": "/kfczsvfehVNDwzWiPuKAuQclzl7.jpg",
-    "backdrop": "/78R00KAKlasWHJOUnKynItIQvuD.jpg",
-    "trailer": "https://www.youtube.com/watch?v=7rQ_JSUt_bs"
+    "runtime": 94,
+    "plot": "Bryan, un corriere medico, si ritrova involontariamente coinvolto in una frenetica sfida contro il tempo per sopravvivere, mentre una notte sconvolgente e orribile sprofonda nel caos intorno a lui.",
+    "poster": "/D8rnntI88rgzWKDK2yuxm25HTQ.jpg",
+    "backdrop": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+    "trailer": "https://www.youtube.com/watch?v=w_k72lFKSkc"
   },
   {
-    "tmdbId": 1422011,
-    "title": "It Ends",
-    "originalTitle": "It Ends",
-    "release": "2026-10-28",
+    "tmdbId": 1281331,
+    "title": "The Social - Il prezzo della verità",
+    "originalTitle": "The Social Reckoning",
+    "release": "2026-10-08",
     "releaseFonte": "IT",
     "suggeribile": false,
     "countries": [
       "USA"
     ],
     "fonteIt": null,
-    "saga": null,
-    "director": "Alexander Ullom",
+    "saga": "The Social Network - Collezione",
+    "director": "Aaron Sorkin",
     "genres": [
-      "Horror",
-      "Mistero"
+      "Dramma",
+      "Thriller"
     ],
     "cast": [
-      "Phinehas Yoon",
-      "Akira Jackson",
-      "Noah Toth",
-      "Mitchell Cole",
-      "Jenny Doyle",
-      "Jon Linstad",
-      "Ian Weir",
-      "Alexander Ullom"
+      "Mikey Madison",
+      "Jeremy Allen White",
+      "Jeremy Strong",
+      "Betty Gilpin",
+      "Wunmi Mosaku",
+      "Billy Magnussen",
+      "Bill Burr",
+      "Gbenga Akinnagbe"
     ],
     "castDetail": [
       {
-        "name": "Phinehas Yoon",
-        "character": "James",
-        "profile": "/4QPjUk5XRcK31hq5sfeuS1MjL1I.jpg"
+        "name": "Mikey Madison",
+        "character": "Frances",
+        "profile": "/nsWQNYBTBYE2TCzGpyXTpA0TTEz.jpg"
       },
       {
-        "name": "Akira Jackson",
-        "character": "Day",
-        "profile": "/6rTQ373bfj3TvPigeciCqteEPZg.jpg"
+        "name": "Jeremy Allen White",
+        "character": "Jeff",
+        "profile": "/zKk4vmDeUexdevtt6wm8WdMQ1TG.jpg"
       },
       {
-        "name": "Noah Toth",
-        "character": "Fisher",
-        "profile": "/cj6dL9qUnrSVOlaQBOvLiGzjdEk.jpg"
+        "name": "Jeremy Strong",
+        "character": "Mark",
+        "profile": "/jcMhXWICSi4QjQttJVhFSiKVvpF.jpg"
       },
       {
-        "name": "Mitchell Cole",
-        "character": "Tyler",
-        "profile": "/zsnkkaOPiBgLmQODpAE8GBcE0YT.jpg"
+        "name": "Betty Gilpin",
+        "character": "Christina",
+        "profile": "/bNY6pwoztA95dzFCcvDQCs7TbbF.jpg"
       },
       {
-        "name": "Jenny Doyle",
-        "character": "Fisher's Mom (voice)",
-        "profile": null
+        "name": "Wunmi Mosaku",
+        "character": "Raya",
+        "profile": "/vp7qDA7cYZj0MDYk1k4wysmznnN.jpg"
       },
       {
-        "name": "Jon Linstad",
-        "character": "Interrogated Man",
-        "profile": null
+        "name": "Billy Magnussen",
+        "character": "Teddy",
+        "profile": "/ugyx7Wn2uAWsNlR5eX4yWFsGV2Y.jpg"
       },
       {
-        "name": "Ian Weir",
-        "character": "Lost Man",
-        "profile": null
+        "name": "Bill Burr",
+        "character": "Charlie",
+        "profile": "/4U95TX23X97OK9csaKVwzqAjFUV.jpg"
       },
       {
-        "name": "Alexander Ullom",
-        "character": "Passenger",
-        "profile": "/neVbiMVlEks9TkChp5qmhS65wiB.jpg"
+        "name": "Gbenga Akinnagbe",
+        "character": "Andy",
+        "profile": "/vtoCsXFdvTCP1zkAZARpfnSZ9Pz.jpg"
       }
     ],
-    "runtime": 89,
-    "plot": "Quattro amici appena diplomati partono per un giro in auto a tarda notte, sperando di godersi un’ultima serata insieme prima che le loro vie si dividano, ma si ritrovano intrappolati in una misteriosa strada senza fine, circondati da fenomeni inspiegabili e presenze terrificanti. Mentre la realtà sembra sgretolarsi intorno a loro, dovranno decidere se accettare il proprio destino o tentare una fuga impossibile.",
-    "poster": "/6dfAGvZWbJnzWfSZ8gxFj63BNAH.jpg",
-    "backdrop": "/9Wf1xwPOycnxvdVnpr6Di381Zf.jpg",
-    "trailer": "https://www.youtube.com/watch?v=dDA7kHRa67U"
+    "runtime": 113,
+    "plot": "Frances Haugen, giovane ingegnere di Facebook, si avvale dell'aiuto di Jeff Horwitz, un reporter del Wall Street Journal, per intraprendere un pericoloso viaggio che finisce per rivelare i segreti più custoditi del social network.",
+    "poster": "/NXcOzUQ6McShl4aS53CTqhCtiW.jpg",
+    "backdrop": "/ycqTwRV7jUxjMospXxKTVS74nft.jpg",
+    "trailer": "https://www.youtube.com/watch?v=3haauYQZo9k"
+  },
+  {
+    "tmdbId": 1153576,
+    "title": "Street Fighter",
+    "originalTitle": "Street Fighter",
+    "release": "2026-10-15",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "Giappone",
+      "USA"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Kitao Sakurai",
+    "genres": [
+      "Azione",
+      "Fantasy"
+    ],
+    "cast": [
+      "Andrew Koji",
+      "Noah Centineo",
+      "Callina Liang",
+      "David Dastmalchian",
+      "Andrew Schulz",
+      "Cody Rhodes",
+      "Mel Jarnson",
+      "Joe Anoa'i"
+    ],
+    "castDetail": [
+      {
+        "name": "Andrew Koji",
+        "character": "Ryu",
+        "profile": "/oU53nWLQ6wFHzERwSi1fD53LxZB.jpg"
+      },
+      {
+        "name": "Noah Centineo",
+        "character": "Ken Masters",
+        "profile": "/p1bcst401RyxfDGykx2iQLI7CV5.jpg"
+      },
+      {
+        "name": "Callina Liang",
+        "character": "Chun-Li",
+        "profile": "/kEJw8CSNyH3PTGVPOEhDJ1BIMB6.jpg"
+      },
+      {
+        "name": "David Dastmalchian",
+        "character": "M. Bison",
+        "profile": "/eLafwcpL64CqzwjjSgKpO7Rv4ae.jpg"
+      },
+      {
+        "name": "Andrew Schulz",
+        "character": "Dan Hibiki",
+        "profile": "/ioK3vQ8JkL9lqzXKUCua64ixuEm.jpg"
+      },
+      {
+        "name": "Cody Rhodes",
+        "character": "Guile",
+        "profile": "/m9hfLcsQuESprcb7dJUj5lQLWCv.jpg"
+      },
+      {
+        "name": "Mel Jarnson",
+        "character": "Cammy",
+        "profile": "/8m0gnlADmLXkMkvSzDR2OhBfsCB.jpg"
+      },
+      {
+        "name": "Joe Anoa'i",
+        "character": "Akuma",
+        "profile": "/6BKc77eAUBQdL9MmgBorBc4SMdE.jpg"
+      }
+    ],
+    "runtime": 120,
+    "plot": "1993. Un’epoca di sale giochi, monete consumate e leggende nate a colpi di joystick. Ryu (Andrew Koji) e Ken Masters (Noah Centineo), Street Fighters un tempo inseparabili, oggi sono lontani, divisi da scelte e ferite mai rimarginate. Il destino li richiama sul ring quando la misteriosa Chun-Li (Callina Liang) li arruola per il nuovo World Warrior Tournament: un torneo spietato dove i pugni decidono il futuro e la furia riscrive il destino. Ma dietro lo spettacolo della battle royale si muove un’ombra. Una cospirazione letale che costringerà Ryu e Ken non solo a combattere tra loro, ma a guardare in faccia i demoni del passato. Perché qui non esistono seconde possibilità: se perdi, è GAME OVER.",
+    "poster": "/uKMRx1OQfzwTKtn8Wm4uIizxBzG.jpg",
+    "backdrop": "/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
+    "trailer": "https://www.youtube.com/watch?v=yO7xhQ6VKak"
+  },
+  {
+    "tmdbId": 1678120,
+    "title": "Un tranquillo funerale di famiglia",
+    "originalTitle": "Un tranquillo funerale di famiglia",
+    "release": "2026-10-29",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "Italia"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Massimiliano Bruno",
+    "genres": [
+      "Commedia"
+    ],
+    "cast": [
+      "Claudia Pandolfi",
+      "Pietro Sermonti",
+      "Diego Abatantuono",
+      "Stefania Sandrelli",
+      "Stefano Fresi",
+      "Beatrice Arnera",
+      "Edoardo Ferrario",
+      "Alessandro Mauthe"
+    ],
+    "castDetail": [
+      {
+        "name": "Claudia Pandolfi",
+        "character": "Daria Mancuso",
+        "profile": "/lAxrx6HhqEZQcJwHvP4f9iRZaxs.jpg"
+      },
+      {
+        "name": "Pietro Sermonti",
+        "character": "Riccardo Mancuso",
+        "profile": "/iXgW3HCdSFTXnRz2fbDUDBKui7l.jpg"
+      },
+      {
+        "name": "Diego Abatantuono",
+        "character": "Alfredo",
+        "profile": "/i7idHOw21i3RNO8IrVKkGlcAyOd.jpg"
+      },
+      {
+        "name": "Stefania Sandrelli",
+        "character": "Sandra",
+        "profile": "/FgC2JtlrNTMs0nCs6C6BADg7lb.jpg"
+      },
+      {
+        "name": "Stefano Fresi",
+        "character": "Osvaldo",
+        "profile": "/3fSieiXlYx5acP1FLdamy8Z7THq.jpg"
+      },
+      {
+        "name": "Beatrice Arnera",
+        "character": "Stefania",
+        "profile": "/pM3mEzto1eQPFUaFfMhkfL8z5jf.jpg"
+      },
+      {
+        "name": "Edoardo Ferrario",
+        "character": "Marco",
+        "profile": "/kaba4BVLj3rFQ0inXL7eh4ybD23.jpg"
+      },
+      {
+        "name": "Alessandro Mauthe",
+        "character": "Matteo",
+        "profile": "/iLjc0emda0hV5GbpJSLOqpozeEh.jpg"
+      }
+    ],
+    "runtime": 98,
+    "plot": "Nel giorno del funerale del patriarca della famiglia Mancuso, i due figli Daria e Riccardo si ritrovano a fare i conti con rancori mai sopiti e segreti inconfessati. Quella che dovrebbe essere una solenne cerimonia di commiato si trasforma presto in un imprevedibile susseguirsi di rivelazioni inattese ed equivoci grotteschi, destinati a far emergere tutte le fragilità e le contraddizioni di una famiglia tutt'altro che perfetta.",
+    "poster": "/iXtZ4Y28GTw1BJFHgcmHrICoyL1.jpg",
+    "backdrop": "/42qZHGWjOP2IDGPLRMhPMuucnRN.jpg",
+    "trailer": "https://www.youtube.com/watch?v=B1KICaU-WgA"
+  },
+  {
+    "tmdbId": 1117898,
+    "title": "Il gatto col cappello",
+    "originalTitle": "The Cat in the Hat",
+    "release": "2026-11-05",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "Regno Unito",
+      "USA"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Erica Rivinoja",
+    "genres": [
+      "Animazione",
+      "Fantasy",
+      "Avventura",
+      "Famiglia",
+      "Commedia"
+    ],
+    "cast": [
+      "Bill Hader",
+      "Xochitl Gomez",
+      "Tiago Martinez",
+      "Matt Berry",
+      "Quinta Brunson",
+      "Bowen Yang",
+      "America Ferrera",
+      "Paula Pell"
+    ],
+    "castDetail": [
+      {
+        "name": "Bill Hader",
+        "character": "Cat in the Hat (voice)",
+        "profile": "/qyT50vQ9PQIEctE1IxDTEsBKstU.jpg"
+      },
+      {
+        "name": "Xochitl Gomez",
+        "character": "Gabby (voice)",
+        "profile": "/q39DOx44YHrGF1h88R9HxRNZS3.jpg"
+      },
+      {
+        "name": "Tiago Martinez",
+        "character": "Sebastian (voice)",
+        "profile": "/hqbi17NIqvNmBhI2KiazHtdpS8j.jpg"
+      },
+      {
+        "name": "Matt Berry",
+        "character": "Waffles (voice)",
+        "profile": "/1UCAuXgzQfeANlLnZFVSuq0OFhR.jpg"
+      },
+      {
+        "name": "Quinta Brunson",
+        "character": "Sherrie from HR (voice)",
+        "profile": "/1oEdBc88XAN3Z9n2pdNvH1XIT71.jpg"
+      },
+      {
+        "name": "Bowen Yang",
+        "character": "Gary (voice)",
+        "profile": "/qzjyaEe7jjLaKSmzQ2dmtcjyCpe.jpg"
+      },
+      {
+        "name": "America Ferrera",
+        "character": "Mom (Carmen) (voice)",
+        "profile": "/wbh7DIXy2ZOPcufeK2HUlYXP3YT.jpg"
+      },
+      {
+        "name": "Paula Pell",
+        "character": "Patty (voice)",
+        "profile": "/aQZsAcaac2zzLBMhb15O2mrSrpx.jpg"
+      }
+    ],
+    "runtime": 91,
+    "plot": "Scopri Il Gatto col Cappello come non l’hai mai visto prima! Dal meraviglioso e stravagante mondo di Dr. Seuss, Il Gatto col Cappello arriva per la prima volta sul grande schermo da protagonista di un film d’animazione: un’avventura epica, inedita e piena di brio, dove regnano magia, caos e tanta allegria. Facendo ciò che gli riesce meglio, il Gatto porta gioia ai bambini con il suo umorismo esilarante, unico e irriverente, trasportandoli in un viaggio fantastico verso un mondo mai visto prima.",
+    "poster": "/reGVZn7oCOXM5oaOTjV4MZhFwqT.jpg",
+    "backdrop": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
+    "trailer": "https://www.youtube.com/watch?v=bCZo-8YVjgs"
   },
   {
     "tmdbId": 1583853,
@@ -287,80 +1278,6 @@
     "poster": "/yfnAxbirYCIm1qP9ZT9LjYIj6DQ.jpg",
     "backdrop": "/uIztlFaiWBy0tOLPPmJtFeINliV.jpg",
     "trailer": "https://www.youtube.com/watch?v=M4T73uO9VxQ"
-  },
-  {
-    "tmdbId": 1544126,
-    "title": "Il rumore delle cose nuove",
-    "originalTitle": "Il rumore delle cose nuove",
-    "release": "2026-11-12",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Italia"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Paolo Genovese",
-    "genres": [
-      "Dramma"
-    ],
-    "cast": [
-      "Edoardo Pesce",
-      "Stefano Accorsi",
-      "Emanuela Fanelli",
-      "Lino Musella",
-      "Claudia Pandolfi",
-      "Claudio Santamaria",
-      "Vittoria Puccini",
-      "Rolando Ravello"
-    ],
-    "castDetail": [
-      {
-        "name": "Edoardo Pesce",
-        "character": "Umberto",
-        "profile": "/l4sfiRcFmyloNHBGyu0vWdJGdiH.jpg"
-      },
-      {
-        "name": "Stefano Accorsi",
-        "character": "Andrea",
-        "profile": "/v0juBdStV3KECZL1nEL7AkbWQ0j.jpg"
-      },
-      {
-        "name": "Emanuela Fanelli",
-        "character": "Alba",
-        "profile": "/iBnInh4sJq0VQKITiHPp4R5gJWc.jpg"
-      },
-      {
-        "name": "Lino Musella",
-        "character": "Ralph",
-        "profile": "/xZuVRh6zyh4fo5QsxERHu25l3P4.jpg"
-      },
-      {
-        "name": "Claudia Pandolfi",
-        "character": "Viola",
-        "profile": "/lAxrx6HhqEZQcJwHvP4f9iRZaxs.jpg"
-      },
-      {
-        "name": "Claudio Santamaria",
-        "character": "Elio",
-        "profile": "/5dTilyM0dEMAV9a8kQbD2X4ehQU.jpg"
-      },
-      {
-        "name": "Vittoria Puccini",
-        "character": "Andreina",
-        "profile": "/hLqob2uBRLwA615Jx3QStD1dqzz.jpg"
-      },
-      {
-        "name": "Rolando Ravello",
-        "character": "Psicanalista Andreina",
-        "profile": "/gbs0o5DCN4WyyHL4y1UcXPzs5CM.jpg"
-      }
-    ],
-    "runtime": 113,
-    "plot": "Andrea è un fotografo, Andreina un’infermiera, e se oggi Andrea è ancora vivo è perché Andreina gli ha donato un pezzo di sé. Umberto al lavoro allevia il dolore e a casa lo infligge ad Alba, che aveva sogni semplici e ora ha smesso di sognare. Ralph di mestiere riproduce suoni, Viola è un’attrice che ha scelto di recitare anche nella vita. E poi c’è Mirko, che ha dieci anni ma fa tanto rumore. Tre famiglie, che per anni si sono sfiorate nelle strade di Milano senza conoscersi, trascorrono le loro esistenze fra rancori, bugie e momenti di felicità finché un incontro imprevisto non stravolge tutto. Allora il caos prende il sopravvento sul fragile equilibrio che le regge e rischia di spazzarle via.",
-    "poster": "/2Wq59OquoiAmgs1A86FfJcnzxfs.jpg",
-    "backdrop": "/ltkrt9Urr2xbBnxOEYHjPtbzBLu.jpg",
-    "trailer": "https://www.youtube.com/watch?v=KKWO4jLB24U"
   },
   {
     "tmdbId": 1567605,
@@ -1043,7 +1960,7 @@
         "profile": "/sIqdonn5NvUvJoWQbTWO7NDCgE3.jpg"
       }
     ],
-    "runtime": 105,
+    "runtime": 107,
     "plot": "Il film narra le 48 ore successive all'assassinio del presidente John F. Kennedy, l'ipotetico coinvolgimento di Sam Giancana e della \"Chicago Outfit\", e una presunta promessa non mantenuta dopo che la mafia aveva contribuito all'elezione di Kennedy.",
     "poster": "/2ijWA6uoodXUme0SdpVVU0xJoUz.jpg",
     "backdrop": "/mFg8dG2mDA4MIHJ0Leu2FZvMCGJ.jpg",
@@ -1789,7 +2706,7 @@
     "runtime": 151,
     "plot": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
     "poster": "/6uOkzW0gF1ANWz2flhwXfTUQuLY.jpg",
-    "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+    "backdrop": "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
     "trailer": "https://www.youtube.com/watch?v=tdhPMRtwRik"
   },
   {
@@ -2177,6 +3094,230 @@
     "trailer": "https://www.youtube.com/watch?v=uXc8m8lFxqo"
   },
   {
+    "tmdbId": 1493004,
+    "title": "Bentornati al Sud",
+    "originalTitle": "Bentornati al Sud",
+    "release": "2026-12-25",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Italia"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2026/bentornati-al-sud/",
+    "saga": "Benvenuti al... - Collezione",
+    "director": "Luca Miniero",
+    "genres": [
+      "Commedia"
+    ],
+    "cast": [
+      "Claudio Bisio",
+      "Alessandro Siani",
+      "Angela Finocchiaro",
+      "Nunzia Schiano",
+      "Nando Paone",
+      "Salvatore Misticone",
+      "Francesca Bellamoli",
+      "Matteo Maiolani"
+    ],
+    "castDetail": [
+      {
+        "name": "Claudio Bisio",
+        "character": "Alberto Colombo",
+        "profile": "/cDhzyPQ3446zpRmP523rPFkkl4h.jpg"
+      },
+      {
+        "name": "Alessandro Siani",
+        "character": "Mattia Volpe",
+        "profile": "/ysZS493TskKLQtllPUO3S3Y5Bc8.jpg"
+      },
+      {
+        "name": "Angela Finocchiaro",
+        "character": "Silvia Colombo",
+        "profile": "/4ZgMeXRcZOBDwDLmucIB9gUkslP.jpg"
+      },
+      {
+        "name": "Nunzia Schiano",
+        "character": "Mamma di Mattia",
+        "profile": "/wsy9KD5AKuOIFpepptImeVrs3JY.jpg"
+      },
+      {
+        "name": "Nando Paone",
+        "character": "Costabile Piccolo",
+        "profile": "/lUjUffdd1U96r3fGwRHnELoCe8c.jpg"
+      },
+      {
+        "name": "Salvatore Misticone",
+        "character": "Scapece",
+        "profile": "/yFJQxYrJ7n5zFiYwBnVpzc29Cwi.jpg"
+      },
+      {
+        "name": "Francesca Bellamoli",
+        "character": "",
+        "profile": null
+      },
+      {
+        "name": "Matteo Maiolani",
+        "character": "",
+        "profile": null
+      }
+    ],
+    "runtime": 0,
+    "plot": "Alberto Colombo (Claudio Bisio), ora in pensione, torna a Castellabate per aiutare l'amico Mattia Volpe (Alessandro Siani) ad aprire un B&B in un vecchio edificio storico, sfidando un gruppo di agguerriti investitori svedesi.",
+    "poster": "/9SLszcveyXSQZoaoX0XLhd0306R.jpg",
+    "backdrop": "/t8A6jGZygpx09fh6w6LloRYPpBK.jpg",
+    "trailer": "https://www.youtube.com/watch?v=1-Wb7cnJSN8"
+  },
+  {
+    "tmdbId": 1260649,
+    "title": "Jumanji: Open World",
+    "originalTitle": "Jumanji: Open World",
+    "release": "2026-12-25",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "USA"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2026/jumanji-open-world/",
+    "saga": "Jumanji - Collezione",
+    "director": "Jake Kasdan",
+    "genres": [
+      "Avventura",
+      "Commedia",
+      "Fantasy"
+    ],
+    "cast": [
+      "Dwayne Johnson",
+      "Kevin Hart",
+      "Jack Black",
+      "Karen Gillan",
+      "Alex Wolff",
+      "Morgan Turner",
+      "Madison Iseman",
+      "Ser'Darius Blain"
+    ],
+    "castDetail": [
+      {
+        "name": "Dwayne Johnson",
+        "character": "Dr. Smolder Bravestone",
+        "profile": "/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg"
+      },
+      {
+        "name": "Kevin Hart",
+        "character": "Franklin 'Mouse' Finbar",
+        "profile": "/byiNydUlM6oP8diA7WMvYbNM7a1.jpg"
+      },
+      {
+        "name": "Jack Black",
+        "character": "Professor Sheldon 'Shelly' Oberon",
+        "profile": "/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
+      },
+      {
+        "name": "Karen Gillan",
+        "character": "Ruby Roundhouse",
+        "profile": "/qYx8CflXVq48nGKX1IJsDrAj0sT.jpg"
+      },
+      {
+        "name": "Alex Wolff",
+        "character": "Spencer Gilpin",
+        "profile": "/7PMu5zFOEH7PqFDzrKThgKD4Ndf.jpg"
+      },
+      {
+        "name": "Morgan Turner",
+        "character": "Martha Kaply",
+        "profile": "/oIpJr6lOOwixCGfpcTT42n7VKsO.jpg"
+      },
+      {
+        "name": "Madison Iseman",
+        "character": "Bethany",
+        "profile": "/AfFSYlXXbcXnRj6k8Mheffw7HiF.jpg"
+      },
+      {
+        "name": "Ser'Darius Blain",
+        "character": "Anthony 'Fridge' Johnson",
+        "profile": "/4INvD4RYdjGCznboNgdyfWA6dpG.jpg"
+      }
+    ],
+    "runtime": 121,
+    "plot": "",
+    "poster": "/bYf5PYiiN9qjuhHpj9aCU6YAv9F.jpg",
+    "backdrop": "/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+    "trailer": "https://www.youtube.com/watch?v=j1q8fiYrJ9c"
+  },
+  {
+    "tmdbId": 1698043,
+    "title": "Salute!",
+    "originalTitle": "Salute!",
+    "release": "2026-12-25",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Italia"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2026/salute/",
+    "saga": null,
+    "director": "Riccardo Milani",
+    "genres": [
+      "Commedia"
+    ],
+    "cast": [
+      "Antonio Albanese",
+      "Virginia Raffaele",
+      "Francesco Paolantoni",
+      "Biagio Izzo",
+      "Leo Gullotta",
+      "Marina Confalone",
+      "Nunzio Petti",
+      "Emilio Solfrizzi"
+    ],
+    "castDetail": [
+      {
+        "name": "Antonio Albanese",
+        "character": "",
+        "profile": "/mPBvCc0sR4OKEtq1KHzOLeuL6Tw.jpg"
+      },
+      {
+        "name": "Virginia Raffaele",
+        "character": "",
+        "profile": "/fOWj56WnC2e6Hm55l1l2jGWiONK.jpg"
+      },
+      {
+        "name": "Francesco Paolantoni",
+        "character": "",
+        "profile": "/iXspSbOFe7HIDOHGi68hoj4kCsX.jpg"
+      },
+      {
+        "name": "Biagio Izzo",
+        "character": "",
+        "profile": "/tWdLTzbn895Yq8yiTNyW6FKVYYx.jpg"
+      },
+      {
+        "name": "Leo Gullotta",
+        "character": "",
+        "profile": "/wn9LQjKRZxrXm6a5zyfrLs71ChM.jpg"
+      },
+      {
+        "name": "Marina Confalone",
+        "character": "",
+        "profile": "/zfT4a39HmaeN3rEVetEFFRxBXzI.jpg"
+      },
+      {
+        "name": "Nunzio Petti",
+        "character": "",
+        "profile": null
+      },
+      {
+        "name": "Emilio Solfrizzi",
+        "character": "",
+        "profile": "/qeVWFxMF0ydc9pkcs7VSeqLQcu.jpg"
+      }
+    ],
+    "runtime": 0,
+    "plot": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
+    "poster": "/8pyA3EYw0peYDI64l53SvRkUb4G.jpg",
+    "backdrop": "/e8zBekBxOyhAbbQBwHAJhlwO2Z5.jpg",
+    "trailer": "https://www.youtube.com/watch?v=bRp3Zu8dhA4"
+  },
+  {
     "tmdbId": 1442669,
     "title": "La venere elettrica",
     "originalTitle": "La Vénus électrique",
@@ -2329,6 +3470,214 @@
     "trailer": "https://www.youtube.com/watch?v=Z9LyVOPt9iM"
   },
   {
+    "tmdbId": 1739299,
+    "title": "Tra le righe",
+    "originalTitle": "Tra le righe",
+    "release": "2026-12-31",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Italia"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Matteo Tonelli",
+    "genres": [
+      "Commedia",
+      "Dramma"
+    ],
+    "cast": [
+      "Corrado Cervino",
+      "Stefano Poeta",
+      "Lucia Pipchak",
+      "Danilo De Bellis"
+    ],
+    "castDetail": [
+      {
+        "name": "Corrado Cervino",
+        "character": "Andrea",
+        "profile": "/uDpm7cLDcnvYfguZNMPoZ1PQSDa.jpg"
+      },
+      {
+        "name": "Stefano Poeta",
+        "character": "Giulio",
+        "profile": null
+      },
+      {
+        "name": "Lucia Pipchak",
+        "character": "Figura in bianco",
+        "profile": null
+      },
+      {
+        "name": "Danilo De Bellis",
+        "character": "Barbiere",
+        "profile": null
+      }
+    ],
+    "runtime": 11,
+    "plot": "In un appartamento studentesco, Andrea copre di scotch gli specchi per cancellare il suo riflesso. Giulio si distrae leggendo fumetti e canticchiando Sinatra. Quando la crisi di Andrea diventa ingestibile una distrazione darà la soluzione.",
+    "poster": "/k4ue4KZb2oIBg1jLllUzn4RfkuZ.jpg",
+    "backdrop": "/mIzZFVQ5J8s9wEMZvNp6e0kXeRb.jpg",
+    "trailer": null
+  },
+  {
+    "tmdbId": 1300926,
+    "title": "Angry Birds 3 - Terremoto in famiglia",
+    "originalTitle": "The Angry Birds Movie 3",
+    "release": "2027-01-01",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Finland",
+      "Giappone",
+      "USA",
+      "India",
+      "Hong Kong SAR China",
+      "Regno Unito"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2026/angry-birds-3-terremoto-in-famiglia/",
+    "saga": "Angry Birds - Collezione",
+    "director": "John Rice",
+    "genres": [
+      "Avventura",
+      "Animazione",
+      "Commedia",
+      "Famiglia"
+    ],
+    "cast": [
+      "Jason Sudeikis",
+      "Josh Gad",
+      "Rachel Bloom",
+      "Emma Myers",
+      "Walker Scobell",
+      "Danny McBride",
+      "Marcello Hernández",
+      "Tim Robinson"
+    ],
+    "castDetail": [
+      {
+        "name": "Jason Sudeikis",
+        "character": "Red (voice)",
+        "profile": "/mtyHlptqMhIwnUhTGRQX55evvsz.jpg"
+      },
+      {
+        "name": "Josh Gad",
+        "character": "Chuck (voice)",
+        "profile": "/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg"
+      },
+      {
+        "name": "Rachel Bloom",
+        "character": "Silver (voice)",
+        "profile": "/hfnU70X7QOdiURFEd1hM7gQIe6J.jpg"
+      },
+      {
+        "name": "Emma Myers",
+        "character": "June (voice)",
+        "profile": "/v1Y8RP39135ZOary9M4MbkrCAdn.jpg"
+      },
+      {
+        "name": "Walker Scobell",
+        "character": "Glider (voice)",
+        "profile": "/gfIZFH6SpwpOU8zc04e5MkeJcj2.jpg"
+      },
+      {
+        "name": "Danny McBride",
+        "character": "Bomb (voice)",
+        "profile": "/sVFPzl2t5QlGudQKWAszIWZCXZv.jpg"
+      },
+      {
+        "name": "Marcello Hernández",
+        "character": "Kurt (voice)",
+        "profile": "/1HwInMPGpJ9Ne2eHe1Zirk6IDSN.jpg"
+      },
+      {
+        "name": "Tim Robinson",
+        "character": "Porkchop (voice)",
+        "profile": "/tS0CF1hO6sUd6GGdBnz5lkHpeaG.jpg"
+      }
+    ],
+    "runtime": 96,
+    "plot": "Red affronta la sua sfida più grande: sopravvivere alla paternità… salvando al contempo il mondo.",
+    "poster": "/qGJ3SUy7XYrgidCrfTCttbMlPn6.jpg",
+    "backdrop": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+    "trailer": "https://www.youtube.com/watch?v=qxgWThuCrU8"
+  },
+  {
+    "tmdbId": 1421903,
+    "title": "Licantropo",
+    "originalTitle": "Werwulf",
+    "release": "2027-01-01",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Regno Unito",
+      "USA"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Robert Eggers",
+    "genres": [
+      "Horror"
+    ],
+    "cast": [
+      "Aaron Taylor-Johnson",
+      "Lily-Rose Depp",
+      "Willem Dafoe",
+      "Vidal Arzoni",
+      "Bodhi Rae Breathnach",
+      "Ralph Ineson",
+      "Ned Dennehy",
+      "Jack Morris"
+    ],
+    "castDetail": [
+      {
+        "name": "Aaron Taylor-Johnson",
+        "character": "Man",
+        "profile": "/pFtHhih2XEaFaD3qOFyQW6q83br.jpg"
+      },
+      {
+        "name": "Lily-Rose Depp",
+        "character": "Woman",
+        "profile": "/fulxfCO2UjDTVX3lhy4mup4wXqM.jpg"
+      },
+      {
+        "name": "Willem Dafoe",
+        "character": "Old Hunter",
+        "profile": "/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
+      },
+      {
+        "name": "Vidal Arzoni",
+        "character": "Young Man",
+        "profile": "/dKyVt8FvccmqrMcP19aKGlnZykI.jpg"
+      },
+      {
+        "name": "Bodhi Rae Breathnach",
+        "character": "Girl",
+        "profile": "/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg"
+      },
+      {
+        "name": "Ralph Ineson",
+        "character": "Tall Hunter",
+        "profile": "/sn3ONJw2pJxMHiCqPwvkaiWr5mc.jpg"
+      },
+      {
+        "name": "Ned Dennehy",
+        "character": "Cave-Dwelling Friar",
+        "profile": "/gSEtkD9YwYnIPbnagDc797kMVJ2.jpg"
+      },
+      {
+        "name": "Jack Morris",
+        "character": "Young Hunter",
+        "profile": "/dQbK7ZBX1ERN2zxMnyWAkBmYAfX.jpg"
+      }
+    ],
+    "runtime": 120,
+    "plot": "Un racconto straziante di devozione, dannazione e del diavolo che si cela dentro di noi.",
+    "poster": "/u7qY5rIgQ3tsrD2MLksgbiqs4Ym.jpg",
+    "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+    "trailer": "https://www.youtube.com/watch?v=fjmWhgB4ZFk"
+  },
+  {
     "tmdbId": 1391239,
     "title": "The Debut - La grande occasione",
     "originalTitle": "The Debut",
@@ -2405,81 +3754,6 @@
     "trailer": "https://www.youtube.com/watch?v=UpLX64oyWqU"
   },
   {
-    "tmdbId": 1421903,
-    "title": "Werwulf",
-    "originalTitle": "Werwulf",
-    "release": "2027-01-01",
-    "releaseFonte": "IT",
-    "suggeribile": true,
-    "countries": [
-      "Regno Unito",
-      "USA"
-    ],
-    "fonteIt": "https://www.mymovies.it/film/2026/werwulf/",
-    "saga": null,
-    "director": "Robert Eggers",
-    "genres": [
-      "Horror"
-    ],
-    "cast": [
-      "Aaron Taylor-Johnson",
-      "Lily-Rose Depp",
-      "Willem Dafoe",
-      "Vidal Arzoni",
-      "Bodhi Rae Breathnach",
-      "Ralph Ineson",
-      "Ned Dennehy",
-      "Jack Morris"
-    ],
-    "castDetail": [
-      {
-        "name": "Aaron Taylor-Johnson",
-        "character": "Man",
-        "profile": "/pFtHhih2XEaFaD3qOFyQW6q83br.jpg"
-      },
-      {
-        "name": "Lily-Rose Depp",
-        "character": "Woman",
-        "profile": "/fulxfCO2UjDTVX3lhy4mup4wXqM.jpg"
-      },
-      {
-        "name": "Willem Dafoe",
-        "character": "Old Hunter",
-        "profile": "/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
-      },
-      {
-        "name": "Vidal Arzoni",
-        "character": "Young Man",
-        "profile": "/dKyVt8FvccmqrMcP19aKGlnZykI.jpg"
-      },
-      {
-        "name": "Bodhi Rae Breathnach",
-        "character": "Girl",
-        "profile": "/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg"
-      },
-      {
-        "name": "Ralph Ineson",
-        "character": "Tall Hunter",
-        "profile": "/sn3ONJw2pJxMHiCqPwvkaiWr5mc.jpg"
-      },
-      {
-        "name": "Ned Dennehy",
-        "character": "Cave-Dwelling Friar",
-        "profile": "/gSEtkD9YwYnIPbnagDc797kMVJ2.jpg"
-      },
-      {
-        "name": "Jack Morris",
-        "character": "Young Hunter",
-        "profile": "/dQbK7ZBX1ERN2zxMnyWAkBmYAfX.jpg"
-      }
-    ],
-    "runtime": 120,
-    "plot": "Ambientata nell'Inghilterra del XIII secolo, la storia si concentra sugli abitanti dei villaggi locali perseguitati da una creatura misteriosa. Mentre gli attacchi continuano, l'antico folklore e la superstizione sanguinano in una realtà terrificante. Sebbene i dettagli ufficiali della trama siano scarsi, il film sarà una versione storica del mito del lupo mannaro.",
-    "poster": "/u7qY5rIgQ3tsrD2MLksgbiqs4Ym.jpg",
-    "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-    "trailer": "https://www.youtube.com/watch?v=fjmWhgB4ZFk"
-  },
-  {
     "tmdbId": 1869792,
     "title": "Robbe'",
     "originalTitle": "Robbe'",
@@ -2538,6 +3812,82 @@
     "poster": "/uXZ4evu1oCjfrx581df7ZPoYpfb.jpg",
     "backdrop": "/avMb7IKwk6avenv3vFQuMenK3ob.jpg",
     "trailer": "https://www.youtube.com/watch?v=fFDzVn5FaJg"
+  },
+  {
+    "tmdbId": 1421967,
+    "title": "Cambiare l'acqua ai fiori",
+    "originalTitle": "Changer l'Eau des Fleurs",
+    "release": "2027-01-05",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Francia",
+      "Italia",
+      "Belgium"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2026/cambiare-lacqua-ai-fiori/",
+    "saga": null,
+    "director": "Jean-Pierre Jeunet",
+    "genres": [
+      "Dramma"
+    ],
+    "cast": [
+      "Leïla Bekhti",
+      "Matthias Schoenaerts",
+      "Melvil Poupaud",
+      "Anouk Grinberg",
+      "Sergio Castellitto",
+      "Alban Lenoir",
+      "Philippe Uchan",
+      "Dominique Pinon"
+    ],
+    "castDetail": [
+      {
+        "name": "Leïla Bekhti",
+        "character": "Violette Toussaint",
+        "profile": "/5ww2aTFrhAnQk3a0eb5VejtD7Xg.jpg"
+      },
+      {
+        "name": "Matthias Schoenaerts",
+        "character": "Philippe Toussaint",
+        "profile": "/9mRssCj4si6f6IF3nJ2RB5w0J7g.jpg"
+      },
+      {
+        "name": "Melvil Poupaud",
+        "character": "Julien Seul",
+        "profile": "/kp2jRKCymgFOPhCCQziXXH7JRGO.jpg"
+      },
+      {
+        "name": "Anouk Grinberg",
+        "character": "Célia",
+        "profile": "/eEEWwo9n2uFKEKxGsyPWBHQXJAS.jpg"
+      },
+      {
+        "name": "Sergio Castellitto",
+        "character": "Sasha",
+        "profile": "/uq5xz7kinzgdclGOcechgfPBgYC.jpg"
+      },
+      {
+        "name": "Alban Lenoir",
+        "character": "Swan Letellier",
+        "profile": "/jOWPgqzpvsaxzgBNzDqs2RR5jI6.jpg"
+      },
+      {
+        "name": "Philippe Uchan",
+        "character": "Père Toussaint",
+        "profile": "/sBfrwOm7wgJgitDdhLX6zHPYKR1.jpg"
+      },
+      {
+        "name": "Dominique Pinon",
+        "character": "",
+        "profile": "/rIPUhNwGSglgKLgMQWz0JNCqIzf.jpg"
+      }
+    ],
+    "runtime": 132,
+    "plot": "Violette Toussaint è la guardiana di un cimitero. Passanti e clienti abituali vanno a riscaldarsi nella sua casa, dove risate e lacrime si mescolano tra una tazza di caffè e l'altra. La sua routine quotidiana è scandita dalle loro confidenze. Un giorno, un uomo bussa alla sua porta. Si chiama Julien Seul ed è un commissario di polizia che ha delle domande su una coppia che riposa nel cimitero. La sua indagine ha inizio e i legami tra i vivi e i morti vengono alla luce, e alcune anime che si pensavano oscure si rivelano luminose.",
+    "poster": "/25eenKeAqHEMwwrvigDUfgnMqko.jpg",
+    "backdrop": "/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
+    "trailer": "https://www.youtube.com/watch?v=4iSUarMy61c"
   },
   {
     "tmdbId": 1437981,
@@ -2619,80 +3969,36 @@
     "trailer": "https://www.youtube.com/watch?v=T1SAZTIZnrQ"
   },
   {
-    "tmdbId": 1421967,
-    "title": "Cambiare l'acqua ai fiori",
-    "originalTitle": "Changer l'Eau des Fleurs",
+    "tmdbId": 1793631,
+    "title": "Angelo Duro",
+    "originalTitle": "Angelo Duro",
     "release": "2027-01-06",
     "releaseFonte": "IT",
     "suggeribile": true,
     "countries": [
-      "Francia",
-      "Italia",
-      "Belgium"
+      "Italia"
     ],
     "fonteIt": null,
     "saga": null,
-    "director": "Jean-Pierre Jeunet",
+    "director": "Gennaro Nunziante",
     "genres": [
-      "Dramma"
+      "Commedia"
     ],
     "cast": [
-      "Leïla Bekhti",
-      "Matthias Schoenaerts",
-      "Melvil Poupaud",
-      "Anouk Grinberg",
-      "Sergio Castellitto",
-      "Alban Lenoir",
-      "Philippe Uchan",
-      "Dominique Pinon"
+      "Angelo Duro"
     ],
     "castDetail": [
       {
-        "name": "Leïla Bekhti",
-        "character": "Violette Toussaint",
-        "profile": "/5ww2aTFrhAnQk3a0eb5VejtD7Xg.jpg"
-      },
-      {
-        "name": "Matthias Schoenaerts",
-        "character": "Philippe Toussaint",
-        "profile": "/9mRssCj4si6f6IF3nJ2RB5w0J7g.jpg"
-      },
-      {
-        "name": "Melvil Poupaud",
-        "character": "Julien Seul",
-        "profile": "/kp2jRKCymgFOPhCCQziXXH7JRGO.jpg"
-      },
-      {
-        "name": "Anouk Grinberg",
-        "character": "Célia",
-        "profile": "/eEEWwo9n2uFKEKxGsyPWBHQXJAS.jpg"
-      },
-      {
-        "name": "Sergio Castellitto",
-        "character": "Sasha",
-        "profile": "/uq5xz7kinzgdclGOcechgfPBgYC.jpg"
-      },
-      {
-        "name": "Alban Lenoir",
-        "character": "Swan Letellier",
-        "profile": "/jOWPgqzpvsaxzgBNzDqs2RR5jI6.jpg"
-      },
-      {
-        "name": "Philippe Uchan",
-        "character": "Père Toussaint",
-        "profile": "/sBfrwOm7wgJgitDdhLX6zHPYKR1.jpg"
-      },
-      {
-        "name": "Dominique Pinon",
+        "name": "Angelo Duro",
         "character": "",
-        "profile": "/rIPUhNwGSglgKLgMQWz0JNCqIzf.jpg"
+        "profile": "/tSf2YzSAtPQMWEfa13L5nx9X5iB.jpg"
       }
     ],
-    "runtime": 132,
-    "plot": "Violette Toussaint è la guardiana di un cimitero. Passanti e clienti abituali vanno a riscaldarsi nella sua casa, dove risate e lacrime si mescolano tra una tazza di caffè e l'altra. La sua routine quotidiana è scandita dalle loro confidenze. Un giorno, un uomo bussa alla sua porta. Si chiama Julien Seul ed è un commissario di polizia che ha delle domande su una coppia che riposa nel cimitero. La sua indagine ha inizio e i legami tra i vivi e i morti vengono alla luce, e alcune anime che si pensavano oscure si rivelano luminose.",
-    "poster": "/25eenKeAqHEMwwrvigDUfgnMqko.jpg",
-    "backdrop": "/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
-    "trailer": "https://www.youtube.com/watch?v=4iSUarMy61c"
+    "runtime": 0,
+    "plot": "Nuovo film con Angelo Duro.",
+    "poster": null,
+    "backdrop": "/zKyVnBrdO4kX3xWQbcdmFBPquU6.jpg",
+    "trailer": null
   },
   {
     "tmdbId": 1698024,
@@ -2767,6 +4073,84 @@
     "poster": "/sWkohdL7mhEb0P64rAZFajNneOW.jpg",
     "backdrop": "/2efjshEJXOFKS5R54UPJoIpiaUh.jpg",
     "trailer": null
+  },
+  {
+    "tmdbId": 1084728,
+    "title": "Asterix e il Regno di Nubia",
+    "originalTitle": "Astérix - Le Royaume de Nubie",
+    "release": "2027-01-13",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Francia"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2026/asterix-e-il-regno-di-nubia/",
+    "saga": "Asterix (Animazione) - Collezione",
+    "director": "Alexandre Heboyan",
+    "genres": [
+      "Animazione",
+      "Avventura",
+      "Commedia",
+      "Famiglia",
+      "Fantasy"
+    ],
+    "cast": [
+      "Christian Clavier",
+      "François-Xavier Demaison",
+      "Bernard Alane",
+      "Issa Doumbia",
+      "Eye Haïdara",
+      "Élie Semoun",
+      "François de Brauer",
+      "Claudia Tagbo"
+    ],
+    "castDetail": [
+      {
+        "name": "Christian Clavier",
+        "character": "Astérix (voice)",
+        "profile": "/9WsvKjheeizXCcZrFjZCrCoItqO.jpg"
+      },
+      {
+        "name": "François-Xavier Demaison",
+        "character": "Obélix (voice)",
+        "profile": "/u2WWC1YAJuZLLk6Ho4IzhNAozqe.jpg"
+      },
+      {
+        "name": "Bernard Alane",
+        "character": "Panoramix (voice)",
+        "profile": "/49bPjVgRn8ZMwCjfi1rwn8t1G8d.jpg"
+      },
+      {
+        "name": "Issa Doumbia",
+        "character": "Duplicatha (voice)",
+        "profile": "/gF1mF8rAzwU7Fo7yydMWTVt4mYx.jpg"
+      },
+      {
+        "name": "Eye Haïdara",
+        "character": "Reine Cétépamaguer (voice)",
+        "profile": "/lIsjqRGJOIg9mErmsT3S2nbcMMN.jpg"
+      },
+      {
+        "name": "Élie Semoun",
+        "character": "Cubitus (voice)",
+        "profile": "/gjJpIq92ubeKgAAvK6yexZycIlv.jpg"
+      },
+      {
+        "name": "François de Brauer",
+        "character": "Marchéopus (voice)",
+        "profile": "/k1AX6MmmtZbn3IvRh75gk4RwIar.jpg"
+      },
+      {
+        "name": "Claudia Tagbo",
+        "character": "Mainenlair (voice)",
+        "profile": "/1oODh0wsz51BVbVNc4brBjNUNpU.jpg"
+      }
+    ],
+    "runtime": 86,
+    "plot": "Quando un elisir di giovinezza finisce nella pozione magica, nel mitico villaggio dei Galli tornano tutti improvvisamente bambini, perfino Asterix! Rimasto il solo adulto oltre al saggio Panoramix, Obelix parte insieme ad Asterix per il lontano e misterioso Regno di Nubia alla ricerca dei semi di baobab, l’unico antidoto capace di riportare il villaggio alla normalità. Ma con l’insperabile amico che alle zuffe con i romani preferisce ormai l’ora della nanna, Obelix scoprirà che avere a che fare con un bambino può essere più difficile che affrontare un’intera legione di Romani.",
+    "poster": "/wYlslVIdHrXV83GXxYSUAGGbrw7.jpg",
+    "backdrop": "/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
+    "trailer": "https://www.youtube.com/watch?v=lnk6ignKzI4"
   },
   {
     "tmdbId": 621304,
@@ -2994,6 +4378,84 @@
     "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
     "backdrop": "/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
     "trailer": "https://www.youtube.com/watch?v=lBVxKt0gKDY"
+  },
+  {
+    "tmdbId": 1492198,
+    "title": "Artificial",
+    "originalTitle": "Artificial",
+    "release": "2027-01-20",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Italia",
+      "Regno Unito",
+      "USA"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2026/artificial/",
+    "saga": null,
+    "director": "Luca Guadagnino",
+    "genres": [
+      "Storia",
+      "Dramma",
+      "Commedia"
+    ],
+    "cast": [
+      "Andrew Garfield",
+      "Jura Borisov",
+      "Jason Schwartzman",
+      "Cooper Koch",
+      "Cooper Hoffman",
+      "Monica Barbaro",
+      "Billie Lourd",
+      "Zosia Mamet"
+    ],
+    "castDetail": [
+      {
+        "name": "Andrew Garfield",
+        "character": "Sam Altman",
+        "profile": "/beO5YvbTjrr5yy8hW26KVDMSr35.jpg"
+      },
+      {
+        "name": "Jura Borisov",
+        "character": "Ilya Sutskever",
+        "profile": "/zLcD2UmXJG6m3qOQhNZs13SQRIp.jpg"
+      },
+      {
+        "name": "Jason Schwartzman",
+        "character": "Zeke",
+        "profile": "/gCjMdmW1DiPAClHVl4zHEIffIsE.jpg"
+      },
+      {
+        "name": "Cooper Koch",
+        "character": "Patrick",
+        "profile": "/vqSQfHQEUMad8ZkU4GtNXHdFip2.jpg"
+      },
+      {
+        "name": "Cooper Hoffman",
+        "character": "Greg Brockman",
+        "profile": "/yvrh3ayw2BJa1tJb3R6RzPVHPX1.jpg"
+      },
+      {
+        "name": "Monica Barbaro",
+        "character": "Mira Murati",
+        "profile": "/yLhKN6jFrL8LOzXCUxolYMzFe86.jpg"
+      },
+      {
+        "name": "Billie Lourd",
+        "character": "Helen Toner",
+        "profile": "/1u8bZL6ZXu5iDbPO3Z0Spetyt34.jpg"
+      },
+      {
+        "name": "Zosia Mamet",
+        "character": "Tasha McCauley",
+        "profile": "/8G4n5CMVhzKfYworKrc9Pd2QjHm.jpg"
+      }
+    ],
+    "runtime": 141,
+    "plot": "Quando l'informatico Ilya Sutskever e il pioniere dell'intelligenza artificiale Geoffrey Hinton faranno una svolta, sono certi che modificheranno l'umanità per sempre: le figure più importanti della Silicon Valley faranno a gara per diventare parte della loro visione. Anni dopo, dopo un incontro fortuito con Sam Altman, Sutskever e un gruppo di imprenditori idealisti creano OpenAI con il supporto di Elon Musk e l'assistenza dell'ingegnere Mira Murati.",
+    "poster": "/zD49DoQi6H6QRPVaipm9XRsqIwy.jpg",
+    "backdrop": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+    "trailer": "https://www.youtube.com/watch?v=kHU6xA3l_Fw"
   },
   {
     "tmdbId": 1508220,
@@ -3227,6 +4689,224 @@
     "trailer": "https://www.youtube.com/watch?v=juwBckiYNFE"
   },
   {
+    "tmdbId": 1718816,
+    "title": "I soliti idioti - L'involuzione della specie",
+    "originalTitle": "I soliti idioti - L'involuzione della specie",
+    "release": "2027-01-21",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Italia"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2027/i-soliti-idioti-linvoluzione-della-specie/",
+    "saga": "I soliti idioti - Collezione",
+    "director": "Enrico Lando",
+    "genres": [
+      "Commedia"
+    ],
+    "cast": [
+      "Fabrizio Biggio",
+      "Francesco Mandelli",
+      "Nicola Nocella",
+      "Rocco Tanica",
+      "Giordano De Plano",
+      "Daniela Virgilio",
+      "Luisa Bigiarini",
+      "Gabriele Vagnato"
+    ],
+    "castDetail": [
+      {
+        "name": "Fabrizio Biggio",
+        "character": "Vari personaggi",
+        "profile": "/wEdoFROuTloqR0ZtZW4QVX2ulGZ.jpg"
+      },
+      {
+        "name": "Francesco Mandelli",
+        "character": "Vari personaggi",
+        "profile": "/ise00EyAqdGxJxMj1FUQj8BTsJC.jpg"
+      },
+      {
+        "name": "Nicola Nocella",
+        "character": "Sironi",
+        "profile": "/keiPzb9evGi73vAFx3MzLr29diJ.jpg"
+      },
+      {
+        "name": "Rocco Tanica",
+        "character": "Guardia egizia",
+        "profile": "/ks0gQKP0Dtx1Q0z72xRowPoaD0z.jpg"
+      },
+      {
+        "name": "Giordano De Plano",
+        "character": "Sergio er Ganascia / Consigliere",
+        "profile": "/AiEXOH47KxTKG5ukjVe3UuGN7sn.jpg"
+      },
+      {
+        "name": "Daniela Virgilio",
+        "character": "Logopedista",
+        "profile": "/brDirvgrYeT0JGjxDaoWSvxaMBi.jpg"
+      },
+      {
+        "name": "Luisa Bigiarini",
+        "character": "Moglier Proto Fabrizio",
+        "profile": null
+      },
+      {
+        "name": "Gabriele Vagnato",
+        "character": "Giovane pastore",
+        "profile": "/mQxCHmVid5LKndIyeE0eJnIvSd9.jpg"
+      }
+    ],
+    "runtime": 0,
+    "plot": "Dalla Preistoria alle grandi civiltà del passato, i personaggi de I Soliti Idioti cambiano abiti, ruoli e secoli, ma conservano intatti vizi, ossessioni e idiosincrasie: volti familiari immersi ogni volta in mondi completamente nuovi. A tenere insieme questo viaggio c’è il ritorno di Ruggero De Ceglie e Gianluca, padre e figlio nuovamente protagonisti e questa volta alle prese con qualcosa di decisamente più grande di loro: un viaggio nel tempo. È da qui che prende forma un percorso imprevedibile attraverso i secoli, nel quale la storia cambia continuamente scenario mentre una cosa sembra rimanere sorprendentemente immutata: l’idiozia umana.",
+    "poster": "/aOEQGpKbpSBz5cx6dHK7pfdR4t4.jpg",
+    "backdrop": "/jPu9yr1b1pq83Q5i18RGR0Zxje1.jpg",
+    "trailer": null
+  },
+  {
+    "tmdbId": 680770,
+    "title": "Il magico mondo di Fleak",
+    "originalTitle": "Fleak",
+    "release": "2027-01-21",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Finland",
+      "Francia",
+      "Malaysia",
+      "Poland",
+      "USA"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2027/il-magico-mondo-di-fleak/",
+    "saga": null,
+    "director": "Jens Møller",
+    "genres": [
+      "Animazione",
+      "Avventura",
+      "Commedia",
+      "Famiglia",
+      "Fantasy"
+    ],
+    "cast": [
+      "Liva Guldberg Schrøder",
+      "Mikkel Boe Følsgaard",
+      "Sigurd Philip Dalgas",
+      "Bertil Karlshøj Truelsen Smith",
+      "Johanne Louise Schmidt",
+      "Vilbert Hein Friberg"
+    ],
+    "castDetail": [
+      {
+        "name": "Liva Guldberg Schrøder",
+        "character": "Cecilie (voice)",
+        "profile": null
+      },
+      {
+        "name": "Mikkel Boe Følsgaard",
+        "character": "Far (voice)",
+        "profile": "/oKC5KLsbj0npfRJA3j9nEIMglmg.jpg"
+      },
+      {
+        "name": "Sigurd Philip Dalgas",
+        "character": "Jan (voice)",
+        "profile": "/7XSCPYH3oo97OktGaWZbA9ywaVb.jpg"
+      },
+      {
+        "name": "Bertil Karlshøj Truelsen Smith",
+        "character": "Mikkel (voice)",
+        "profile": "/dh6HYWsxQKEVqQNPosEQYYmUTa2.jpg"
+      },
+      {
+        "name": "Johanne Louise Schmidt",
+        "character": "Mor (voice)",
+        "profile": "/yPB7QdECwdvHROAPvd8pgL4Pxvb.jpg"
+      },
+      {
+        "name": "Vilbert Hein Friberg",
+        "character": "Thomas (voice)",
+        "profile": null
+      }
+    ],
+    "runtime": 83,
+    "plot": "Thomas ha dodici anni e vive all’ombra dei fratelli maggiori, pronto a tutto pur di conquistare la loro attenzione. Ma un gesto impulsivo cambia per sempre la sua vita: un incidente lo priva dell’uso delle gambe, confinandolo in casa e in un silenzio ancora più doloroso dell’isolamento. Quando la speranza sembra svanire, nella sua stanza appare Fleak, una misteriosa creatura pelosa e imprevedibile proveniente da un’altra dimensione. Con lei, Thomas scopre l’esistenza di un mondo parallelo dove le regole della realtà si infrangono e l’impossibile diventa possibile. In uno scambio straordinario con la propria ombra, il ragazzo torna a camminare — ma ogni desiderio ha un prezzo. La sua ombra prende forma, si materializza in una presenza oscura e minacciosa, pronta a reclamare ciò che le è stato sottratto. Thomas dovrà affrontare le sue paure più profonde e imparare che il vero coraggio non nasce dai miracoli, ma dall’accettazione di ciò che siamo.",
+    "poster": "/kwg3EVn5qbbMrJxgWMXu3cenzCX.jpg",
+    "backdrop": "/hyQPfCbALQmi0FQc2vLFyfENpHM.jpg",
+    "trailer": "https://www.youtube.com/watch?v=QREXer-Rlkg"
+  },
+  {
+    "tmdbId": 1594607,
+    "title": "Magari un'altra volta",
+    "originalTitle": "Magari un'altra volta",
+    "release": "2027-01-28",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Italia"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2027/magari-unaltra-volta/",
+    "saga": null,
+    "director": "Tobia Passigato",
+    "genres": [
+      "Commedia"
+    ],
+    "cast": [
+      "Aldo Baglio",
+      "Giovanni Storti",
+      "Giacomo Poretti",
+      "Nicoletta Romanoff",
+      "Claudio Santamaria",
+      "Marco D'Amore",
+      "Salvatore Esposito",
+      "Carlo Amleto"
+    ],
+    "castDetail": [
+      {
+        "name": "Aldo Baglio",
+        "character": "",
+        "profile": "/uMbVlHKaEHdZI94ISGPjB138gvA.jpg"
+      },
+      {
+        "name": "Giovanni Storti",
+        "character": "",
+        "profile": "/qbE8gq3aN7Ouf0NfU7fAUFiorIC.jpg"
+      },
+      {
+        "name": "Giacomo Poretti",
+        "character": "",
+        "profile": "/d5No2ooCX78hqVvSvLenXN15La0.jpg"
+      },
+      {
+        "name": "Nicoletta Romanoff",
+        "character": "",
+        "profile": "/nCnBCewBZY05TYC0z6wj0Lo37JW.jpg"
+      },
+      {
+        "name": "Claudio Santamaria",
+        "character": "",
+        "profile": "/5dTilyM0dEMAV9a8kQbD2X4ehQU.jpg"
+      },
+      {
+        "name": "Marco D'Amore",
+        "character": "",
+        "profile": "/xu3PLPhlYFIgcDOhRSoxCVlLO9a.jpg"
+      },
+      {
+        "name": "Salvatore Esposito",
+        "character": "",
+        "profile": "/lvTeMD1NqYmYbaH0jYek2oXaSvR.jpg"
+      },
+      {
+        "name": "Carlo Amleto",
+        "character": "",
+        "profile": "/sFUw6rr07MkGP7GvuqvJPWM70m5.jpg"
+      }
+    ],
+    "runtime": 0,
+    "plot": "Notte. Un’auto attraversa la Pianura Padana. Dentro la commissaria Egger, da poco trasferita a capo della Mobile di Ferrara, e la sua giovane agente, Alex Costa: inseguono un ragazzino in fuga dai suoi sequestratori. Niente di strano, se non fosse che quella notte Egger ha commesso un imperdonabile errore: nel baule della sua auto giace privo di sensi il capo dell’antidroga, padre di Alex, e il ragazzino è l’unico che lo sa e può incastrarla. Alex lo insegue per salvarlo, Egger per farlo tacere.",
+    "poster": null,
+    "backdrop": "/FafuEFcQzPvJcH76cWL7Zjk69i.jpg",
+    "trailer": null
+  },
+  {
     "tmdbId": 1606776,
     "title": "Scherzetto",
     "originalTitle": "Scherzetto",
@@ -3440,6 +5120,83 @@
     "trailer": "https://www.youtube.com/watch?v=XQxxIeqOI10"
   },
   {
+    "tmdbId": 1384758,
+    "title": "L’era glaciale - Punto di ebollizione",
+    "originalTitle": "Ice Age: Boiling Point",
+    "release": "2027-02-04",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "USA"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2027/lera-glaciale-punto-di-ebollizione/",
+    "saga": "L'era glaciale - Collezione",
+    "director": "John Donkin",
+    "genres": [
+      "Avventura",
+      "Animazione",
+      "Famiglia",
+      "Commedia"
+    ],
+    "cast": [
+      "Ray Romano",
+      "John Leguizamo",
+      "Denis Leary",
+      "Simon Pegg",
+      "Queen Latifah",
+      "Ashley Park",
+      "Josh Peck",
+      "Vincent Tong"
+    ],
+    "castDetail": [
+      {
+        "name": "Ray Romano",
+        "character": "Manny (voice)",
+        "profile": "/zWT03QvuVYySlrjmHCojKrNYjoC.jpg"
+      },
+      {
+        "name": "John Leguizamo",
+        "character": "Sid (voice)",
+        "profile": "/kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg"
+      },
+      {
+        "name": "Denis Leary",
+        "character": "Diego (voice)",
+        "profile": "/ph4hP11V1GpiOegnSklflqdo62G.jpg"
+      },
+      {
+        "name": "Simon Pegg",
+        "character": "Buck (voice)",
+        "profile": "/jw8bEEoTOithyNf0qxu4Zt1yaKp.jpg"
+      },
+      {
+        "name": "Queen Latifah",
+        "character": "Ellie (voice)",
+        "profile": "/AeNoPcSWTsl1mOxiyXAKjVnzrwl.jpg"
+      },
+      {
+        "name": "Ashley Park",
+        "character": "Zee (voice)",
+        "profile": "/4svlSinyW4IAapax4uk9oEdvPZR.jpg"
+      },
+      {
+        "name": "Josh Peck",
+        "character": "Eddie (voice)",
+        "profile": "/qoapD8slSdb550o1JEoepv1SvT0.jpg"
+      },
+      {
+        "name": "Vincent Tong",
+        "character": "Crash (voice)",
+        "profile": "/594ku7Ilei1EI1FtxgnrEzG2Nr0.jpg"
+      }
+    ],
+    "runtime": 88,
+    "plot": "L’Era Glaciale: Punto di Ebollizione è il sesto film della saga d’animazione L’era glaciale. In questo nuovo capitolo tornano gli amatissimi animali preistorici Sid, Manny, Ellie, Diego e Buck, pronti per vivere una nuova avventura sul nostro pianeta primitivo.",
+    "poster": "/1FbSL4wkqd90tNQvs5YuaQhas0w.jpg",
+    "backdrop": "/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
+    "trailer": "https://www.youtube.com/watch?v=IEbUiVPvggs"
+  },
+  {
     "tmdbId": 1381273,
     "title": "Paper Tiger",
     "originalTitle": "Paper Tiger",
@@ -3554,7 +5311,7 @@
       {
         "name": "Sandra Hüller",
         "character": "Rose",
-        "profile": "/jQfKXVCPTH9KEnzHHU4QemCnlMe.jpg"
+        "profile": "/eytKTAVD9fP8kklbW4dMilbceig.jpg"
       },
       {
         "name": "Caro Braun",
@@ -3597,6 +5354,83 @@
     "poster": "/flnb7COkqD4dZNZiCacNkai22vz.jpg",
     "backdrop": "/1KUzZMCBOtInUFoGUEJJsQyQKVi.jpg",
     "trailer": "https://www.youtube.com/watch?v=KrmkNoxS6t4"
+  },
+  {
+    "tmdbId": 1147572,
+    "title": "Narnia - Il nipote del mago",
+    "originalTitle": "Narnia: The Magician's Nephew",
+    "release": "2027-02-11",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "USA",
+      "Regno Unito"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2027/narnia/",
+    "saga": null,
+    "director": "Greta Gerwig",
+    "genres": [
+      "Fantasy",
+      "Avventura",
+      "Famiglia"
+    ],
+    "cast": [
+      "David McKenna",
+      "Beatrice Campbell",
+      "Daniel Craig",
+      "Carey Mulligan",
+      "Emma Mackey",
+      "Meryl Streep",
+      "Ciarán Hinds",
+      "Kobna Holdbrook-Smith"
+    ],
+    "castDetail": [
+      {
+        "name": "David McKenna",
+        "character": "Digory Kirke",
+        "profile": "/m3iSEe5F8oAQkE0kRN3LTqMTpG.jpg"
+      },
+      {
+        "name": "Beatrice Campbell",
+        "character": "Polly Plummer",
+        "profile": "/nzUTSc7KSPwnOo7tfRNDiFMWMgN.jpg"
+      },
+      {
+        "name": "Daniel Craig",
+        "character": "Andrew Ketterley",
+        "profile": "/iFerDZUmC5Fu26i4qI8xnUVEHc7.jpg"
+      },
+      {
+        "name": "Carey Mulligan",
+        "character": "Mabel Kirke",
+        "profile": "/iwVHhqoz5b62FR0SDpZ7wfsuTBI.jpg"
+      },
+      {
+        "name": "Emma Mackey",
+        "character": "Jadis / The White Witch",
+        "profile": "/l4JOGnGOAeZr3BQvAerFyvakrU0.jpg"
+      },
+      {
+        "name": "Meryl Streep",
+        "character": "Aslan (voice)",
+        "profile": "/g5cVxQBAQ3AXt3LhdBXtbbN47Uc.jpg"
+      },
+      {
+        "name": "Ciarán Hinds",
+        "character": "",
+        "profile": "/lyaKf0FipuiYWsVEQ5Nt0v5KwYx.jpg"
+      },
+      {
+        "name": "Kobna Holdbrook-Smith",
+        "character": "Frank",
+        "profile": "/6KNQjNWVdosnKAehV7FHpxQV2dD.jpg"
+      }
+    ],
+    "runtime": 0,
+    "plot": "La storia segue Digory Kirke e Polly Plummer, due bambini che, grazie a degli anelli magici, vengono trasportati in un luogo misterioso. Qui scoprono mondi incantati e, inavvertitamente, risvegliano Jadis, la futura Strega Bianca. Con il canto del grande leone Aslan, assistono alla nascita di Narnia e scoprono l'origine dell'armadio magico che diventerà centrale nei racconti successivi.",
+    "poster": "/udzbdcTMRLkn9paWizWhpZWApUO.jpg",
+    "backdrop": "/gL2T1p1XUBM6PwLeJyqYvMKhjqr.jpg",
+    "trailer": "https://www.youtube.com/watch?v=X1ndhxWwl5Q"
   },
   {
     "tmdbId": 1401586,
@@ -3677,6 +5511,84 @@
     "trailer": "https://www.youtube.com/watch?v=yASiKR3CqU0"
   },
   {
+    "tmdbId": 1090869,
+    "title": "Il Signore degli Anelli - La caccia a Gollum",
+    "originalTitle": "The Lord of the Rings: The Hunt for Gollum",
+    "release": null,
+    "releaseFonte": null,
+    "suggeribile": false,
+    "countries": [
+      "New Zealand",
+      "Regno Unito",
+      "USA"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Andy Serkis",
+    "genres": [
+      "Fantasy",
+      "Avventura",
+      "Azione"
+    ],
+    "cast": [
+      "Andy Serkis",
+      "Ian McKellen",
+      "Kate Winslet",
+      "Jamie Dornan",
+      "Leo Woodall",
+      "Lee Pace",
+      "Elijah Wood",
+      "Anya Taylor-Joy"
+    ],
+    "castDetail": [
+      {
+        "name": "Andy Serkis",
+        "character": "Gollum / Sméagol",
+        "profile": "/eNGqhebQ4cDssjVeNFrKtUvweV5.jpg"
+      },
+      {
+        "name": "Ian McKellen",
+        "character": "Gandalf",
+        "profile": "/5cnnnpnJG6TiYUSS7qgJheUZgnv.jpg"
+      },
+      {
+        "name": "Kate Winslet",
+        "character": "Marigol",
+        "profile": "/cPRq7uH3PIFcHilP15BrMKunink.jpg"
+      },
+      {
+        "name": "Jamie Dornan",
+        "character": "Strider",
+        "profile": "/qmTiAm3LII5moykSriVkJCeysKC.jpg"
+      },
+      {
+        "name": "Leo Woodall",
+        "character": "Halvard",
+        "profile": "/aurLg09FobKlhY3fNLg2xyiNBaZ.jpg"
+      },
+      {
+        "name": "Lee Pace",
+        "character": "Thranduil",
+        "profile": "/eeTc0d2AX1vFYVxZ6Qw7qZpg4Tz.jpg"
+      },
+      {
+        "name": "Elijah Wood",
+        "character": "Frodo Baggins",
+        "profile": "/7UKRbJBNG7mxBl2QQc5XsAh6F8B.jpg"
+      },
+      {
+        "name": "Anya Taylor-Joy",
+        "character": "Seren",
+        "profile": "/qYNofOjlRke2MlJVihmJmEdQI4v.jpg"
+      }
+    ],
+    "runtime": 0,
+    "plot": "Ambientata tra gli eventi de Lo Hobbit e quelli de Il Signore degli Anelli, la storia segue Gandalf e Aragorn nella ricerca di Gollum, nella speranza di scoprire ciò che sa sull'Anello trovato da Bilbo Baggins.",
+    "poster": "/aRtIVdlgVNtvcqFUnuhR3V1RQ7o.jpg",
+    "backdrop": "/aCubFc5ddEzeUVSjkwDAyAfzYnd.jpg",
+    "trailer": "https://www.youtube.com/watch?v=xzusELQ8lJU"
+  },
+  {
     "tmdbId": 1756638,
     "title": "Luxury Frames",
     "originalTitle": "Luxury Frames",
@@ -3710,6 +5622,82 @@
     "plot": "Luxury Frames è un docufilm ambientato tra l’Hotel Santavenere e il Marateale Premio Internazionale , che racconta il cinema oltre la luce dei riflettori.Attraverso le testimonianze di attori e professionisti del settore, il film esplora emozioni, fragilità, ambizioni e rinascite che si nascondono dietro lo spettacolo.Dal silenzio della preparazione fino al red carpet, Luxury Frames mostra il volto più autentico e umano del cinema, sospeso tra successo, vulnerabilità e verità.",
     "poster": "/dnqwXatQOooTOSsJUTbXkAPAwQd.jpg",
     "backdrop": null,
+    "trailer": null
+  },
+  {
+    "tmdbId": 806704,
+    "title": "The Batman: Part II",
+    "originalTitle": "The Batman: Part II",
+    "release": null,
+    "releaseFonte": null,
+    "suggeribile": false,
+    "countries": [
+      "USA"
+    ],
+    "fonteIt": null,
+    "saga": "The Batman - Collezione",
+    "director": "Matt Reeves",
+    "genres": [
+      "Mistero",
+      "Dramma",
+      "Crime"
+    ],
+    "cast": [
+      "Robert Pattinson",
+      "Jeffrey Wright",
+      "Andy Serkis",
+      "Colin Farrell",
+      "Jayme Lawson",
+      "Gil Perez-Abraham",
+      "Scarlett Johansson",
+      "Sebastian Stan"
+    ],
+    "castDetail": [
+      {
+        "name": "Robert Pattinson",
+        "character": "Bruce Wayne / The Batman",
+        "profile": "/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
+      },
+      {
+        "name": "Jeffrey Wright",
+        "character": "Lt. James Gordon",
+        "profile": "/yGcuHGW4glqRpOPxgiCvjcren7F.jpg"
+      },
+      {
+        "name": "Andy Serkis",
+        "character": "Alfred",
+        "profile": "/eNGqhebQ4cDssjVeNFrKtUvweV5.jpg"
+      },
+      {
+        "name": "Colin Farrell",
+        "character": "Oz / The Penguin",
+        "profile": "/5FdalJbrbZ5UCsED5rFrXpvbqJa.jpg"
+      },
+      {
+        "name": "Jayme Lawson",
+        "character": "Bella Reál",
+        "profile": "/1PQmquJ3LRnTnUnut0UZBLZuBuO.jpg"
+      },
+      {
+        "name": "Gil Perez-Abraham",
+        "character": "Officer Martinez",
+        "profile": "/qHSIqXt9uZtrHLv7vhAnQpxcLrw.jpg"
+      },
+      {
+        "name": "Scarlett Johansson",
+        "character": "Gilda Dent",
+        "profile": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
+      },
+      {
+        "name": "Sebastian Stan",
+        "character": "Harvey Dent",
+        "profile": "/v20RLWst39klatsqUgSrwHxhwee.jpg"
+      }
+    ],
+    "runtime": 0,
+    "plot": "",
+    "poster": "/r5fl4aMsmTjgc8DdDqQaM84roWp.jpg",
+    "backdrop": "/4uaHnYDDpUTj0nCg6YqBKab50YW.jpg",
     "trailer": null
   },
   {
