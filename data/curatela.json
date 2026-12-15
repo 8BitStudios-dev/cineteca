@@ -71,12 +71,6 @@
     "perche": "",
     "sezione": "approfondimento"
   },
-  "https://www.screenweek.it/spider-man-beyond-the-spider-verse-ecco-trailer-e-poster/": {
-    "titolo": "Spider-Man: Beyond the Spider-Verse, trailer e poster",
-    "sommario": "Primo sguardo al capitolo conclusivo della trilogia animata di Miles Morales.",
-    "perche": "",
-    "sezione": "notizia"
-  },
   "https://movieplayer.it/news/jesse-eisenberg-non-vuole-parlare-lex-luthor-minacce-morte-ruolo_172371/": {
     "titolo": "Jesse Eisenberg non vuole più parlare di Lex Luthor: \"Minacce di morte per quel ruolo\"",
     "sommario": "In una reunion con Andrew Garfield, Eisenberg ha rifiutato di tornare sull'esperienza in Batman v Superman.",
@@ -149,24 +143,6 @@
     "perche": "",
     "sezione": "notizia"
   },
-  "https://www.screenweek.it/madoka-magica-il-risveglio-di-walpurgis-shaft-e-aniplex-a-lucca-non-abbiamo-mai-voluto-puntare-allhorror/": {
-    "titolo": "Madoka Magica - Il risveglio di Walpurgis, SHAFT e Aniplex: \"Mai puntato all'horror\"",
-    "sommario": "Gli autori raccontano a Lucca Comics come il mondo di Madoka sia nato quasi per caso.",
-    "perche": "",
-    "sezione": "approfondimento"
-  },
-  "https://www.screenweek.it/exit-8-un-tesissimo-horror-liminale-che-integra-bene-il-linguaggio-dei-videogiochi/": {
-    "titolo": "Exit 8: horror liminale che integra il linguaggio dei videogiochi",
-    "sommario": "Genki Kawamura traspone il gioco indie di Kotake Create sovrapponendo forma e contenuto.",
-    "perche": "",
-    "sezione": "notizia"
-  },
-  "https://www.screenweek.it/detective-conan-torna-nei-cinema-italiani-con-langelo-ribelle-dellautostrada/": {
-    "titolo": "Detective Conan, in sala L'angelo ribelle dell'autostrada",
-    "sommario": "Dal 7 al 13 dicembre il 29° film della saga con Eagle Pictures e Yamato Video.",
-    "perche": "",
-    "sezione": "notizia"
-  },
   "https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/": {
     "titolo": "Box office USA: «Zero A.D.» batte Hunger Games con 14 milioni",
     "sommario": "Il dramma biblico di Angel Studios esordisce con 14 milioni da 3.400 sale e supera di poco «Hunger Games: L'alba sulla mietitura», al quarto weekend.",
@@ -190,10 +166,6 @@
     "sommario": "Il film A24 incassa 539mila dollari in sole cinque sale tra New York e Los Angeles, con una media di 108mila a schermo, la più alta dell'anno.",
     "perche": "",
     "sezione": "notizia"
-  },
-  "https://www.hollywoodreporter.com/movies/movie-news/zero-ad-box-office-opening-hunger-games-dunesday-1236775588/": {
-    "sezione": "scarta",
-    "perche": ""
   },
   "https://www.hollywoodreporter.com/movies/movie-news/universal-first-studio-2-billion-2026-domestic-box-office-1236775592/": {
     "titolo": "Universal prima major a superare i 2 miliardi al box office USA 2026",
@@ -249,22 +221,6 @@
     "perche": "",
     "sezione": "notizia"
   },
-  "https://variety.com/2026/film/news/jean-smart-the-family-stone-sequel-production-wraps-1236973548/": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://deadline.com/2026/12/jean-smart-outsider-the-family-stone-sequel-set-1237249170/": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.slashfilm.com/2343667/stephen-king-gothic-horror-series-oscar-winner-adrien-brody-chapelwaite/": {
-    "sezione": "scarta",
-    "perche": ""
-  },
   "https://www.slashfilm.com/2342902/x-men-actor-ian-mckellen-stephen-king-movie-box-office-bomb-apt-pupil/": {
     "titolo": "«Allievo modello»: il flop di McKellen e Singer prima di «X-Men»",
     "sommario": "Due anni prima del successo di «X-Men», Ian McKellen e il regista Bryan Singer firmarono un adattamento da Stephen King che andò male al botteghino.",
@@ -276,10 +232,6 @@
     "sommario": "Il Ceo di Impresa racconta la terza edizione del festival di Lisbona nato con Tribeca Enterprises di Robert De Niro e Jane Rosenthal.",
     "perche": "",
     "sezione": "notizia"
-  },
-  "https://deadline.com/gallery/2026-hollywood-media-deaths-photo-gallery-obituaries/": {
-    "sezione": "scarta",
-    "perche": ""
   },
   "https://www.hollywoodreporter.com/movies/movie-features/how-the-lives-of-others-oscars-gold-1236769981/": {
     "titolo": "«Le vite degli altri»: dalla Stasi all'Oscar per il miglior film internazionale",
@@ -299,10 +251,6 @@
     "perche": "",
     "sezione": "curiosita"
   },
-  "https://www.slashfilm.com/2331433/best-western-movies-based-books-ranked/": {
-    "sezione": "scarta",
-    "perche": ""
-  },
   "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/": {
     "titolo": "Beyond Fest: «Meglio chiudere che promuovere film generati dall'IA»",
     "sommario": "Il festival di Los Angeles annuncia che non darà spazio a opere generate con l'IA, mentre registi come Fincher, Soderbergh e Scorsese ne normalizzano l'uso.",
@@ -320,18 +268,6 @@
     "sommario": "A quasi un anno da «Fuoco e cenere», il destino dei prossimi capitoli della saga di Pandora appare in bilico dopo l'intesa del regista con Skydance.",
     "perche": "",
     "sezione": "notizia"
-  },
-  "https://www.everyeye.it/articoli/anteprima-incubo-resident-evil-veronica-trailer-svela-claire-steve-alfred-ashford-67931.html": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.cineblog.it/post/resident-evil-veronica-remake-capcom": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.everyeye.it/notizie/quando-esce-espansione-resident-evil-requiem-916611.html": {
-    "sezione": "scarta",
-    "perche": ""
   },
   "https://fumettologica.it/2026/12/spider-man-beyond-the-spider-verse-trailer-record/": {
     "titolo": "Beyond the Spider-Verse, il trailer batte il record per un film d'animazione",
@@ -357,35 +293,11 @@
     "perche": "",
     "sezione": "notizia"
   },
-  "https://www.badtaste.it/articoli/assassinio-a-venezia-come-finisce-e-chi-e-il-colpevole-la-spiegazione-del-finale-del-film-con-kenneth-branagh": {
-    "sezione": "scarta",
-    "perche": ""
-  },
   "https://www.badtaste.it/articoli/assassinio-a-venezia-ci-sara-un-seguito-kenneth-branagh-ha-lasciato-un-indizio-sul-futuro-di-poirot": {
     "titolo": "Branagh sul futuro di Poirot: ha già scelto un altro romanzo di Christie",
     "sommario": "Dopo «Assassinio a Venezia», il regista e interprete parla del possibile seguito e indica il romanzo di Agatha Christie che vorrebbe portare al cinema.",
     "perche": "",
     "sezione": "notizia"
-  },
-  "https://www.badtaste.it/articoli/assassinio-a-venezia-dove-e-stato-girato-il-palazzo-del-film-non-si-trova-dove-credi": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.badtaste.it/articoli/di-cosa-parla-una-storia-piu-grande-di-noi-trama-e-cast-della-fiction-di-rai-1-con-fiorello-ambientata-nel-1920": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.badtaste.it/articoli/zelig-on-tutto-sulla-nuova-edizione-ospiti-cast-e-novita-dello-show-comico-stasera-su-italia-1": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.cineblog.it/post/resident-evil-veronica-remake-capcom-dettagli": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.cineblog.it/post/tifa-street-fighter-6-lancio": {
-    "sezione": "scarta",
-    "perche": ""
   },
   "https://movieplayer.it/news/dune-parte-tre-convince-meno-punteggio-rotten-tomatoes-record-negativo_172393/": {
     "titolo": "Dune - Parte tre divide la critica: punteggio più basso della saga su Rotten Tomatoes",
@@ -398,34 +310,6 @@
     "sommario": "Le nomination ridisegnano la corsa agli Oscar: nove candidature per il film di Nolan, una sola per il terzo capitolo di Dune.",
     "perche": "",
     "sezione": "notizia"
-  },
-  "https://www.everyeye.it/notizie/judas-vero-erede-bioshock-trailer-game-awards-divide-fan-916555.html": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.cineblog.it/post/game-awards-2026-trailer-dominanti": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.everyeye.it/notizie/quando-esce-resident-evil-veronica-aggiornamenti-916431.html": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.badtaste.it/articoli/michael-caine-lascia-agli-eredi-un-patrimonio-milionario-a-chi-andra-tutto-e-cosa-ricevera": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.badtaste.it/articoli/resident-evil-arriva-lannuncio-di-capcom-una-nuova-serie-animata-dedicata-alla-saga-horror": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.everyeye.it/notizie/evento-natale-fortnite-infinito-trailer-data-uscita-skin-gratis-916520.html": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.everyeye.it/notizie/codename-rain-annunciato-gioco-papa-resident-evil-autori-stellar-blade-916230.html": {
-    "sezione": "scarta",
-    "perche": ""
   },
   "https://www.screenweek.it/a-knight-of-the-seven-kingdoms-il-trailer-della-seconda-stagione/": {
     "sezione": "scarta",
@@ -455,33 +339,17 @@
     "sezione": "scarta",
     "perche": ""
   },
-  "https://www.cineblog.it/post/final-fantasy-vii-rebirth-requisiti-pc": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://movieplayer.it/news/knight-seven-kingdoms-2-trailer-nuova-avventura-dunk-egg_172404/": {
-    "sezione": "scarta",
-    "perche": ""
-  },
   "https://www.cineblog.it/post/five-decembers-film-guadagnino-chalamet": {
     "titolo": "Guadagnino e Chalamet di nuovo insieme per «Five Decembers»",
     "sommario": "L'annuncio dell'11 dicembre riunisce il regista e l'attore in un nuovo film, che ha subito attirato l'attenzione del settore.",
     "perche": "",
     "sezione": "notizia"
   },
-  "https://www.badtaste.it/articoli/ballando-con-le-stelle-loretta-goggi-si-candida-svela-il-ruolo-che-vorrebbe-nel-cast-di-milly-carlucci": {
-    "sezione": "scarta",
-    "perche": ""
-  },
   "https://movieplayer.it/news/werwulf-prime-reazioni-nuovo-horror-robert-eggers-film-malvagio-2026_172388/": {
     "titolo": "Werwulf di Eggers, prime reazioni: «Il film più malvagio e disturbante del 2026»",
     "sommario": "Il nuovo horror ambientato nell'Inghilterra del XIV secolo viene descritto dalla stampa come brutale, visivamente magnifico e disturbante.",
     "perche": "",
     "sezione": "notizia"
-  },
-  "https://www.badtaste.it/articoli/the-wolf-of-wall-street-dove-e-stato-girato-le-location-italiane-del-film-con-leonardo-dicaprio": {
-    "sezione": "scarta",
-    "perche": ""
   },
   "https://www.screenweek.it/mars-attacks-30-anni-fa-tim-burton-distruggeva-il-sogno-americano/": {
     "titolo": "«Mars Attacks!» a 30 anni: Burton e la satira del sogno americano",
@@ -501,22 +369,6 @@
     "perche": "",
     "sezione": "notizia"
   },
-  "https://www.everyeye.it/notizie/sorpresa-the-game-awards-capcom-annuncia-ace-attorney-916423.html": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.badtaste.it/articoli/brenda-lodigiani-presenta-il-nuovo-oscar-della-comicita-italiana-nomination-categorie-e-protagonisti": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.everyeye.it/notizie/8-castlevania-storia-classifica-definitiva-capolavori-konami-911133.html": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.cineblog.it/post/kingdom-hearts-4-mondi-disney-confermati": {
-    "sezione": "scarta",
-    "perche": ""
-  },
   "https://www.screenweek.it/il-corsetto-e-uno-di-quei-gioelli-che-non-potete-assolutamente-perdervi/": {
     "titolo": "«Il corsetto» di Louis Clichy arriva in sala",
     "sommario": "Il film di Louis Clichy è un coming of age che, secondo ScreenWeek, sa commuovere, far ridere e far riflettere insieme.",
@@ -535,23 +387,11 @@
     "perche": "",
     "sezione": "approfondimento"
   },
-  "https://www.everyeye.it/notizie/the-witcher-4-trailer-tga-2026-game-no-916376.html": {
-    "sezione": "scarta",
-    "perche": ""
-  },
   "https://movieplayer.it/news/james-cameron-firma-accordo-skydance-arrivo-due-nuovi-colossal-cinema_172403/": {
     "titolo": "Cameron firma con Skydance: in arrivo almeno due nuovi colossal",
     "sommario": "Con Lightstorm il regista di Titanic e Avatar siglia un accordo esclusivo con la società di David Ellison, che copre cinema e televisione.",
     "perche": "",
     "sezione": "notizia"
-  },
-  "https://www.cineblog.it/post/the-duskbloods-prezzo-edizioni": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.everyeye.it/notizie/premi-vinto-gta-6-game-awards-record-assoluto-916268.html": {
-    "sezione": "scarta",
-    "perche": ""
   },
   "https://www.cineblog.it/post/spider-man-beyond-spider-verse-giugno-2027": {
     "titolo": "Spider-Man: Beyond the Spider-Verse, finale della trilogia animata il 16 giugno 2027",
@@ -559,38 +399,10 @@
     "perche": "",
     "sezione": "notizia"
   },
-  "https://www.everyeye.it/notizie/gta-6-scovare-rarissima-truffade-thrax-come-registrarla-914794.html": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.cineblog.it/post/path-of-exile-2-gratis-lancio": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.cineblog.it/post/witcher-4-doppiaggio-italiano-tga-2026": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.cineblog.it/post/the-white-lotus-stagione-4-cast-finale": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.cineblog.it/post/walking-dead-daryl-dixon-stagione-4-finale": {
-    "sezione": "scarta",
-    "perche": ""
-  },
-  "https://www.cineblog.it/post/controller-doomsday-edition-nacon": {
-    "sezione": "scarta",
-    "perche": ""
-  },
   "https://www.cineblog.it/post/quasimodo-anima-parigi-netflix-richet": {
     "titolo": "«Quasimodo. L'anima di Parigi»: il passo falso di Richet su Netflix",
     "sommario": "Il film di Jean-François Richet con Vincent Cassel delude, nonostante un budget di 30 milioni e la trasformazione fisica dell'attore.",
     "perche": "",
     "sezione": "approfondimento"
-  },
-  "https://www.cineblog.it/post/lord-of-the-rings-legolas-game-crystal-dynamics": {
-    "sezione": "scarta",
-    "perche": ""
   }
 }

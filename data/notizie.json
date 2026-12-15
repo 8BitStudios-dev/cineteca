@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-14T06:18:00.104Z",
+  "aggiornato": "2026-12-15T07:01:38.283Z",
   "curatela": true,
   "fonti": [
     "BadTaste",
@@ -18,16 +18,16 @@
     "The Guardian"
   ],
   "segnalazioniPrevendita": [],
-  "apertura": "https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/",
+  "apertura": "https://movieplayer.it/news/avengers-doomsday-magneto-sfida-dottor-destino-nuovo-video_172446/",
   "ultime": [
-    "https://www.cineblog.it/post/signore-anelli-legolas-videogioco-crystal-dynamics",
-    "https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/",
-    "https://www.badtaste.it/articoli/assassinio-a-venezia-ci-sara-un-seguito-kenneth-branagh-ha-lasciato-un-indizio-sul-futuro-di-poirot",
-    "https://deadline.com/2026/12/indie-film-box-office-the-debut-best-limited-opening-2026-1237249119/",
-    "https://www.hollywoodreporter.com/movies/movie-news/universal-first-studio-2-billion-2026-domestic-box-office-1236775592/",
-    "https://www.hollywoodreporter.com/movies/movie-news/dunesday-box-office-avengers-dune-theaters-1236774843/",
-    "https://www.cineblog.it/post/scarpe-rotte-film-roberta-torre",
-    "https://www.hollywoodreporter.com/movies/movie-news/tribeca-lisboa-fest-co-founder-indie-filmmaking-polarized-world-1236775428/"
+    "https://www.cineblog.it/post/fine-oak-street-blu-ray-4k-uhd",
+    "https://www.badtaste.it/articoli/giuliano-taviani-e-carmelo-travia-firmano-la-colonna-sonora-di-nella-gioia-e-nel-dolore-di-ozpetek",
+    "https://www.everyeye.it/notizie/quando-uscira-remake-resident-evil-zero-ultime-indiscrezioni-noto-leaker-916785.html",
+    "https://www.screenweek.it/il-signore-degli-anelli-la-caccia-a-gollum-il-teaser-trailer-del-film-di-andy-serkis/",
+    "https://www.badtaste.it/articoli/il-signore-degli-anelli-caccia-a-gollum-il-primo-trailer-svela-lerede-dellaragorn-di-viggo-mortensen",
+    "https://www.cineblog.it/post/cinema-pellicola-libro-risuleo",
+    "https://www.cineblog.it/post/guerrilha-asfalto-edgar-pera",
+    "https://www.cineblog.it/post/laceno-oro-film-festival-51-shanghai-daughter"
   ],
   "temi": [
     {
@@ -35,16 +35,16 @@
       "tipo": "film",
       "filmId": null,
       "tmdbId": 1003596,
-      "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "backdrop": "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
       "poster": "/6uOkzW0gF1ANWz2flhwXfTUQuLY.jpg",
       "anno": "2026",
       "quante": 4,
       "testate": 2,
       "link": [
-        "https://movieplayer.it/news/avengers-secret-wars-due-star-marvel-annunciano-ritorno_172409/",
-        "https://movieplayer.it/news/avengers-doomsday-fratelli-russo-non-vogliono-spoiler-segreti-pubblico_172378/",
-        "https://movieplayer.it/news/avengers-doomsday-teoria-wanda-streghe-latveriane-fan-prima-uscita_172375/",
-        "https://www.slashfilm.com/2340585/avengers-doomsday-clip-gambit-beast-x-men/"
+        "https://movieplayer.it/news/avengers-doomsday-magneto-sfida-dottor-destino-nuovo-video_172446/",
+        "https://www.everyeye.it/notizie/fortnite-accoglie-doctor-doom-regala-teaser-esclusivo-avengers-doomsday-916722.html",
+        "https://movieplayer.it/news/avengers-doomsday-fratelli-russo-facile-affrontare-morti-personaggi_172450/",
+        "https://movieplayer.it/news/avengers-secret-wars-due-star-marvel-annunciano-ritorno_172409/"
       ]
     },
     {
@@ -56,28 +56,72 @@
       "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
       "anno": "2026",
       "quante": 4,
-      "testate": 4,
+      "testate": 3,
       "link": [
-        "https://www.screenweek.it/dune-parte-tre-il-videomapping-illumina-il-golfo-di-napoli/",
+        "https://www.screenweek.it/dune-parte-tre-la-trilogia-si-chiude-con-uno-spettacolo-greve-e-monumentale/",
         "https://fumettologica.it/2026/12/dune-parte-tre-recensione-film/",
-        "https://movieplayer.it/news/dune-parte-tre-convince-meno-punteggio-rotten-tomatoes-record-negativo_172393/",
+        "https://www.screenweek.it/dune-parte-tre-il-videomapping-illumina-il-golfo-di-napoli/",
         "https://www.cineblog.it/post/golden-globe-2027-nomination-sorprese"
       ]
     },
     {
-      "soggetto": "Spider-Man: Brand New Day",
+      "soggetto": "Resident Evil",
       "tipo": "film",
-      "filmId": "tmdb-969681",
-      "tmdbId": 969681,
-      "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-      "poster": "/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
+      "filmId": "cs-68600",
+      "tmdbId": 1423191,
+      "backdrop": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+      "poster": "/D8rnntI88rgzWKDK2yuxm25HTQ.jpg",
       "anno": "2026",
-      "quante": 3,
-      "testate": 3,
+      "quante": 2,
+      "testate": 2,
       "link": [
-        "https://www.screenweek.it/spider-man-beyond-the-spider-verse-ecco-trailer-e-poster/",
-        "https://fumettologica.it/2026/12/spider-man-beyond-the-spider-verse-trailer-record/",
-        "https://www.cineblog.it/post/spider-man-beyond-spider-verse-giugno-2027"
+        "https://www.cineblog.it/post/resident-evil-requiem-espansione-data",
+        "https://movieplayer.it/news/resident-evil-video-dietro-quinte-mostra-inquietanti-creature_172449/"
+      ]
+    },
+    {
+      "soggetto": "Robert Downey Jr.",
+      "tipo": "attore",
+      "filmId": null,
+      "tmdbId": null,
+      "backdrop": null,
+      "poster": null,
+      "anno": null,
+      "quante": 2,
+      "testate": 2,
+      "link": [
+        "https://www.badtaste.it/articoli/robert-downey-jr-il-no-a-marvel-su-iron-man-quella-frase-su-tony-stark-che-cambio-tutto-nel-film",
+        "https://movieplayer.it/news/iron-man-gwyneth-paltrow-robert-downey-jr-strappava-sceneggiatura_172390/"
+      ]
+    },
+    {
+      "soggetto": "Quentin Tarantino",
+      "tipo": "regista",
+      "filmId": null,
+      "tmdbId": null,
+      "backdrop": null,
+      "poster": null,
+      "anno": null,
+      "quante": 2,
+      "testate": 2,
+      "link": [
+        "https://movieplayer.it/news/quentin-tarantino-attacca-divi-hollywood-oggi-impossibile-veri-uomini_172442/",
+        "https://www.badtaste.it/articoli/quentin-tarantino-celebra-i-divi-della-vecchia-hollywood-e-lancia-una-provocazione-non-ci-sono-piu-uomini-cosi"
+      ]
+    },
+    {
+      "soggetto": "Il Signore degli Anelli - La caccia a Gollum",
+      "tipo": "film",
+      "filmId": null,
+      "tmdbId": 1090869,
+      "backdrop": "/aCubFc5ddEzeUVSjkwDAyAfzYnd.jpg",
+      "poster": "/dZIj0MxV54VLf39RaD4xjzjjLOY.jpg",
+      "anno": "2026",
+      "quante": 2,
+      "testate": 2,
+      "link": [
+        "https://www.cineblog.it/post/signore-anelli-legolas-videogioco-crystal-dynamics",
+        "https://www.everyeye.it/notizie/cosa-aspettiamo-signore-anelli-legolas-vogliamo-nemesis-system-916629.html"
       ]
     },
     {
@@ -94,206 +138,294 @@
         "https://variety.com/2026/film/news/robert-pattinson-james-bond-christina-ricci-misogynistic-1236973531/",
         "https://www.badtaste.it/articoli/james-bond-robert-pattinson-parla-del-suo-futuro-da-007-e-ammette-non-mi-sembra-ancora-reale"
       ]
+    },
+    {
+      "soggetto": "Spider-Man: Brand New Day",
+      "tipo": "film",
+      "filmId": "tmdb-969681",
+      "tmdbId": 969681,
+      "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+      "poster": "/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
+      "anno": "2026",
+      "quante": 2,
+      "testate": 2,
+      "link": [
+        "https://fumettologica.it/2026/12/spider-man-beyond-the-spider-verse-trailer-record/",
+        "https://www.cineblog.it/post/spider-man-beyond-spider-verse-giugno-2027"
+      ]
     }
   ],
   "radar": [],
   "libreria": [],
   "approfondimenti": [
+    "https://movieplayer.it/news/denis-villeneuve-non-paura-dirigere-nuovo-james-bond-libero_172443/",
+    "https://www.badtaste.it/articoli/merv-spiegazione-del-finale-il-cane-muore-la-verita-sul-destino-del-cucciolo-di-russ-e-anna",
+    "https://www.badtaste.it/articoli/la-legge-dei-piu-forti-come-finisce-il-film-con-naomie-harris-la-verita-su-malone-e-il-futuro-di-alicia",
     "https://www.hollywoodreporter.com/movies/movie-features/julianne-moore-second-timers-oscars-club-1236775223/",
-    "https://variety.com/2026/film/features/jordan-firstman-guitarricadelafuente-gay-club-kid-conservative-la-bola-negra-1236965954/",
-    "https://www.screenweek.it/il-caso-marie-claire-donne-sotto-accusa-per-i-loro-diritti/",
-    "https://www.screenweek.it/madoka-magica-il-risveglio-di-walpurgis-dante-tiziano-e-il-futurismo-nel-nuovo-film-di-shaft/",
-    "https://www.screenweek.it/loretta-goggi-torna-al-cinema-con-il-mio-nemico-immaginario-avevo-deciso-di-non-fare-piu-niente/",
-    "https://www.screenweek.it/madoka-magica-il-risveglio-di-walpurgis-shaft-e-aniplex-a-lucca-non-abbiamo-mai-voluto-puntare-allhorror/"
+    "https://www.badtaste.it/recensioni/i-swear-la-recensione-ritrovare-una-voce-per-abitare-il-mondo",
+    "https://variety.com/2026/film/features/jordan-firstman-guitarricadelafuente-gay-club-kid-conservative-la-bola-negra-1236965954/"
   ],
   "curiosita": [
+    "https://www.cineblog.it/post/gta-vi-game-awards-2026-otto-premi",
+    "https://www.slashfilm.com/2337601/top-gun-stunt-pilot-real-life-astronaut-scott-altman/",
     "https://www.slashfilm.com/2341917/top-gun-cameo-real-navy-admiral-viper-pete-pettigrew/",
     "https://www.everyeye.it/notizie/personaggio-interpreta-lady-gaga-the-witcher-4-916290.html",
     "https://www.cineblog.it/post/elizabeth-debicki-attrice-carriera",
-    "https://movieplayer.it/news/godzilla-x-kong-supernova-quale-kaiju-dietro-primo-trailer_172370/",
-    "https://www.slashfilm.com/2337904/doctor-doom-marvel-comics-tradition-change-mcu-forever-mephisto/",
-    "https://www.cineblog.it/post/amanda-seyfried-documentario-elizabeth-holmes"
+    "https://movieplayer.it/news/godzilla-x-kong-supernova-quale-kaiju-dietro-primo-trailer_172370/"
   ],
   "passato": [
     "https://www.slashfilm.com/2342902/x-men-actor-ian-mckellen-stephen-king-movie-box-office-bomb-apt-pupil/",
-    "https://www.hollywoodreporter.com/movies/movie-features/how-the-lives-of-others-oscars-gold-1236769981/",
+    "https://www.screenweek.it/mars-attacks-30-anni-fa-tim-burton-distruggeva-il-sogno-americano/",
     "https://www.slashfilm.com/2343275/top-gun-director-tony-scott-nearly-fired-volleyball-scene/",
-    "https://www.screenweek.it/mars-attacks-30-anni-fa-tim-burton-distruggeva-il-sogno-americano/"
+    "https://www.badtaste.it/articoli/the-wolf-of-wall-street-e-tratto-da-una-storia-vera-cosa-ce-dietro-il-film-con-leonardo-dicaprio"
   ],
   "altre": [
-    "https://www.screenweek.it/sonic-4-il-film-trailer-ufficiale-del-nuovo-capitolo/",
-    "https://www.screenweek.it/mary-anning-cacciatrice-di-fossili-il-trailer-ufficiale-del-film/",
+    "https://movieplayer.it/news/megan-fox-michele-morrone-insieme-divano-primo-teaaser-corto-erotico_172445/",
+    "https://movieplayer.it/news/avatar-4-futuro-film-incerto-dopo-accordo-james-cameron-skydance_172408/",
+    "https://www.cineblog.it/post/paper-tiger-film-scorsese-james-gray",
+    "https://www.cineblog.it/post/ace-attorney-next-chapter-game-awards-2026",
     "https://www.screenweek.it/dragon-trainer-2-il-trailer-ufficiale-del-film/",
     "https://www.screenweek.it/balle-spaziali-un-nuovo-sforzo-il-trailer-del-sequel/",
-    "https://www.screenweek.it/i-simpson-vs-il-futuro-il-film-il-trailer-ufficiale/",
-    "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/",
-    "https://www.screenweek.it/il-corsetto-e-uno-di-quei-gioelli-che-non-potete-assolutamente-perdervi/",
-    "https://www.badtaste.it/articoli/the-wolf-of-wall-street-e-tratto-da-una-storia-vera-cosa-ce-dietro-il-film-con-leonardo-dicaprio",
-    "https://www.cineblog.it/post/quasimodo-anima-parigi-netflix-richet",
-    "https://www.badtaste.it/articoli/sei-mai-stata-sulla-luna-dove-e-stato-girato-il-film-con-raoul-bova-non-tutte-le-scene-sono-in-puglia"
+    "https://www.everyeye.it/notizie/the-witcher-4-personaggio-interpreta-travis-fimmel-916637.html",
+    "https://www.cineblog.it/post/commedia-italiana-cinema-bianco-nero",
+    "https://www.cineblog.it/post/documentario-liberta-iran-all-my-sisters-ridf",
+    "https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/"
   ],
   "accaddeOggi": [
     {
-      "tmdbId": 330459,
-      "titolo": "Rogue One: A Star Wars Story",
-      "originale": "Rogue One: A Star Wars Story",
+      "tmdbId": 345920,
+      "titolo": "Collateral Beauty",
+      "originale": "Collateral Beauty",
       "anno": "2016",
       "anniFa": 10,
-      "data": "2016-12-14",
-      "poster": "/mAFxtF1STaqs4Qu2OkH7rEhCrQB.jpg",
-      "backdrop": "/6t8ES1d12OzWyCGxBeDYLHoaDrT.jpg",
-      "voto": 7.5,
-      "votanti": 17106,
-      "generi": [
-        "Azione",
-        "Avventura",
-        "Fantascienza"
-      ],
-      "trama": "Rogue One: A Star Wars Story è il primo capitolo di una nuova avventurosa serie cinematografica che esplora i personaggi e gli eventi che ruotano intorno alla saga di Guerre Stellari. Il film racconta la storia di un imp",
-      "approssimato": false,
-      "filmId": null
-    },
-    {
-      "tmdbId": 453,
-      "titolo": "A Beautiful Mind",
-      "originale": "A Beautiful Mind",
-      "anno": "2001",
-      "anniFa": 25,
-      "data": "2001-12-14",
-      "poster": "/bsVAjDLllFLEkuS1HwU96bbvkw5.jpg",
-      "backdrop": "/hCJFWTPghXCwwSpvPpAoIB8318Q.jpg",
-      "voto": 7.9,
-      "votanti": 11690,
+      "data": "2016-12-15",
+      "poster": "/vgetZfIJw3NhTE9LNplbR6tUEJE.jpg",
+      "backdrop": "/iovi35nPfjbYTw2gRo7uImWblRU.jpg",
+      "voto": 7.2,
+      "votanti": 5674,
       "generi": [
         "Dramma",
         "Romance"
       ],
-      "trama": "Il film si ispira alla vita di John Forbes Nash Jr. Di origini medio borghesi, Forbes nacque in una piccola città della Virginia occidentale il 13 giugno 1928 e, per oltre cinquant'anni è stato considerato un mito negli ",
+      "trama": "Dopo aver subito una grave perdita, un manager della pubblicità di New York perde ogni interesse per la vita che conduceva. Mentre i suoi amici preoccupati tentano disperatamente di ristabilire un contatto, lui cerca ris",
       "approssimato": false,
       "filmId": null
     },
     {
-      "tmdbId": 1402,
-      "titolo": "La ricerca della felicità",
-      "originale": "The Pursuit of Happyness",
-      "anno": "2006",
-      "anniFa": 20,
-      "data": "2006-12-14",
-      "poster": "/jAPWniIzOPWeKvnaPuGEXBF9iP4.jpg",
-      "backdrop": "/5jhG1lTgV0MS6tDkBMQSSitttTT.jpg",
-      "voto": 7.9,
-      "votanti": 11115,
+      "tmdbId": 10730,
+      "titolo": "King Kong",
+      "originale": "King Kong",
+      "anno": "1976",
+      "anniFa": 50,
+      "data": "1976-12-15",
+      "poster": "/6iSU6sfjQ2fT0wcL3AqruXErVw1.jpg",
+      "backdrop": "/iRSRs1RRIXzYt7geifmSeg7qCdr.jpg",
+      "voto": 6.3,
+      "votanti": 987,
       "generi": [
-        "Dramma"
+        "Avventura",
+        "Horror"
       ],
-      "trama": "Il trentenne Chris Gardner, ragazzo padre, vive di stenti in un bagno della stazione ferroviaria di San Francisco col figlio piccolo. Deciso a diventare qualcuno, alla fine l'uomo riuscirà a ottenere fama e fortuna.",
+      "trama": "Una spedizione organizzata da una compagnia petrolifera alla ricerca di nuovi giacimenti di petrolio trova un gigantesco scimmione in un’isola dov’è venerato come un dio. Portato a New York fa più o meno le stesse cose d",
       "approssimato": false,
       "filmId": null
     },
     {
-      "tmdbId": 65754,
-      "titolo": "Millennium - Uomini che odiano le donne",
-      "originale": "The Girl with the Dragon Tattoo",
+      "tmdbId": 76758,
+      "titolo": "I fiori della guerra",
+      "originale": "金陵十三釵",
       "anno": "2011",
       "anniFa": 15,
-      "data": "2011-12-14",
-      "poster": "/oIfnXfKGbpfLDNYdZfce0SGGEWW.jpg",
-      "backdrop": "/dNFbrnF0mIBm0rClbfEFWTtsgMP.jpg",
+      "data": "2011-12-15",
+      "poster": "/t5NxnOt29TEIMDF16Btn5YrKBrI.jpg",
+      "backdrop": "/ca0a79cbCGWJdan3SEBKkQBSwKi.jpg",
       "voto": 7.4,
-      "votanti": 7997,
+      "votanti": 956,
       "generi": [
-        "Thriller",
-        "Crime",
-        "Mistero"
+        "Dramma",
+        "Storia",
+        "Guerra"
       ],
-      "trama": "Mikael Blomkvist è un giornalista celebre per il suo impegno e per una condanna di diffamazione, collezionata dopo aver attentato alla reputazione di un infido uomo d'affari. La sua scrupolosità zelante e il suo recente ",
+      "trama": "Narra di un impresario di pompe funebri, il quale arriva in Cina, nel 1937, per seppellire un prete. Ha però la sfortuna di arrivare in concomitanza con le forze Giapponesi, le quali tentano di conquistare il territorio.",
       "approssimato": false,
       "filmId": null
     },
     {
-      "tmdbId": 1903,
-      "titolo": "Vanilla Sky",
-      "originale": "Vanilla Sky",
-      "anno": "2001",
-      "anniFa": 25,
-      "data": "2001-12-14",
-      "poster": "/3o0D6U0n3nFDDSqf5ZSFUw1Tvkc.jpg",
-      "backdrop": "/wwLufumafJojc59hgIamHyJSTO9.jpg",
-      "voto": 6.8,
-      "votanti": 5020,
+      "tmdbId": 354216,
+      "titolo": "The Devil's Candy",
+      "originale": "The Devil's Candy",
+      "anno": "2016",
+      "anniFa": 10,
+      "data": "2016-12-15",
+      "poster": "/tW5oymYOrPJOHcLirjPp6zoMmc6.jpg",
+      "backdrop": "/lcix4ZjVsO7YqHohmk0QLcJRRl5.jpg",
+      "voto": 6.3,
+      "votanti": 750,
       "generi": [
-        "Mistero",
-        "Romance",
-        "Fantascienza"
-      ],
-      "trama": "David Aames è un uomo davvero fortunato. È giovane, è bello ed è ricco, essendo l'erede di un impero editoriale. È abituato a ottenere ciò che vuole quando vuole, finché un giorno non incontra Sofia, che scompare quando ",
-      "approssimato": false,
-      "filmId": null
-    },
-    {
-      "tmdbId": 2486,
-      "titolo": "Eragon",
-      "originale": "Eragon",
-      "anno": "2006",
-      "anniFa": 20,
-      "data": "2006-12-14",
-      "poster": "/x67bjXBWxnuUEbNbKBUoBsf2vUN.jpg",
-      "backdrop": "/2GB3sdsWn3drlkwGMMNQ3KFNbIV.jpg",
-      "voto": 5.1,
-      "votanti": 3573,
-      "generi": [
-        "Fantasy",
-        "Azione",
-        "Avventura",
-        "Famiglia"
-      ],
-      "trama": "Nel mondo fantastico di Alagaësia, popolato da nani, elfi e creaturte misteriose, vive il giovane e valoroso Eragon con la sua amica, una dragonessa di nome Saphira. I due riescono a comunicare tramite il pensiero. Erago",
-      "approssimato": false,
-      "filmId": null
-    },
-    {
-      "tmdbId": 681,
-      "titolo": "Agente 007 - Una cascata di diamanti",
-      "originale": "Diamonds Are Forever",
-      "anno": "1971",
-      "anniFa": 55,
-      "data": "1971-12-14",
-      "poster": "/iHhbsC39Y3FYaIne9Rqp7AIpgel.jpg",
-      "backdrop": "/pyTDtQCn5sG8gi2zkM5ZylSNmtJ.jpg",
-      "voto": 6.4,
-      "votanti": 2535,
-      "generi": [
-        "Azione",
+        "Horror",
         "Thriller"
       ],
-      "trama": "Il comandante James Bond, alias agente 007 del servizio segreto inglese, ha appena portato a termine una difficile missione, che subito gli viene affidato il compito di scoprire gli organizzatori e le ragioni di una mist",
+      "trama": "Un tormentato pittore e la sua famiglia comprano la loro casa dei sogni nelle campagne del Texas. Ben presto, scopriranno come l'abitazione abbia un misterioso passato oscuro e un ex inquilino voglia qualcosa di più che ",
       "approssimato": false,
       "filmId": null
     },
     {
-      "tmdbId": 55301,
-      "titolo": "Alvin Superstar 3 - Si salvi chi può!",
-      "originale": "Alvin and the Chipmunks: Chipwrecked",
-      "anno": "2011",
-      "anniFa": 15,
-      "data": "2011-12-14",
-      "poster": "/79YXEKWQflVbCndeUVHY3Fms3H0.jpg",
-      "backdrop": "/j8M9FjI1seC6OmUluDGkOZIwZt.jpg",
-      "voto": 5.7,
-      "votanti": 2425,
+      "tmdbId": 9656,
+      "titolo": "Black Christmas - Un Natale rosso sangue",
+      "originale": "Black Christmas",
+      "anno": "2006",
+      "anniFa": 20,
+      "data": "2006-12-15",
+      "poster": "/de7ca1V0CLkWnCySrZWgnwT2EiV.jpg",
+      "backdrop": "/zhRCgJJqNyMV3GZjk5YX61IV7SU.jpg",
+      "voto": 5.2,
+      "votanti": 641,
       "generi": [
-        "Commedia",
-        "Fantasy",
-        "Famiglia",
-        "Musica",
-        "Animazione"
+        "Horror",
+        "Mistero"
       ],
-      "trama": "In questo terzo episodio vedremo i Chipmunks impegnati in un’avventura grandiosa e spettacolare: in ALVIN SUPERSTAR 3. SI SALVI CHI PUO’, i Chipmunks e le Chipettes trasformano una lussuosa nave da crociera in una person",
+      "trama": "Mentre si preparano a festeggiare il Natale, le ragazze di una confraternita studentesca sono prese di mira da un maniaco che le perseguita con telefonate oscene. Non visto, il mostro si installa nella soffitta e miete l",
+      "approssimato": false,
+      "filmId": null
+    },
+    {
+      "tmdbId": 42435,
+      "titolo": "Natale a New York",
+      "originale": "Natale a New York",
+      "anno": "2006",
+      "anniFa": 20,
+      "data": "2006-12-15",
+      "poster": "/leRNWKJJevN5Hug6Z8KyWM1ZPPz.jpg",
+      "backdrop": "/5APqNzAYmpDnMpDIr8z5g8rbKl4.jpg",
+      "voto": 5,
+      "votanti": 542,
+      "generi": [
+        "Commedia"
+      ],
+      "trama": "Lillo, ex pianista di piano bar, ha sposato una donna ricchissima che lo lega con un contratto matrimoniale che alla prima infedeltà lo rigetterebbe sul lastrico. Ritrova però un giorno Barbara, una vecchia fiamma molto ",
+      "approssimato": false,
+      "filmId": null
+    },
+    {
+      "tmdbId": 28162,
+      "titolo": "Scala al paradiso",
+      "originale": "A Matter of Life and Death",
+      "anno": "1946",
+      "anniFa": 80,
+      "data": "1946-12-15",
+      "poster": "/q7j08Db8kqhXk99JdFMAehASfzG.jpg",
+      "backdrop": "/bY7DvsYsAODykqUJfkPZA3BHKOd.jpg",
+      "voto": 7.8,
+      "votanti": 502,
+      "generi": [
+        "Romance",
+        "Fantasy",
+        "Dramma"
+      ],
+      "trama": "Un pilota della Raf abbattuto si salva per miracolo, ma ha continui mancamenti in cui sogna che un inviato celeste lo viene a prelevare per portarlo, attraverso una lunga scala, in Paradiso. Durante l'ultima crisi, la pi",
+      "approssimato": false,
+      "filmId": null
+    },
+    {
+      "tmdbId": 430,
+      "titolo": "Uno, due, tre!",
+      "originale": "One, Two, Three",
+      "anno": "1961",
+      "anniFa": 65,
+      "data": "1961-12-15",
+      "poster": "/9yrA7VOmeGmsMF6xPT9Ioic9PeI.jpg",
+      "backdrop": "/4safDVSZx7a4I1TQoSyz6E1agzM.jpg",
+      "voto": 7.5,
+      "votanti": 447,
+      "generi": [
+        "Commedia"
+      ],
+      "trama": "Una commedia sulla guerra fredda dal ritmo indiavolato, che dipinge la Berlino divisa dal muro e lo scontro tra comunismo e capitalismo, evidenziando le magagne di entrambi i sistemi facendo ridere dall'inizio alla fine,",
       "approssimato": false,
       "filmId": null
     }
   ],
   "trailer": [
+    {
+      "tmdbId": 1421967,
+      "imdbId": "tt29122074",
+      "title": "Cambiare l'acqua ai fiori",
+      "originalTitle": "Changer l'Eau des Fleurs",
+      "release": "2027-01-05",
+      "releaseFonte": "IT",
+      "genres": [
+        "Dramma"
+      ],
+      "countries": [
+        "Francia",
+        "Italia",
+        "Belgio"
+      ],
+      "runtime": 132,
+      "plot": "Violette Toussaint è la guardiana di un cimitero. Passanti e clienti abituali vanno a riscaldarsi nella sua casa, dove risate e lacrime si mescolano tra una tazza di caffè e l'altra. La sua routine quotidiana è scandita dalle loro confidenze. Un giorno, un uomo bussa alla sua porta. Si chiama Julien Seul ed è un commissario di polizia che ha delle domande su una coppia che riposa nel cimitero. La sua indagine ha inizio e i legami tra i vivi e i morti vengono alla luce, e alcune anime che si pensavano oscure si rivelano luminose.",
+      "tagline": null,
+      "poster": "/25eenKeAqHEMwwrvigDUfgnMqko.jpg",
+      "backdrop": "/oRUgzet7d766zTfYZBSjrI3Op59.jpg",
+      "director": "Jean-Pierre Jeunet",
+      "cast": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts",
+        "Melvil Poupaud",
+        "Anouk Grinberg",
+        "Sergio Castellitto"
+      ],
+      "castDetail": [
+        {
+          "name": "Leïla Bekhti",
+          "character": "Violette Toussaint",
+          "profile": "/5ww2aTFrhAnQk3a0eb5VejtD7Xg.jpg"
+        },
+        {
+          "name": "Matthias Schoenaerts",
+          "character": "Philippe Toussaint",
+          "profile": "/9mRssCj4si6f6IF3nJ2RB5w0J7g.jpg"
+        },
+        {
+          "name": "Melvil Poupaud",
+          "character": "Julien Seul",
+          "profile": "/kp2jRKCymgFOPhCCQziXXH7JRGO.jpg"
+        },
+        {
+          "name": "Anouk Grinberg",
+          "character": "Célia",
+          "profile": "/eEEWwo9n2uFKEKxGsyPWBHQXJAS.jpg"
+        },
+        {
+          "name": "Sergio Castellitto",
+          "character": "Sasha",
+          "profile": "/uq5xz7kinzgdclGOcechgfPBgYC.jpg"
+        },
+        {
+          "name": "Alban Lenoir",
+          "character": "Swan Letellier",
+          "profile": "/jOWPgqzpvsaxzgBNzDqs2RR5jI6.jpg"
+        },
+        {
+          "name": "Philippe Uchan",
+          "character": "Père Toussaint",
+          "profile": "/sBfrwOm7wgJgitDdhLX6zHPYKR1.jpg"
+        },
+        {
+          "name": "Dominique Pinon",
+          "character": "",
+          "profile": "/rIPUhNwGSglgKLgMQWz0JNCqIzf.jpg"
+        }
+      ],
+      "tmdbRating": 6.8,
+      "tmdbVotes": 45,
+      "popularity": 7.707,
+      "trailer": "https://www.youtube.com/watch?v=4iSUarMy61c",
+      "youtube": "4iSUarMy61c",
+      "trailerTipo": "Trailer",
+      "trailerLingua": "it",
+      "trailerPubblicato": "2026-12-14T13:34:14.000Z",
+      "origine": "in arrivo"
+    },
     {
       "tmdbId": 1003596,
       "imdbId": "tt21357150",
@@ -364,9 +496,9 @@
           "profile": "/a8a9U00KL2JJkkekzhNnueIGKKF.jpg"
         }
       ],
-      "tmdbRating": 7.8,
-      "tmdbVotes": 30,
-      "popularity": 379.3385,
+      "tmdbRating": 7.805,
+      "tmdbVotes": 41,
+      "popularity": 410.705,
       "trailer": "https://www.youtube.com/watch?v=_VpZAoZrxyU",
       "youtube": "_VpZAoZrxyU",
       "trailerTipo": "Teaser",
@@ -443,9 +575,9 @@
           "profile": "/nL9ZdnI50y1yRVvmz0P61TxjZsF.jpg"
         }
       ],
-      "tmdbRating": 7.035,
-      "tmdbVotes": 43,
-      "popularity": 20.7191,
+      "tmdbRating": 7.057,
+      "tmdbVotes": 44,
+      "popularity": 20.3328,
       "trailer": "https://www.youtube.com/watch?v=eutvQs_UVds",
       "youtube": "eutvQs_UVds",
       "trailerTipo": "Teaser",
@@ -525,7 +657,7 @@
       ],
       "tmdbRating": 8.2,
       "tmdbVotes": 6,
-      "popularity": 10.0058,
+      "popularity": 10.1995,
       "trailer": "https://www.youtube.com/watch?v=uXc8m8lFxqo",
       "youtube": "uXc8m8lFxqo",
       "trailerTipo": "Trailer",
@@ -551,7 +683,7 @@
       "plot": "",
       "tagline": null,
       "poster": "/Aq5J3pzesN7WJLIzEkWD2b4FqV9.jpg",
-      "backdrop": "/mjiDUz5idO9LrJC40JphKmSqjfF.jpg",
+      "backdrop": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
       "director": "Siddharth Anand",
       "cast": [
         "शाहरुख़ ख़ान",
@@ -604,7 +736,7 @@
       ],
       "tmdbRating": null,
       "tmdbVotes": 0,
-      "popularity": 11.0363,
+      "popularity": 10.9542,
       "trailer": "https://www.youtube.com/watch?v=VAlNpeuoo4w",
       "youtube": "VAlNpeuoo4w",
       "trailerTipo": "Trailer",
@@ -682,7 +814,7 @@
       ],
       "tmdbRating": null,
       "tmdbVotes": 0,
-      "popularity": 7.2659,
+      "popularity": 7.7966,
       "trailer": "https://www.youtube.com/watch?v=spBmRZwautw",
       "youtube": "spBmRZwautw",
       "trailerTipo": "Teaser",
@@ -691,149 +823,83 @@
       "origine": "in arrivo"
     },
     {
-      "tmdbId": 1869792,
-      "imdbId": "tt53093506",
-      "title": "Robbe'",
-      "originalTitle": "Robbe'",
-      "release": "2027-01-02",
+      "tmdbId": 1391239,
+      "imdbId": "tt34718200",
+      "title": "The Debut - La grande occasione",
+      "originalTitle": "The Debut",
+      "release": "2027-01-01",
       "releaseFonte": "IT",
       "genres": [
-        "Dramma"
-      ],
-      "countries": [],
-      "runtime": 18,
-      "plot": "",
-      "tagline": null,
-      "poster": "/uXZ4evu1oCjfrx581df7ZPoYpfb.jpg",
-      "backdrop": "/avMb7IKwk6avenv3vFQuMenK3ob.jpg",
-      "director": "Agostino Di Cio",
-      "cast": [
-        "Roberto Vicario",
-        "Giovanni Mancini",
-        "Simona Ianigro",
-        "Rosanna Postorino",
-        "Giovanni Finizio"
-      ],
-      "castDetail": [
-        {
-          "name": "Roberto Vicario",
-          "character": "",
-          "profile": null
-        },
-        {
-          "name": "Giovanni Mancini",
-          "character": "",
-          "profile": null
-        },
-        {
-          "name": "Simona Ianigro",
-          "character": "",
-          "profile": null
-        },
-        {
-          "name": "Rosanna Postorino",
-          "character": "",
-          "profile": null
-        },
-        {
-          "name": "Giovanni Finizio",
-          "character": "",
-          "profile": null
-        },
-        {
-          "name": "Isabella Grasso",
-          "character": "",
-          "profile": null
-        }
-      ],
-      "tmdbRating": null,
-      "tmdbVotes": 0,
-      "popularity": 0.25,
-      "trailer": "https://www.youtube.com/watch?v=fFDzVn5FaJg",
-      "youtube": "fFDzVn5FaJg",
-      "trailerTipo": "Trailer",
-      "trailerLingua": "en",
-      "trailerPubblicato": "2026-12-07T14:22:07.000Z",
-      "origine": "in arrivo"
-    },
-    {
-      "tmdbId": 1260649,
-      "imdbId": "tt26735127",
-      "title": "Jumanji: Open World",
-      "originalTitle": "Jumanji: Open World",
-      "release": "2026-12-25",
-      "releaseFonte": "IT",
-      "genres": [
-        "Avventura",
+        "Musica",
         "Commedia",
-        "Fantasy"
+        "Dramma"
       ],
       "countries": [
         "USA"
       ],
-      "runtime": 121,
-      "plot": "",
-      "tagline": null,
-      "poster": "/bYf5PYiiN9qjuhHpj9aCU6YAv9F.jpg",
-      "backdrop": "/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
-      "director": "Jake Kasdan",
+      "runtime": 105,
+      "plot": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica.",
+      "tagline": "Certe cose succedono quando meno te lo aspetti",
+      "poster": "/cLCM5GuwOigbMdLrapDriCht2Ye.jpg",
+      "backdrop": "/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+      "director": "Jesse Eisenberg",
       "cast": [
-        "Dwayne Johnson",
-        "Kevin Hart",
-        "Jack Black",
-        "Karen Gillan",
-        "Alex Wolff"
+        "Julianne Moore",
+        "Paul Giamatti",
+        "Halle Bailey",
+        "Colton Ryan",
+        "Eldar İsgəndərov"
       ],
       "castDetail": [
         {
-          "name": "Dwayne Johnson",
-          "character": "Dr. Smolder Bravestone",
-          "profile": "/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg"
+          "name": "Julianne Moore",
+          "character": "Mona Friedman",
+          "profile": "/3YF19rWusxWfEI59ZM33dFhasRq.jpg"
         },
         {
-          "name": "Kevin Hart",
-          "character": "Franklin 'Mouse' Finbar",
-          "profile": "/byiNydUlM6oP8diA7WMvYbNM7a1.jpg"
+          "name": "Paul Giamatti",
+          "character": "Jerry Blankenbuehler",
+          "profile": "/wbrVVJRr5TwhDZuvijBgOorzcAb.jpg"
         },
         {
-          "name": "Jack Black",
-          "character": "Professor Sheldon 'Shelly' Oberon",
-          "profile": "/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
+          "name": "Halle Bailey",
+          "character": "Stef Mercer",
+          "profile": "/1Gjdlx81P7xTeVwHNIDgjgmzZq5.jpg"
         },
         {
-          "name": "Karen Gillan",
-          "character": "Ruby Roundhouse",
-          "profile": "/qYx8CflXVq48nGKX1IJsDrAj0sT.jpg"
+          "name": "Colton Ryan",
+          "character": "Zachary Feldman",
+          "profile": "/vy2NSD9O8n7K1HFK5Kct1SHPk5U.jpg"
         },
         {
-          "name": "Alex Wolff",
-          "character": "Spencer Gilpin",
-          "profile": "/7PMu5zFOEH7PqFDzrKThgKD4Ndf.jpg"
+          "name": "Eldar İsgəndərov",
+          "character": "Piotr",
+          "profile": "/qQAM7wKrppcjbfWpjS3ETX3yDJA.jpg"
         },
         {
-          "name": "Morgan Turner",
-          "character": "Martha Kaply",
-          "profile": "/oIpJr6lOOwixCGfpcTT42n7VKsO.jpg"
+          "name": "K. Todd Freeman",
+          "character": "Martin Reed",
+          "profile": "/oH93DHGXt2NTzW1sqrqEYKGBrt2.jpg"
         },
         {
-          "name": "Madison Iseman",
-          "character": "Bethany",
-          "profile": "/AfFSYlXXbcXnRj6k8Mheffw7HiF.jpg"
+          "name": "Susan Blommaert",
+          "character": "Sybil Hart",
+          "profile": "/pAzu79y0zHGaPfZNsT6t2ywTfzs.jpg"
         },
         {
-          "name": "Ser'Darius Blain",
-          "character": "Anthony 'Fridge' Johnson",
-          "profile": "/4INvD4RYdjGCznboNgdyfWA6dpG.jpg"
+          "name": "Jesse Eisenberg",
+          "character": "Todd Brennan",
+          "profile": "/2ojZrkt5rdkUi857WSeCatxXdGS.jpg"
         }
       ],
-      "tmdbRating": null,
-      "tmdbVotes": 0,
-      "popularity": 27.4033,
-      "trailer": "https://www.youtube.com/watch?v=JsRp3wQLLSQ",
-      "youtube": "JsRp3wQLLSQ",
-      "trailerTipo": "Teaser",
-      "trailerLingua": "en",
-      "trailerPubblicato": "2026-12-12T10:30:10.000Z",
+      "tmdbRating": 6,
+      "tmdbVotes": 10,
+      "popularity": 15.5916,
+      "trailer": "https://www.youtube.com/watch?v=UpLX64oyWqU",
+      "youtube": "UpLX64oyWqU",
+      "trailerTipo": "Trailer",
+      "trailerLingua": "it",
+      "trailerPubblicato": "2026-12-14T11:02:19.000Z",
       "origine": "in arrivo"
     },
     {
@@ -911,12 +977,92 @@
       ],
       "tmdbRating": null,
       "tmdbVotes": 0,
-      "popularity": 19.7226,
-      "trailer": "https://www.youtube.com/watch?v=wySZu0wR_Ak",
-      "youtube": "wySZu0wR_Ak",
+      "popularity": 21.0597,
+      "trailer": "https://www.youtube.com/watch?v=hL_AKDDbTO0",
+      "youtube": "hL_AKDDbTO0",
       "trailerTipo": "Teaser",
       "trailerLingua": "en",
-      "trailerPubblicato": "2026-12-12T10:00:12.000Z",
+      "trailerPubblicato": "2026-12-13T20:15:05.000Z",
+      "origine": "in arrivo"
+    },
+    {
+      "tmdbId": 1260649,
+      "imdbId": "tt26735127",
+      "title": "Jumanji: Open World",
+      "originalTitle": "Jumanji: Open World",
+      "release": "2026-12-25",
+      "releaseFonte": "IT",
+      "genres": [
+        "Avventura",
+        "Commedia",
+        "Fantasy"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 121,
+      "plot": "",
+      "tagline": null,
+      "poster": "/bYf5PYiiN9qjuhHpj9aCU6YAv9F.jpg",
+      "backdrop": "/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+      "director": "Jake Kasdan",
+      "cast": [
+        "Dwayne Johnson",
+        "Kevin Hart",
+        "Jack Black",
+        "Karen Gillan",
+        "Alex Wolff"
+      ],
+      "castDetail": [
+        {
+          "name": "Dwayne Johnson",
+          "character": "Dr. Smolder Bravestone",
+          "profile": "/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg"
+        },
+        {
+          "name": "Kevin Hart",
+          "character": "Franklin 'Mouse' Finbar",
+          "profile": "/byiNydUlM6oP8diA7WMvYbNM7a1.jpg"
+        },
+        {
+          "name": "Jack Black",
+          "character": "Professor Sheldon 'Shelly' Oberon",
+          "profile": "/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
+        },
+        {
+          "name": "Karen Gillan",
+          "character": "Ruby Roundhouse",
+          "profile": "/qYx8CflXVq48nGKX1IJsDrAj0sT.jpg"
+        },
+        {
+          "name": "Alex Wolff",
+          "character": "Spencer Gilpin",
+          "profile": "/7PMu5zFOEH7PqFDzrKThgKD4Ndf.jpg"
+        },
+        {
+          "name": "Morgan Turner",
+          "character": "Martha Kaply",
+          "profile": "/oIpJr6lOOwixCGfpcTT42n7VKsO.jpg"
+        },
+        {
+          "name": "Madison Iseman",
+          "character": "Bethany",
+          "profile": "/AfFSYlXXbcXnRj6k8Mheffw7HiF.jpg"
+        },
+        {
+          "name": "Ser'Darius Blain",
+          "character": "Anthony 'Fridge' Johnson",
+          "profile": "/4INvD4RYdjGCznboNgdyfWA6dpG.jpg"
+        }
+      ],
+      "tmdbRating": null,
+      "tmdbVotes": 0,
+      "popularity": 27.9077,
+      "trailer": "https://www.youtube.com/watch?v=JsRp3wQLLSQ",
+      "youtube": "JsRp3wQLLSQ",
+      "trailerTipo": "Teaser",
+      "trailerLingua": "en",
+      "trailerPubblicato": "2026-12-12T10:30:10.000Z",
       "origine": "in arrivo"
     },
     {
@@ -940,7 +1086,7 @@
       "plot": "Proprio quando la vita a Green Hills sembra tornata alla normalità, un misterioso riccio armato di martello di nome Amy arriva per lanciare un avvertimento: l'acerrimo nemico di Sonic, il Dr. Robotnik, è vivo e sta progettando di riscrivere la storia per governare il mondo. Ora tocca a Sonic e ai suoi amici, insieme a Shadow, intraprendere un emozionante viaggio ad alta velocità nel tempo per fermare Robotnik e la sua nuova creazione apparentemente inarrestabile.",
       "tagline": null,
       "poster": "/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
-      "backdrop": "/2My6vTecuabZhyIQh9VFBvpz97x.jpg",
+      "backdrop": "/3BLIPBmB2sOozlFN5rBBgXSvZ3P.jpg",
       "director": "Jeff Fowler",
       "cast": [
         "Ben Schwartz",
@@ -993,432 +1139,24 @@
       ],
       "tmdbRating": null,
       "tmdbVotes": 0,
-      "popularity": 46.746,
+      "popularity": 44.7968,
       "trailer": "https://www.youtube.com/watch?v=yASiKR3CqU0",
       "youtube": "yASiKR3CqU0",
       "trailerTipo": "Trailer",
       "trailerLingua": "it",
       "trailerPubblicato": "2026-12-09T16:00:15.000Z",
       "origine": "trending"
-    },
-    {
-      "tmdbId": 1400336,
-      "imdbId": "tt34966140",
-      "title": "Ti presento i Fotter",
-      "originalTitle": "Focker In-Law",
-      "release": "2026-11-26",
-      "releaseFonte": "IT",
-      "genres": [
-        "Commedia",
-        "Romance"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 105,
-      "plot": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
-      "tagline": null,
-      "poster": "/ekWQkK9aI41TUBX4nrmKUyfW5ly.jpg",
-      "backdrop": "/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
-      "director": "John Hamburg",
-      "cast": [
-        "Ben Stiller",
-        "Robert De Niro",
-        "Ariana Grande",
-        "Skyler Gisondo",
-        "Teri Polo"
-      ],
-      "castDetail": [
-        {
-          "name": "Ben Stiller",
-          "character": "Greg Focker",
-          "profile": "/scgpxhI05JpdNXXfmpK6z0rPOWN.jpg"
-        },
-        {
-          "name": "Robert De Niro",
-          "character": "Jack Byrnes",
-          "profile": "/cT8htcckIuyI1Lqwt1CvD02ynTh.jpg"
-        },
-        {
-          "name": "Ariana Grande",
-          "character": "Olivia Jones",
-          "profile": "/d4HtCXm58GuqVJVGgDKFn0dEj8M.jpg"
-        },
-        {
-          "name": "Skyler Gisondo",
-          "character": "Henry Focker",
-          "profile": "/vyalCuJUUP7Ht1vMWZQzhOrscXV.jpg"
-        },
-        {
-          "name": "Teri Polo",
-          "character": "Pam Byrnes-Focker",
-          "profile": "/5Po9bp4DqDHRAPKMaZg1ycidjy3.jpg"
-        },
-        {
-          "name": "Beanie Feldstein",
-          "character": "Samantha Focker",
-          "profile": "/lyK1s3TcUKQidfVDnNPt3TAc6mI.jpg"
-        },
-        {
-          "name": "Eduardo Franco",
-          "character": "Eduardo Villalobos",
-          "profile": "/FOnx5Rg8L7xvEWkBhNoXwhELd6.jpg"
-        },
-        {
-          "name": "Owen Wilson",
-          "character": "Kevin Rawley",
-          "profile": "/5A46lNOwmpX77jAdhyKxU7e2Hub.jpg"
-        }
-      ],
-      "tmdbRating": 7.01,
-      "tmdbVotes": 156,
-      "popularity": 38.614,
-      "trailer": "https://www.youtube.com/watch?v=lfbEM2gKzGE",
-      "youtube": "lfbEM2gKzGE",
-      "trailerTipo": "Teaser",
-      "trailerLingua": "en",
-      "trailerPubblicato": "2026-12-07T16:00:12.000Z",
-      "origine": "in sala"
     }
   ],
   "notizie": [
     {
-      "link": "https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/",
-      "titolo": "Box Office: ‘Zero A. D.: The Birth of Christ’ Beats ‘Hunger Games: Sunrise on the Reaping’ With $14 Million Debut",
-      "sommario": "In a box office twist, the Angel Studios biblical drama “Zero A. D.: The Birth of Christ” opened to $14 million from 3,400 theaters and narrowly triumphed over Lionsgate’s “The Hunger Games: Sunrise on the Reaping” to claim the No. 1 spot in North America. “Sunrise on the Reaping,” now in its fourth weekend of […]",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-13T15:57:55.000Z",
-      "immagine": "https://variety.com/wp-content/uploads/2026/12/MCDZEAD_EC016.jpg",
-      "categorie": [
-        "Box Office",
-        "The Hunger Games: Sunrise on the Reaping",
-        "Zero A.D.: The Birth of Christ"
-      ],
-      "soggetti": [
-        {
-          "nome": "Hunger Games - L'alba sulla mietitura",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-1300968",
-          "tmdbId": 1300968,
-          "backdrop": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-          "poster": "/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Hunger Games - L'alba sulla mietitura",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 13.7,
-      "riprese": 0,
-      "vistoIl": "2026-12-14T06:17:56.342Z",
-      "it": {
-        "titolo": "Box office USA: «Zero A.D.» batte Hunger Games con 14 milioni",
-        "sommario": "Il dramma biblico di Angel Studios esordisce con 14 milioni da 3.400 sale e supera di poco «Hunger Games: L'alba sulla mietitura», al quarto weekend.",
-        "perche": ""
-      },
-      "curato": true,
-      "immagineGrande": "https://variety.com/wp-content/uploads/2026/12/MCDZEAD_EC016.jpg",
-      "fotoCercata": false
-    },
-    {
-      "link": "https://variety.com/2026/film/news/denis-villeneuve-why-direct-bond-robert-pattinson-1236973605/",
-      "titolo": "Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Adore This Idea’",
-      "sommario": "With the casting question out of the way, director Denis Villeneuve is starting to talk more about his forthcoming James Bond film — and why he wanted to helm the franchise’s first installment since Daniel Craig’s run as 007 ended. For Villeneuve, it all comes down to feeling “free,” he said in a recent interview […]",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-14T00:40:08.000Z",
-      "immagine": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2308463175.jpg",
-      "categorie": [
-        "News",
-        "Denis Villeneuve",
-        "Robert Pattinson"
-      ],
-      "soggetti": [
-        {
-          "nome": "Dune",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-438631",
-          "tmdbId": 438631,
-          "backdrop": "/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
-          "poster": "/zolKD2yscZd86GviNa6pBPc6N9o.jpg",
-          "profilo": null,
-          "trend": false,
-          "anno": "2021"
-        },
-        {
-          "nome": "Denis Villeneuve",
-          "tipo": "regista",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": null,
-          "trend": false,
-          "anno": null
-        },
-        {
-          "nome": "Robert Pattinson",
-          "tipo": "attore",
-          "inTitolo": false,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": null,
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Dune",
-      "soggettoTipo": "film",
-      "sezione": "approfondimento",
-      "prevendite": false,
-      "rilievo": 12.4,
-      "riprese": 0,
-      "vistoIl": "2026-12-14T06:17:56.256Z",
-      "it": {
-        "titolo": "Villeneuve: «Con Dune mi sento libero, per questo voglio fare Bond»",
-        "sommario": "Il regista racconta perché ha scelto di dirigere il primo 007 dopo l'era Craig: dopo la questione del cast, parla della libertà creativa che cerca.",
-        "perche": ""
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://variety.com/2026/film/news/robert-pattinson-james-bond-christina-ricci-misogynistic-1236973531/",
-      "titolo": "Robert Pattinson’s James Bond Casting Is a ‘Real Win for the Ladies’ Because ‘He’s the Least Misogynistic Man I Could Imagine,’ Says Christina Ricci",
-      "sommario": "Turns out, Christina Ricci isn’t the biggest fan of James Bond. The “Yellowjackets” actress attributed her indifference to the franchise to its “misogyny,” though she’s still thrilled for Robert Pattinson, who’ll take over as 007 in Denis Villeneuve’s forthcoming film. On a recent episode of the “Shut Up Evan” podcast,",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-13T18:49:17.000Z",
-      "immagine": "https://variety.com/wp-content/uploads/2026/12/Dune-Part-Three-UK-Premiere-Arrivals-5th-Annual-Academy-Museum-Gala-Arrivals-FYC-Event-For-Showtimes-Yellowjackets-1000.jpg",
-      "categorie": [
-        "News",
-        "Christina Ricci",
-        "James Bond",
-        "Robert Pattinson"
-      ],
-      "soggetti": [
-        {
-          "nome": "Denis Villeneuve",
-          "tipo": "regista",
-          "inTitolo": false,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": null,
-          "trend": false,
-          "anno": null
-        },
-        {
-          "nome": "Robert Pattinson",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": null,
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Robert Pattinson",
-      "soggettoTipo": "attore",
-      "sezione": "curiosita",
-      "prevendite": false,
-      "rilievo": 11.9,
-      "riprese": 0,
-      "vistoIl": "2026-12-14T06:17:56.341Z",
-      "it": {
-        "titolo": "Christina Ricci su Pattinson-Bond: «Il meno misogino che si possa immaginare»",
-        "sommario": "L'attrice di «Yellowjackets» dichiara di non amare la saga per il suo maschilismo, ma si dice contenta per Pattinson, futuro 007 nel film di Villeneuve.",
-        "perche": ""
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://deadline.com/2026/12/indie-film-box-office-the-debut-best-limited-opening-2026-1237249119/",
-      "titolo": "Jesse Eisenberg’s ‘The Debut’ Bows To Best Limited Opening Of 2026 — Specialty Box Office",
-      "sommario": "Jesse Eisenberg’s The Debut from A24 opened to a hefty $539k on just five screens in New York and LA for a super $108K per screen average, the biggest of 2026 by a long shot and among the decade’s top. It’s the indie studio’s second best limited opening since Marty Supreme hit $864k on six […]",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-13T17:24:17.000Z",
-      "immagine": "https://deadline.com/wp-content/uploads/2026/11/Debut-on-set.jpg",
-      "categorie": [
-        "News",
-        "A24",
-        "Elsinore",
-        "George Michael: The Faith Tour",
-        "Godzilla",
-        "Ink",
-        "Jesse Eisenberg",
-        "Specialty Box Office"
-      ],
-      "soggetti": [
-        {
-          "nome": "Marty Supreme",
-          "tipo": "film",
-          "inTitolo": false,
-          "filmId": "tmdb-1317288",
-          "tmdbId": 1317288,
-          "backdrop": "/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
-          "poster": "/et9WEOYIel2xTEPL1xwBkifgO2V.jpg",
-          "profilo": null,
-          "trend": false,
-          "anno": "2026"
-        },
-        {
-          "nome": "The Debut - La grande occasione",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1391239,
-          "backdrop": "/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
-          "poster": "/cLCM5GuwOigbMdLrapDriCht2Ye.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2027"
-        }
-      ],
-      "soggetto": "The Debut - La grande occasione",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 11.8,
-      "riprese": 0,
-      "vistoIl": "2026-12-14T06:17:56.350Z",
-      "it": {
-        "titolo": "«The Debut» di Eisenberg, miglior esordio limitato del 2026",
-        "sommario": "Il film A24 incassa 539mila dollari in sole cinque sale tra New York e Los Angeles, con una media di 108mila a schermo, la più alta dell'anno.",
-        "perche": ""
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/universal-first-studio-2-billion-2026-domestic-box-office-1236775592/",
-      "titolo": "Universal Becomes First Studio to Cross $2B at 2026 Domestic Box Office",
-      "sommario": "The studio reached the threshold for just the second time in its history, thanks to hits like 'The Odyssey,' 'The Super Mario Galaxy Movie' and 'Obsession.'",
-      "fonte": "Hollywood Reporter",
-      "lingua": "en",
-      "data": "2026-12-13T16:00:00.000Z",
-      "immagine": "https://www.hollywoodreporter.com/wp-content/uploads/2026/07/CT-44304_MSG-H-2026.jpg?w=1296&h=730&crop=1",
-      "categorie": [
-        "Movie News",
-        "Movies",
-        "box office",
-        "Obsession",
-        "The Odyssey",
-        "The Super Mario Galaxy Movie",
-        "Universal Pictures"
-      ],
-      "soggetti": [
-        {
-          "nome": "Super Mario Galaxy - Il film",
-          "tipo": "film",
-          "inTitolo": false,
-          "filmId": "tmdb-1226863",
-          "tmdbId": 1226863,
-          "backdrop": "/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
-          "poster": "/pxH7Hqg8dSROSunEQyUPLtTeEQy.jpg",
-          "profilo": null,
-          "trend": false,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Super Mario Galaxy - Il film",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 11.4,
-      "riprese": 0,
-      "vistoIl": "2026-12-14T06:17:56.357Z",
-      "it": {
-        "titolo": "Universal prima major a superare i 2 miliardi al box office USA 2026",
-        "sommario": "Lo studio raggiunge la soglia per la seconda volta nella sua storia, grazie a titoli come «The Odyssey», «Super Mario Galaxy» e «Obsession».",
-        "perche": ""
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": true
-    },
-    {
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/dunesday-box-office-avengers-dune-theaters-1236774843/",
-      "titolo": "Theaters Brace for Dunesday Box Office Chaos: “We’ve Never Seen Anything Like This”",
-      "sommario": "Cinema chains are manning battle stations as they prepare for record-setting crowds twice as big as Barbenheimer: \"It will be the biggest weekend, effectively, ever.\"",
-      "fonte": "Hollywood Reporter",
-      "lingua": "en",
-      "data": "2026-12-13T14:46:30.000Z",
-      "immagine": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Chris-Evans-Avengers-Doomsday-and-Timothee-Chalamet-Dune-3-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
-      "categorie": [
-        "Movie News",
-        "Movies",
-        "Avengers: Doomsday",
-        "Dune: Part Three"
-      ],
-      "soggetti": [
-        {
-          "nome": "Dune - Parte tre",
-          "tipo": "film",
-          "inTitolo": false,
-          "filmId": "tmdb-1170608",
-          "tmdbId": 1170608,
-          "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-          "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        },
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": false,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "poster": "/6uOkzW0gF1ANWz2flhwXfTUQuLY.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Dune - Parte tre",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 11.3,
-      "riprese": 0,
-      "vistoIl": "2026-12-14T06:17:56.358Z",
-      "it": {
-        "titolo": "Dunesday, i cinema si preparano al weekend più affollato di sempre",
-        "sommario": "Le catene si organizzano per folle doppie rispetto a Barbenheimer, con «Dune - Parte tre» e «Avengers: Doomsday» in sala insieme.",
-        "perche": ""
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": true
-    },
-    {
-      "link": "https://movieplayer.it/news/avengers-secret-wars-due-star-marvel-annunciano-ritorno_172409/",
-      "titolo": "Avengers: Secret Wars, due star Marvel annunciano il loro ritorno ma una di loro potrebbe morire in Doomsday",
-      "sommario": "Le ultime dichiarazioni di Tom Hiddleston e Hayley Atwell sul futuro del MCU potrebbero smentire una delle teorie più discusse dai fan di Avengers: Doomsday. Con Avengers: Doomsday ormai alle porte, i fan del Marvel Cinematic Universe si preparano a salutare alcuni dei personaggi che hanno accompagnato il franchise neg",
+      "link": "https://movieplayer.it/news/avengers-doomsday-magneto-sfida-dottor-destino-nuovo-video_172446/",
+      "titolo": "Avengers: Doomsday, Magneto sfida Dottor Destino nel nuovo video e preannuncia una battaglia epica",
+      "sommario": "Un'altra anticipazione del film Marvel mostra lo scontro tra due dei personaggi più potenti del franchise: Magneto tenta di strappare la maschera al nemico, ma Doom blocca anche i suoi poteri mutanti grazie alla magia. Se Thor ha già scoperto quanto possa essere difficile affrontare Doctor Doom, adesso tocca a Magneto ",
       "fonte": "MoviePlayer",
       "lingua": "it",
-      "data": "2026-12-11T13:57:09.000Z",
-      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/11/hayley_atwell_jpg_1280x720_q85.jpg",
+      "data": "2026-12-14T12:00:18.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2025/09/14/avengers-doomsday-dottor-destino-robert-downey-jr_jpg_1280x720_q85.jpg",
       "categorie": [],
       "soggetti": [
         {
@@ -1427,7 +1165,7 @@
           "inTitolo": true,
           "filmId": null,
           "tmdbId": 1003596,
-          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+          "backdrop": "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
           "poster": "/6uOkzW0gF1ANWz2flhwXfTUQuLY.jpg",
           "profilo": null,
           "trend": true,
@@ -1436,69 +1174,117 @@
       ],
       "soggetto": "Avengers: Doomsday",
       "soggettoTipo": "film",
-      "sezione": "curiosita",
+      "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 11,
+      "rilievo": 12.4,
       "riprese": 0,
-      "vistoIl": "2026-12-11T23:12:25.141Z",
-      "it": {
-        "titolo": "Hiddleston e Atwell annunciano il ritorno in «Secret Wars»: teoria su «Doomsday» in dubbio",
-        "sommario": "Le ultime dichiarazioni dei due attori sul futuro del MCU potrebbero smentire una delle teorie più discusse dai fan su «Avengers: Doomsday».",
-        "perche": ""
-      },
-      "curato": true,
+      "vistoIl": "2026-12-14T22:05:55.885Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": "https://movieplayer.net-cdn.it/t/images/2025/09/14/avengers-doomsday-dottor-destino-robert-downey-jr_jpg_1280x720_q85.jpg",
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/fortnite-accoglie-doctor-doom-regala-teaser-esclusivo-avengers-doomsday-916722.html",
+      "titolo": "Fortnite accoglie Doctor Doom e regala un teaser esclusivo di Avengers: Doomsday",
+      "sommario": "Fortnite e Marvel rilanciano la collaborazione con un evento speciale: una nuova modalità che intreccia il battle royale e il mondo dei supereroi. Epic Games e Marvel sono tornate a collaborare con Fortnite con un evento speciale che promette di essere uno dei crossover più importanti mai realizzati all’interno del bat",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-14T12:57:00.000Z",
+      "immagine": "https://images.everyeye.it/img-notizie/fortnite-accoglie-doctor-doom-regala-teaser-esclusivo-avengers-doomsday-v3-916722-800x600.webp",
+      "categorie": [
+        "Fortnite Capitolo 7"
+      ],
+      "soggetti": [
+        {
+          "nome": "Avengers: Doomsday",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": 1003596,
+          "backdrop": "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+          "poster": "/6uOkzW0gF1ANWz2flhwXfTUQuLY.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Avengers: Doomsday",
+      "soggettoTipo": "film",
+      "sezione": "approfondimento",
+      "prevendite": false,
+      "rilievo": 11.9,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T22:05:55.845Z",
+      "it": null,
+      "curato": false,
       "immagineGrande": null,
       "fotoCercata": false
     },
     {
-      "link": "https://movieplayer.it/news/avatar-4-futuro-film-incerto-dopo-accordo-james-cameron-skydance_172408/",
-      "titolo": "Avatar 4, il futuro del film è sempre più incerto dopo l'accordo di James Cameron con Skydance",
-      "sommario": "A quasi un anno dall'uscita di Avatar: Fuoco e Cenere, il destino dei prossimi capitoli della saga di Pandora appare sempre più in bilico. Soprattutto dopo l'accordo del regista con Skydance. Fino a pochi mesi fa, il principale interrogativo dei fan di Avatar riguardava i tempi di attesa tra un capitolo e l'altro, oggi",
-      "fonte": "MoviePlayer",
+      "link": "https://www.cineblog.it/post/resident-evil-requiem-espansione-data",
+      "titolo": "Resident Evil Requiem, Capcom annuncia l’espansione: data di uscita e la roadmap del franchise horror",
+      "sommario": "Capcom annuncia l'espansione Echoes of Spencer per Resident Evil Requiem con uscita il 19 marzo 2027, oltre a crossover e roadmap del franchise.",
+      "fonte": "Cineblog",
       "lingua": "it",
-      "data": "2026-12-11T13:29:55.000Z",
-      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/11/avatar_4_jpg_1280x720_q85.jpg",
-      "categorie": [],
+      "data": "2026-12-14T09:47:00.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/0504808920164a1aa675d36c463d3da7.webp",
+      "categorie": [
+        "Trailer"
+      ],
       "soggetti": [
         {
-          "nome": "Avatar: Fuoco e cenere",
+          "nome": "Resident Evil",
           "tipo": "film",
           "inTitolo": true,
-          "filmId": "tmdb-83533",
-          "tmdbId": 83533,
-          "backdrop": "/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg",
-          "poster": "/kvivMhuEuzXuaj0UMjAAmrXVvWn.jpg",
+          "filmId": "cs-68600",
+          "tmdbId": 1423191,
+          "backdrop": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+          "poster": "/D8rnntI88rgzWKDK2yuxm25HTQ.jpg",
           "profilo": null,
-          "trend": false,
-          "anno": "2025"
-        },
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Resident Evil",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 10.6,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T22:05:55.811Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.cineblog.it/post/fine-oak-street-blu-ray-4k-uhd",
+      "titolo": "La fine di Oak Street con Anne Hathaway arriva in Blu-ray e 4K UHD",
+      "sommario": "La fine di Oak Street con Anne Hathaway arriva in Blu-ray, 4K UHD e Steelbook dal 3 novembre 2026. Thriller di David Robert Mitchell disponibile in edizione limitata.",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-14T22:44:35.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/221d243da4344f018bdd8e3839ce4387.webp",
+      "categorie": [
+        "Notizie"
+      ],
+      "soggetti": [
         {
-          "nome": "Avatar",
+          "nome": "La Fine di Oak Street",
           "tipo": "film",
           "inTitolo": true,
-          "filmId": "tmdb-19995",
-          "tmdbId": 19995,
-          "backdrop": "/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
-          "poster": "/cu6CTvQqVvaTUmWNGWydpf7EzmV.jpg",
+          "filmId": "cs-66536",
+          "tmdbId": 1101383,
+          "backdrop": "/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
+          "poster": "/3sBzqJcVjl4VKb9ULS569IIiUwu.jpg",
           "profilo": null,
           "trend": false,
-          "anno": "2010"
+          "anno": "2026"
         },
         {
-          "nome": "Avatar: La via dell'acqua",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-76600",
-          "tmdbId": 76600,
-          "backdrop": "/8rpDcsfLJypbO6vREc0547VKqEv.jpg",
-          "poster": "/idul2fSUPkk0EHP92EzmES6KGW4.jpg",
-          "profilo": null,
-          "trend": false,
-          "anno": "2022"
-        },
-        {
-          "nome": "James Cameron",
-          "tipo": "regista",
+          "nome": "Anne Hathaway",
+          "tipo": "attore",
           "inTitolo": true,
           "filmId": null,
           "tmdbId": null,
@@ -1509,123 +1295,183 @@
           "anno": null
         }
       ],
-      "soggetto": "Avatar: Fuoco e cenere",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 11,
-      "riprese": 0,
-      "vistoIl": "2026-12-11T23:12:25.142Z",
-      "it": {
-        "titolo": "Avatar 4 sempre più incerto dopo l'accordo di Cameron con Skydance",
-        "sommario": "A quasi un anno da «Fuoco e cenere», il destino dei prossimi capitoli della saga di Pandora appare in bilico dopo l'intesa del regista con Skydance.",
-        "perche": ""
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.screenweek.it/spider-man-beyond-the-spider-verse-ecco-trailer-e-poster/",
-      "titolo": "Spider-Man: Beyond the Spider-Verse, ecco trailer e poster",
-      "sommario": "Un primo sguardo al capitolo conclusivo della trilogia animata di Miles Morales.",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-07T09:57:18.000Z",
-      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/tVl9n3_SMBTSV_CC_promo_still_MilesBUS_POK_F-copia.jpg",
-      "categorie": [
-        "Cinema",
-        "Trailer & Video"
-      ],
-      "soggetti": [
-        {
-          "nome": "Spider-Man: Brand New Day",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-969681",
-          "tmdbId": 969681,
-          "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-          "poster": "/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Spider-Man: Brand New Day",
+      "soggetto": "La Fine di Oak Street",
       "soggettoTipo": "film",
       "sezione": "notizia",
       "prevendite": false,
       "rilievo": 9.7,
       "riprese": 0,
-      "vistoIl": "2026-12-09T14:10:58.530Z",
-      "it": {
-        "titolo": "Spider-Man: Beyond the Spider-Verse, trailer e poster",
-        "sommario": "Primo sguardo al capitolo conclusivo della trilogia animata di Miles Morales.",
-        "perche": ""
-      },
-      "curato": true,
+      "vistoIl": "2026-12-15T01:16:32.311Z",
+      "it": null,
+      "curato": false,
       "immagineGrande": null,
       "fotoCercata": true
     },
     {
-      "link": "https://www.hollywoodreporter.com/movies/movie-features/julianne-moore-second-timers-oscars-club-1236775223/",
-      "titolo": "Why the Second Oscar Is Often Better Than the First",
-      "sommario": "‘The Debut’ star Julianne Moore is a favorite for a repeat best actress prize. It would come in a familiar tradition of sophomore strength.",
-      "fonte": "Hollywood Reporter",
-      "lingua": "en",
-      "data": "2026-12-13T17:30:00.000Z",
-      "immagine": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/HUGHES_JulianneMoore_SOLO_FLAT-H-2026.jpg?w=1296&h=730&crop=1",
-      "categorie": [
-        "Movie Features",
-        "Movies",
-        "Awards",
-        "Julianne Moore",
-        "Oscars",
-        "Oscars 2027",
-        "The Debut"
-      ],
+      "link": "https://movieplayer.it/news/avengers-doomsday-fratelli-russo-facile-affrontare-morti-personaggi_172450/",
+      "titolo": "Avengers: Doomsday, i fratelli Russo trovano più facile affrontare le morti dei personaggi Marvel?",
+      "sommario": "Dopo le perdite di Iron Man e Vedova Nera in Endgame, i registi tornano a parlare del peso di eliminare personaggi amati dal pubblico, spiegando perché ogni scelta deve rispettare il percorso dei protagonisti. Chi non ha ancora superato la morte di Tony Stark e Natasha Romanoff potrebbe avere un altro motivo per prepar",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-14T15:00:11.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/11/avengers_doomsday_trailer_still_1_jpg_1280x720_q85.jpg",
+      "categorie": [],
       "soggetti": [
         {
-          "nome": "The Debut - La grande occasione",
+          "nome": "Avengers: Doomsday",
           "tipo": "film",
-          "inTitolo": false,
+          "inTitolo": true,
           "filmId": null,
-          "tmdbId": 1391239,
-          "backdrop": "/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
-          "poster": "/cLCM5GuwOigbMdLrapDriCht2Ye.jpg",
+          "tmdbId": 1003596,
+          "backdrop": "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+          "poster": "/6uOkzW0gF1ANWz2flhwXfTUQuLY.jpg",
           "profilo": null,
           "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Avengers: Doomsday",
+      "soggettoTipo": "film",
+      "sezione": "approfondimento",
+      "prevendite": false,
+      "rilievo": 9.7,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T22:05:55.881Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://movieplayer.it/news/resident-evil-video-dietro-quinte-mostra-inquietanti-creature_172449/",
+      "titolo": "Resident Evil, il video dietro le quinte mostra alcune delle più inquietanti creature tagliate dal film",
+      "sommario": "La sequenza ambientata nel reparto maternità nascondeva un lavoro sugli effetti pratici molto più articolato di quanto si sia visto sullo schermo. Tra le immagini più disturbanti del nuovo Resident Evil di Zach Cregger ce n'è una che dura pochissimo, ma lascia intuire quanto sarebbe potuta diventare terrificante. Duran",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-14T14:00:12.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/08/28/resident_evil_16x9_thumbs_generic_textless_teaser_trailer_v1_0428_08_jpeg_1280x720_q85.jpg",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Resident Evil",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "cs-68600",
+          "tmdbId": 1423191,
+          "backdrop": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+          "poster": "/D8rnntI88rgzWKDK2yuxm25HTQ.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        },
+        {
+          "nome": "Zach Cregger",
+          "tipo": "regista",
+          "inTitolo": false,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": null,
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Resident Evil",
+      "soggettoTipo": "film",
+      "sezione": "approfondimento",
+      "prevendite": false,
+      "rilievo": 9.6,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T22:05:55.881Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://movieplayer.it/news/werwulf-aaron-taylor-johnson-robert-eggers-rimpicciolirmi-testicoli_172447/",
+      "titolo": "Werwulf, Aaron Taylor-Johnson: \"Robert Eggers voleva rimpicciolirmi i testicoli con gli effetti speciali\"",
+      "sommario": "Durante un'intervista al Jimmy Kimmel Live!, l'attore ha svelato un curioso retroscena delle riprese del nuovo horror: dopo una scena di nudo integrale, il regista gli avrebbe proposto di intervenire digitalmente sulle sue parti intime perché troppo visibili nell'inquadratura. Robert Eggers non ha mai avuto particolare",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-14T13:00:17.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/11/werwulf-scena-film_jpg_1280x720_q85.jpg",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Werwulf",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-1421903",
+          "tmdbId": 1421903,
+          "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+          "poster": "/u7qY5rIgQ3tsrD2MLksgbiqs4Ym.jpg",
+          "profilo": null,
+          "trend": false,
           "anno": "2027"
         }
       ],
-      "soggetto": "The Debut - La grande occasione",
+      "soggetto": "Werwulf",
       "soggettoTipo": "film",
       "sezione": "approfondimento",
       "prevendite": false,
       "rilievo": 9.5,
       "riprese": 0,
-      "vistoIl": "2026-12-14T06:17:56.354Z",
-      "it": {
-        "titolo": "Perché il secondo Oscar spesso vale più del primo",
-        "sommario": "Julianne Moore, protagonista di «The Debut», è tra le favorite per un secondo premio come migliore attrice, in una tradizione di vincitrici al bis.",
-        "perche": ""
-      },
-      "curato": true,
+      "vistoIl": "2026-12-14T22:05:55.884Z",
+      "it": null,
+      "curato": false,
       "immagineGrande": null,
-      "fotoCercata": true
+      "fotoCercata": false
     },
     {
-      "link": "https://www.screenweek.it/dune-parte-tre-il-videomapping-illumina-il-golfo-di-napoli/",
-      "titolo": "Dune - Parte Tre: Il videomapping illumina il Golfo di Napoli",
-      "sommario": "Uno schermo d’acqua e Castel dell’Ovo al centro di uno show immersivo dedicato a Dune - Parte Tre di Denis Villeneuve.",
+      "link": "https://www.everyeye.it/notizie/quando-uscira-remake-resident-evil-zero-ultime-indiscrezioni-noto-leaker-916785.html",
+      "titolo": "Quando uscirà il remake di Resident Evil Zero? Le ultime indiscrezioni da un noto leaker",
+      "sommario": "Il leaker Dusk Golem condivide delle interessanti voci di corridoio in merito all'attuale stadio di sviluppo del remake di Resident Evil Zero Le scene dello spaventoso trailer di Resident Evil Veronica continuano a riecheggiare nella mente dei fan della serie, ma in tanti si chiedono quali saranno i prossimi progetti l",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-14T19:31:00.000Z",
+      "immagine": "https://images.everyeye.it/img-notizie/quando-uscira-remake-resident-evil-zero-ultime-indiscrezioni-noto-leaker-v4-916785-800x600.webp",
+      "categorie": [
+        "Resident Evil Zero Remake"
+      ],
+      "soggetti": [
+        {
+          "nome": "Resident Evil",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "cs-68600",
+          "tmdbId": 1423191,
+          "backdrop": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+          "poster": "/D8rnntI88rgzWKDK2yuxm25HTQ.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Resident Evil",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 9.4,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T22:05:55.835Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.screenweek.it/dune-parte-tre-la-trilogia-si-chiude-con-uno-spettacolo-greve-e-monumentale/",
+      "titolo": "Dune - Parte tre: la trilogia si chiude con uno spettacolo greve e monumentale",
+      "sommario": "Denis Villeneuve è costretto a mediare tra la sua autorialità e le esigenze di Hollywood, esplorando le implicazioni storiche della personalizzazione del potere.",
       "fonte": "ScreenWeek",
       "lingua": "it",
-      "data": "2026-12-13T12:26:23.000Z",
-      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/cRmou3_dune-parte-tre-napoli-golfo-videomapping-cover.jpg",
+      "data": "2026-12-14T13:54:11.000Z",
+      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/KCU2xm_dune-3-copertina.jpg",
       "categorie": [
         "Cinema",
-        "Poster & Immagini",
-        "Trailer & Video"
+        "Recensioni"
       ],
       "soggetti": [
         {
@@ -1667,251 +1513,48 @@
       ],
       "soggetto": "Dune - Parte tre",
       "soggettoTipo": "film",
-      "sezione": "curiosita",
+      "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 9.2,
+      "rilievo": 9.3,
       "riprese": 0,
-      "vistoIl": "2026-12-13T19:47:32.787Z",
-      "it": {
-        "titolo": "Dune - Parte tre: videomapping sul Golfo di Napoli, a Castel dell'Ovo",
-        "sommario": "Uno schermo d'acqua e Castel dell'Ovo sono al centro di uno show immersivo dedicato al film di Denis Villeneuve.",
-        "perche": ""
-      },
-      "curato": true,
+      "vistoIl": "2026-12-14T22:05:55.818Z",
+      "it": null,
+      "curato": false,
       "immagineGrande": null,
       "fotoCercata": true
     },
     {
-      "link": "https://deadline.com/lists/the-weekend-read-star-wars-starfighter-paper-tiger-clarissa/",
-      "titolo": "The Weekend Read: ‘Star Wars’ Cannes Plans, ‘Paper Tiger’s Family Ties, Deadline Disruptor Luke Davies, ‘Clarissa’s “Modernistic Cinema” & ‘Outposts’ On The West Bank",
-      "sommario": "Welcome to The Weekend Read — Deadline’s curated collection of the long-read stories you might have missed during the week. This time we have some hot intel on what is — or isn’t — going to Cannes. Will Shawn Levy’s Ryan Gosling-led Star Wars: Starfighter be landing on the Croisette? What about the new Oceans […]",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-12T15:30:00.000Z",
-      "immagine": "https://deadline.com/wp-content/uploads/2026/12/The-Weekend-Read.jpg",
-      "categorie": [
-        "News",
-        "Adam Driver",
-        "Arie Esiri",
-        "Candy",
-        "Cannes",
-        "Cannes Film Festival",
-        "Chuko Esiri",
-        "Clarissa"
-      ],
-      "soggetti": [
-        {
-          "nome": "Ryan Gosling",
-          "tipo": "attore",
-          "inTitolo": false,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": null,
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Ryan Gosling",
-      "soggettoTipo": "attore",
-      "sezione": "curiosita",
-      "prevendite": false,
-      "rilievo": 8.9,
-      "riprese": 0,
-      "vistoIl": "2026-12-14T06:17:56.352Z",
-      "it": {
-        "titolo": "Weekend Read: Star Wars Starfighter a Cannes? E le altre letture",
-        "sommario": "Raccolta di Deadline sulle storie della settimana: i possibili film a Cannes, tra cui «Star Wars: Starfighter» con Ryan Gosling, e altri approfondimenti.",
-        "perche": ""
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://variety.com/2026/film/features/jordan-firstman-guitarricadelafuente-gay-club-kid-conservative-la-bola-negra-1236965954/",
-      "titolo": "Jordan Firstman and Guitarricadelafuente on Coming Out as Gay, ‘Club Kid’ Conservative Claims and Queer Cinema’s ‘Monumental Year’",
-      "sommario": "This interview is part of Variety and CNN’s Actors on Actors series. Watch the full video interview now at CNN.com/Watch (or on the CNN app) and on Variety’s YouTube channel. “You really think you have right-chair energy?” Jordan Firstman teases Guitarricadelafuente as the Spanish singer-turned-actor prepares to sit in",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-13T14:00:00.000Z",
-      "immagine": "https://variety.com/wp-content/uploads/2026/12/Jordan-Firstman-Guitarricadelafuente-Actors-on-Actors.jpg",
-      "categorie": [
-        "Features",
-        "Actors on Actors",
-        "Guitarricadelafuente",
-        "jordan firstman"
-      ],
-      "soggetti": [
-        {
-          "nome": "Club Kid",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1585239,
-          "backdrop": "/megaft44gjiiDm7KD074VsjXY4Q.jpg",
-          "poster": "/bf6WZ3fxnI7wqr3cjHooEAzUrdE.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Club Kid",
-      "soggettoTipo": "film",
-      "sezione": "approfondimento",
-      "prevendite": false,
-      "rilievo": 8.5,
-      "riprese": 0,
-      "vistoIl": "2026-12-14T06:17:56.345Z",
-      "it": {
-        "titolo": "Firstman e Guitarricadelafuente: coming out e un anno «monumentale» per il cinema queer",
-        "sommario": "Nella serie Actors on Actors di Variety e CNN i due attori parlano di coming out, di accuse a «Club Kid» e dello stato del cinema queer.",
-        "perche": ""
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.slashfilm.com/2337601/top-gun-stunt-pilot-real-life-astronaut-scott-altman/",
-      "titolo": "One Of Top Gun's Stunt Pilots Went On To Become A Real-Life Astronaut",
-      "sommario": "A pilot who stood in for Tom Cruise in the original Top Gun would eventually go all the way into space when he became an astronaut.",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-13T01:45:00.000Z",
-      "immagine": "https://www.slashfilm.com/img/gallery/one-of-top-guns-stunt-pilots-went-on-to-become-a-real-life-astronaut/l-intro-1796647893.jpg",
-      "categorie": [
-        "Action & Adventure Movies"
-      ],
-      "soggetti": [
-        {
-          "nome": "Top Gun: Maverick",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-361743",
-          "tmdbId": 361743,
-          "backdrop": "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
-          "poster": "/ygjXVgEALlUA5U8Ov5DhSJqJjUe.jpg",
-          "profilo": null,
-          "trend": false,
-          "anno": "2022"
-        },
-        {
-          "nome": "Tom Cruise",
-          "tipo": "attore",
-          "inTitolo": false,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/maf8PhSvDCdEwjEMbYfGpojR5RP.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Top Gun: Maverick",
-      "soggettoTipo": "film",
-      "sezione": "curiosita",
-      "prevendite": false,
-      "rilievo": 8.3,
-      "riprese": 0,
-      "vistoIl": "2026-12-14T06:17:56.371Z",
-      "it": {
-        "titolo": "Il pilota che sostituì Tom Cruise in «Top Gun» è diventato astronauta",
-        "sommario": "Uno dei piloti che fecero da controfigura a Tom Cruise nel film originale è poi arrivato davvero nello spazio come astronauta.",
-        "perche": ""
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.slashfilm.com/2343708/ben-affleck-matt-damon-audition-robin-role-tim-burton-batman/",
-      "titolo": "Ben Affleck And Matt Damon Auditioned For The Same Role In Tim Burton's Batman",
-      "sommario": "Ben Affleck and Matt Damon both auditioned to play Robin in Tim Burton's Batman ... and it wasn't the only time Damon came close to playing the character.",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-14T00:00:00.000Z",
-      "immagine": "https://www.slashfilm.com/img/gallery/ben-affleck-and-matt-damon-auditioned-for-the-same-role-in-tim-burtons-batman/l-intro-1797012101.jpg",
-      "categorie": [
-        "Superhero Movies"
-      ],
-      "soggetti": [
-        {
-          "nome": "Matt Damon",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": null,
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Matt Damon",
-      "soggettoTipo": "attore",
-      "sezione": "curiosita",
-      "prevendite": false,
-      "rilievo": 8.2,
-      "riprese": 0,
-      "vistoIl": "2026-12-14T06:17:56.362Z",
-      "it": {
-        "titolo": "Affleck e Damon fecero il provino per Robin nel «Batman» di Tim Burton",
-        "sommario": "Entrambi gli attori si presentarono per il ruolo di Robin nel film di Burton, e per Damon non fu l'unica volta che sfiorò il personaggio.",
-        "perche": ""
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://fumettologica.it/2026/12/spider-man-beyond-the-spider-verse-trailer-record/",
-      "titolo": "Il nuovo film animato di Spider-Man ha già battuto un record",
-      "sommario": "Il trailer di Spider-Man: Beyond the Spider-Verse ha totalizzato 272,5 milioni di visualizzazioni nelle prime 24 ore, stabilendo un nuovo record per un film d’animazione. Il nuovo film animato di Spider-Man ha già battuto un record leggi l’articolo su Fumettologica .",
-      "fonte": "Fumettologica",
+      "link": "https://www.badtaste.it/articoli/giuliano-taviani-e-carmelo-travia-firmano-la-colonna-sonora-di-nella-gioia-e-nel-dolore-di-ozpetek",
+      "titolo": "Giuliano Taviani e Carmelo Travia firmano la colonna sonora di Nella Gioia e nel Dolore di Ozpetek",
+      "sommario": "Firmano la colonna sonora originale di Nella Gioia e nel Dolore, il nuovo film di Ferzan Ozpetek in uscita al cinema il 17 Dicembre 2026, Giuliano Taviani e Carmelo Travia.",
+      "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-09T14:12:18.000Z",
-      "immagine": "https://fumettologica.it/wp-content/uploads/2026/12/spider-man-beyond-the-spider-verse-670x377.webp",
-      "categorie": [
-        "Animazione",
-        "News",
-        "Marvel",
-        "Miles Morales",
-        "Sony Pictures Animation",
-        "Spider-Man",
-        "Spider-Man: Beyond the Spider-Verse",
-        "Spider-Verse"
-      ],
+      "data": "2026-12-14T19:58:15.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAwMTJcL1ZhbmVzc2EtU2NhbGVyYS1uZWktcGFubmktZGktQWRyaWFuYS1QYXJpZ2ktaW4tdW5hLXNjZW5hLWRlbC1maWxtLU5lbGxhLUdpb2lhLWUtbmVsLURvbG9yZS5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=eebc06578c976da0f5510fa3e30d5cc99cd16f0489de81ecc8759d4836f58004",
+      "categorie": [],
       "soggetti": [
         {
-          "nome": "Spider-Man: Brand New Day",
+          "nome": "Nella gioia e nel dolore",
           "tipo": "film",
           "inTitolo": true,
-          "filmId": "tmdb-969681",
-          "tmdbId": 969681,
-          "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-          "poster": "/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
+          "filmId": null,
+          "tmdbId": 1632174,
+          "backdrop": "/ugJZz21COQ53EPyI44PVuCA15OG.jpg",
+          "poster": "/3JMWodmlFZj0SFzQ1z03pHFlh3A.jpg",
           "profilo": null,
           "trend": true,
           "anno": "2026"
         }
       ],
-      "soggetto": "Spider-Man: Brand New Day",
+      "soggetto": "Nella gioia e nel dolore",
       "soggettoTipo": "film",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 7.800000000000001,
+      "rilievo": 8.1,
       "riprese": 0,
-      "vistoIl": "2026-12-10T11:07:11.826Z",
-      "it": {
-        "titolo": "Beyond the Spider-Verse, il trailer batte il record per un film d'animazione",
-        "sommario": "Il trailer di «Spider-Man: Beyond the Spider-Verse» ha totalizzato 272,5 milioni di visualizzazioni nelle prime 24 ore.",
-        "perche": ""
-      },
-      "curato": true,
+      "vistoIl": "2026-12-14T22:05:55.854Z",
+      "it": null,
+      "curato": false,
       "immagineGrande": null,
       "fotoCercata": false
     },
@@ -1986,25 +1629,45 @@
       "fotoCercata": false
     },
     {
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/alien-oscar-history-flashback-1236775211/",
-      "titolo": "The Year ‘Alien’ Made Oscar Horror History",
-      "sommario": "H.R. Giger’s fusion of organic forms and industrial machinery helped define Ridley Scott’s film and earn it the highest VFX honor.",
-      "fonte": "Hollywood Reporter",
-      "lingua": "en",
-      "data": "2026-12-12T20:00:00.000Z",
-      "immagine": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/MCDALIE_FE036-H-2026.jpg?w=1296&h=730&crop=1",
+      "link": "https://www.screenweek.it/dune-parte-tre-il-videomapping-illumina-il-golfo-di-napoli/",
+      "titolo": "Dune - Parte Tre: Il videomapping illumina il Golfo di Napoli",
+      "sommario": "Uno schermo d’acqua e Castel dell’Ovo al centro di uno show immersivo dedicato a Dune - Parte Tre di Denis Villeneuve.",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-13T12:26:23.000Z",
+      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/cRmou3_dune-parte-tre-napoli-golfo-videomapping-cover.jpg",
       "categorie": [
-        "Movie News",
-        "Movies",
-        "Alien",
-        "Awards",
-        "Hollywood Flashback",
-        "Oscars",
-        "Ridley Scott"
+        "Cinema",
+        "Poster & Immagini",
+        "Trailer & Video"
       ],
       "soggetti": [
         {
-          "nome": "Ridley Scott",
+          "nome": "Dune - Parte tre",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-1170608",
+          "tmdbId": 1170608,
+          "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+          "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        },
+        {
+          "nome": "Dune",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-438631",
+          "tmdbId": 438631,
+          "backdrop": "/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
+          "poster": "/zolKD2yscZd86GviNa6pBPc6N9o.jpg",
+          "profilo": null,
+          "trend": false,
+          "anno": "2021"
+        },
+        {
+          "nome": "Denis Villeneuve",
           "tipo": "regista",
           "inTitolo": false,
           "filmId": null,
@@ -2016,16 +1679,16 @@
           "anno": null
         }
       ],
-      "soggetto": "Ridley Scott",
-      "soggettoTipo": "regista",
-      "sezione": "passato",
+      "soggetto": "Dune - Parte tre",
+      "soggettoTipo": "film",
+      "sezione": "curiosita",
       "prevendite": false,
       "rilievo": 7.7,
       "riprese": 0,
-      "vistoIl": "2026-12-14T06:17:56.359Z",
+      "vistoIl": "2026-12-13T19:47:32.787Z",
       "it": {
-        "titolo": "L'anno in cui «Alien» entrò nella storia degli Oscar dell'horror",
-        "sommario": "Le creature di H.R. Giger, fusione di forme organiche e macchine industriali, definirono il film di Ridley Scott e valsero il premio per gli effetti visivi.",
+        "titolo": "Dune - Parte tre: videomapping sul Golfo di Napoli, a Castel dell'Ovo",
+        "sommario": "Uno schermo d'acqua e Castel dell'Ovo sono al centro di uno show immersivo dedicato al film di Denis Villeneuve.",
         "perche": ""
       },
       "curato": true,
@@ -2050,7 +1713,7 @@
           "inTitolo": true,
           "filmId": null,
           "tmdbId": 1401586,
-          "backdrop": "/2My6vTecuabZhyIQh9VFBvpz97x.jpg",
+          "backdrop": "/3BLIPBmB2sOozlFN5rBBgXSvZ3P.jpg",
           "poster": "/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
           "profilo": null,
           "trend": true,
@@ -2115,150 +1778,299 @@
       "fotoCercata": true
     },
     {
-      "link": "https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/",
-      "titolo": "‘The Family Stone’ Sequel Wraps Production: “A Most Deeply Meaningful Experience”",
-      "sommario": "Christmas has come early this year as The Family Stone sequel wraps production with a behind-the-scenes sneak peek. On Sunday, Dermot Mulroney shared photos on Instagram with his co-stars from set as they celebrated the end of filming on The Families Stone, which comes more than 20 years after they first starred togeth",
-      "fonte": "Deadline",
+      "link": "https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/",
+      "titolo": "Box Office: ‘Zero A. D.: The Birth of Christ’ Beats ‘Hunger Games: Sunrise on the Reaping’ With $14 Million Debut",
+      "sommario": "In a box office twist, the Angel Studios biblical drama “Zero A. D.: The Birth of Christ” opened to $14 million from 3,400 theaters and narrowly triumphed over Lionsgate’s “The Hunger Games: Sunrise on the Reaping” to claim the No. 1 spot in North America. “Sunrise on the Reaping,” now in its fourth weekend of […]",
+      "fonte": "Variety",
       "lingua": "en",
-      "data": "2026-12-13T20:32:17.000Z",
-      "immagine": "https://deadline.com/wp-content/uploads/2026/12/The-Families-Stone.png",
+      "data": "2026-12-13T15:57:55.000Z",
+      "immagine": "https://variety.com/wp-content/uploads/2026/12/MCDZEAD_EC016.jpg",
       "categorie": [
-        "News",
-        "Dermot Mulroney",
-        "The Families Stone",
-        "The Family Stone",
-        "The Family Stone 2"
+        "Box Office",
+        "The Hunger Games: Sunrise on the Reaping",
+        "Zero A.D.: The Birth of Christ"
       ],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
+      "soggetti": [
+        {
+          "nome": "Hunger Games - L'alba sulla mietitura",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-1300968",
+          "tmdbId": 1300968,
+          "backdrop": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+          "poster": "/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Hunger Games - L'alba sulla mietitura",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 7.699999999999999,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T06:17:56.342Z",
+      "it": {
+        "titolo": "Box office USA: «Zero A.D.» batte Hunger Games con 14 milioni",
+        "sommario": "Il dramma biblico di Angel Studios esordisce con 14 milioni da 3.400 sale e supera di poco «Hunger Games: L'alba sulla mietitura», al quarto weekend.",
+        "perche": ""
+      },
+      "curato": true,
+      "immagineGrande": "https://variety.com/wp-content/uploads/2026/12/MCDZEAD_EC016.jpg",
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.cineblog.it/post/game-awards-2026-capcom-ace-attorney-tifa",
+      "titolo": "The Game Awards 2026, Capcom sorprende con il nuovo Ace Attorney e l’arrivo di Tifa in Street Fighter 6",
+      "sommario": "Capcom sorprende ai Game Awards 2026 con un nuovo Ace Attorney e l'arrivo di Tifa in Street Fighter 6 il 26 gennaio. Scopri tutti gli annunci.",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-14T08:51:21.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/d3b98e6b36f84056b689c8b02aeeeae9.webp",
+      "categorie": [
+        "Box Office"
+      ],
+      "soggetti": [
+        {
+          "nome": "Street Fighter",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-1153576",
+          "tmdbId": 1153576,
+          "backdrop": "/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
+          "poster": "/uKMRx1OQfzwTKtn8Wm4uIizxBzG.jpg",
+          "profilo": null,
+          "trend": false,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Street Fighter",
+      "soggettoTipo": "film",
       "sezione": "notizia",
       "prevendite": false,
       "rilievo": 7.6,
       "riprese": 0,
-      "vistoIl": "2026-12-14T06:17:56.347Z",
-      "it": {
-        "titolo": "Finite le riprese del sequel di «The Family Stone», «The Families Stone»",
-        "sommario": "Dermot Mulroney ha condiviso su Instagram le foto della fine delle riprese del seguito del film natalizio del 2005, con il cast originale.",
-        "perche": ""
-      },
-      "curato": true,
+      "vistoIl": "2026-12-14T22:05:55.814Z",
+      "it": null,
+      "curato": false,
       "immagineGrande": null,
-      "fotoCercata": false
+      "fotoCercata": true
     },
     {
-      "link": "https://www.badtaste.it/articoli/assassinio-a-venezia-ci-sara-un-seguito-kenneth-branagh-ha-lasciato-un-indizio-sul-futuro-di-poirot",
-      "titolo": "Assassinio a Venezia, ci sarà un seguito? Kenneth Branagh ha lasciato un indizio sul futuro di Poirot",
-      "sommario": "Assassinio a Venezia avrà un seguito? Kenneth Branagh ha parlato del futuro di Hercule Poirot e ha già individuato un romanzo di Agatha Christie da portare al cinema. Ecco cosa sappiamo.",
+      "link": "https://www.badtaste.it/articoli/il-signore-degli-anelli-caccia-a-gollum-il-primo-trailer-svela-lerede-dellaragorn-di-viggo-mortensen",
+      "titolo": "Il Signore degli Anelli: Caccia a Gollum, il primo trailer svela l’erede dell’Aragorn di Viggo Mortensen",
+      "sommario": "Il primo trailer de Il Signore degli Anelli: La caccia a Gollum svela Jamie Dornan nei panni di Aragorn, il personaggio reso immortale da Viggo Mortensen nella trilogia di Peter Jackson.",
       "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-13T20:15:13.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC9sZWdhY3lcL3NpdGVzXC8xXC8yMDI0XC8wMVwvYXNzYXNzaW5pby1zdWxsb3JpZW50LWV4cHJlc3MtYmFmZmkuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=dba174a68c9c8c7224cc5115ae00c853ef1dac7d392f5f3c48f4bdac4c2b51da",
+      "data": "2026-12-14T18:07:01.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC9sZWdhY3lcL3NpdGVzXC8xXC8yMDIxXC8wM1wvaWwtc2lnbm9yZS1kZWdsaS1hbmVsbGktYXJhZ29ybi5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=978a0a0c4060f07b55d9e8ec3a78bf8377f53d64cc3b55944688c6b4cfd772c9",
       "categorie": [],
       "soggetti": [],
       "soggetto": null,
       "soggettoTipo": "nessuno",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 6.7,
-      "riprese": 0,
-      "vistoIl": "2026-12-14T01:19:56.420Z",
-      "it": {
-        "titolo": "Branagh sul futuro di Poirot: ha già scelto un altro romanzo di Christie",
-        "sommario": "Dopo «Assassinio a Venezia», il regista e interprete parla del possibile seguito e indica il romanzo di Agatha Christie che vorrebbe portare al cinema.",
-        "perche": ""
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.slashfilm.com/2342902/x-men-actor-ian-mckellen-stephen-king-movie-box-office-bomb-apt-pupil/",
-      "titolo": "Ian McKellen's Forgotten Stephen King Movie Flopped At The Box Office Right Before X-Men",
-      "sommario": "Two years before actor Ian McKellen and director Bryan Singer scored a hit with X-Men, their Stephen King adaptation flopped at the box office.",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-13T20:45:00.000Z",
-      "immagine": "https://www.slashfilm.com/img/gallery/ian-mckellens-forgotten-stephen-king-movie-flopped-at-the-box-office-right-before-x-men/l-intro-1796940750.jpg",
-      "categorie": [
-        "Drama Movies",
-        "Horror Movies",
-        "Thriller Movies"
-      ],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "passato",
-      "prevendite": false,
       "rilievo": 6.4,
       "riprese": 0,
-      "vistoIl": "2026-12-14T06:17:56.365Z",
-      "it": {
-        "titolo": "«Allievo modello»: il flop di McKellen e Singer prima di «X-Men»",
-        "sommario": "Due anni prima del successo di «X-Men», Ian McKellen e il regista Bryan Singer firmarono un adattamento da Stephen King che andò male al botteghino.",
-        "perche": ""
-      },
-      "curato": true,
+      "vistoIl": "2026-12-14T22:05:55.858Z",
+      "it": null,
+      "curato": false,
       "immagineGrande": null,
       "fotoCercata": false
     },
     {
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/tribeca-lisboa-fest-co-founder-indie-filmmaking-polarized-world-1236775428/",
-      "titolo": "Tribeca Lisboa Festival’s Francisco Pedro Balsemão Talks Promoting Film, Artistic Expression in a Polarized World",
-      "sommario": "The Impresa Group CEO spoke to The Hollywood Reporter as his Lisbon storytelling event launched in partnership with Tribeca Enterprise’s Robert De Niro and Jane Rosenthal is holding its third edition in Portugal.",
-      "fonte": "Hollywood Reporter",
+      "link": "https://variety.com/2026/film/news/denis-villeneuve-why-direct-bond-robert-pattinson-1236973605/",
+      "titolo": "Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Adore This Idea’",
+      "sommario": "With the casting question out of the way, director Denis Villeneuve is starting to talk more about his forthcoming James Bond film — and why he wanted to helm the franchise’s first installment since Daniel Craig’s run as 007 ended. For Villeneuve, it all comes down to feeling “free,” he said in a recent interview […]",
+      "fonte": "Variety",
       "lingua": "en",
-      "data": "2026-12-12T22:26:05.000Z",
-      "immagine": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Unknown-1_7ef0ee.jpeg?crop=0px%2C1060px%2C4000px%2C2237px&resize=1440%2C810",
+      "data": "2026-12-14T00:40:08.000Z",
+      "immagine": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2308463175.jpg",
       "categorie": [
-        "Movie News",
-        "Movies",
-        "Jane Rosenthal",
-        "portugal",
-        "Robert De Niro",
-        "Tribeca"
+        "News",
+        "Denis Villeneuve",
+        "Robert Pattinson"
       ],
       "soggetti": [
         {
-          "nome": "Robert De Niro",
+          "nome": "Dune",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-438631",
+          "tmdbId": 438631,
+          "backdrop": "/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
+          "poster": "/zolKD2yscZd86GviNa6pBPc6N9o.jpg",
+          "profilo": null,
+          "trend": false,
+          "anno": "2021"
+        },
+        {
+          "nome": "Denis Villeneuve",
+          "tipo": "regista",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": null,
+          "trend": false,
+          "anno": null
+        },
+        {
+          "nome": "Robert Pattinson",
           "tipo": "attore",
           "inTitolo": false,
           "filmId": null,
           "tmdbId": null,
           "backdrop": null,
           "poster": null,
-          "profilo": "/cT8htcckIuyI1Lqwt1CvD02ynTh.jpg",
+          "profilo": null,
           "trend": false,
           "anno": null
         }
       ],
-      "soggetto": "Robert De Niro",
-      "soggettoTipo": "attore",
-      "sezione": "notizia",
+      "soggetto": "Dune",
+      "soggettoTipo": "film",
+      "sezione": "approfondimento",
       "prevendite": false,
-      "rilievo": 5.9,
+      "rilievo": 6.4,
       "riprese": 0,
-      "vistoIl": "2026-12-14T06:17:56.359Z",
+      "vistoIl": "2026-12-14T06:17:56.256Z",
       "it": {
-        "titolo": "Tribeca Lisboa, Balsemão: «Il cinema difende l'espressione in un mondo polarizzato»",
-        "sommario": "Il Ceo di Impresa racconta la terza edizione del festival di Lisbona nato con Tribeca Enterprises di Robert De Niro e Jane Rosenthal.",
+        "titolo": "Villeneuve: «Con Dune mi sento libero, per questo voglio fare Bond»",
+        "sommario": "Il regista racconta perché ha scelto di dirigere il primo 007 dopo l'era Craig: dopo la questione del cast, parla della libertà creativa che cerca.",
         "perche": ""
       },
       "curato": true,
       "immagineGrande": null,
-      "fotoCercata": true
+      "fotoCercata": false
     },
     {
-      "link": "https://www.cineblog.it/post/signore-anelli-legolas-videogioco-crystal-dynamics",
-      "titolo": "Il Signore degli Anelli, Crystal Dynamics annuncia il gioco su Legolas mentre la community chiede il Nemesis System",
-      "sommario": "Crystal Dynamics annuncia il gioco su Legolas per Il Signore degli Anelli. La community chiede il Nemesis System mentre il titolo precedente sconta del 25%.",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-14T04:38:13.000Z",
-      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/5b3954eb27d44b86a909ac5cd3ea15a6.webp",
+      "link": "https://variety.com/2026/film/news/robert-pattinson-james-bond-christina-ricci-misogynistic-1236973531/",
+      "titolo": "Robert Pattinson’s James Bond Casting Is a ‘Real Win for the Ladies’ Because ‘He’s the Least Misogynistic Man I Could Imagine,’ Says Christina Ricci",
+      "sommario": "Turns out, Christina Ricci isn’t the biggest fan of James Bond. The “Yellowjackets” actress attributed her indifference to the franchise to its “misogyny,” though she’s still thrilled for Robert Pattinson, who’ll take over as 007 in Denis Villeneuve’s forthcoming film. On a recent episode of the “Shut Up Evan” podcast,",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-13T18:49:17.000Z",
+      "immagine": "https://variety.com/wp-content/uploads/2026/12/Dune-Part-Three-UK-Premiere-Arrivals-5th-Annual-Academy-Museum-Gala-Arrivals-FYC-Event-For-Showtimes-Yellowjackets-1000.jpg",
       "categorie": [
-        "Recensioni"
+        "News",
+        "Christina Ricci",
+        "James Bond",
+        "Robert Pattinson"
       ],
+      "soggetti": [
+        {
+          "nome": "Denis Villeneuve",
+          "tipo": "regista",
+          "inTitolo": false,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": null,
+          "trend": false,
+          "anno": null
+        },
+        {
+          "nome": "Robert Pattinson",
+          "tipo": "attore",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": null,
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Robert Pattinson",
+      "soggettoTipo": "attore",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 5.9,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T06:17:56.341Z",
+      "it": {
+        "titolo": "Christina Ricci su Pattinson-Bond: «Il meno misogino che si possa immaginare»",
+        "sommario": "L'attrice di «Yellowjackets» dichiara di non amare la saga per il suo maschilismo, ma si dice contenta per Pattinson, futuro 007 nel film di Villeneuve.",
+        "perche": ""
+      },
+      "curato": true,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://deadline.com/2026/12/indie-film-box-office-the-debut-best-limited-opening-2026-1237249119/",
+      "titolo": "Jesse Eisenberg’s ‘The Debut’ Bows To Best Limited Opening Of 2026 — Specialty Box Office",
+      "sommario": "Jesse Eisenberg’s The Debut from A24 opened to a hefty $539k on just five screens in New York and LA for a super $108K per screen average, the biggest of 2026 by a long shot and among the decade’s top. It’s the indie studio’s second best limited opening since Marty Supreme hit $864k on six […]",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-13T17:24:17.000Z",
+      "immagine": "https://deadline.com/wp-content/uploads/2026/11/Debut-on-set.jpg",
+      "categorie": [
+        "News",
+        "A24",
+        "Elsinore",
+        "George Michael: The Faith Tour",
+        "Godzilla",
+        "Ink",
+        "Jesse Eisenberg",
+        "Specialty Box Office"
+      ],
+      "soggetti": [
+        {
+          "nome": "Marty Supreme",
+          "tipo": "film",
+          "inTitolo": false,
+          "filmId": "tmdb-1317288",
+          "tmdbId": 1317288,
+          "backdrop": "/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
+          "poster": "/et9WEOYIel2xTEPL1xwBkifgO2V.jpg",
+          "profilo": null,
+          "trend": false,
+          "anno": "2026"
+        },
+        {
+          "nome": "The Debut - La grande occasione",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": 1391239,
+          "backdrop": "/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+          "poster": "/cLCM5GuwOigbMdLrapDriCht2Ye.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2027"
+        }
+      ],
+      "soggetto": "The Debut - La grande occasione",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 5.800000000000001,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T06:17:56.350Z",
+      "it": {
+        "titolo": "«The Debut» di Eisenberg, miglior esordio limitato del 2026",
+        "sommario": "Il film A24 incassa 539mila dollari in sole cinque sale tra New York e Los Angeles, con una media di 108mila a schermo, la più alta dell'anno.",
+        "perche": ""
+      },
+      "curato": true,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://movieplayer.it/news/megan-fox-michele-morrone-insieme-divano-primo-teaaser-corto-erotico_172445/",
+      "titolo": "Megan Fox e Michele Morrone insieme sul divano infiammano il primo teaser del corto erotico",
+      "sommario": "Dopo Subservience, i due attori tornano a condividere lo schermo in un cortometraggio diretto da Cibelle Levi: Fox ha anticipato il progetto su Instagram con una breve clip che li mostra seduti uno accanto all'altra, non propriamente a guardare la televisione. Megan Fox e Michele Morrone tornano a fare coppia sullo sch",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-14T11:00:21.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/14/megan-fox-michele-morrone_1_jpg_1280x720_q85.jpg",
+      "categorie": [],
       "soggetti": [],
       "soggetto": null,
       "soggettoTipo": "nessuno",
@@ -2266,11 +2078,11 @@
       "prevendite": false,
       "rilievo": 5.8,
       "riprese": 0,
-      "vistoIl": "2026-12-14T06:17:56.372Z",
+      "vistoIl": "2026-12-14T22:05:55.887Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
-      "fotoCercata": true
+      "fotoCercata": false
     },
     {
       "link": "https://www.screenweek.it/i-wonder-pictures-il-listino-presentato-alle-giornate-di-cinema-2026/",
@@ -2292,7 +2104,7 @@
           "filmId": "tmdb-1492198",
           "tmdbId": 1492198,
           "backdrop": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
-          "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+          "poster": "/zD49DoQi6H6QRPVaipm9XRsqIwy.jpg",
           "profilo": null,
           "trend": true,
           "anno": "2027"
@@ -2315,32 +2127,81 @@
       "fotoCercata": true
     },
     {
-      "link": "https://www.hollywoodreporter.com/movies/movie-features/how-the-lives-of-others-oscars-gold-1236769981/",
-      "titolo": "How ‘The Lives of Others’ Turned A Story About East Germany’s Stasi Into Oscar Gold",
-      "sommario": "The 2006 German drama went from Cannes acquisition to BAFTA and European Film Award wins before landing the Academy Award for best international feature.",
+      "link": "https://www.badtaste.it/articoli/robert-downey-jr-il-no-a-marvel-su-iron-man-quella-frase-su-tony-stark-che-cambio-tutto-nel-film",
+      "titolo": "Robert Downey Jr., il no a Marvel su Iron Man: quella frase su Tony Stark che cambiò tutto nel film",
+      "sommario": "Robert Downey Jr. racconta il suo rifiuto a Marvel durante la creazione di Iron Man e spiega perché non voleva cambiare la personalità di Tony Stark.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-14T14:36:36.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDMwNjFcL2Rvd25leWpyLTEyMDUyMDI2LWJhZHRhc3RlLml0LmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=c6c062c9c6a0c0f8e61b5984b1f0c4be6009f7572fd6d1ceca3f8c18520336b7",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Robert Downey Jr.",
+          "tipo": "attore",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Robert Downey Jr.",
+      "soggettoTipo": "attore",
+      "sezione": "approfondimento",
+      "prevendite": false,
+      "rilievo": 5.6,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T22:05:55.864Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/universal-first-studio-2-billion-2026-domestic-box-office-1236775592/",
+      "titolo": "Universal Becomes First Studio to Cross $2B at 2026 Domestic Box Office",
+      "sommario": "The studio reached the threshold for just the second time in its history, thanks to hits like 'The Odyssey,' 'The Super Mario Galaxy Movie' and 'Obsession.'",
       "fonte": "Hollywood Reporter",
       "lingua": "en",
-      "data": "2026-12-12T18:30:00.000Z",
-      "immagine": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/MCDLIOF_EC076-H-2026.jpg?w=1296&h=730&crop=1",
+      "data": "2026-12-13T16:00:00.000Z",
+      "immagine": "https://www.hollywoodreporter.com/wp-content/uploads/2026/07/CT-44304_MSG-H-2026.jpg?w=1296&h=730&crop=1",
       "categorie": [
-        "Movie Features",
+        "Movie News",
         "Movies",
-        "Awards",
-        "Hollywood Flashback",
-        "international",
-        "Oscars"
+        "box office",
+        "Obsession",
+        "The Odyssey",
+        "The Super Mario Galaxy Movie",
+        "Universal Pictures"
       ],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "passato",
+      "soggetti": [
+        {
+          "nome": "Super Mario Galaxy - Il film",
+          "tipo": "film",
+          "inTitolo": false,
+          "filmId": "tmdb-1226863",
+          "tmdbId": 1226863,
+          "backdrop": "/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
+          "poster": "/pxH7Hqg8dSROSunEQyUPLtTeEQy.jpg",
+          "profilo": null,
+          "trend": false,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Super Mario Galaxy - Il film",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 4.1,
+      "rilievo": 5.4,
       "riprese": 0,
-      "vistoIl": "2026-12-14T06:17:56.360Z",
+      "vistoIl": "2026-12-14T06:17:56.357Z",
       "it": {
-        "titolo": "«Le vite degli altri»: dalla Stasi all'Oscar per il miglior film internazionale",
-        "sommario": "Il dramma tedesco del 2006 passò da un'acquisizione a Cannes ai premi BAFTA e agli European Film Award, fino all'Oscar.",
+        "titolo": "Universal prima major a superare i 2 miliardi al box office USA 2026",
+        "sommario": "Lo studio raggiunge la soglia per la seconda volta nella sua storia, grazie a titoli come «The Odyssey», «Super Mario Galaxy» e «Obsession».",
         "perche": ""
       },
       "curato": true,
@@ -2348,19 +2209,24 @@
       "fotoCercata": true
     },
     {
-      "link": "https://movieplayer.it/news/dune-parte-tre-convince-meno-punteggio-rotten-tomatoes-record-negativo_172393/",
-      "titolo": "Dune: Parte Tre convince meno la critica, il punteggio su Rotten Tomatoes segna un record negativo",
-      "sommario": "Le prime recensioni del capitolo conclusivo della trilogia di Denis Villeneuve restituiscono un quadro meno entusiasmante del previsto, ma il verdetto del pubblico potrebbe riservare qualche sorpresa. Dopo il successo di Dune: Parte Due, le aspettative per il gran finale della trilogia di Denis Villeneuve erano alle st",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-10T12:47:51.000Z",
-      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/10/dune_parte_tre_jpg_1280x720_q85.jpg",
-      "categorie": [],
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/dunesday-box-office-avengers-dune-theaters-1236774843/",
+      "titolo": "Theaters Brace for Dunesday Box Office Chaos: “We’ve Never Seen Anything Like This”",
+      "sommario": "Cinema chains are manning battle stations as they prepare for record-setting crowds twice as big as Barbenheimer: \"It will be the biggest weekend, effectively, ever.\"",
+      "fonte": "Hollywood Reporter",
+      "lingua": "en",
+      "data": "2026-12-13T14:46:30.000Z",
+      "immagine": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Chris-Evans-Avengers-Doomsday-and-Timothee-Chalamet-Dune-3-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+      "categorie": [
+        "Movie News",
+        "Movies",
+        "Avengers: Doomsday",
+        "Dune: Part Three"
+      ],
       "soggetti": [
         {
           "nome": "Dune - Parte tre",
           "tipo": "film",
-          "inTitolo": true,
+          "inTitolo": false,
           "filmId": "tmdb-1170608",
           "tmdbId": 1170608,
           "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
@@ -2370,32 +2236,96 @@
           "anno": "2026"
         },
         {
+          "nome": "Avengers: Doomsday",
+          "tipo": "film",
+          "inTitolo": false,
+          "filmId": null,
+          "tmdbId": 1003596,
+          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+          "poster": "/6uOkzW0gF1ANWz2flhwXfTUQuLY.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Dune - Parte tre",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 5.300000000000001,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T06:17:56.358Z",
+      "it": {
+        "titolo": "Dunesday, i cinema si preparano al weekend più affollato di sempre",
+        "sommario": "Le catene si organizzano per folle doppie rispetto a Barbenheimer, con «Dune - Parte tre» e «Avengers: Doomsday» in sala insieme.",
+        "perche": ""
+      },
+      "curato": true,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.screenweek.it/il-signore-degli-anelli-la-caccia-a-gollum-il-teaser-trailer-del-film-di-andy-serkis/",
+      "titolo": "Il Signore degli Anelli - La caccia a Gollum, il teaser trailer del film di Andy Serkis",
+      "sommario": "Elijah Wood racconta il film al CCXP di San Paolo: \"Un'immersione più profonda nella psiche di Gollum\". Al cinema a dicembre 2027",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-14T19:18:58.000Z",
+      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/Jve6ZN_la-caccia-a-gollum-cover-trailer.jpg",
+      "categorie": [
+        "Cinema",
+        "Trailer & Video"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 5.2,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T22:05:55.817Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://movieplayer.it/news/denis-villeneuve-non-paura-dirigere-nuovo-james-bond-libero_172443/",
+      "titolo": "Denis Villeneuve non ha paura di dirigere il nuovo James Bond: \"Più film giro, più mi sento libero\"",
+      "sommario": "Dopo aver concluso il lavoro sulla trilogia di Dune, il regista canadese si prepara a raccogliere l'eredità di Daniel Craig e a guidare Robert Pattinson nella prossima avventura di 007. Denis Villeneuve non vuole sentirsi schiacciato dal peso di James Bond. Anzi, è proprio la sensazione di libertà maturata lavorando a ",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-14T10:00:23.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2017/09/20/blade_runner_2049_-_making_of_-_03_director_denis_villeneuve_jpg_1280x720_q85.jpg",
+      "categorie": [],
+      "soggetti": [
+        {
           "nome": "Dune",
           "tipo": "film",
-          "inTitolo": true,
+          "inTitolo": false,
           "filmId": "tmdb-438631",
           "tmdbId": 438631,
-          "backdrop": "/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
+          "backdrop": "/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
           "poster": "/zolKD2yscZd86GviNa6pBPc6N9o.jpg",
           "profilo": null,
           "trend": false,
           "anno": "2021"
         },
         {
-          "nome": "Dune - Parte due",
-          "tipo": "film",
-          "inTitolo": false,
-          "filmId": "tmdb-693134",
-          "tmdbId": 693134,
-          "backdrop": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
-          "poster": "/nhdQxDCI64rMgypYZpsF7UvbdJA.jpg",
-          "profilo": null,
-          "trend": false,
-          "anno": "2024"
-        },
-        {
           "nome": "Denis Villeneuve",
           "tipo": "regista",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": null,
+          "trend": false,
+          "anno": null
+        },
+        {
+          "nome": "Robert Pattinson",
+          "tipo": "attore",
           "inTitolo": false,
           "filmId": null,
           "tmdbId": null,
@@ -2406,16 +2336,86 @@
           "anno": null
         }
       ],
-      "soggetto": "Dune - Parte tre",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
+      "soggetto": "Denis Villeneuve",
+      "soggettoTipo": "regista",
+      "sezione": "approfondimento",
       "prevendite": false,
-      "rilievo": 4,
+      "rilievo": 5.2,
       "riprese": 0,
-      "vistoIl": "2026-12-11T02:53:28.070Z",
+      "vistoIl": "2026-12-14T22:05:55.887Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://movieplayer.it/news/quentin-tarantino-attacca-divi-hollywood-oggi-impossibile-veri-uomini_172442/",
+      "titolo": "Quentin Tarantino attacca i divi di Hollywood: \"Oggi è quasi impossibile trovare veri uomini\"",
+      "sommario": "In un'intervista al podcast The Flynn Effect, il regista ha citato alcune delle star che, secondo lui, oggi sarebbe impossibile trovare con la stessa personalità degli interpreti maschili della Hollywood degli anni Cinquanta e Sessanta. Per Quentin Tarantino, Hollywood ha perso qualcosa. Non si tratta di un genere cine",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-14T09:00:31.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2004/02/15/cannes-2007-quentin-tarantino-presenta-grindhouse-a-prova-di-morte-41737_jpg_1280x720_q85.jpg",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Quentin Tarantino",
+          "tipo": "regista",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/1gjcpAa99FAOWGnrUvHEXXsRs7o.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Quentin Tarantino",
+      "soggettoTipo": "regista",
+      "sezione": "approfondimento",
+      "prevendite": false,
+      "rilievo": 5.2,
+      "riprese": 0,
+      "vistoIl": "2026-12-15T01:16:32.425Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://movieplayer.it/news/avengers-secret-wars-due-star-marvel-annunciano-ritorno_172409/",
+      "titolo": "Avengers: Secret Wars, due star Marvel annunciano il loro ritorno ma una di loro potrebbe morire in Doomsday",
+      "sommario": "Le ultime dichiarazioni di Tom Hiddleston e Hayley Atwell sul futuro del MCU potrebbero smentire una delle teorie più discusse dai fan di Avengers: Doomsday. Con Avengers: Doomsday ormai alle porte, i fan del Marvel Cinematic Universe si preparano a salutare alcuni dei personaggi che hanno accompagnato il franchise neg",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-11T13:57:09.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/11/hayley_atwell_jpg_1280x720_q85.jpg",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Avengers: Doomsday",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": 1003596,
+          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+          "poster": "/6uOkzW0gF1ANWz2flhwXfTUQuLY.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Avengers: Doomsday",
+      "soggettoTipo": "film",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 5,
+      "riprese": 0,
+      "vistoIl": "2026-12-11T23:12:25.141Z",
       "it": {
-        "titolo": "Dune - Parte tre divide la critica: punteggio più basso della saga su Rotten Tomatoes",
-        "sommario": "Le prime recensioni del capitolo conclusivo della trilogia di Villeneuve sono meno entusiaste del previsto, ma il giudizio del pubblico potrebbe sorprendere.",
+        "titolo": "Hiddleston e Atwell annunciano il ritorno in «Secret Wars»: teoria su «Doomsday» in dubbio",
+        "sommario": "Le ultime dichiarazioni dei due attori sul futuro del MCU potrebbero smentire una delle teorie più discusse dai fan su «Avengers: Doomsday».",
         "perche": ""
       },
       "curato": true,
@@ -2423,45 +2423,223 @@
       "fotoCercata": false
     },
     {
-      "link": "https://www.cineblog.it/post/golden-globe-2027-nomination-sorprese",
-      "titolo": "Golden Globe 2027: le sorprese e le assenze che ridisegnano la corsa agli Oscar, Dune Parte tre con una sola candidatura",
-      "sommario": "Le nomination ai Golden Globe 2027 ridisegnano la corsa agli Oscar: The Odyssey con 9 candidature, Emilia Pérez con 10, e Dune Parte Tre relegato a una sola nomination.",
+      "link": "https://movieplayer.it/news/avatar-4-futuro-film-incerto-dopo-accordo-james-cameron-skydance_172408/",
+      "titolo": "Avatar 4, il futuro del film è sempre più incerto dopo l'accordo di James Cameron con Skydance",
+      "sommario": "A quasi un anno dall'uscita di Avatar: Fuoco e Cenere, il destino dei prossimi capitoli della saga di Pandora appare sempre più in bilico. Soprattutto dopo l'accordo del regista con Skydance. Fino a pochi mesi fa, il principale interrogativo dei fan di Avatar riguardava i tempi di attesa tra un capitolo e l'altro, oggi",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-11T13:29:55.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/11/avatar_4_jpg_1280x720_q85.jpg",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Avatar: Fuoco e cenere",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-83533",
+          "tmdbId": 83533,
+          "backdrop": "/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg",
+          "poster": "/kvivMhuEuzXuaj0UMjAAmrXVvWn.jpg",
+          "profilo": null,
+          "trend": false,
+          "anno": "2025"
+        },
+        {
+          "nome": "Avatar",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-19995",
+          "tmdbId": 19995,
+          "backdrop": "/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
+          "poster": "/cu6CTvQqVvaTUmWNGWydpf7EzmV.jpg",
+          "profilo": null,
+          "trend": false,
+          "anno": "2010"
+        },
+        {
+          "nome": "Avatar: La via dell'acqua",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-76600",
+          "tmdbId": 76600,
+          "backdrop": "/8rpDcsfLJypbO6vREc0547VKqEv.jpg",
+          "poster": "/idul2fSUPkk0EHP92EzmES6KGW4.jpg",
+          "profilo": null,
+          "trend": false,
+          "anno": "2022"
+        },
+        {
+          "nome": "James Cameron",
+          "tipo": "regista",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": null,
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Avatar: Fuoco e cenere",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 5,
+      "riprese": 0,
+      "vistoIl": "2026-12-11T23:12:25.142Z",
+      "it": {
+        "titolo": "Avatar 4 sempre più incerto dopo l'accordo di Cameron con Skydance",
+        "sommario": "A quasi un anno da «Fuoco e cenere», il destino dei prossimi capitoli della saga di Pandora appare in bilico dopo l'intesa del regista con Skydance.",
+        "perche": ""
+      },
+      "curato": true,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.cineblog.it/post/signore-anelli-legolas-videogioco-crystal-dynamics",
+      "titolo": "Il Signore degli Anelli, Crystal Dynamics annuncia il gioco su Legolas mentre la community chiede il Nemesis System",
+      "sommario": "Crystal Dynamics annuncia il gioco su Legolas per Il Signore degli Anelli. La community chiede il Nemesis System mentre il titolo precedente sconta del 25%.",
       "fonte": "Cineblog",
       "lingua": "it",
-      "data": "2026-12-11T21:22:02.000Z",
-      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/ca0fc9636384452c85b97c3820cf4eb8.webp",
+      "data": "2026-12-14T04:38:13.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/5b3954eb27d44b86a909ac5cd3ea15a6.webp",
       "categorie": [
-        "Notizie"
+        "Recensioni"
       ],
       "soggetti": [
         {
-          "nome": "Dune - Parte tre",
+          "nome": "Il Signore degli Anelli - La caccia a Gollum",
           "tipo": "film",
           "inTitolo": true,
-          "filmId": "tmdb-1170608",
-          "tmdbId": 1170608,
-          "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-          "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
+          "filmId": null,
+          "tmdbId": 1090869,
+          "backdrop": "/aCubFc5ddEzeUVSjkwDAyAfzYnd.jpg",
+          "poster": "/dZIj0MxV54VLf39RaD4xjzjjLOY.jpg",
           "profilo": null,
           "trend": true,
           "anno": "2026"
         }
       ],
-      "soggetto": "Dune - Parte tre",
+      "soggetto": "Il Signore degli Anelli - La caccia a Gollum",
       "soggettoTipo": "film",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 3.9000000000000004,
+      "rilievo": 4.9,
       "riprese": 0,
-      "vistoIl": "2026-12-11T23:12:25.096Z",
-      "it": {
-        "titolo": "Golden Globe 2027: «The Odyssey» guida con 9 nomination, Dune - Parte tre solo una",
-        "sommario": "Le nomination ridisegnano la corsa agli Oscar: nove candidature per il film di Nolan, una sola per il terzo capitolo di Dune.",
-        "perche": ""
-      },
-      "curato": true,
+      "vistoIl": "2026-12-14T06:17:56.372Z",
+      "it": null,
+      "curato": false,
       "immagineGrande": null,
       "fotoCercata": true
+    },
+    {
+      "link": "https://www.cineblog.it/post/laceno-oro-film-festival-51-shanghai-daughter",
+      "titolo": "Laceno d’Oro 51, Shanghai Daughter trionfa al festival irpino",
+      "sommario": "La 51ª edizione del Laceno d'Oro Film Festival si conclude il 13 dicembre 2026. Shanghai Daughter trionfa tra 8 lungometraggi in concorso.",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-14T15:27:01.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/010b4f1c0e614db6a0f72695a41f9037.webp",
+      "categorie": [
+        "Notizie"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 4.6,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T22:05:55.806Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.cineblog.it/post/paper-tiger-film-scorsese-james-gray",
+      "titolo": "Scorsese celebra James Gray: Paper Tiger trionfa a Cannes tra i maestri del cinema contemporaneo",
+      "sommario": "Paper Tiger, il crime-thriller di James Gray presentato a Cannes 2026, conquista Martin Scorsese che lo definisce un'opera di vera maestria con cast stellare.",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-14T12:00:00.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/b26241f141534bc39e9f80b7bfde47cf.webp",
+      "categorie": [
+        "Recensioni"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 4.3,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T22:05:55.810Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.cineblog.it/post/ace-attorney-next-chapter-game-awards-2026",
+      "titolo": "Capcom annuncia Ace Attorney: Next Chapter ai The Game Awards 2026",
+      "sommario": "Capcom ha rivelato ufficialmente Ace Attorney: Next Chapter durante i The Game Awards 2026, con Shu Takumi come direttore e Phoenix Wright protagonista.",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-14T08:55:28.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/675d6fc124a14d86a5f1dd8801a0e540.webp",
+      "categorie": [
+        "Box Office"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 4.1,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T22:05:55.814Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/quentin-tarantino-celebra-i-divi-della-vecchia-hollywood-e-lancia-una-provocazione-non-ci-sono-piu-uomini-cosi",
+      "titolo": "Quentin Tarantino celebra i divi della vecchia Hollywood e lancia una provocazione: \"Non ci sono più uomini così\"",
+      "sommario": "Quentin Tarantino rimpiange i divi della vecchia Hollywood e spiega perché oggi sarebbe difficile trovare attori come Charles Bronson e Jim Brown.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-14T14:21:09.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDE3MTJcL1F1ZW50aW4tVGFyYW50aW5vLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=adc9b80d3a996729a3904cf4f4d7f8b242848baafc4e50b0640aee206bf06367",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Quentin Tarantino",
+          "tipo": "regista",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/1gjcpAa99FAOWGnrUvHEXXsRs7o.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Quentin Tarantino",
+      "soggettoTipo": "regista",
+      "sezione": "approfondimento",
+      "prevendite": false,
+      "rilievo": 4.1,
+      "riprese": 0,
+      "vistoIl": "2026-12-15T01:16:32.398Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
     },
     {
       "link": "https://www.screenweek.it/vision-distribution-il-listino-presentato-alle-giornate-di-cinema-2026/",
@@ -2506,59 +2684,115 @@
       "fotoCercata": true
     },
     {
-      "link": "https://www.slashfilm.com/2343275/top-gun-director-tony-scott-nearly-fired-volleyball-scene/",
-      "titolo": "Top Gun's Most Iconic Scene Nearly Got Director Tony Scott Fired",
-      "sommario": "Top Gun's volleyball scene is a truly iconic moment in cinema history. Here's why it almost got director Tony Scott fired from the film.",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-13T21:00:00.000Z",
-      "immagine": "https://www.slashfilm.com/img/gallery/top-guns-most-iconic-scene-nearly-got-director-tony-scott-fired/l-intro-1796999839.jpg",
-      "categorie": [
-        "Action & Adventure Movies",
-        "Drama Movies"
-      ],
+      "link": "https://www.badtaste.it/articoli/merv-spiegazione-del-finale-il-cane-muore-la-verita-sul-destino-del-cucciolo-di-russ-e-anna",
+      "titolo": "Merv, spiegazione del finale, il cane muore? La verità sul destino del cucciolo di Russ e Anna",
+      "sommario": "Merv, spiegazione del finale: il cane muore davvero? Ecco cosa succede a Merv nella scena più intensa del film e quale sarà il suo destino.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-14T20:30:06.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAwMzRcL01lcnYuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=73b187487bfb8a5775f6bac327fccd94b20a581575dfb6c05da5015846c44a82",
+      "categorie": [],
       "soggetti": [],
       "soggetto": null,
       "soggettoTipo": "nessuno",
-      "sezione": "passato",
+      "sezione": "approfondimento",
       "prevendite": false,
-      "rilievo": 3.4,
+      "rilievo": 3.6,
       "riprese": 0,
-      "vistoIl": "2026-12-14T06:17:56.365Z",
-      "it": {
-        "titolo": "«Top Gun»: la scena del beach volley rischiò di far licenziare Tony Scott",
-        "sommario": "Uno dei momenti più celebri del film originale mise in difficoltà il regista, che per un soffio non fu allontanato dal progetto.",
-        "perche": ""
-      },
-      "curato": true,
+      "vistoIl": "2026-12-14T22:05:55.852Z",
+      "it": null,
+      "curato": false,
       "immagineGrande": null,
       "fotoCercata": false
     },
     {
-      "link": "https://www.slashfilm.com/2341917/top-gun-cameo-real-navy-admiral-viper-pete-pettigrew/",
-      "titolo": "Top Gun Features A Cameo From The Real Navy Admiral Who Inspired Viper",
-      "sommario": "The real-life Navy admiral and pilot who inspired Tom Skerrit's Top Gun character Mike 'Viper' Mitchell has a cameo in the film.",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-13T18:00:00.000Z",
-      "immagine": "https://www.slashfilm.com/img/gallery/top-gun-features-a-cameo-from-the-real-navy-admiral-who-inspired-viper/l-intro-1796910641.jpg",
-      "categorie": [
-        "Action & Adventure Movies"
-      ],
+      "link": "https://www.badtaste.it/articoli/la-legge-dei-piu-forti-come-finisce-il-film-con-naomie-harris-la-verita-su-malone-e-il-futuro-di-alicia",
+      "titolo": "La legge dei più forti, come finisce il film con Naomie Harris: la verità su Malone e il futuro di Alicia",
+      "sommario": "La legge dei più forti, come finisce il film con Naomie Harris? Il finale svela il destino di Alicia, il ruolo di Mouse e l'arresto di Malone.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-14T20:00:44.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAwMTVcL0xhLUxlZ2dlLWRlaS1waXUtZm9ydGkuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=822ebc05aeb7aa8e50dd299aa492b549c664aba8f1092adcbdbd341e2907dc7d",
+      "categorie": [],
       "soggetti": [],
       "soggetto": null,
       "soggettoTipo": "nessuno",
-      "sezione": "curiosita",
+      "sezione": "approfondimento",
       "prevendite": false,
-      "rilievo": 3.2,
+      "rilievo": 3.6,
       "riprese": 0,
-      "vistoIl": "2026-12-14T06:17:56.368Z",
+      "vistoIl": "2026-12-14T22:05:55.853Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.hollywoodreporter.com/movies/movie-features/julianne-moore-second-timers-oscars-club-1236775223/",
+      "titolo": "Why the Second Oscar Is Often Better Than the First",
+      "sommario": "‘The Debut’ star Julianne Moore is a favorite for a repeat best actress prize. It would come in a familiar tradition of sophomore strength.",
+      "fonte": "Hollywood Reporter",
+      "lingua": "en",
+      "data": "2026-12-13T17:30:00.000Z",
+      "immagine": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/HUGHES_JulianneMoore_SOLO_FLAT-H-2026.jpg?w=1296&h=730&crop=1",
+      "categorie": [
+        "Movie Features",
+        "Movies",
+        "Awards",
+        "Julianne Moore",
+        "Oscars",
+        "Oscars 2027",
+        "The Debut"
+      ],
+      "soggetti": [
+        {
+          "nome": "The Debut - La grande occasione",
+          "tipo": "film",
+          "inTitolo": false,
+          "filmId": null,
+          "tmdbId": 1391239,
+          "backdrop": "/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+          "poster": "/cLCM5GuwOigbMdLrapDriCht2Ye.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2027"
+        }
+      ],
+      "soggetto": "The Debut - La grande occasione",
+      "soggettoTipo": "film",
+      "sezione": "approfondimento",
+      "prevendite": false,
+      "rilievo": 3.5,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T06:17:56.354Z",
       "it": {
-        "titolo": "In «Top Gun» compare l'ammiraglio che ispirò il comandante Viper",
-        "sommario": "L'ufficiale e pilota della Marina che ha ispirato il personaggio di Tom Skerritt ha un cameo nel film originale.",
+        "titolo": "Perché il secondo Oscar spesso vale più del primo",
+        "sommario": "Julianne Moore, protagonista di «The Debut», è tra le favorite per un secondo premio come migliore attrice, in una tradizione di vincitrici al bis.",
         "perche": ""
       },
       "curato": true,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.badtaste.it/recensioni/i-swear-la-recensione-ritrovare-una-voce-per-abitare-il-mondo",
+      "titolo": "I Swear, la recensione: ritrovare una voce per abitare il mondo",
+      "sommario": "Il film su John Davidson arriva nei cinema italiani e porta con sé una forza espressiva davvero peculiare. Ecco le nostre considerazioni su I Swear.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-14T17:14:59.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAwNDFcLzI1MjQ5LXMxOTIweDE5MjAtcTYwLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=df2548ea0eb4950f2ab69e74217324fa4c7b1e4f6afdf8f6c9819f8a738ead95",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "approfondimento",
+      "prevendite": false,
+      "rilievo": 3.4,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T22:05:55.860Z",
+      "it": null,
+      "curato": false,
       "immagineGrande": null,
       "fotoCercata": false
     },
@@ -2647,31 +2881,621 @@
       "fotoCercata": true
     },
     {
-      "link": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/",
-      "titolo": "Beyond Fest Declares “We’d Rather Fold” Than Spotlight AI-Generated Films: “Creative Theft”",
-      "sommario": "As filmmaking titans like David Fincher, Steven Soderbergh and Martin Scorsese normalize the use of AI, Beyond Fest is taking a stand for human-made art. On Friday, the Los Angeles-based film fest declared they would not spotlight “creative theft repackaged as ‘AI filmmaking,'” which they called “dogshit” in response t",
+      "link": "https://www.slashfilm.com/2343708/ben-affleck-matt-damon-audition-robin-role-tim-burton-batman/",
+      "titolo": "Ben Affleck And Matt Damon Auditioned For The Same Role In Tim Burton's Batman",
+      "sommario": "Ben Affleck and Matt Damon both auditioned to play Robin in Tim Burton's Batman ... and it wasn't the only time Damon came close to playing the character.",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-14T00:00:00.000Z",
+      "immagine": "https://www.slashfilm.com/img/gallery/ben-affleck-and-matt-damon-auditioned-for-the-same-role-in-tim-burtons-batman/l-intro-1797012101.jpg",
+      "categorie": [
+        "Superhero Movies"
+      ],
+      "soggetti": [
+        {
+          "nome": "Matt Damon",
+          "tipo": "attore",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": null,
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Matt Damon",
+      "soggettoTipo": "attore",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 2.9000000000000004,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T06:17:56.362Z",
+      "it": {
+        "titolo": "Affleck e Damon fecero il provino per Robin nel «Batman» di Tim Burton",
+        "sommario": "Entrambi gli attori si presentarono per il ruolo di Robin nel film di Burton, e per Damon non fu l'unica volta che sfiorò il personaggio.",
+        "perche": ""
+      },
+      "curato": true,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://deadline.com/lists/the-weekend-read-star-wars-starfighter-paper-tiger-clarissa/",
+      "titolo": "The Weekend Read: ‘Star Wars’ Cannes Plans, ‘Paper Tiger’s Family Ties, Deadline Disruptor Luke Davies, ‘Clarissa’s “Modernistic Cinema” & ‘Outposts’ On The West Bank",
+      "sommario": "Welcome to The Weekend Read — Deadline’s curated collection of the long-read stories you might have missed during the week. This time we have some hot intel on what is — or isn’t — going to Cannes. Will Shawn Levy’s Ryan Gosling-led Star Wars: Starfighter be landing on the Croisette? What about the new Oceans […]",
       "fonte": "Deadline",
       "lingua": "en",
-      "data": "2026-12-12T03:58:32.000Z",
-      "immagine": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg",
+      "data": "2026-12-12T15:30:00.000Z",
+      "immagine": "https://deadline.com/wp-content/uploads/2026/12/The-Weekend-Read.jpg",
       "categorie": [
-        "Festivals",
         "News",
-        "AI",
-        "Beyond Fest",
-        "gen AI"
+        "Adam Driver",
+        "Arie Esiri",
+        "Candy",
+        "Cannes",
+        "Cannes Film Festival",
+        "Chuko Esiri",
+        "Clarissa"
+      ],
+      "soggetti": [
+        {
+          "nome": "Ryan Gosling",
+          "tipo": "attore",
+          "inTitolo": false,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": null,
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Ryan Gosling",
+      "soggettoTipo": "attore",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 2.9000000000000004,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T06:17:56.352Z",
+      "it": {
+        "titolo": "Weekend Read: Star Wars Starfighter a Cannes? E le altre letture",
+        "sommario": "Raccolta di Deadline sulle storie della settimana: i possibili film a Cannes, tra cui «Star Wars: Starfighter» con Ryan Gosling, e altri approfondimenti.",
+        "perche": ""
+      },
+      "curato": true,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.cineblog.it/post/gta-vi-game-awards-2026-otto-premi",
+      "titolo": "Grand Theft Auto VI domina i The Game Awards 2026 con otto premi, nuovo record per i videogiochi",
+      "sommario": "Grand Theft Auto VI trionfa ai The Game Awards 2026 conquistando otto premi e stabilendo un record nella storia della manifestazione.",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-14T08:45:32.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/341a69b5e46643e7a0f88e8a5a96d09b.webp",
+      "categorie": [
+        "Curiosità"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 2.5,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T22:05:55.815Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://variety.com/2026/film/features/jordan-firstman-guitarricadelafuente-gay-club-kid-conservative-la-bola-negra-1236965954/",
+      "titolo": "Jordan Firstman and Guitarricadelafuente on Coming Out as Gay, ‘Club Kid’ Conservative Claims and Queer Cinema’s ‘Monumental Year’",
+      "sommario": "This interview is part of Variety and CNN’s Actors on Actors series. Watch the full video interview now at CNN.com/Watch (or on the CNN app) and on Variety’s YouTube channel. “You really think you have right-chair energy?” Jordan Firstman teases Guitarricadelafuente as the Spanish singer-turned-actor prepares to sit in",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-13T14:00:00.000Z",
+      "immagine": "https://variety.com/wp-content/uploads/2026/12/Jordan-Firstman-Guitarricadelafuente-Actors-on-Actors.jpg",
+      "categorie": [
+        "Features",
+        "Actors on Actors",
+        "Guitarricadelafuente",
+        "jordan firstman"
+      ],
+      "soggetti": [
+        {
+          "nome": "Club Kid",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": 1585239,
+          "backdrop": "/megaft44gjiiDm7KD074VsjXY4Q.jpg",
+          "poster": "/bf6WZ3fxnI7wqr3cjHooEAzUrdE.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Club Kid",
+      "soggettoTipo": "film",
+      "sezione": "approfondimento",
+      "prevendite": false,
+      "rilievo": 2.5,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T06:17:56.345Z",
+      "it": {
+        "titolo": "Firstman e Guitarricadelafuente: coming out e un anno «monumentale» per il cinema queer",
+        "sommario": "Nella serie Actors on Actors di Variety e CNN i due attori parlano di coming out, di accuse a «Club Kid» e dello stato del cinema queer.",
+        "perche": ""
+      },
+      "curato": true,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.slashfilm.com/2337601/top-gun-stunt-pilot-real-life-astronaut-scott-altman/",
+      "titolo": "One Of Top Gun's Stunt Pilots Went On To Become A Real-Life Astronaut",
+      "sommario": "A pilot who stood in for Tom Cruise in the original Top Gun would eventually go all the way into space when he became an astronaut.",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-13T01:45:00.000Z",
+      "immagine": "https://www.slashfilm.com/img/gallery/one-of-top-guns-stunt-pilots-went-on-to-become-a-real-life-astronaut/l-intro-1796647893.jpg",
+      "categorie": [
+        "Action & Adventure Movies"
+      ],
+      "soggetti": [
+        {
+          "nome": "Top Gun: Maverick",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-361743",
+          "tmdbId": 361743,
+          "backdrop": "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+          "poster": "/ygjXVgEALlUA5U8Ov5DhSJqJjUe.jpg",
+          "profilo": null,
+          "trend": false,
+          "anno": "2022"
+        },
+        {
+          "nome": "Tom Cruise",
+          "tipo": "attore",
+          "inTitolo": false,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/maf8PhSvDCdEwjEMbYfGpojR5RP.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Top Gun: Maverick",
+      "soggettoTipo": "film",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 2.3000000000000007,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T06:17:56.371Z",
+      "it": {
+        "titolo": "Il pilota che sostituì Tom Cruise in «Top Gun» è diventato astronauta",
+        "sommario": "Uno dei piloti che fecero da controfigura a Tom Cruise nel film originale è poi arrivato davvero nello spazio come astronauta.",
+        "perche": ""
+      },
+      "curato": true,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/cosa-aspettiamo-signore-anelli-legolas-vogliamo-nemesis-system-916629.html",
+      "titolo": "Cosa ci aspettiamo da Il Signore degli Anelli: Legolas? Vogliamo il Nemesis System!",
+      "sommario": "Ecco che cosa vorremmo vedere in Lord of the Rings Legolas, il nuovo videogioco sviluppato da Crystal Dynamics e ambientato nella Terra di Mezzo L' annuncio di Lords of the Rings Legolas ai TGA 2026 ha sorpreso tutti gli appassionati de Il Signore degli Anelli, e non solo: ecco che cosa vorremmo vedere nel nuovo videog",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-13T21:11:00.000Z",
+      "immagine": "https://images.everyeye.it/img-notizie/cosa-aspettiamo-signore-anelli-legolas-vogliamo-nemesis-system-v4-916629-800x600.webp",
+      "categorie": [
+        "The Lord Of The Rings: Legolas"
+      ],
+      "soggetti": [
+        {
+          "nome": "Il Signore degli Anelli - La caccia a Gollum",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": 1090869,
+          "backdrop": "/aCubFc5ddEzeUVSjkwDAyAfzYnd.jpg",
+          "poster": "/dZIj0MxV54VLf39RaD4xjzjjLOY.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Il Signore degli Anelli - La caccia a Gollum",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 2.3,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T22:05:55.851Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/the-witcher-4-personaggio-interpreta-travis-fimmel-916637.html",
+      "titolo": "The Witcher 4: quale personaggio interpreta Travis Fimmel?",
+      "sommario": "Scopriamo i primi dettagli sul personaggio interpretato da Travis Fimmel in The Witcher 4, tra i protagonisti del nuovo trailer. C'è un motivo per cui la presentazione di The Witcher 4 sul palco dei Game Awards 2026 ha avuto un successo pazzesco: al presenza di tanti volti noti nel cast. Lo spettacolare trailer mostrat",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-14T09:41:00.000Z",
+      "immagine": "https://images.everyeye.it/img-notizie/the-witcher-4-personaggio-interpreta-travis-fimmel-v3-916637-800x600.webp",
+      "categorie": [
+        "The Witcher 4"
       ],
       "soggetti": [],
       "soggetto": null,
       "soggettoTipo": "nessuno",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 2.4,
+      "rilievo": 2.1,
       "riprese": 0,
-      "vistoIl": "2026-12-14T06:17:56.353Z",
+      "vistoIl": "2026-12-14T22:05:55.849Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://fumettologica.it/2026/12/spider-man-beyond-the-spider-verse-trailer-record/",
+      "titolo": "Il nuovo film animato di Spider-Man ha già battuto un record",
+      "sommario": "Il trailer di Spider-Man: Beyond the Spider-Verse ha totalizzato 272,5 milioni di visualizzazioni nelle prime 24 ore, stabilendo un nuovo record per un film d’animazione. Il nuovo film animato di Spider-Man ha già battuto un record leggi l’articolo su Fumettologica .",
+      "fonte": "Fumettologica",
+      "lingua": "it",
+      "data": "2026-12-09T14:12:18.000Z",
+      "immagine": "https://fumettologica.it/wp-content/uploads/2026/12/spider-man-beyond-the-spider-verse-670x377.webp",
+      "categorie": [
+        "Animazione",
+        "News",
+        "Marvel",
+        "Miles Morales",
+        "Sony Pictures Animation",
+        "Spider-Man",
+        "Spider-Man: Beyond the Spider-Verse",
+        "Spider-Verse"
+      ],
+      "soggetti": [
+        {
+          "nome": "Spider-Man: Brand New Day",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-969681",
+          "tmdbId": 969681,
+          "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+          "poster": "/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Spider-Man: Brand New Day",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 1.8000000000000007,
+      "riprese": 0,
+      "vistoIl": "2026-12-10T11:07:11.826Z",
       "it": {
-        "titolo": "Beyond Fest: «Meglio chiudere che promuovere film generati dall'IA»",
-        "sommario": "Il festival di Los Angeles annuncia che non darà spazio a opere generate con l'IA, mentre registi come Fincher, Soderbergh e Scorsese ne normalizzano l'uso.",
+        "titolo": "Beyond the Spider-Verse, il trailer batte il record per un film d'animazione",
+        "sommario": "Il trailer di «Spider-Man: Beyond the Spider-Verse» ha totalizzato 272,5 milioni di visualizzazioni nelle prime 24 ore.",
+        "perche": ""
+      },
+      "curato": true,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/alien-oscar-history-flashback-1236775211/",
+      "titolo": "The Year ‘Alien’ Made Oscar Horror History",
+      "sommario": "H.R. Giger’s fusion of organic forms and industrial machinery helped define Ridley Scott’s film and earn it the highest VFX honor.",
+      "fonte": "Hollywood Reporter",
+      "lingua": "en",
+      "data": "2026-12-12T20:00:00.000Z",
+      "immagine": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/MCDALIE_FE036-H-2026.jpg?w=1296&h=730&crop=1",
+      "categorie": [
+        "Movie News",
+        "Movies",
+        "Alien",
+        "Awards",
+        "Hollywood Flashback",
+        "Oscars",
+        "Ridley Scott"
+      ],
+      "soggetti": [
+        {
+          "nome": "Ridley Scott",
+          "tipo": "regista",
+          "inTitolo": false,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": null,
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Ridley Scott",
+      "soggettoTipo": "regista",
+      "sezione": "passato",
+      "prevendite": false,
+      "rilievo": 1.7000000000000002,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T06:17:56.359Z",
+      "it": {
+        "titolo": "L'anno in cui «Alien» entrò nella storia degli Oscar dell'horror",
+        "sommario": "Le creature di H.R. Giger, fusione di forme organiche e macchine industriali, definirono il film di Ridley Scott e valsero il premio per gli effetti visivi.",
+        "perche": ""
+      },
+      "curato": true,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.cineblog.it/post/cinema-pellicola-libro-risuleo",
+      "titolo": "Fulvio Risuleo racconta i cineasti che scelgono ancora la pellicola",
+      "sommario": "Fulvio Risuleo presenta 'Il cinema in metri', un volume di conversazioni con 14 cineasti italiani che scelgono ancora la pellicola nel digitale contemporaneo.",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-14T17:02:48.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/582030fb5c264c4299c57a60becaf940.webp",
+      "categorie": [
+        "Notizie"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 1.7,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T22:05:55.803Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.cineblog.it/post/commedia-italiana-cinema-bianco-nero",
+      "titolo": "Bianco e Nero celebra la commedia italiana e i nuovi autori del cinema contemporaneo in due volumi",
+      "sommario": "Bianco e Nero pubblica due volumi sulla commedia italiana cinema e i nuovi autori dal 2000 al 2025. Un'analisi critica di venticinque anni di cinema italiano.",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-14T15:34:28.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/922d85124eb3441888e3f7e7d13a2f92.webp",
+      "categorie": [
+        "Notizie"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "approfondimento",
+      "prevendite": false,
+      "rilievo": 1.6,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T22:05:55.804Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.cineblog.it/post/guerrilha-asfalto-edgar-pera",
+      "titolo": "Guerrilha nel cemento di Edgar Pêra: l’ibrido punk tra intelligenza artificiale e documentario nel cinema portoghese",
+      "sommario": "Guerrilha no Asfalto di Edgar Pêra fonde intelligenza artificiale, documentario e autobiografia in un ibrido radicale presentato a Locarno 2026 e Doclisboa.",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-14T15:29:31.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/0b026510d5b24647a69b3469842e0c46.webp",
+      "categorie": [
+        "Recensioni"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 1.6,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T22:05:55.805Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.cineblog.it/post/documentario-liberta-iran-all-my-sisters-ridf",
+      "titolo": "All my Sisters di Massoud Bakhshi trionfa al RIDF 2026: il documentario sulla libertà in Iran",
+      "sommario": "All My Sisters di Massoud Bakhshi vince il Rome International Documentary Film Festival 2026. Un documentario sulla libertà di tre sorelle a Teheran attraverso 18 anni di",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-14T14:55:54.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/1b858b48c715499ca6d9f031bafd0daf.webp",
+      "categorie": [
+        "Notizie"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 1.6,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T22:05:55.808Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/",
+      "titolo": "‘The Family Stone’ Sequel Wraps Production: “A Most Deeply Meaningful Experience”",
+      "sommario": "Christmas has come early this year as The Family Stone sequel wraps production with a behind-the-scenes sneak peek. On Sunday, Dermot Mulroney shared photos on Instagram with his co-stars from set as they celebrated the end of filming on The Families Stone, which comes more than 20 years after they first starred togeth",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-13T20:32:17.000Z",
+      "immagine": "https://deadline.com/wp-content/uploads/2026/12/The-Families-Stone.png",
+      "categorie": [
+        "News",
+        "Dermot Mulroney",
+        "The Families Stone",
+        "The Family Stone",
+        "The Family Stone 2"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 1.5999999999999996,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T06:17:56.347Z",
+      "it": {
+        "titolo": "Finite le riprese del sequel di «The Family Stone», «The Families Stone»",
+        "sommario": "Dermot Mulroney ha condiviso su Instagram le foto della fine delle riprese del seguito del film natalizio del 2005, con il cast originale.",
+        "perche": ""
+      },
+      "curato": true,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.cineblog.it/post/festival-cortometraggi-roma-molo-2026",
+      "titolo": "Molo Film Fest 2026, la settima edizione consolida Roma come laboratorio del cortometraggio contemporaneo",
+      "sommario": "Il Molo Film Fest 2026 chiude la settima edizione a Roma confermando il ruolo della città come laboratorio del cortometraggio indipendente, con ingresso libero e competiz",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-14T12:29:26.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/8db4626322404ea083b852f5afb1cb62.webp",
+      "categorie": [
+        "Notizie"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 1.4,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T22:05:55.809Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.cineblog.it/post/the-witcher-4-cast-travis-fimmel",
+      "titolo": "Travis Fimmel entra in The Witcher 4: il nuovo Geralt dopo l’addio di Cavill",
+      "sommario": "Travis Fimmel entra nel cast di The Witcher 4 nel ruolo di Zayin, un witcher della Scuola del Grifone. Scopri gli altri attori annunciati per il gioco.",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-14T10:20:28.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/faeed6b32f1a496aa742949f12489fb0.webp",
+      "categorie": [
+        "Notizie"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 1.2,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T22:05:55.810Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.cineblog.it/post/adattamenti-letterari-cinema-criteri-richman",
+      "titolo": "Jason Richman spiega come si sceglie un romanzo da adattare: il peso dei fan e il calcolo dei numeri",
+      "sommario": "Jason Richman di UTA spiega come funziona il mercato degli adattamenti letterari cinema, dal ruolo del fandom alle vendite editoriali fino alla scelta dei romanzi per Hol",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-14T09:44:27.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/0130b03b643f45e29e766f0f723e1666.webp",
+      "categorie": [
+        "Notizie"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 1.1,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T22:05:55.811Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/assassinio-a-venezia-ci-sara-un-seguito-kenneth-branagh-ha-lasciato-un-indizio-sul-futuro-di-poirot",
+      "titolo": "Assassinio a Venezia, ci sarà un seguito? Kenneth Branagh ha lasciato un indizio sul futuro di Poirot",
+      "sommario": "Assassinio a Venezia avrà un seguito? Kenneth Branagh ha parlato del futuro di Hercule Poirot e ha già individuato un romanzo di Agatha Christie da portare al cinema. Ecco cosa sappiamo.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-13T20:15:13.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC9sZWdhY3lcL3NpdGVzXC8xXC8yMDI0XC8wMVwvYXNzYXNzaW5pby1zdWxsb3JpZW50LWV4cHJlc3MtYmFmZmkuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=dba174a68c9c8c7224cc5115ae00c853ef1dac7d392f5f3c48f4bdac4c2b51da",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 0.7000000000000002,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T01:19:56.420Z",
+      "it": {
+        "titolo": "Branagh sul futuro di Poirot: ha già scelto un altro romanzo di Christie",
+        "sommario": "Dopo «Assassinio a Venezia», il regista e interprete parla del possibile seguito e indica il romanzo di Agatha Christie che vorrebbe portare al cinema.",
+        "perche": ""
+      },
+      "curato": true,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.slashfilm.com/2342902/x-men-actor-ian-mckellen-stephen-king-movie-box-office-bomb-apt-pupil/",
+      "titolo": "Ian McKellen's Forgotten Stephen King Movie Flopped At The Box Office Right Before X-Men",
+      "sommario": "Two years before actor Ian McKellen and director Bryan Singer scored a hit with X-Men, their Stephen King adaptation flopped at the box office.",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-13T20:45:00.000Z",
+      "immagine": "https://www.slashfilm.com/img/gallery/ian-mckellens-forgotten-stephen-king-movie-flopped-at-the-box-office-right-before-x-men/l-intro-1796940750.jpg",
+      "categorie": [
+        "Drama Movies",
+        "Horror Movies",
+        "Thriller Movies"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "passato",
+      "prevendite": false,
+      "rilievo": 0.40000000000000036,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T06:17:56.365Z",
+      "it": {
+        "titolo": "«Allievo modello»: il flop di McKellen e Singer prima di «X-Men»",
+        "sommario": "Due anni prima del successo di «X-Men», Ian McKellen e il regista Bryan Singer firmarono un adattamento da Stephen King che andò male al botteghino.",
         "perche": ""
       },
       "curato": true,
@@ -2694,40 +3518,12 @@
       "soggettoTipo": "nessuno",
       "sezione": "passato",
       "prevendite": false,
-      "rilievo": 1.3,
+      "rilievo": 0.2,
       "riprese": 0,
       "vistoIl": "2026-12-13T09:17:24.421Z",
       "it": {
         "titolo": "«Mars Attacks!» a 30 anni: Burton e la satira del sogno americano",
         "sommario": "Dalle figurine degli anni Sessanta ai B-movie, Tim Burton trasformò un'invasione aliena in una satira delle contraddizioni della società americana.",
-        "perche": ""
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": true
-    },
-    {
-      "link": "https://www.cineblog.it/post/scarpe-rotte-film-roberta-torre",
-      "titolo": "Scarpe rotte, Roberta Torre adatta Ginzburg tra memoria e quotidiano",
-      "sommario": "Scarpe Rotte è il nuovo film di Roberta Torre presentato alle Notti Veneziane 2026, che si ispira liberamente alla biografia di Natalia Ginzburg attraverso due donne e la",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-13T10:21:05.000Z",
-      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/a54e95d847cf49889da28b5151a0bb64.webp",
-      "categorie": [
-        "Notizie"
-      ],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 1.2,
-      "riprese": 0,
-      "vistoIl": "2026-12-13T19:47:32.815Z",
-      "it": {
-        "titolo": "«Scarpe rotte»: Roberta Torre adatta Natalia Ginzburg",
-        "sommario": "Il film, presentato alle Notti Veneziane 2026, si ispira liberamente alla biografia di Ginzburg attraverso due donne e il quotidiano.",
         "perche": ""
       },
       "curato": true,
@@ -2881,29 +3677,45 @@
       "fotoCercata": true
     },
     {
-      "link": "https://www.screenweek.it/madoka-magica-il-risveglio-di-walpurgis-shaft-e-aniplex-a-lucca-non-abbiamo-mai-voluto-puntare-allhorror/",
-      "titolo": "Madoka Magica – Il risveglio di Walpurgis, SHAFT e Aniplex a Lucca: \"Non abbiamo mai voluto puntare all'horror\"",
-      "sommario": "Mitsutoshi Kubota, Kazuki Kawata e Tatsuya Ishikawa raccontano a Lucca Comics & Games come il mondo di Madoka sia nato quasi per caso, e come è cambiato il modo di lavorare nel nuovo film.",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-08T01:27:39.000Z",
-      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/9jeVv8_Madoka-Magica-Walpurgisnacht-Rising-cover-lucca-60.jpg",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/tribeca-lisboa-fest-co-founder-indie-filmmaking-polarized-world-1236775428/",
+      "titolo": "Tribeca Lisboa Festival’s Francisco Pedro Balsemão Talks Promoting Film, Artistic Expression in a Polarized World",
+      "sommario": "The Impresa Group CEO spoke to The Hollywood Reporter as his Lisbon storytelling event launched in partnership with Tribeca Enterprise’s Robert De Niro and Jane Rosenthal is holding its third edition in Portugal.",
+      "fonte": "Hollywood Reporter",
+      "lingua": "en",
+      "data": "2026-12-12T22:26:05.000Z",
+      "immagine": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Unknown-1_7ef0ee.jpeg?crop=0px%2C1060px%2C4000px%2C2237px&resize=1440%2C810",
       "categorie": [
-        "Cinema",
-        "Festival",
-        "Interviste"
+        "Movie News",
+        "Movies",
+        "Jane Rosenthal",
+        "portugal",
+        "Robert De Niro",
+        "Tribeca"
       ],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "approfondimento",
+      "soggetti": [
+        {
+          "nome": "Robert De Niro",
+          "tipo": "attore",
+          "inTitolo": false,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/cT8htcckIuyI1Lqwt1CvD02ynTh.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Robert De Niro",
+      "soggettoTipo": "attore",
+      "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 0.2,
+      "rilievo": 0,
       "riprese": 0,
-      "vistoIl": "2026-12-09T14:10:58.528Z",
+      "vistoIl": "2026-12-14T06:17:56.359Z",
       "it": {
-        "titolo": "Madoka Magica - Il risveglio di Walpurgis, SHAFT e Aniplex: \"Mai puntato all'horror\"",
-        "sommario": "Gli autori raccontano a Lucca Comics come il mondo di Madoka sia nato quasi per caso.",
+        "titolo": "Tribeca Lisboa, Balsemão: «Il cinema difende l'espressione in un mondo polarizzato»",
+        "sommario": "Il Ceo di Impresa racconta la terza edizione del festival di Lisbona nato con Tribeca Enterprises di Robert De Niro e Jane Rosenthal.",
         "perche": ""
       },
       "curato": true,
@@ -2911,28 +3723,32 @@
       "fotoCercata": true
     },
     {
-      "link": "https://www.screenweek.it/exit-8-un-tesissimo-horror-liminale-che-integra-bene-il-linguaggio-dei-videogiochi/",
-      "titolo": "Exit 8: un tesissimo horror liminale che integra bene il linguaggio dei videogiochi",
-      "sommario": "Genki Kawamura traspone il gioco indie di Kotake Create puntando sulla sovrapposizione tra forma e contenuto.",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-07T12:25:51.000Z",
-      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/qT0k5f_exit-8-copertina.jpg",
+      "link": "https://www.hollywoodreporter.com/movies/movie-features/how-the-lives-of-others-oscars-gold-1236769981/",
+      "titolo": "How ‘The Lives of Others’ Turned A Story About East Germany’s Stasi Into Oscar Gold",
+      "sommario": "The 2006 German drama went from Cannes acquisition to BAFTA and European Film Award wins before landing the Academy Award for best international feature.",
+      "fonte": "Hollywood Reporter",
+      "lingua": "en",
+      "data": "2026-12-12T18:30:00.000Z",
+      "immagine": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/MCDLIOF_EC076-H-2026.jpg?w=1296&h=730&crop=1",
       "categorie": [
-        "Cinema",
-        "Recensioni"
+        "Movie Features",
+        "Movies",
+        "Awards",
+        "Hollywood Flashback",
+        "international",
+        "Oscars"
       ],
       "soggetti": [],
       "soggetto": null,
       "soggettoTipo": "nessuno",
-      "sezione": "notizia",
+      "sezione": "passato",
       "prevendite": false,
-      "rilievo": 0.2,
+      "rilievo": 0,
       "riprese": 0,
-      "vistoIl": "2026-12-09T14:10:58.529Z",
+      "vistoIl": "2026-12-14T06:17:56.360Z",
       "it": {
-        "titolo": "Exit 8: horror liminale che integra il linguaggio dei videogiochi",
-        "sommario": "Genki Kawamura traspone il gioco indie di Kotake Create sovrapponendo forma e contenuto.",
+        "titolo": "«Le vite degli altri»: dalla Stasi all'Oscar per il miglior film internazionale",
+        "sommario": "Il dramma tedesco del 2006 passò da un'acquisizione a Cannes ai premi BAFTA e agli European Film Award, fino all'Oscar.",
         "perche": ""
       },
       "curato": true,
@@ -2940,27 +3756,232 @@
       "fotoCercata": true
     },
     {
-      "link": "https://www.screenweek.it/detective-conan-torna-nei-cinema-italiani-con-langelo-ribelle-dellautostrada/",
-      "titolo": "Detective Conan torna nei cinema italiani con L'angelo ribelle dell'autostrada",
-      "sommario": "Dal 7 al 13 dicembre arriva in sala con Eagle Pictures e Yamato Video il 29° film della saga che in Giappone ha superato i 9 milioni di spettatori.",
-      "fonte": "ScreenWeek",
+      "link": "https://movieplayer.it/news/dune-parte-tre-convince-meno-punteggio-rotten-tomatoes-record-negativo_172393/",
+      "titolo": "Dune: Parte Tre convince meno la critica, il punteggio su Rotten Tomatoes segna un record negativo",
+      "sommario": "Le prime recensioni del capitolo conclusivo della trilogia di Denis Villeneuve restituiscono un quadro meno entusiasmante del previsto, ma il verdetto del pubblico potrebbe riservare qualche sorpresa. Dopo il successo di Dune: Parte Due, le aspettative per il gran finale della trilogia di Denis Villeneuve erano alle st",
+      "fonte": "MoviePlayer",
       "lingua": "it",
-      "data": "2026-12-07T08:08:56.000Z",
-      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/rLwtAR_Detective-Conan-torna-nei-cinema-italiani-con-Langelo-ribelle-dellautostrada.jpg",
+      "data": "2026-12-10T12:47:51.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/10/dune_parte_tre_jpg_1280x720_q85.jpg",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Dune - Parte tre",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-1170608",
+          "tmdbId": 1170608,
+          "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+          "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        },
+        {
+          "nome": "Dune",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-438631",
+          "tmdbId": 438631,
+          "backdrop": "/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
+          "poster": "/zolKD2yscZd86GviNa6pBPc6N9o.jpg",
+          "profilo": null,
+          "trend": false,
+          "anno": "2021"
+        },
+        {
+          "nome": "Dune - Parte due",
+          "tipo": "film",
+          "inTitolo": false,
+          "filmId": "tmdb-693134",
+          "tmdbId": 693134,
+          "backdrop": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+          "poster": "/nhdQxDCI64rMgypYZpsF7UvbdJA.jpg",
+          "profilo": null,
+          "trend": false,
+          "anno": "2024"
+        },
+        {
+          "nome": "Denis Villeneuve",
+          "tipo": "regista",
+          "inTitolo": false,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": null,
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Dune - Parte tre",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 0,
+      "riprese": 0,
+      "vistoIl": "2026-12-11T02:53:28.070Z",
+      "it": {
+        "titolo": "Dune - Parte tre divide la critica: punteggio più basso della saga su Rotten Tomatoes",
+        "sommario": "Le prime recensioni del capitolo conclusivo della trilogia di Villeneuve sono meno entusiaste del previsto, ma il giudizio del pubblico potrebbe sorprendere.",
+        "perche": ""
+      },
+      "curato": true,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.cineblog.it/post/golden-globe-2027-nomination-sorprese",
+      "titolo": "Golden Globe 2027: le sorprese e le assenze che ridisegnano la corsa agli Oscar, Dune Parte tre con una sola candidatura",
+      "sommario": "Le nomination ai Golden Globe 2027 ridisegnano la corsa agli Oscar: The Odyssey con 9 candidature, Emilia Pérez con 10, e Dune Parte Tre relegato a una sola nomination.",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-11T21:22:02.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/ca0fc9636384452c85b97c3820cf4eb8.webp",
       "categorie": [
-        "Cinema"
+        "Notizie"
+      ],
+      "soggetti": [
+        {
+          "nome": "Dune - Parte tre",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-1170608",
+          "tmdbId": 1170608,
+          "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+          "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Dune - Parte tre",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 0,
+      "riprese": 0,
+      "vistoIl": "2026-12-11T23:12:25.096Z",
+      "it": {
+        "titolo": "Golden Globe 2027: «The Odyssey» guida con 9 nomination, Dune - Parte tre solo una",
+        "sommario": "Le nomination ridisegnano la corsa agli Oscar: nove candidature per il film di Nolan, una sola per il terzo capitolo di Dune.",
+        "perche": ""
+      },
+      "curato": true,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.slashfilm.com/2343275/top-gun-director-tony-scott-nearly-fired-volleyball-scene/",
+      "titolo": "Top Gun's Most Iconic Scene Nearly Got Director Tony Scott Fired",
+      "sommario": "Top Gun's volleyball scene is a truly iconic moment in cinema history. Here's why it almost got director Tony Scott fired from the film.",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-13T21:00:00.000Z",
+      "immagine": "https://www.slashfilm.com/img/gallery/top-guns-most-iconic-scene-nearly-got-director-tony-scott-fired/l-intro-1796999839.jpg",
+      "categorie": [
+        "Action & Adventure Movies",
+        "Drama Movies"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "passato",
+      "prevendite": false,
+      "rilievo": 0,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T06:17:56.365Z",
+      "it": {
+        "titolo": "«Top Gun»: la scena del beach volley rischiò di far licenziare Tony Scott",
+        "sommario": "Uno dei momenti più celebri del film originale mise in difficoltà il regista, che per un soffio non fu allontanato dal progetto.",
+        "perche": ""
+      },
+      "curato": true,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.slashfilm.com/2341917/top-gun-cameo-real-navy-admiral-viper-pete-pettigrew/",
+      "titolo": "Top Gun Features A Cameo From The Real Navy Admiral Who Inspired Viper",
+      "sommario": "The real-life Navy admiral and pilot who inspired Tom Skerrit's Top Gun character Mike 'Viper' Mitchell has a cameo in the film.",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-13T18:00:00.000Z",
+      "immagine": "https://www.slashfilm.com/img/gallery/top-gun-features-a-cameo-from-the-real-navy-admiral-who-inspired-viper/l-intro-1796910641.jpg",
+      "categorie": [
+        "Action & Adventure Movies"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 0,
+      "riprese": 0,
+      "vistoIl": "2026-12-14T06:17:56.368Z",
+      "it": {
+        "titolo": "In «Top Gun» compare l'ammiraglio che ispirò il comandante Viper",
+        "sommario": "L'ufficiale e pilota della Marina che ha ispirato il personaggio di Tom Skerritt ha un cameo nel film originale.",
+        "perche": ""
+      },
+      "curato": true,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/",
+      "titolo": "Beyond Fest Declares “We’d Rather Fold” Than Spotlight AI-Generated Films: “Creative Theft”",
+      "sommario": "As filmmaking titans like David Fincher, Steven Soderbergh and Martin Scorsese normalize the use of AI, Beyond Fest is taking a stand for human-made art. On Friday, the Los Angeles-based film fest declared they would not spotlight “creative theft repackaged as ‘AI filmmaking,'” which they called “dogshit” in response t",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-12T03:58:32.000Z",
+      "immagine": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg",
+      "categorie": [
+        "Festivals",
+        "News",
+        "AI",
+        "Beyond Fest",
+        "gen AI"
       ],
       "soggetti": [],
       "soggetto": null,
       "soggettoTipo": "nessuno",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 0.2,
+      "rilievo": 0,
       "riprese": 0,
-      "vistoIl": "2026-12-09T14:10:58.531Z",
+      "vistoIl": "2026-12-14T06:17:56.353Z",
       "it": {
-        "titolo": "Detective Conan, in sala L'angelo ribelle dell'autostrada",
-        "sommario": "Dal 7 al 13 dicembre il 29° film della saga con Eagle Pictures e Yamato Video.",
+        "titolo": "Beyond Fest: «Meglio chiudere che promuovere film generati dall'IA»",
+        "sommario": "Il festival di Los Angeles annuncia che non darà spazio a opere generate con l'IA, mentre registi come Fincher, Soderbergh e Scorsese ne normalizzano l'uso.",
+        "perche": ""
+      },
+      "curato": true,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.cineblog.it/post/scarpe-rotte-film-roberta-torre",
+      "titolo": "Scarpe rotte, Roberta Torre adatta Ginzburg tra memoria e quotidiano",
+      "sommario": "Scarpe Rotte è il nuovo film di Roberta Torre presentato alle Notti Veneziane 2026, che si ispira liberamente alla biografia di Natalia Ginzburg attraverso due donne e la",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-13T10:21:05.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/a54e95d847cf49889da28b5151a0bb64.webp",
+      "categorie": [
+        "Notizie"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 0,
+      "riprese": 0,
+      "vistoIl": "2026-12-13T19:47:32.815Z",
+      "it": {
+        "titolo": "«Scarpe rotte»: Roberta Torre adatta Natalia Ginzburg",
+        "sommario": "Il film, presentato alle Notti Veneziane 2026, si ispira liberamente alla biografia di Ginzburg attraverso due donne e il quotidiano.",
         "perche": ""
       },
       "curato": true,

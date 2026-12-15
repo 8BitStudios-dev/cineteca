@@ -42,4 +42,3 @@ I test con `node --test` coprono il cambio di lista e la conservazione dello sta
 - `/` — vai alla ricerca
 - `Esc` — chiudi la scheda film
 - il nome di una persona, ovunque compaia, porta ai suoi film in libreria
-
