@@ -8,7 +8,7 @@
    quando la rete non c'è.
    ══════════════════════════════════════════════════════════ */
 
-const CACHE = 'cineteca-v202612150913';
+const CACHE = 'cineteca-v202612151352';
 const SHELL = [
   './css/accesso.css','./css/profilo.css','./js/profilo.js','./js/sincronizza.js',
   ...['amazon', 'amazonhbomax', 'amazoniwonderfull', 'amazonmgmplus', 'amazonparamountplus', 'amazonprimevideo', 'appletvplus', 'cgtv', 'chili', 'disneyplus', 'itunes', 'max', 'netflix', 'nowtv', 'paramountplus', 'skygo', 'timvision', 'wuaki'].map(n => `./assets/servizi/${n}.webp`),
@@ -40,10 +40,15 @@ self.addEventListener('fetch', e => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin || !url.href.startsWith(self.registration.scope)) return;
   // Mai archiviare callback di accesso con codici o parametri personali.
-  if (request.mode === 'navigate' && url.search) return;
+  const pagina = request.mode === 'navigate';
+  if (pagina && url.search) {
+    e.respondWith(fetch(request, { cache: 'no-store' }));
+    return;
+  }
 
   e.respondWith(
-    fetch(request)
+    // Riconvalida la home anche se il browser ha ancora la versione precedente.
+    fetch(request, pagina ? { cache: 'no-cache' } : {})
       .then(res => {
         // Solo le risposte valide meritano di finire in cache.
         if (res && res.ok && res.type !== 'opaque') {
