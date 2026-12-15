@@ -1,8 +1,5 @@
 #!/usr/bin/env node
-/* Cerca su TMDB i titoli di data/lista.json e stampa i candidati,
-   così le corrispondenze si verificano a occhio prima di fissarle.
-   Uso: node tools/risolvi.mjs */
-
+/* Cerca candidati pubblici. Uso: node tools/risolvi.mjs "Titolo" */
 import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
@@ -21,12 +18,8 @@ async function cerca(q, anno) {
   return (await r.json()).results || [];
 }
 
-const lista = JSON.parse(await readFile(join(ROOT, 'data', 'lista.json'), 'utf8'));
-
-for (const voce of lista) {
-  const q = typeof voce === 'string' ? voce : voce.q;
-  let res = await cerca(q, 2026);
-  if (!res.length) res = await cerca(q);
+for (const q of process.argv.slice(2)) {
+  const res = await cerca(q);
   console.log(`\n■ ${q}`);
   if (!res.length) { console.log('   nessun risultato'); continue; }
   res.slice(0, 4).forEach((m, i) =>

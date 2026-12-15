@@ -1,41 +1,8 @@
 #!/usr/bin/env node
-/* ══════════════════════════════════════════════════════════
-   notizie.mjs — la rassegna stampa
-
-   Legge una ventina di feed (italiani e, se c'è chi traduce,
-   anche i grandi americani), tiene ciò che parla di cinema con
-   un soggetto riconoscibile, lo ordina in sezioni e lo scrive
-   in data/notizie.json.
-
-   La versione precedente teneva SOLO gli articoli che nominavano
-   un film della tua libreria: usciva un muro fermo di dieci
-   righe. Ora la libreria è un faro, non un filtro — illumina ciò
-   che ti riguarda dentro una rassegna che copre tutto il cinema.
-
-   Le sezioni:
-     · apertura        la notizia del momento, con immagine
-     · ultime          le ultime ore, in ordine di arrivo
-     · temi            "se ne parla": stesso soggetto, più testate
-     · radar           fuori dalla libreria, ma nei tuoi gusti
-     · libreria        ciò che tocca i tuoi film
-     · approfondimenti letture lunghe, analisi, interviste
-     · curiosita       aneddoti, retroscena, classifiche
-     · accaddeOggi     usciti oggi, dieci-settant'anni fa (TMDB)
-
-   Chiave: TMDB_KEY (per trending e anniversari).
-
-   La curatela — tradurre l'inglese, riscrivere titoli e sommari,
-   dire perché una notizia conta — non passa da nessuna API a
-   pagamento: la fa una routine di Claude Code ogni mattina, con
-   l'account di chi usa l'app. Questo script prepara il lavoro
-   (data/da-curare.json) e applica il risultato (data/curatela.json).
-   Uso: node tools/notizie.mjs
-   ══════════════════════════════════════════════════════════ */
-
+/* Rassegna comune da fonti italiane ed estere. Nessuna lettura della libreria di un account. */
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import { leggiLibreriaMia, applicaLibreriaMia } from './libreria.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const API  = 'https://api.themoviedb.org/3';
@@ -255,34 +222,8 @@ const paroleIntere = (testo, ago) => {
    "Michael", "Obsession", "Mother" agganciano qualsiasi cosa. */
 const GENERICI = new Set(['michael', 'mother', 'obsession', 'the movie', 'il film', 'the drama', 'couture', 'artificial', 'verity', 'mammina', 'hokum', 'clayface', 'odissea', 'elio', 'the batman', 'jumpers', 'backrooms', 'coppia', 'disclosure day', 'scary movie', 'la fine']);
 
-/* ── il dizionario dei soggetti ───────────────────────────
-   Chi vale la pena riconoscere in un titolo. Tre cerchi:
-     1. la libreria (film, registi che segui, attori ricorrenti)
-     2. il cinema di cui si parla adesso (trending, in sala, in
-        arrivo — da TMDB, con locandine e generi)
-     3. i tuoi gusti (registi e attori dei film che hai visto):
-        quando spuntano su un film che NON hai, è il radar.      */
-function libreria(movies) {
-  const visti = movies.filter(m => m.lista === 'visto');
-  const conteggio = (lista, chiave) => {
-    const c = new Map();
-    for (const m of lista) for (const k of chiave(m)) if (k) c.set(k, (c.get(k) || 0) + 1);
-    return c;
-  };
-  const generiVisti = conteggio(visti, m => m.genres || []);
-  const registiVisti = conteggio(visti, m => [m.director]);
-  const attoriVisti  = conteggio(visti, m => (m.castDetail || []).slice(0, 6).map(c => c.name));
-
-  const top = mappa => [...mappa.entries()].sort((a, b) => b[1] - a[1]);
-  return {
-    visti, generiVisti, registiVisti, attoriVisti,
-    generiTop: top(generiVisti).slice(0, 4).map(([g]) => g),
-    registiCari: top(registiVisti).filter(([, n]) => n >= 1).map(([r]) => r),
-    attoriCari:  top(attoriVisti).filter(([, n]) => n >= 2).map(([a]) => a)
-  };
-}
-
-function soggetti(movies, lib, trend) {
+/* Soggetti del catalogo comune e titoli di tendenza. */
+function soggetti(movies, trend) {
   const e = new Map();
   const aggiungi = (nome, tipo, extra = {}, varianti = null) => {
     if (!nome || nome.length < 4) return;
@@ -295,10 +236,10 @@ function soggetti(movies, lib, trend) {
     return v;
   };
 
-  // 1. libreria
+  // Catalogo comune
   for (const m of movies) {
     const v = aggiungi(m.title, 'film',
-      { inLibreria: true, lista: m.lista, filmId: m.id, tmdbId: m.tmdbId, backdrop: m.backdrop, poster: m.poster,
+      { filmId: m.id, tmdbId: m.tmdbId, backdrop: m.backdrop, poster: m.poster,
         generi: m.genres || [], anno: (m.release || '').slice(0, 4) },
       alias(m.title));
     if (v) {
@@ -307,16 +248,11 @@ function soggetti(movies, lib, trend) {
       for (const c of (m.castDetail || []).slice(0, 8)) v.compagni.add(normalizza(c.name));
     }
   }
-  // 3. le persone dei tuoi gusti (regista visto almeno una volta, attore almeno due)
-  for (const r of lib.registiCari) aggiungi(r, 'regista', { caro: true, visti: lib.registiVisti.get(r) });
-  for (const a of lib.attoriCari)  aggiungi(a, 'attore',  { caro: true, visti: lib.attoriVisti.get(a) });
-
-  // 2. il cinema di adesso
   for (const t of trend) {
     const gia = e.get(normalizza(t.title));
     if (gia) { gia.trend = true; gia.popolarita = t.popularity; if (!gia.backdrop) gia.backdrop = t.backdrop_path; continue; }
     const v = aggiungi(t.title, 'film',
-      { trend: true, inLibreria: false, tmdbId: t.id, backdrop: t.backdrop_path, poster: t.poster_path,
+      { trend: true, tmdbId: t.id, backdrop: t.backdrop_path, poster: t.poster_path,
         generiIds: t.genre_ids || [], popolarita: t.popularity, anno: (t.release_date || '').slice(0, 4),
         origine: t.origine },
       alias(t.title));
@@ -429,7 +365,7 @@ function applicaCuratela(articoli, curatela) {
    Usciti oggi, tanti anni fa. Non "i migliori film di sempre":
    quelli che hanno un anniversario proprio oggi, che è l'unica
    ragione per parlarne proprio oggi.                          */
-async function accaddeOggi(movies, lib) {
+async function accaddeOggi(movies) {
   if (!KEY) return [];
   const oggi = new Date();
   const mm = String(oggi.getMonth() + 1).padStart(2, '0');
@@ -461,43 +397,30 @@ async function accaddeOggi(movies, lib) {
     }
   }
 
-  const inLib = new Map(movies.filter(m => m.tmdbId).map(m => [m.tmdbId, m]));
+  const perId = new Map(movies.filter(m => m.tmdbId).map(m => [m.tmdbId, m]));
   return trovati
     .sort((a, b) => (b.vote_count || 0) - (a.vote_count || 0))
     .slice(0, 8)
     .map(f => {
-      const mio = inLib.get(f.id);
       const generi = (f.genre_ids || []).map(g => GENERI_TMDB[g]).filter(Boolean);
-      const tuoGenere = generi.find(g => lib.generiTop.includes(g));
       return {
         tmdbId: f.id, titolo: f.title, originale: f.original_title, anno: (f.release_date || '').slice(0, 4),
         anniFa: f.anniFa, data: f.release_date, poster: f.poster_path, backdrop: f.backdrop_path,
         voto: f.vote_average ? Number(f.vote_average.toFixed(1)) : null, votanti: f.vote_count,
         generi, trama: (f.overview || '').slice(0, 220), approssimato,
-        inLibreria: !!mio, filmId: mio?.id || null,
-        perche: mio ? (mio.lista === 'visto' ? 'ce l\'hai fra i visti' : 'ce l\'hai in libreria')
-              : tuoGenere ? `${tuoGenere.toLowerCase()}, il tuo terreno` : null
+        filmId: perId.get(f.id)?.id || null
       };
     });
 }
 
-/* ── i trailer della settimana ─────────────────────────────
-   Il modo più onesto di scoprire un film è vederne il trailer
-   prima che esca. Qui: i film sotto i riflettori (in arrivo, in
-   sala, di tendenza) che NON hai in libreria e che hanno
-   pubblicato un trailer negli ultimi sette giorni. Con abbastanza
-   dati da poterli aggiungere alla libreria con un tocco, e una
-   riga che dice perché potrebbero piacerti — quando c'è un
-   legame vero con quello che hai visto.                        */
+/* Trailer della settimana */
 const PAESI = { US:'USA', GB:'Regno Unito', IT:'Italia', FR:'Francia', DE:'Germania', ES:'Spagna', JP:'Giappone',
   KR:'Corea del Sud', CA:'Canada', AU:'Australia', IE:'Irlanda', MX:'Messico', BR:'Brasile', IN:'India', CN:'Cina',
   DK:'Danimarca', SE:'Svezia', NO:'Norvegia', FI:'Finlandia', NZ:'Nuova Zelanda', BE:'Belgio', NL:'Paesi Bassi', AT:'Austria', CH:'Svizzera', PL:'Polonia', AR:'Argentina' };
 
-async function trailerDellaSettimana(movies, lib, trend) {
+async function trailerDellaSettimana(trend) {
   if (!KEY) return [];
-  const inLib = new Set(movies.map(m => m.tmdbId).filter(Boolean));
-  const candidati = trend.filter(t => !inLib.has(t.id)).slice(0, 50);
-
+  const candidati = trend.slice(0, 50);
   const out = [];
 
   await aLotti(candidati, 5, async t => {
@@ -520,16 +443,6 @@ async function trailerDellaSettimana(movies, lib, trend) {
     // un trailer nuovo è il trailer dell'home video, non una scoperta.
     if (uscita && new Date(uscita).getTime() < Date.now() - 21 * 86400000) return;
 
-    // Il perché: un legame vero o niente. "Sotto i riflettori" non è un motivo.
-    const motivi = [];
-    const nR = regista && lib.registiVisti.get(regista);
-    if (nR) motivi.push(`regia di ${regista}, di cui hai visto ${nR === 1 ? 'un film' : nR + ' film'}`);
-    const attore = cast.find(c => (lib.attoriVisti.get(c.name) || 0) >= 2);
-    if (attore) motivi.push(`c'è ${attore.name}, che hai visto ${lib.attoriVisti.get(attore.name)} volte`);
-    const tuoi = generi.filter(g => lib.generiTop.includes(g));
-    if (tuoi.length >= 2) motivi.push(`${tuoi.slice(0, 2).map(g => g.toLowerCase()).join(' e ')}: il tuo terreno`);
-    else if (tuoi.length === 1 && generi.length <= 2) motivi.push(`${tuoi[0].toLowerCase()}, il tuo terreno`);
-
     out.push({
       tmdbId: d.id, imdbId: d.imdb_id || null, title: d.title, originalTitle: d.original_title,
       release: uscita, releaseFonte: uscitaIT ? 'IT' : 'globale',
@@ -541,13 +454,12 @@ async function trailerDellaSettimana(movies, lib, trend) {
       tmdbRating: d.vote_average || null, tmdbVotes: d.vote_count || 0, popularity: d.popularity || 0,
       trailer: `https://www.youtube.com/watch?v=${video.key}`, youtube: video.key,
       trailerTipo: video.type, trailerLingua: video.iso_639_1, trailerPubblicato: video.published_at,
-      origine: t.origine, perche: motivi[0] || null, motivi
+      origine: t.origine
     });
   });
 
-  // Prima chi ha un motivo, poi per freschezza del trailer e popolarità.
   return out
-    .sort((a, b) => (!!b.perche) - (!!a.perche) || new Date(b.trailerPubblicato) - new Date(a.trailerPubblicato) || b.popularity - a.popularity)
+    .sort((a, b) => new Date(b.trailerPubblicato) - new Date(a.trailerPubblicato) || b.popularity - a.popularity)
     .slice(0, 10);
 }
 
@@ -559,12 +471,7 @@ const curatela = await leggiCuratela();
 console.log(`Curatela in archivio: ${Object.keys(curatela).length} articoli.`);
 
 const catalogo = JSON.parse(await readFile(join(ROOT, 'data', 'movies.json'), 'utf8'));
-/* La libreria vera: Notion più quello che hai fatto nell'app. Così un
-   film aggiunto da un trailer non torna fra i trailer, e i "visti"
-   dell'app contano nel radar. */
-const libreriaMia = await leggiLibreriaMia(ROOT);
-const movies = applicaLibreriaMia(catalogo.movies, libreriaMia);
-const lib = libreria(movies);
+const movies = catalogo.movies;
 
 /* Il cinema di cui si parla adesso, secondo TMDB. */
 const trend = [];
@@ -576,23 +483,19 @@ if (KEY) {
   aggiungi((await tmdb('/movie/upcoming',    { region: 'US', page: '1' }))?.results?.slice(0, 20), 'in arrivo');
   console.log(`Sotto i riflettori (TMDB): ${trend.length} film.`);
 }
-/* E le persone di cui si parla: senza, "Robert Pattinson a Venezia"
-   entra solo se Pattinson è già fra i tuoi attori. */
 const persone = [];
 if (KEY) {
   for (const p of [1, 2, 3]) for (const x of (await tmdb('/person/popular', { page: String(p) }))?.results || [])
     if (x.known_for_department === 'Acting' || x.known_for_department === 'Directing') persone.push(x);
   for (const x of (await tmdb('/trending/person/week'))?.results || []) if (!persone.some(p => p.id === x.id)) persone.push(x);
 }
-const sorvegliati = soggetti(movies, lib, trend);
+const sorvegliati = soggetti(movies, trend);
 for (const p of persone) {
   const k = normalizza(p.name);
   if (k.length < 6 || sorvegliati.has(k)) continue;
   sorvegliati.set(k, { nome: p.name, tipo: p.known_for_department === 'Directing' ? 'regista' : 'attore',
                        alias: new Set([k]), compagni: new Set(), popolare: true, profilo: p.profile_path });
 }
-console.log(`Soggetti riconoscibili: ${sorvegliati.size} (libreria ${[...sorvegliati.values()].filter(v => v.inLibreria).length}, persone care ${[...sorvegliati.values()].filter(v => v.caro).length}, sotto i riflettori ${[...sorvegliati.values()].filter(v => v.trend && !v.inLibreria).length}).`);
-
 /* ── lettura dei feed ─────────────────────────────────── */
 const fontiAttive = FONTI;
 const articoli = [];
@@ -658,40 +561,19 @@ for (const a of articoli) {
   if (!forti.length && !citati.length && !sembraCinema) continue;
   if (!forti.length && NON_CINEMA.some(p => testo.includes(normalizza(p)))) continue;
 
-  const principale = (forti.find(c => c.v.inLibreria) || forti.find(c => c.v.tipo === 'film') || forti[0] || citati[0])?.v
+  const principale = (forti.find(c => c.v.tipo === 'film') || forti[0] || citati[0])?.v
     || { nome: null, tipo: 'nessuno' };
-  const inLibreria = citati.some(c => c.v.inLibreria);
-
-  /* Il radar: un film che NON hai, ma dove compare qualcuno dei
-     tuoi, o che vive nei tuoi generi. */
-  let radar = null;
-  if (!inLibreria) {
-    const persona = citati.find(c => c.v.caro);
-    if (persona) {
-      const p = persona.v;
-      radar = p.tipo === 'regista'
-        ? `regia di ${p.nome}, di cui hai visto ${p.visti === 1 ? 'un film' : p.visti + ' film'}`
-        : `c'è ${p.nome}, che hai visto ${p.visti} volte`;
-    } else if (principale.tipo === 'film' && principale.trend) {
-      const generi = (principale.generiIds || []).map(g => GENERI_TMDB[g]).filter(Boolean);
-      const tuoi = generi.filter(g => lib.generiTop.includes(g));
-      // Un genere in comune non basta: "dramma" ce l'ha mezzo cinema.
-      if (tuoi.length >= 2)
-        radar = `${tuoi.map(g => g.toLowerCase()).join(' e ')}: il tuo terreno`;
-    }
-  }
-
   const soggettiOut = [...new Map(citati.map(c => [c.v.nome, c])).values()].slice(0, 5).map(c => ({
-    nome: c.v.nome, tipo: c.v.tipo, inTitolo: c.inTitolo, inLibreria: !!c.v.inLibreria,
-    lista: c.v.lista || null, filmId: c.v.filmId || null, tmdbId: c.v.tmdbId || null,
+    nome: c.v.nome, tipo: c.v.tipo, inTitolo: c.inTitolo,
+    filmId: c.v.filmId || null, tmdbId: c.v.tmdbId || null,
     backdrop: c.v.backdrop || null, poster: c.v.poster || null, profilo: c.v.profilo || null,
     trend: !!c.v.trend, anno: c.v.anno || null
   }));
 
   const eta = (Date.now() - new Date(a.data || Date.now()).getTime()) / 3600000;   // ore
-  const rilievo = (principale.inLibreria ? 6 : principale.trend ? 4 : principale.nome ? 2 : 0.5)
+  const rilievo = (principale.trend ? 4 : principale.nome ? 2 : 0.5)
     + forti.length + (parolaPesante ? 3 : 0) + (parlaDiPrevendite ? 5 : 0)
-    + (a.immagine ? 1 : 0) + (a.peso - 1) * 3 + (radar ? 2 : 0)
+    + (a.immagine ? 1 : 0) + (a.peso - 1) * 3
     + Math.max(0, 3 - eta / 12);   // le ultime 36 ore contano di più
 
   const prima = gia.get(a.link);
@@ -699,7 +581,7 @@ for (const a of articoli) {
     ...a,
     soggetti: soggettiOut,
     soggetto: principale.nome, soggettoTipo: principale.tipo,
-    inLibreria, radar, prevendite: parlaDiPrevendite, rilievo: Number(rilievo.toFixed(1)),
+    prevendite: parlaDiPrevendite, rilievo: Number(rilievo.toFixed(1)),
     sezione: null,
     vistoIl: prima?.vistoIl || new Date().toISOString(),
     it: prima?.it || null, curato: prima?.curato || false, scarta: prima?.scarta || false
@@ -742,12 +624,10 @@ const daCurare = tenuti
   .map(a => ({
     link: a.link, fonte: a.fonte, lingua: a.lingua, data: a.data,
     titolo: a.titolo, sommario: a.sommario, sezioneProvvisoria: a.sezione,
-    soggetti: a.soggetti.map(s => s.nome + (s.inLibreria ? ' (in libreria' + (s.lista === 'visto' ? ', visto' : '') + ')' : '')),
-    radar: a.radar
+    soggetti: a.soggetti.map(s => s.nome)
   }));
 await writeFile(join(ROOT, 'data', 'da-curare.json'), JSON.stringify({
   preparato: new Date().toISOString(),
-  gusti: { generi: lib.generiTop, registi: lib.registiCari.slice(0, 10), attori: lib.attoriCari.slice(0, 10) },
   articoli: daCurare
 }, null, 2) + '\n');
 console.log(`Da curare: ${daCurare.length} articoli (${daCurare.filter(a => a.lingua === 'en').length} in inglese).`);
@@ -813,25 +693,26 @@ const temi = [...perSoggetto.values()]
     const voci = t.voci.filter(v => !usati.has(v.link) || v.link === apertura?.link).slice(0, 4);
     voci.forEach(v => usati.add(v.link));
     const s = t.s;
-    return { soggetto: s.nome, tipo: s.tipo, inLibreria: s.inLibreria, lista: s.lista, filmId: s.filmId,
+    return { soggetto: s.nome, tipo: s.tipo, filmId: s.filmId,
              tmdbId: s.tmdbId, backdrop: s.backdrop, poster: s.poster, anno: s.anno,
              quante: t.voci.length, testate: t.testate, link: voci.map(v => v.link) };
   })
   .filter(t => t.link.length);
 
-const radar          = prendi(uniche.filter(n => n.radar), 6);
-const libreriaVoci   = prendi(uniche.filter(n => n.inLibreria), 8);
+// Il browser compone queste rubriche solo dopo avere caricato il profilo.
+const radar = [];
+const libreriaVoci = [];
 const approfondimenti = prendi(uniche.filter(n => n.sezione === 'approfondimento'), 6);
 const curiosita       = prendi(uniche.filter(n => n.sezione === 'curiosita'), 6);
 const passato         = prendi(uniche.filter(n => n.sezione === 'passato'), 4);
 const altre           = prendi(uniche.filter(n => ore(n) <= 5 * 24), 10);
 
-const anniversari = await accaddeOggi(movies, lib);
-const trailerSettimana = await trailerDellaSettimana(movies, lib, trend);
+const anniversari = await accaddeOggi(movies);
+const trailerSettimana = await trailerDellaSettimana(trend);
 
 /* ── segnalazioni di prevendita (le legge novita.js) ──── */
 const senzaPrevendita = new Map(
-  movies.filter(m => m.lista === 'cinema' && !m.prevendita && (!m.release || new Date(m.release) > new Date()))
+  movies.filter(m => !m.prevendita && (!m.release || new Date(m.release) > new Date()))
         .map(m => [normalizza(m.title), m]));
 const segnalazioni = [];
 for (const n of uniche.filter(x => x.prevendite)) {
@@ -851,7 +732,7 @@ const notizieOut = uniche
   .map(n => ({
     link: n.link, titolo: n.titolo, sommario: n.sommario, fonte: n.fonte, lingua: n.lingua, data: n.data,
     immagine: n.immagine, categorie: n.categorie, soggetti: n.soggetti, soggetto: n.soggetto, soggettoTipo: n.soggettoTipo,
-    sezione: n.sezione, inLibreria: n.inLibreria, radar: n.radar, prevendite: n.prevendite, rilievo: n.rilievo,
+    sezione: n.sezione, prevendite: n.prevendite, rilievo: n.rilievo,
     riprese: n.riprese || 0, vistoIl: n.vistoIl, it: n.it, curato: n.curato,
     immagineGrande: n.immagineGrande || null, fotoCercata: !!n.fotoCercata
   }));
@@ -886,8 +767,7 @@ console.log(`\n✅ data/notizie.json — ${uniche.length} notizie su ${articoli.
 console.log(`   apertura ${apertura ? '✓' : '—'} · ultime ${ultime.length} · temi ${temi.length} · radar ${radar.length} · libreria ${libreriaVoci.length} · approfondimenti ${approfondimenti.length} · curiosità ${curiosita.length} · passato ${passato.length} · accadde oggi ${anniversari.length} · trailer ${trailerSettimana.length}`);
 trailerSettimana.slice(0, 5).forEach(t => console.log(`   trailer: ${t.title} (${t.release || '—'})${t.perche ? ' → ' + t.perche : ''}`));
 if (apertura) console.log(`\n★ Apertura: [${apertura.fonte}] ${(apertura.it?.titolo || apertura.titolo).slice(0, 90)}`);
-temi.slice(0, 5).forEach(t => console.log(`   se ne parla: ${t.soggetto} — ${t.quante} articoli, ${t.testate} testate${t.inLibreria ? ' · in libreria' : ''}`));
-radar.slice(0, 4).forEach(n => console.log(`   radar: ${(n.it?.titolo || n.titolo).slice(0, 60)} → ${n.radar}`));
+temi.slice(0, 5).forEach(t => console.log(`   se ne parla: ${t.soggetto} — ${t.quante} articoli, ${t.testate} testate`));
 if (segnalazioni.length) {
   console.log('\n🎫 POSSIBILI PREVENDITE — da verificare e registrare a mano:');
   segnalazioni.forEach(s => console.log(`  · ${s.film} (esce ${s.uscita})\n      [${s.fonte}] ${s.titolo.slice(0, 70)}\n      ${s.link}`));

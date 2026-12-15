@@ -76,7 +76,7 @@ const Stats = (() => {
     const films = Store.all();
     const visti = films.filter(m => m.user.seen);
 
-    if (!films.length) { root.innerHTML = '<p class="empty">Catalogo vuoto.</p>'; return; }
+    if (!films.length) { root.innerHTML = '<p class="empty">Qui troverai le tue statistiche quando aggiungerai i primi film.</p>'; return; }
     if (!visti.length) { root.innerHTML = '<p class="empty">Segna qualche film come visto e qui comparirà la tua stagione.</p>'; return; }
 
     const record = [

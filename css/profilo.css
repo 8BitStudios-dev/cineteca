@@ -1,0 +1,102 @@
+/* Primo accesso e modifica preferenze. Il dialogo nativo isola focus e tocchi. */
+body:has(.profilo[open]) { overflow:hidden; }
+.profilo {
+  --pr-pad:clamp(16px,4vw,32px);
+  --pr-h:calc(100dvh - 28px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  width:min(580px,calc(100vw - 24px));
+  max-width:100%;
+  max-height:var(--pr-h);
+  padding:0;
+  border:1px solid var(--line-2);
+  border-radius:27px;
+  color:var(--ink);
+  background:
+    radial-gradient(80% 180px at 0% 0%, #33d6ff26, transparent),
+    radial-gradient(60% 180px at 100% 0%, #9764ed28, transparent),
+    var(--bg-2);
+  box-shadow:var(--riflesso),var(--shadow);
+  font-size:15px;
+  line-height:1.35;
+}
+.profilo::backdrop {
+  background:#080d208c;
+  -webkit-backdrop-filter:blur(15px);
+  backdrop-filter:blur(15px);
+}
+.pr-form { display:flex; flex-direction:column; max-height:var(--pr-h); }
+.pr-testa { padding:8px var(--pr-pad) 0; }
+.pr-riga,.pr-azioni { display:flex; align-items:center; gap:12px; }
+.pr-riga { font-size:13px; font-weight:600; }
+.pr-riga b { text-transform:uppercase; letter-spacing:.2em; font-size:12px; }
+.pr-passo { color:var(--ink-2); font-variant-numeric:tabular-nums; }
+.profilo button { min-height:44px; padding:0; font-weight:600; border-radius:28px; }
+.pr-esci { margin-left:auto; }
+.pr-progresso { display:flex; gap:5px; }
+.pr-progresso i { flex:1; height:4px; background:var(--line-2); border-radius:5px; }
+.pr-progresso .pr-fatto { background:var(--accent); }
+.pr-corpo {
+  padding:clamp(16px,3.8vh,29px) var(--pr-pad);
+  overflow:auto;
+  overscroll-behavior:contain;
+}
+.pr-corpo h2 { font-size:clamp(25px,5vw,33px); line-height:1.08; letter-spacing:-.04em; margin:0; outline:none; }
+#profilo-guida { color:var(--ink-2); margin:9px 0 22px; }
+.pr-avatar { border:0; padding:0; margin:0 0 20px; min-width:0; }
+.pr-avatar legend,.pr-campi label { font-size:14px; padding:0; font-weight:600; }
+.pr-avatar legend { margin-bottom:9px; }
+.pr-avatar,.pr-servizi,.pr-sale,.pr-campi { display:grid; gap:10px; grid-template-columns:repeat(2,minmax(0,1fr)); }
+.pr-avatar { grid-template-columns:repeat(8,minmax(0,1fr)); }
+.pr-avatar label,.pr-scelta { position:relative; cursor:pointer; }
+.pr-avatar input,.pr-scelta input { position:absolute; inset:0; opacity:0; width:100%; height:100%; margin:0; cursor:pointer; }
+.pr-avatar span,.pr-scelta span,.pr-campi input {
+  display:flex;
+  align-items:center;
+  gap:8px;
+  background:var(--panel-2);
+  border:1px solid transparent;
+  border-radius:14px;
+  min-height:44px;
+}
+.pr-avatar span { justify-content:center; font-size:25px; padding-block:5px; }
+.pr-campi input {
+  margin-top:8px; width:100%; border-color:var(--line-2); font-weight:450;
+  font-size:16px; padding:8px 13px; min-height:48px;
+}
+.pr-campi small,.pr-sale small { font-weight:450; color:var(--ink-2); font-size:13px; }
+.pr-generi { display:flex; flex-wrap:wrap; gap:8px; }
+.pr-scelta span { padding:8px 12px; font-size:14px; font-weight:550; height:100%; }
+.pr-generi span { border-radius:28px; }
+.pr-scelta svg { flex:none; margin-left:auto; color:var(--accent); opacity:0; width:17px; height:17px; stroke-width:2.5; }
+.pr-scelta input:checked + span svg { opacity:1; }
+.pr-scelta b { font-weight:600; overflow-wrap:anywhere; }
+.pr-servizi span { min-height:54px; }
+.pr-sale span { padding:14px; }
+.pr-sale b { font-size:16px; }
+.pr-sale small { display:block; margin-top:3px; }
+.profilo input:checked + span {
+  border-color:var(--accent);
+  background:linear-gradient(115deg,#49e2ff24,#aa80ff1f);
+  box-shadow:var(--riflesso);
+}
+.profilo button:focus-visible,.pr-campi input:focus,
+.profilo input:focus-visible + span { outline:2px solid var(--accent); outline-offset:2px; }
+.pr-azioni { padding:12px var(--pr-pad) 16px; border-top:1px solid var(--line); }
+.profilo .pr-avanti {
+  margin-left:auto;
+  color:var(--bg);
+  background:var(--ink);
+  box-shadow:var(--riflesso);
+  padding:0 23px;
+  min-height:48px;
+}
+@media (max-width:510px) {
+  .pr-avatar { grid-template-columns:repeat(4,minmax(0,1fr)); gap:7px; }
+  .pr-campi,.pr-servizi,.pr-sale { grid-template-columns:1fr; }
+  .pr-generi { gap:6px; }
+  .pr-generi span { padding:6px 9px; font-size:13px; gap:4px; }
+  .profilo .pr-avanti { padding:0 15px; }
+}
+@media (max-height:430px) {
+  .pr-azioni { padding-block:6px; }
+  .pr-testa { padding-top:0; }
+}

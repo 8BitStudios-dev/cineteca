@@ -3,3 +3,7 @@
 node_modules/
 aggiornamento.log
 aggiornamento-errori.log
+
+attiva-cineteca.sql
+cineteca-privata-*.json
+data/libreria-mia.json

@@ -1,14 +1,24 @@
-/* ══════════════════════════════════════════════════════════
-   store.js — catalogo + stato personale (localStorage)
-
-   Il catalogo arriva da data/movies.json (arricchito con TMDB)
-   con fallback a data/seed.json (export da Notion).
-   Lo stato personale — visto, preferito, voto, note — vive
-   solo nel browser ed è la fonte di verità dell'app.
-   ══════════════════════════════════════════════════════════ */
-
+/* Catalogo pubblico e copia locale del profilo verificato da Supabase. */
 const Store = (() => {
-  const KEY = 'cineteca:v1';
+  let KEY;
+  let base = {};
+  const chiave = campo => {
+    if (!KEY) throw new Error('Profilo non verificato');
+    return KEY + ':' + campo;
+  };
+  const profilo = () => state.profilo || null;
+  let cartellone;
+  function selezionaSale() {
+    const sale = profilo()?.sale;
+    spettacoli = Programmazione.indicizza(cartellone, sale);
+    storicoSale = Programmazione.storia(cartellone, sale);
+  }
+  function salvaProfilo(dati) {
+    const prima = Date.parse(state.profilo?.updatedAt) || 0;
+    state.profilo = { ...dati, updatedAt:new Date(Math.max(prima+1, Date.now())).toISOString() };
+    selezionaSale();
+    save();
+  }
 
   let catalog = [];
   let storicoSale = [];
@@ -29,11 +39,12 @@ const Store = (() => {
       locale = true;
     } catch (err) {
       locale = false;
-      console.warn('Stato locale illeggibile, riparto da zero.', err);
+      throw new Error('Copia locale non leggibile. Nessun dato sovrascritto.');
     }
   }
 
   function save() {
+    if (!KEY) throw new Error("Sessione assente");
     state.updatedAt = new Date().toISOString();
     try {
       localStorage.setItem(KEY, JSON.stringify(state));
@@ -59,7 +70,7 @@ const Store = (() => {
      Deve valere anche alla prima modifica, altrimenti mettere una stella
      a un film visto lo farebbe tornare "da vedere". */
   function predefinito(id) {
-    const m = catalog.find(x => x.id === id);
+    const m = base[id];
     return { ...blank(), seen: m?.lista === 'visto', rewatch: Boolean(m?.rivedere) };
   }
 
@@ -132,7 +143,7 @@ const Store = (() => {
     if (!cambiato) return info;
 
     catalog = (data.movies || []).map(m => ({
-      ...m,
+      ...m, lista: base[m.id]?.lista || null, rivedere: Boolean(base[m.id]?.rivedere),
       genres:    m.genres    || [],
       countries: m.countries || [],
       cast:      m.cast      || [],
@@ -140,36 +151,22 @@ const Store = (() => {
     }));
     const nuovoIndice = Programmazione.indicizza(datiSale);
     if (nuovoIndice.verifica && nuovoIndice.verifica >= (spettacoli.verifica || '')) {
-      spettacoli = nuovoIndice;
-      storicoSale = Programmazione.storia(datiSale);
+      cartellone = datiSale;
+      selezionaSale();
     }
     ultimoCatalogo = filmJSON;
     ultimeSale = saleJSON;
     return info;
   }
 
-  /* Fino alla v2 il valore di partenza "visto" non veniva applicato
-     quando si creava il record: mettere una stella a un film
-     dell'archivio lo faceva tornare "da vedere". Qui li recupero. */
-  function riparaArchivio() {
-    if (state.schema >= 2) return;
-    let riparati = 0;
-    for (const m of catalog) {
-      const r = state.movies[m.id];
-      if (m.lista === 'visto' && r && r.seen === false && !r.seenAt) {
-        r.seen = true;
-        riparati++;
-      }
-    }
-    state.schema = 2;
-    if (riparati) console.info(`Ripristinati ${riparati} film dell'archivio tornati per errore fra i "da vedere".`);
-    save();
-  }
-
-  async function init() {
+  // Una sola identità per pagina. Il cambio account ricrea tutto il contesto.
+  async function init(uid, archivio = {}) {
+    if (!uid || KEY) throw new Error('Identità non valida');
+    KEY = 'cineteca:v3:' + uid;
+    base = archivio;
     load();
     const info = await refresh();
-    riparaArchivio();
+    // Le copie V1 sono importate separatamente, solo dal titolare.
     return info;
   }
 
@@ -177,7 +174,7 @@ const Store = (() => {
      Se torna in programmazione, torna visibile in Cinema. */
   function conStato(m, oggi) {
     const user = userState(m.id);
-    const listaScelta = user.listaScelta || m.lista;
+    const listaScelta = user.listaScelta || m.lista || (user.seen ? "casa" : null);
     const statoCinema = Programmazione.stato(m, spettacoli, oggi);
     const lista = !user.seen && listaScelta === 'cinema' && !statoCinema ? 'casa' : listaScelta;
     const avvisoSale = !user.seen && listaScelta === 'cinema' && statoCinema !== 'in-uscita'
@@ -199,16 +196,17 @@ const Store = (() => {
      costruisce così, un film alla volta — e per l'app è un film da
      casa con la spunta: dove l'avresti visto non conta più. */
   function aggiungi(film, lista) {
-    const id = `tmdb-${film.tmdbId}`;
+    const originale = catalog.find(x => x.tmdbId === film.tmdbId);
+    const id = originale?.id || `tmdb-${film.tmdbId}`;
     const visto = lista === 'visto';
     const dove = visto ? 'casa' : lista;
     state.extra = state.extra || {};
-    if (!state.extra[id]) {
+    if (!originale && !state.extra[id]) {
       const { perche, motivi, origine, youtube, trailerTipo, trailerLingua, trailerPubblicato, contesto, fonte, categoria, proposto, ...dati } = film;
       state.extra[id] = { ...dati, id, lista: dove, addedAt: new Date().toISOString() };
     }
     // Se l'avevi scartato e ora lo vuoi, il ripensamento vince.
-    if (scartato(film.tmdbId)) riabilita(id);
+    if (scartato(film.tmdbId)) riabilita(`tmdb-${film.tmdbId}`);
     if (state.movies[id]?.annullato) {
       state.movies[id] = { updatedAt: state.movies[id].updatedAt };
     }
@@ -223,10 +221,10 @@ const Store = (() => {
      può cancellare, resta il vecchio "tolto dalla libreria". */
   function disfaAggiunta(id) {
     if ((state.extra || {})[id]) { delete state.extra[id]; patch(id, { annullato: true, rimosso: true }); }
-    else rimuovi(id);
+    else patch(id, { annullato:true, rimosso:true });
   }
-  const haFilm = tmdbId => catalog.some(m => m.tmdbId === tmdbId) || Boolean((state.extra || {})[`tmdb-${tmdbId}`]);
-  const idDiTmdb = tmdbId => catalog.find(m => m.tmdbId === tmdbId)?.id || ((state.extra || {})[`tmdb-${tmdbId}`] ? `tmdb-${tmdbId}` : null);
+  const idDiTmdb = tmdbId => all().find(m => m.tmdbId === tmdbId)?.id || null;
+  const haFilm = tmdbId => !!idDiTmdb(tmdbId);
 
   /* ── i film che non ti interessano ───────────────────────
      Un "no" detto a un trailer o a una proposta vale per sempre:
@@ -253,11 +251,12 @@ const Store = (() => {
   const quantiScartati = () => Object.keys(state.scartati || {}).length;
 
   /* Compresi quelli tolti: serve solo a poterli ripescare. */
-  const tutti = () => {
+  const catalogo = () => {
     const oggi = Programmazione.oggi();
     const presenti = new Set(catalog.map(m => m.id));
     return [...catalog, ...extra().filter(m => !presenti.has(m.id))].map(m => conStato(m, oggi));
   };
+  const tutti = () => catalogo().filter(m => !m.user.annullato && (m.lista || m.user.seen));
   const all = () => tutti().filter(m => !m.user.rimosso);
   const byId = id => tutti().find(m => m.id === id) || null;
 
@@ -278,6 +277,11 @@ const Store = (() => {
   function fondi(remoto) {
     if (!remoto || !remoto.movies) return false;
     let cambiato = false;
+    if (remoto.profilo?.updatedAt > (state.profilo?.updatedAt || '')) {
+      state.profilo = remoto.profilo;
+      selezionaSale();
+      cambiato = true;
+    }
 
     for (const [id, loro] of Object.entries(remoto.movies)) {
       const mio = state.movies[id];
@@ -314,9 +318,9 @@ const Store = (() => {
     return cambiato;
   }
 
-  return { localeOk: () => locale, statoSale: m => Programmazione.stato(m, spettacoli),
+  return { chiave, profilo, salvaProfilo, catalogo, localeOk: () => locale, statoSale: m => Programmazione.stato(m, spettacoli),
            inProgrammazione: m => ['in-sala','in-verifica'].includes(Programmazione.stato(m, spettacoli)), init, refresh, all, tutti, byId, userState, aggiungi, disfaAggiunta, haFilm, idDiTmdb,
            scarta, riammetti, scartato, quantiScartati,
            toggleSeen, toggleFav, toggleRewatch, togglePronto, rimuovi, ripristina, spostaIn, setRating, setNote, subscribe,
-           stato, fondi, quantiToccati, riparaArchivio };
+           stato, fondi, quantiToccati };
 })();

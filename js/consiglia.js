@@ -45,8 +45,27 @@ const Consiglia = (() => {
   }
 
   /* ── il profilo ──────────────────────────────────────── */
+  // Le preferenze dichiarate sono disponibili anche prima del primo voto.
+  function preferenze() {
+    const generi = new Set(Store.profilo().generi);
+    const registi = new Set(Store.all()
+      .filter(m => m.user.myRating >= 4 && m.director)
+      .map(m => m.director));
+    function genere(m) { return m.genres?.find(g => generi.has(g)); }
+    function punti(m) {
+      return (registi.has(m.director) ? 2 : 0) + (genere(m) ? 1 : 0);
+    }
+    function motivo(m) {
+      if (registi.has(m.director)) return `Hai già dato almeno quattro stelle a un film di ${m.director}.`;
+      const g = genere(m);
+      return g ? `${g} è tra i generi che hai scelto.` : null;
+    }
+    return { punti, motivo, registi };
+  }
+
   function profilo(visti) {
     return {
+      preferiti: new Set(Store.profilo().generi),
       generi:  pesa(visti, m => m.genres),
       registi: pesa(visti, m => [m.director]),
       attori:  pesa(visti, m => (m.castDetail || []).slice(0, 6).map(c => c.name)),
@@ -120,6 +139,8 @@ const Consiglia = (() => {
 
     // L'hai segnato come pronto: è quello che puoi guardare davvero stasera.
     if (film.user?.pronto) positivi += 10;
+    if (film.genres.some(g => p.preferiti.has(g))) positivi += 8;
+    if (Divano.offerte(film)?.miei.length) positivi += 6;
 
     return { punti: positivi + negativi, positivi, negativi,
              motivi: [...new Set(motivi)].slice(0, 3) };
@@ -534,5 +555,5 @@ const Consiglia = (() => {
   const maiuscola = s =>
     s.replace(/^(\s*(?:<[^>]+>\s*)*)([a-zà-ÿ])/i, (_, tag, c) => tag + c.toUpperCase());
 
-  return { classifica, ritratto, profilo, gradimento, perche, contro, gemello, gancio };
+  return { preferenze, classifica, ritratto, profilo, gradimento, perche, contro, gemello, gancio };
 })();

@@ -22,11 +22,11 @@ const Notizie = (() => {
   let conferma = null;      // tmdbId del trailer con la conferma aperta
 
   const lette = () => {
-    try { return new Set(JSON.parse(localStorage.getItem(LETTE)) || []); }
+    try { return new Set(JSON.parse(localStorage.getItem(Store.chiave(LETTE))) || []); }
     catch { return new Set(); }
   };
   const segna = links => {
-    try { localStorage.setItem(LETTE, JSON.stringify([...links].slice(-400))); } catch { /* pazienza */ }
+    try { localStorage.setItem(Store.chiave(LETTE), JSON.stringify([...links].slice(-400))); } catch { /* pazienza */ }
   };
 
   /* "2 h fa" è una notizia, "4 giorni fa" è un ricordo: il tempo
@@ -103,14 +103,46 @@ const Notizie = (() => {
 
   const fonte = n => `<span class="ras-fonte">${F.esc(n.fonte)}</span><span class="ras-quando">${F.esc(quando(n.data))}</span>`;
 
-  /* La riga "perché ti riguarda": dal curatore se c'è, altrimenti
-     dal radar o dal legame con la libreria. */
+  // L'archivio delle notizie è comune. La relazione con la libreria si
+  // ricostruisce solo per la sessione corrente, senza modificare il feed.
+  let catalogo = new Map();
+  let miei = new Map();
+  function personalizza(d) {
+    const profilo = Consiglia.preferenze();
+    const libreria = Store.all();
+    miei = new Map(libreria.filter(m => m.tmdbId).map(m => [m.tmdbId, m]));
+    const perId = new Map(libreria.map(m => [m.id, m]));
+    catalogo = new Map([...Store.catalogo(), ...uscite, ...(scoperte?.film || []), ...d.trailer]
+      .filter(m => m.tmdbId).map(m => [m.tmdbId, m]));
+    const collega = s => {
+      const personale = s.tipo && s.tipo !== 'film' ? null : miei.get(s.tmdbId) || perId.get(s.filmId);
+      return { ...s, inLibreria:!!personale, filmId:personale?.id,
+        lista: personale?.user.seen ? 'visto' : personale?.lista };
+    };
+    d.notizie = d.notizie.map(n => {
+      const soggetti = (n.soggetti || []).map(collega);
+      let radar = null;
+      for (const s of soggetti) {
+        if (s.tipo === 'regista' && profilo.registi.has(s.nome)) {
+          radar = `Hai già apprezzato un film di ${s.nome}.`;
+          break;
+        }
+        if (s.tipo !== 'film' || s.inLibreria || Store.scartato(s.tmdbId)) continue;
+        const film = catalogo.get(s.tmdbId);
+        if (film && (radar = profilo.motivo(film))) break;
+      }
+      return { ...n, soggetti, radar };
+    });
+    d.temi = d.temi.map(collega);
+    d.accaddeOggi = (d.accaddeOggi || []).map(collega);
+    d.libreria = d.notizie.filter(n => n.soggetti.some(s => s.inLibreria)).map(n => n.link);
+    d.radar = d.notizie.filter(n => n.radar && !d.libreria.includes(n.link)).map(n => n.link);
+    return d;
+  }
   const perche = n => {
-    if (n.it?.perche) return n.it.perche;
-    if (n.radar) return n.radar;
     const mio = n.soggetti?.find(s => s.inLibreria);
-    if (mio) return mio.lista === 'visto' ? `${mio.nome}: l'hai visto` : `${mio.nome}: ce l'hai in libreria`;
-    return null;
+    if (mio) return mio.lista === 'visto' ? `${mio.nome} · Già visto` : `${mio.nome} · In libreria`;
+    return n.radar;
   };
 
   function tagFilm(n) {
@@ -123,7 +155,7 @@ const Notizie = (() => {
     }
     const bottoni = [];
     for (const id of ids) {
-      const salvato = Store.byId(Store.idDiTmdb(id));
+      const salvato = miei.get(id);
       if (salvato) {
         bottoni.push(`<button class="ras-tag ras-tag-film" data-open="${F.esc(salvato.id)}">Apri · ${F.esc(salvato.title)}</button>`);
         continue;
@@ -275,7 +307,7 @@ const Notizie = (() => {
   /* Un trailer nuovo di un film che non hai: lo guardi e decidi tu
      dove va — al cinema, a casa, o da nessuna parte. */
   const trailer = t => {
-    const id = Store.idDiTmdb(t.tmdbId);
+    const id = miei.get(t.tmdbId)?.id;
     const dentro = Boolean(id);
     const quandoTrailer = quando(t.trailerPubblicato);
     const contesto = contestoDi(t);
@@ -310,7 +342,7 @@ const Notizie = (() => {
      visto, da vedere, no — e la tua storia si riempie un film
      alla volta. Un "visto" chiede subito le stelle. */
   const scoperta = f => {
-    const id = Store.idDiTmdb(f.tmdbId);
+    const id = miei.get(f.tmdbId)?.id;
     const u = id ? Store.userState(id) : null;
     const dentro = Boolean(id) && !u?.rimosso;
     const anno = (f.release || '').slice(0, 4);
@@ -344,7 +376,7 @@ const Notizie = (() => {
      appena giudicato resta in pagina (le stelle vanno messe adesso),
      ma domani non c'è più. */
   const scoperteVive = () => (scoperte?.film || []).filter(f => !Store.scartato(f.tmdbId));
-  const scopertePendenti = () => scoperteVive().filter(f => !Store.haFilm(f.tmdbId));
+  const scopertePendenti = () => scoperteVive().filter(f => !miei.has(f.tmdbId));
 
   const sezione = (kicker, sotto, corpo, cls = '') => corpo
     ? `<section class="ras-sezione ${cls}">
@@ -376,7 +408,7 @@ const Notizie = (() => {
       root.replaceChildren();
       ultimaRassegna = null;
     }
-    const d = Freschezza.filtra(await carica());
+    const d = personalizza(Freschezza.filtra(await carica()));
     clearTimeout(timerScadenza);
     scade = Freschezza.scadenza(d);
     timerScadenza = setTimeout(() => {
@@ -417,8 +449,10 @@ const Notizie = (() => {
     if (ap && !aperture.includes(ap) && !altre.includes(ap)) altre.unshift(ap);
     const anni = d.accaddeOggi || [];
     // I trailer di film che hai scartato non tornano più.
-    const trailerVivi = (d.trailer || []).filter(t => !Store.scartato(t.tmdbId));
-    const scoperteOggi = scoperteVive();
+    const preferenze = Consiglia.preferenze();
+    const ordine = (a, b) => preferenze.punti(b) - preferenze.punti(a);
+    const trailerVivi = d.trailer.filter(t => !Store.scartato(t.tmdbId)).sort(ordine);
+    const scoperteOggi = scoperteVive().sort(ordine);
     const pendenti = scopertePendenti();
     const nuove = tutte.filter(n => !viste.has(n.link)).length;
 
@@ -444,7 +478,7 @@ const Notizie = (() => {
       ${sezione('Se ne parla', 'stesso soggetto, più testate',
         temi.length ? `<div class="ras-temi">${temi.map(t => tema(t, perLink, viste)).join('')}</div>` : '')}
 
-      ${sezione('Trailer della settimana', 'film che non hai: guarda e decidi',
+      ${sezione('Trailer della settimana', 'guarda e decidi',
         trailerVivi.length ? `<div class="ras-trailer-griglia">${trailerVivi.map(trailer).join('')}</div>` : '', 'ras-trailer-sez')}
 
       ${sezione('Costruisci la cineteca', scoperteOggi.length
@@ -452,8 +486,8 @@ const Notizie = (() => {
           : 'film già usciti che non hai in libreria',
         scoperteOggi.length
           ? `<div class="ras-trailer-griglia">${scoperteOggi.map(scoperta).join('')}</div>${
-              pendenti.length ? '' : `<p class="ras-fatto">Tutti giudicati. Domani te ne propongo altri dieci.</p>`}`
-          : (scoperte ? `<p class="ras-fatto">Per oggi niente da giudicare: domani arrivano altri dieci film.</p>` : ''),
+              pendenti.length ? '' : `<p class="ras-fatto">Hai esaminato tutte le proposte.</p>`}`
+          : '',
         'ras-scoperte-sez')}
 
       ${sezione('Nel tuo radar', 'film che non hai, ma che ti somigliano',
@@ -498,9 +532,7 @@ const Notizie = (() => {
   }
 
   /* Il film di una proposta, ovunque stia: fra le scoperte o fra i trailer. */
-  const filmDi = tmdbId => (scoperte?.film || []).find(x => x.tmdbId === tmdbId)
-                        || (dati?.trailer || []).find(x => x.tmdbId === tmdbId)
-                        || uscite.find(x => x.tmdbId === tmdbId) || null;
+  const filmDi = tmdbId => catalogo.get(tmdbId);
 
   root.addEventListener('click', e => {
     if (Date.now() >= scade) { e.preventDefault(); render(true); return; }

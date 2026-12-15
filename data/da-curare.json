@@ -1,37 +1,5 @@
 {
   "preparato": "2026-12-14T06:17:57.356Z",
-  "gusti": {
-    "generi": [
-      "Avventura",
-      "Dramma",
-      "Fantascienza",
-      "Thriller"
-    ],
-    "registi": [
-      "Denis Villeneuve",
-      "Christopher Nolan",
-      "Joseph Kosinski",
-      "Colin Trevorrow",
-      "James Cameron",
-      "Chloé Zhao",
-      "David Frankel",
-      "Curry Barker",
-      "Kane Parsons",
-      "Steven Spielberg"
-    ],
-    "attori": [
-      "Timothée Chalamet",
-      "Chris Pratt",
-      "Emily Blunt",
-      "Ryan Gosling",
-      "Javier Bardem",
-      "Bryce Dallas Howard",
-      "Paul Mescal",
-      "Anne Hathaway",
-      "Matt Damon",
-      "Tom Holland"
-    ]
-  },
   "articoli": [
     {
       "link": "https://deadline.com/2026/12/jake-reiner-on-the-night-rob-michelle-reiner-died-1237249264/",
@@ -41,8 +9,7 @@
       "titolo": "One Year Later, Jake Reiner Sets The Record Straight About His Parents’ Death",
       "sommario": "Rob and Michelle Reiner’s oldest son, Jake, has spoken out in the lead up to to the one-year anniversary of their death. The celebrity couple were found brutally killed in their own home on December 14, 2025. Their youngest son Nick Reiner was later arrested for the murders. In the new interview, Jake disputed one […]",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://deadline.com/2026/12/denis-villeneuve-bond-most-important-decision-1237249288/",
@@ -53,12 +20,11 @@
       "sommario": "Director Denis Villeneuve is not unfamiliar with guiding a massive film franchise. After all, he oversaw the reinvigoration of one such series with Blade Runner 2049 and his Dune trilogy has succeeded wildly — to the tune of $1B and counting. But his next challenge is from, to put it in sci-fi terms, a whole […]",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Dune (in libreria, visto)",
-        "Blade Runner 2049 (in libreria, visto)",
+        "Dune",
+        "Blade Runner 2049",
         "Denis Villeneuve",
         "Robert Pattinson"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://www.slashfilm.com/2339658/harry-dean-stanton-david-lynch-neo-western-movie-streaming-free-lucky/",
@@ -70,8 +36,7 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "David Lynch"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://www.cineblog.it/post/signore-anelli-legolas-videogioco-crystal-dynamics",
@@ -81,8 +46,7 @@
       "titolo": "Il Signore degli Anelli, Crystal Dynamics annuncia il gioco su Legolas mentre la community chiede il Nemesis System",
       "sommario": "Crystal Dynamics annuncia il gioco su Legolas per Il Signore degli Anelli. La community chiede il Nemesis System mentre il titolo precedente sconta del 25%.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/articoli/james-bond-robert-pattinson-parla-del-suo-futuro-da-007-e-ammette-non-mi-sembra-ancora-reale",
@@ -94,8 +58,7 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Robert Pattinson"
-      ],
-      "radar": "c'è Robert Pattinson, che hai visto 2 volte"
+      ]
     },
     {
       "link": "https://movieplayer.it/news/iron-man-gwyneth-paltrow-robert-downey-jr-strappava-sceneggiatura_172390/",
@@ -107,8 +70,7 @@
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
         "Robert Downey Jr."
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://movieplayer.it/news/madre-pensava-fossi-diavolo-collegamento-jennifer-lawrence-gesu_172389/",
@@ -120,8 +82,7 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Jennifer Lawrence"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://movieplayer.it/news/avengers-doomsday-fratelli-russo-non-vogliono-spoiler-segreti-pubblico_172378/",
@@ -133,8 +94,7 @@
       "sezioneProvvisoria": "curiosita",
       "soggetti": [
         "Avengers: Doomsday"
-      ],
-      "radar": "fantascienza e avventura: il tuo terreno"
+      ]
     },
     {
       "link": "https://www.badtaste.it/articoli/sei-mai-stata-sulla-luna-dove-e-stato-girato-il-film-con-raoul-bova-non-tutte-le-scene-sono-in-puglia",
@@ -144,8 +104,7 @@
       "titolo": "Sei mai stata sulla luna?, dove è stato girato il film con Raoul Bova: non tutte le scene sono in Puglia",
       "sommario": "Scopri dove è stato girato Sei mai stata sulla luna? con Raoul Bova: dalla vera Masseria Lupoli alle altre location tra Puglia, Milano, Roma e Parigi.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/recensioni/il-corsetto-la-recensione-una-gabbia-di-ferro-per-liberare-il-proprio-spirito",
@@ -155,8 +114,7 @@
       "titolo": "Il corsetto, la recensione: una gabbia di ferro per liberare il proprio spirito",
       "sommario": "Il corsetto di Louis Clichy, ex animatore Pixar, racconta gli anni '80 rurali francesi con grazia e verità: tra i migliori film del 2026",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/recensioni/puella-magi-madoka-magica-il-risveglio-di-walpurgis-la-recensione-di-santi-e-demoni",
@@ -166,8 +124,7 @@
       "titolo": "Puella Magi Madoka Magica - Il risveglio di Walpurgis, la recensione: di Santi e demoni",
       "sommario": "Il film che riprende l'opera del Magica Quartet è una perla visiva: non convince fino in fondo con la sua gestione narrativa, ma continua ad affascinare mostrando tutto il suo potenziale.",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.everyeye.it/notizie/warrants-annunciato-tga-spin-off-single-player-ready-or-not-916238.html",
@@ -177,8 +134,7 @@
       "titolo": "Warrants: annunciato ai TGA il nuovo spin-off single player di Ready or Not",
       "sommario": "Ai The Game Awards 2026 abbiamo scoperto Warrants: A Ready or Not Story, lo spin-off single player del noto sparatutto. Fra le sorprese dei The Game Awards 2026 c'è sicuramente Warrants: A Ready or Not Story , un gioco ambientato nello stesso universo del noto sparatutto tattico in prima persona, ma con un'impostazione",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.everyeye.it/notizie/lords-of-the-fallen-2-tga-draghi-sangue-azione-trailer-svela-data-uscita-916235.html",
@@ -188,8 +144,7 @@
       "titolo": "Lords of the Fallen 2 ai TGA: draghi, sangue e azione nel trailer che svela la nuova data d'uscita",
       "sommario": "Il trailr di Lords of the Fallen 2 mostrato ai The Game Awards 2026 fissa la data d'uscita e svela i bonus delle varie edizioni. Come ampiamente anticipato, anche Lords of the Fallen 2 è stato fra i protagonisti dei TGA di questa notte, dov'è tornato a mostrarsi con un breve ma intenso trailer che svela edizioni e data",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.everyeye.it/notizie/atomic-heart-the-cube-mostra-esplosivo-trailer-tga-2026-916231.html",
@@ -199,8 +154,7 @@
       "titolo": "Atomic Heart The CUBE si mostra in un esplosivo trailer ai TGA 2026",
       "sommario": "Ai The Game Awards 2026 abbiamo visto di nuovo in azione anche Atomic Heart The CUBE, lo sparatutto che strizza l'occhio a Destiny. Se già nei vecchi trailer si ipotizzava che Atomic Heart The CUBE potesse davvero essere un potenziale erede di Destiny 2 , il trailer mostrato in occasione della cerimonia dei Game Awards",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.everyeye.it/notizie/kingdom-hearts-4-casa-fantasmi-zootropolis-trailer-tga-916228.html",
@@ -210,8 +164,7 @@
       "titolo": "Kingdom Hearts 4: La casa dei fantasmi e Zootropolis nel nuovo trailer dei TGA",
       "sommario": "Square Enix torna a mostrare Kingdom Hearts 4 ai The Game Awards 2026 con due nuovi mondi Disney e la conferma della finestra di lancio. Il viaggio di Sora tra i mondi Disney si arricchisce di nuove destinazioni. Nel corso dei The Game Awards 2026 , Square Enix ha presentato un nuovo trailer di Kingdom Hearts 4 , mostr",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.everyeye.it/notizie/the-witcher-4-ciri-torna-combattere-trailer-tga-uscita-confermata-2028-916226.html",
@@ -221,8 +174,7 @@
       "titolo": "The Witcher 4: Ciri torna a combattere nel trailer dei TGA, uscita confermata nel 2028",
       "sommario": "Il nuovo trailer di The Witcher 4 mostra il gioco in tempo reale e rilancia l'interesse per atmosfere e direzione narrativa dell'atteso GDR. Proprio come promesso con il teaser diffuso nei giorni scorsi, CD Projekt RED è tornata a mostrare in azione The Witcher 4 . Lo Story Trailer che potete gustarvi in apertura ci ri",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.everyeye.it/notizie/personaggio-interpreta-lady-gaga-the-witcher-4-916290.html",
@@ -232,8 +184,7 @@
       "titolo": "Che personaggio interpreta Lady Gaga in The Witcher 4?",
       "sommario": "The Witcher 4 sorprende ai The Game Awards con una novità che amplia il cast e accende la curiosità sul ruolo dei nuovi personaggi nella storia. Fra le più grandi sorprese dei The Game Awards , The Witcher 4 ha preso il sopravvento, con un nuovo trailer che tenta di regalarci uno spiraglio di luce circa quella che sarà",
       "sezioneProvvisoria": "curiosita",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/recensioni/trinity-recensione-serie-netflix",
@@ -245,8 +196,7 @@
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
         "Gugu Mbatha-Raw"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://movieplayer.it/news/rossella-izzo-morta-doppiatrice-simona_172392/",
@@ -256,8 +206,7 @@
       "titolo": "È morta Rossella Izzo, storica doppiatrice e sorella gemella di Simona",
       "sommario": "Rossella Izzo si è spenta a 73 anni al Policlinico Umberto I di Roma, dove era ricoverata dopo una caduta. Dal doppiaggio alla regia, una carriera lunga oltre cinquant'anni. Lutto nel mondo del cinema e dello spettacolo italiano. È morta a 73 anni Rossella Izzo, storica doppiatrice, dialoghista e regista, nonché sorell",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/articoli/leredita-fabio-conquista-un-montepremi-da-record-alla-ghigliottina-liorni-fa-portare-lo-spumante",
@@ -267,8 +216,7 @@
       "titolo": "L'Eredità, Fabio conquista un montepremi da record alla Ghigliottina: Liorni fa portare lo spumante",
       "sommario": "Nella puntata de L'Eredità del 9 dicembre, Fabio conquista un montepremi da record alla Ghigliottina: la parola vincente e la festa con Marco Liorni e le Professoresse.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://movieplayer.it/news/francesca-manzini-intervista-cancellata-belve_172379/",
@@ -278,8 +226,7 @@
       "titolo": "Belve, Francesca Manzini commenta l'intervista cancellata: \"Il silenzio è elegante\"",
       "sommario": "L'imitatrice ha commentato la decisione di non trasmettere la sua intervista a Francesca Fagnani. In passato era successo anche ad Anna Pettinelli, Elettra Lamborghini e altri ospiti Poche parole, ma sufficienti a far capire che non ha intenzione di alimentare discussioni. È questa la reazione di Francesca Manzini dopo",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.everyeye.it/notizie/umbreon-ex-valore-attuale-prezzo-record-914210.html",
@@ -289,8 +236,7 @@
       "titolo": "Carte Pokemon: Umbreon-ex, ecco il valore attuale rispetto al suo prezzo record",
       "sommario": "La carta simbolo di Evoluzioni Prismatiche resta tra le più ambite: il suo valore riflette le oscillazioni del mercato collezionistico. Tra le espansioni del GCC Pokémon più apprezzate dell'era Scarlatto e Violetto (quella che ha preceduto l'attuale Megaevoluzione) c'è senz'altro Evoluzioni Prismatiche , lanciata sul m",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/interviste/rider-dade-e-la-sua-milano-banlieue-volevamo-creare-un-immaginario-nuovo",
@@ -300,8 +246,7 @@
       "titolo": "Rider, Dade e la sua Milano banlieue: “Volevamo creare un immaginario nuovo”",
       "sommario": "Alla 25ª edizione del Festival del Cinema di Porretta Terme abbiamo intervistato il co-regista di Rider. Tanti i temi toccati: dal rapporto con Milano ai riferimenti dietro al film, passando per cosa significa, per un musicista, imparare a fare cinema.",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.everyeye.it/notizie/gta-6-infrange-record-sfida-gta-5-tutt-altro-vinta-913521.html",
@@ -311,8 +256,7 @@
       "titolo": "GTA 6 infrange ogni record, ma la sfida con GTA 5 è tutt'altro che vinta",
       "sommario": "GTA 6 registra vendite e ricavi da record, ma resta da capire se nel lungo periodo riuscirà a superare GTA 5, forte di 235 milioni di copie vendute. L’ arrivo di GTA 6 ha colpito anche Call of Duty e i risultati commerciali dell’ultima fatica targata Rockstar Games stanno raggiungendo dimensioni difficili da confrontar",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.everyeye.it/articoli/speciale-finita-5-giochi-annunciati-anni-arriveranno-2027-spera-67916.html",
@@ -322,8 +266,7 @@
       "titolo": "L'attesa è quasi finita: 5 giochi annunciati da anni che arriveranno nel 2027... si spera",
       "sommario": "Il 2027 si annuncia ricco di attesi videogiochi dalla lunga gestazione: tra reboot, sequel e horror, molte uscite sono previste...",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.cineblog.it/post/il-caso-marie-claire-film-denuncia",
@@ -333,8 +276,7 @@
       "titolo": "Marie-Claire di Escaffre e Muller: il cinema di denuncia tra scrittura e immagine",
       "sommario": "Il film di Escaffre e Muller su il caso Marie-Claire affronta la storia del processo di Bobigny del 1972, trasformando una denuncia civile in cinema impegnato con Charlot",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/articoli/tra-john-wick-e-io-sono-leggenda-su-prime-video-in-tendenza-il-film-dazione-che-punta-tutto-sulla-vendetta",
@@ -344,8 +286,7 @@
       "titolo": "Tra John Wick e Io sono leggenda: su Prime Video, in tendenza il film d'azione che punta tutto sulla vendetta",
       "sommario": "Un ex agente K-9 e il suo cane contro una gang criminale: ecco il thriller d'azione tra i film in tendenza su Prime Video.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/articoli/su-netflix-il-nuovo-film-da-una-storia-vera-lascio-hollywood-per-scrivere-i-discorsi-di-martin-luther-king",
@@ -355,8 +296,7 @@
       "titolo": "Su Netflix il nuovo film da una storia vera: lasciò Hollywood per scrivere i discorsi di Martin Luther King",
       "sommario": "Dal mondo di Hollywood alla lotta per i diritti civili: il percorso sorprendente di un collaboratore di Martin Luther King.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.cineblog.it/post/new-york-times-acquisisce-letterboxd",
@@ -366,8 +306,7 @@
       "titolo": "Il New York Times acquisisce Letterboxd per 330 milioni: il social del cinema entra nell’impero editoriale",
       "sommario": "Il New York Times completa l'acquisizione di Letterboxd, la piattaforma social del cinema, per 330 milioni di dollari. Cosa significa per la comunità di 35 milioni di ute",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.everyeye.it/notizie/magia-hogwarts-accende-nuove-bacchette-luminose-miniature-hasbro-collezione-916082.html",
@@ -377,8 +316,7 @@
       "titolo": "La magia di Hogwarts si accende con le nuove bacchette luminose e miniature Hasbro da collezione",
       "sommario": "Hasbro amplia la collezione di Harry Potter con nuove proposte tra magia, dettagli ispirati ai film e idee per fan e collezionisti. Hasbro amplia la propria collezione dedicata a Harry Potter con sei nuove proposte ispirate ad alcuni dei personaggi e dei momenti più memorabili della saga. Dalle iconiche bacchette lumin",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://movieplayer.it/news/uomini-donne-anticipazioni-giacomo-bacia-ludovica_172382/",
@@ -388,8 +326,7 @@
       "titolo": "Uomini e Donne anticipazioni: Giacomo bacia Ludovica e Mario Cusitore lascia lo studio",
       "sommario": "Nella registrazione del 9 dicembre, il bacio tra il tronista e l'ex dama scatena la reazione del cavaliere, che decide di abbandonare lo studio. Novità anche per Gemma Galgani e Fabio Conte. Nuova registrazione di Uomini e Donne nella giornata di oggi, 9 dicembre. Dopo una puntata di ieri interamente dedicata al Trono ",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/articoli/come-fratelli-come-finisce-cosa-succede-a-giorgio-e-alessandro-e-il-vero-senso-del-film",
@@ -399,8 +336,7 @@
       "titolo": "Come fratelli, come finisce: cosa succede a Giorgio e Alessandro e il vero senso del film",
       "sommario": "Come finisce Come fratelli, il film con Pierpaolo Spollon e Francesco Centorame diretto da Antonio Padovan: l’analisi della conclusione e il suo significato.",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/articoli/gunpowder-milkshake-come-finisce-il-film-con-karen-gillan-il-tradimento-di-nathan-e-il-futuro-della-firm",
@@ -410,8 +346,7 @@
       "titolo": "Gunpowder Milkshake, come finisce il film con Karen Gillan: il tradimento di Nathan e il futuro della Firm",
       "sommario": "Scopri come finisce Gunpowder Milkshake: il tradimento di Nathan, la scelta di Sam e il destino della Firm nel finale che apre la strada a un possibile sequel.",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/articoli/come-fratelli-dove-e-stato-girato-tutte-le-location-del-film-ambientato-tra-treviso-e-possagno",
@@ -421,8 +356,7 @@
       "titolo": "Come fratelli, dove è stato girato? Tutte le location del film ambientato tra Treviso e Possagno",
       "sommario": "Scopri dove è stato girato Come fratelli, il film con Pierpaolo Spollon e Francesco Centorame: tutte le location tra Treviso, Possagno e Monastier.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.cineblog.it/post/elizabeth-debicki-attrice-carriera",
@@ -432,8 +366,7 @@
       "titolo": "Elizabeth Debicki, dalla danza alla recitazione: l’ascesa di un’attrice versatile",
       "sommario": "Nata a Parigi il 24 agosto 1990 e cresciuta in Australia, Elizabeth Debicki è oggi una delle interpreti più riconoscibili del cinema e della televisione in",
       "sezioneProvvisoria": "curiosita",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.cineblog.it/post/punk-state-film-riff-2026-vittoria",
@@ -443,8 +376,7 @@
       "titolo": "Punk State di Loris Di Pasquale trionfa al RIFF 2026",
       "sommario": "Punk State, film di Loris Di Pasquale, trionfa al Roma Independent Film Festival 2026 come Miglior Lungometraggio Italiano. Un'opera prima che esplora violenza e contradd",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     }
   ]
 }

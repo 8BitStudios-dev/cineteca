@@ -1,81 +1,644 @@
 {
-  "preparato": "2026-12-14T06:17:54.435Z",
-  "ritratto": {
-    "generi": [
-      "Avventura (14)",
-      "Dramma (13)",
-      "Fantascienza (12)",
-      "Thriller (10)",
-      "Horror (9)",
-      "Azione (8)"
-    ],
-    "registi": [
-      "Denis Villeneuve (3)",
-      "Christopher Nolan (2)",
-      "Joseph Kosinski (2)",
-      "Colin Trevorrow (2)",
-      "James Cameron (2)",
-      "Chloé Zhao",
-      "David Frankel",
-      "Curry Barker",
-      "Kane Parsons",
-      "Steven Spielberg",
-      "Sébastien Vaniček",
-      "Phil Lord"
-    ],
-    "attori": [
-      "Timothée Chalamet (4)",
-      "Chris Pratt (4)",
-      "Emily Blunt (3)",
-      "Ryan Gosling (3)",
-      "Javier Bardem (3)",
-      "Bryce Dallas Howard (3)",
-      "Paul Mescal (2)",
-      "Anne Hathaway (2)",
-      "Matt Damon (2)",
-      "Tom Holland (2)",
-      "Robert Pattinson (2)",
-      "Margot Robbie (2)"
-    ],
-    "filmVisti": [
-      "Hamnet - Nel nome del figlio (2026), Chloé Zhao",
-      "Il diavolo veste Prada 2 (2026), David Frankel",
-      "Obsession (2026), Curry Barker",
-      "Backrooms (2026), Kane Parsons",
-      "Disclosure Day (2026), Steven Spielberg",
-      "Odissea (2026), Christopher Nolan",
-      "La casa - Il rogo del Male (2026), Sébastien Vaniček",
-      "L'ultima missione: Project Hail Mary (2026), Phil Lord",
-      "Cime tempestose (2026), Emerald Fennell",
-      "Marty Supreme (2026), Josh Safdie",
-      "Return to Silent Hill (2026), Christophe Gans",
-      "Frankenstein (2025), Guillermo del Toro",
-      "28 anni dopo (2025), Danny Boyle",
-      "F1: Il film (2025), Joseph Kosinski",
-      "Weapons (2025), Zach Cregger",
-      "Five Nights at Freddy's 2 (2025), Emma Tammi",
-      "Dune (2021), Denis Villeneuve",
-      "Dune - Parte due (2024), Denis Villeneuve",
-      "Oppenheimer (2023), Christopher Nolan",
-      "Joker (2019), Todd Phillips",
-      "Il gladiatore II (2024), Ridley Scott",
-      "Barbie (2023), Greta Gerwig",
-      "The Whale (2023), Darren Aronofsky",
-      "The Menu (2022), Mark Mylod",
-      "Super Mario Bros. Il Film (2023), Aaron Horvath",
-      "La sirenetta (2023), Rob Marshall",
-      "C'è ancora domani (2023), Paola Cortellesi",
-      "Wonka (2023), Paul King",
-      "Uncharted (2022), Ruben Fleischer",
-      "Top Gun: Maverick (2022), Joseph Kosinski",
-      "Jurassic World (2015), Colin Trevorrow",
-      "Jurassic World – Il regno distrutto (2018), J. A. Bayona",
-      "Jurassic World - Il dominio (2022), Colin Trevorrow",
-      "Avatar (2010), James Cameron",
-      "Avatar: La via dell'acqua (2022), James Cameron",
-      "The Batman (2022), Matt Reeves",
-      "Blade Runner 2049 (2017), Denis Villeneuve"
-    ]
-  },
-  "film": []
+  "preparato": "2026-12-14T20:00:56.024Z",
+  "film": [
+    {
+      "id": "tmdb-806704",
+      "tmdbId": 806704,
+      "imdbId": "tt19850008",
+      "titolo": "The Batman: Part II",
+      "titoloOriginale": null,
+      "anno": "2028",
+      "uscitaItalia": "2028-02-18",
+      "regia": "Matt Reeves",
+      "generi": [
+        "Mistero",
+        "Dramma",
+        "Crime"
+      ],
+      "paesi": [
+        "United States"
+      ],
+      "durata": null,
+      "tagline": null,
+      "cast": [
+        "Robert Pattinson (Bruce Wayne / The Batman)",
+        "Jeffrey Wright (Lt. James Gordon)",
+        "Andy Serkis (Alfred)",
+        "Colin Farrell (Oz / The Penguin)",
+        "Jayme Lawson (Bella Reál)",
+        "Gil Perez-Abraham (Officer Martinez)",
+        "Scarlett Johansson (Gilda Dent)",
+        "Sebastian Stan (Harvey Dent)"
+      ],
+      "tramaTmdb": null,
+      "impronta": "The Batman: Part II|0|Matt Reeves"
+    },
+    {
+      "id": "tmdb-1297467",
+      "tmdbId": 1297467,
+      "imdbId": "tt32492552",
+      "titolo": "The Exorcist: Martyrs",
+      "titoloOriginale": null,
+      "anno": "2027",
+      "uscitaItalia": "2027-03-12",
+      "regia": "Mike Flanagan",
+      "generi": [
+        "Horror"
+      ],
+      "paesi": [
+        "United States"
+      ],
+      "durata": null,
+      "tagline": "Il male deve essere cacciato",
+      "cast": [
+        "Scarlett Johansson (Det. Julie Miller)",
+        "Sasha Calle (Det. Gina Restrepo)",
+        "Chiwetel Ejiofor (Father William)",
+        "John Leguizamo (Father Sunday)",
+        "Laurence Fishburne (Father Nichol)",
+        "Diane Lane (Mary Miller)",
+        "Jacobi Jupe (Max Miller)",
+        "Scoot McNairy (Clay Silver)"
+      ],
+      "tramaTmdb": "Tredici anni dopo aver sgominato un famigerato serial killer satanico, una poliziotta indaga su una nuova serie di omicidi collegati al suo passato, mentre il figlio dodicenne diventa il bersaglio di una terrificante forza demoniaca.",
+      "impronta": "The Exorcist: Martyrs|233|Mike Flanagan"
+    },
+    {
+      "id": "tmdb-1492198",
+      "tmdbId": 1492198,
+      "imdbId": "tt37171180",
+      "titolo": "Artificial",
+      "titoloOriginale": null,
+      "anno": "2027",
+      "uscitaItalia": "2027-01-20",
+      "regia": "Luca Guadagnino",
+      "generi": [
+        "Storia",
+        "Dramma",
+        "Commedia"
+      ],
+      "paesi": [
+        "Italia",
+        "Gran Bretagna",
+        "United States"
+      ],
+      "durata": 141,
+      "tagline": "Save. Delete.",
+      "cast": [
+        "Andrew Garfield (Sam Altman)",
+        "Jura Borisov (Ilya Sutskever)",
+        "Jason Schwartzman (Zeke)",
+        "Cooper Koch (Patrick)",
+        "Cooper Hoffman (Greg Brockman)",
+        "Monica Barbaro (Mira Murati)",
+        "Billie Lourd (Helen Toner)",
+        "Zosia Mamet (Tasha McCauley)"
+      ],
+      "tramaTmdb": "Quando l'informatico Ilya Sutskever e il pioniere dell'intelligenza artificiale Geoffrey Hinton faranno una svolta, sono certi che modificheranno l'umanità per sempre: le figure più importanti della Silicon Valley faranno a gara per diventare parte della loro visione. Anni dopo, dopo un incontro fortuito con Sam Altman, Sutskever e un gruppo di imprenditori idealisti creano OpenAI con il supporto di Elon Musk e l'assistenza dell'ingegnere Mira Murati.",
+      "impronta": "Artificial|455|Luca Guadagnino"
+    },
+    {
+      "id": "tmdb-1421903",
+      "tmdbId": 1421903,
+      "imdbId": "tt35514120",
+      "titolo": "Werwulf",
+      "titoloOriginale": null,
+      "anno": "2027",
+      "uscitaItalia": "2027-01-01",
+      "regia": "Robert Eggers",
+      "generi": [
+        "Horror"
+      ],
+      "paesi": [
+        "Gran Bretagna",
+        "United States"
+      ],
+      "durata": 120,
+      "tagline": "Every nightmare has a beginning.",
+      "cast": [
+        "Aaron Taylor-Johnson (Man)",
+        "Lily-Rose Depp (Woman)",
+        "Willem Dafoe (Old Hunter)",
+        "Vidal Arzoni (Young Man)",
+        "Bodhi Rae Breathnach (Girl)",
+        "Ralph Ineson (Tall Hunter)",
+        "Ned Dennehy (Cave-Dwelling Friar)",
+        "Jack Morris (Young Hunter)"
+      ],
+      "tramaTmdb": "Ambientata nell'Inghilterra del XIII secolo, la storia si concentra sugli abitanti dei villaggi locali perseguitati da una creatura misteriosa. Mentre gli attacchi continuano, l'antico folklore e la superstizione sanguinano in una realtà terrificante. Sebbene i dettagli ufficiali della trama siano scarsi, il film sarà una versione storica del mito del lupo mannaro.",
+      "impronta": "Werwulf|367|Robert Eggers"
+    },
+    {
+      "id": "tmdb-1170608",
+      "tmdbId": 1170608,
+      "imdbId": "tt31378509",
+      "titolo": "Dune - Parte tre",
+      "titoloOriginale": "Dune: Part Three",
+      "anno": "2026",
+      "uscitaItalia": "2026-12-16",
+      "regia": "Denis Villeneuve",
+      "generi": [
+        "Fantascienza",
+        "Avventura"
+      ],
+      "paesi": [
+        "United States",
+        "Emirati Arabi Uniti"
+      ],
+      "durata": 150,
+      "tagline": "L'epica conclusione.",
+      "cast": [
+        "Timothée Chalamet (Paul Atreides)",
+        "Zendaya (Chani)",
+        "Jason Momoa (Hayt)",
+        "Florence Pugh (Princess Irulan)",
+        "Rebecca Ferguson (Lady Jessica)",
+        "Isaach de Bankolé (Farok)",
+        "Charlotte Rampling (Reverend Mother Mohiam)",
+        "Anya Taylor-Joy (Alia Atreides)"
+      ],
+      "tramaTmdb": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
+      "impronta": "Dune - Parte tre|419|Denis Villeneuve"
+    },
+    {
+      "id": "tmdb-1408208",
+      "tmdbId": 1408208,
+      "imdbId": "tt35222590",
+      "titolo": "Exit 8",
+      "titoloOriginale": "８番出口",
+      "anno": "2026",
+      "uscitaItalia": "2026-12-10",
+      "regia": "川村元気",
+      "generi": [
+        "Horror",
+        "Mistero"
+      ],
+      "paesi": [
+        "Giappone"
+      ],
+      "durata": 95,
+      "tagline": "Turn back.",
+      "cast": [
+        "Kazunari Ninomiya (Lost Man)",
+        "河内大和 (Walking Man)",
+        "浅沼成 (The Boy)",
+        "花瀬琴音 (High School Student)",
+        "小松菜奈 (Lost Man's Partner)",
+        "大塚ヒロタ (Screaming Man on Train)",
+        "中島多羅 (Mother on Train)",
+        "曽田怜央 (Child)"
+      ],
+      "tramaTmdb": "Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui. Poi esci dall'uscita 8. Ma anche una sola svista lo riporterà al punto di partenza. Riuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito?",
+      "impronta": "Exit 8|455|川村元気"
+    },
+    {
+      "id": "tmdb-808",
+      "tmdbId": 808,
+      "imdbId": "tt0126029",
+      "titolo": "Shrek",
+      "titoloOriginale": "Shrek",
+      "anno": "2026",
+      "uscitaItalia": "2026-12-03",
+      "regia": "Andrew Adamson",
+      "generi": [
+        "Animazione",
+        "Commedia",
+        "Fantasy",
+        "Avventura",
+        "Famiglia"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 89,
+      "tagline": "La più bella favola mai raccontata",
+      "cast": [
+        "Mike Myers (Shrek / Blind Mouse (voice))",
+        "Eddie Murphy (Donkey (voice))",
+        "Cameron Diaz (Princess Fiona (voice))",
+        "John Lithgow (Lord Farquaad (voice))",
+        "Vincent Cassel (Monsieur Hood (voice))",
+        "Peter Dennis (Ogre Hunter (voice))",
+        "Clive Pearse (Ogre Hunter (voice))",
+        "Jim Cummings (Captain of the Guards (voice))"
+      ],
+      "tramaTmdb": "Shrek, un orco dal cuore d'oro, insieme al suo \"destriero\" Ciuchino cerca di tornare in possesso della sua palude, ora occupata dai personaggi delle fiabe, i quali sono stati imprigionati dal perfido Lord Farquaad, tiranno della terra di Duloc. L'orco e l'inseparabile asinello devono inoltre darsi da fare per liberare una principessa sottoposta a un sortilegio e tenuta prigioniera in un castello sorvegliato da un drago.",
+      "impronta": "Shrek|423|Andrew Adamson"
+    },
+    {
+      "id": "tmdb-1538497",
+      "tmdbId": 1538497,
+      "imdbId": "tt38077943",
+      "titolo": "Hexe - Il regno delle streghe",
+      "titoloOriginale": null,
+      "anno": "2026",
+      "uscitaItalia": "2026-11-26",
+      "regia": "Jason Hand",
+      "generi": [
+        "Animazione",
+        "Avventura",
+        "Fantasy",
+        "Famiglia",
+        "Commedia"
+      ],
+      "paesi": [
+        "United States",
+        "Canada"
+      ],
+      "durata": 103,
+      "tagline": "Something is happening to Billie...",
+      "cast": [
+        "Hailee Steinfeld (Billie Doe (voice))",
+        "Rashida Jones (Alice Doe (voice))",
+        "Jodie Foster (Queen Celeste (voice))",
+        "Walton Goggins (Beef Roger Crummchuk (voice))",
+        "Henry Winkler (Nigel (voice))",
+        "Dan Stevens (Hieronymous / Crystal Ball Greeter (voice))",
+        "Brett Gelman (Principal Huggins (voice))",
+        "Tracey Ullman (Quill (voice))"
+      ],
+      "tramaTmdb": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
+      "impronta": "Hexe - Il regno delle streghe|236|Jason Hand"
+    },
+    {
+      "id": "tmdb-1381071",
+      "tmdbId": 1381071,
+      "imdbId": "tt34384661",
+      "titolo": "Godzilla Minus Zero",
+      "titoloOriginale": null,
+      "anno": "2026",
+      "uscitaItalia": "2026-11-12",
+      "regia": "Takashi Yamazaki",
+      "generi": [
+        "Fantascienza",
+        "Horror",
+        "Azione"
+      ],
+      "paesi": [
+        "Giappone"
+      ],
+      "durata": 135,
+      "tagline": "Una nuova minaccia sta per arrivare.",
+      "cast": [
+        "Ryūnosuke Kamiki (Kōichi Shikishima)",
+        "浜辺美波 (Noriko Shikishima)",
+        "吉岡秀隆 (Kenji Noda)",
+        "田中泯 (Kanji Murakami)",
+        "長澤まさみ (Makoto Aoyama)",
+        "山田裕貴 (Shiro Mizushima)",
+        "Kuranosuke Sasaki (Seiji Akitsu)",
+        "Sakura Ando (Sumiko Ōta)"
+      ],
+      "tramaTmdb": "La vicenda è ambientata nel 1949, in un Giappone che sta ancora faticosamente cercando di ricostruirsi dopo i traumi della Seconda Guerra Mondiale e dopo il precedente passaggio del mostro. La ricomparsa di Godzilla costringerà i due protagonisti, l’ex pilota Kōichi (interpretato da Ryunosuke Kamiki) e Noriko (Minami Hamabe), a una nuova e disperata lotta per la sopravvivenza.",
+      "impronta": "Godzilla Minus Zero|379|Takashi Yamazaki"
+    },
+    {
+      "id": "tmdb-1567605",
+      "tmdbId": 1567605,
+      "imdbId": "tt38773219",
+      "titolo": "Scrooge e gli spiriti del Natale",
+      "titoloOriginale": null,
+      "anno": "2026",
+      "uscitaItalia": "2026-11-12",
+      "regia": "Ti West",
+      "generi": [
+        "Fantasy",
+        "Commedia"
+      ],
+      "paesi": [
+        "United States",
+        "Gran Bretagna"
+      ],
+      "durata": 118,
+      "tagline": "Pensi di sapere cosa significa essere ghostati? Chiedilo a Scrooge.",
+      "cast": [
+        "Johnny Depp (Ebenezer Scrooge)",
+        "Rupert Grint (Bob Cratchit)",
+        "Daisy Ridley (Clara)",
+        "Ian McKellen (Jacob Marley)",
+        "Andrea Riseborough (Ghost of Christmas Past)",
+        "Sam Claflin (Fred)",
+        "Tramell Tillman (Ghost of Christmas Present)",
+        "Arthur Conti (Young Ebenezer)"
+      ],
+      "tramaTmdb": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
+      "impronta": "Scrooge e gli spiriti del Natale|279|Ti West"
+    },
+    {
+      "id": "tmdb-1058424",
+      "tmdbId": 1058424,
+      "imdbId": "tt27369017",
+      "titolo": "Hope",
+      "titoloOriginale": null,
+      "anno": "2026",
+      "uscitaItalia": "2026-11-05",
+      "regia": "나홍진",
+      "generi": [
+        "Fantascienza",
+        "Mistero",
+        "Azione"
+      ],
+      "paesi": [
+        "Corea del Sud"
+      ],
+      "durata": 157,
+      "tagline": "È così che finisce?",
+      "cast": [
+        "황정민 (Go Bum-seok)",
+        "조인성 (Go Sung-ki)",
+        "정호연 (Lim Sung-ae)",
+        "Alicia Vikander (J'aur)",
+        "Michael Fassbender (Ma'veyyo)",
+        "Taylor Russell (Ai'dovor)",
+        "Cameron Britton (Va'migere)",
+        "이상희 (Nak-yeon)"
+      ],
+      "tramaTmdb": "Nel remoto villaggio sudcoreano di Hope Harbor, il capo della polizia Bum-seok e l'agente Sung-ae vengono chiamati a indagare su una creatura misteriosa che sta seminando il caos nella comunità. Tuttavia, non tutto è come sembra, e le percezioni possono essere fuorvianti. Ciò che si crede sia basato sull'ignoranza, semina il seme del disastro, che si trasforma attraverso il conflitto umano in una tragedia di proporzioni enormi.",
+      "impronta": "Hope|431|나홍진"
+    },
+    {
+      "id": "tmdb-1583853",
+      "tmdbId": 1583853,
+      "imdbId": "tt38984314",
+      "titolo": "Se domani non torno",
+      "titoloOriginale": null,
+      "anno": "2026",
+      "uscitaItalia": "2026-11-05",
+      "regia": "Paola Randi",
+      "generi": [
+        "Dramma"
+      ],
+      "paesi": [
+        "Italia"
+      ],
+      "durata": 106,
+      "tagline": null,
+      "cast": [
+        "Sabrina Martina (Giulia Cecchettin)",
+        "Filippo Timi (Gino Cecchettin)",
+        "Tecla Bossi (Elena Cecchettin)",
+        "Tommaso Allione (Davide Cecchettin)",
+        "Paolo Braghetto (Fotografo)",
+        "Sarah Biacchi (Inviata Mediaset)"
+      ],
+      "tramaTmdb": "Giulia è la figlia ideale. Studia, disegna, sogna di vivere in una brughiera, colleziona scatole e regala sorrisi dolcissimi. Poi una sera scompare, inghiottita da una morte assurda: un femminicidio. Travolto dal dolore più atroce che un padre possa sopportare, Gino Cecchettin sceglie di non stare in silenzio, si interroga sugli esiti più efferati di una cultura patriarcale che ancora ci riguarda e trova le parole per ricordare chi era Giulia e cosa ha imparato da lei. In questa lunga lettera scritta insieme a Marco Franzoso, Gino ripercorre la sua storia di padre, i giorni della gioia e quelli del dolore. Commuove e invita a “costruire un’alleanza tra i sessi, anziché consolidare la prevaricazione di uno sull’altro”. Ci esorta ad ascoltare le giovani e i giovani del nostro Paese e a lavorare insieme per costruire relazioni fondate sull’empatia e sul rispetto reciproco.",
+      "impronta": "Se domani non torno|882|Paola Randi"
+    },
+    {
+      "id": "tmdb-1477712",
+      "tmdbId": 1477712,
+      "imdbId": "tt36893729",
+      "titolo": "Ice Cream Man",
+      "titoloOriginale": null,
+      "anno": "2026",
+      "uscitaItalia": "2026-10-29",
+      "regia": "Eli Roth",
+      "generi": [
+        "Horror",
+        "Commedia",
+        "Thriller"
+      ],
+      "paesi": [
+        "United States",
+        "Gran Bretagna",
+        "Francia",
+        "Giappone"
+      ],
+      "durata": 86,
+      "tagline": "We all scream.",
+      "cast": [
+        "Ari Millen (The Ice Cream Man / Jonathan Smiley)",
+        "Charlie Zeltzer (Jared)",
+        "Shiloh O’Reilly (Tommy)",
+        "Kiori Mirza Waldman (Mia)",
+        "Sarah Abbott (Lizzie)",
+        "Benjamin Byron Davis (The Priest)",
+        "Karen Cliche (Alison)",
+        "Dylan Hawco (Chris)"
+      ],
+      "tramaTmdb": "Un'idilliaca cittadina di villeggiatura estiva precipita nell’orrore, quando un gelataio offre ai bambini dolci prelibatezze dalle conseguenze terrificanti.",
+      "impronta": "Ice Cream Man|156|Eli Roth"
+    },
+    {
+      "id": "tmdb-1422011",
+      "tmdbId": 1422011,
+      "imdbId": "tt35519455",
+      "titolo": "It Ends",
+      "titoloOriginale": null,
+      "anno": "2026",
+      "uscitaItalia": "2026-10-28",
+      "regia": "Alexander Ullom",
+      "generi": [
+        "Horror",
+        "Mistero"
+      ],
+      "paesi": [
+        "United States"
+      ],
+      "durata": 89,
+      "tagline": "Some wrong turns last forever.",
+      "cast": [
+        "Phinehas Yoon (James)",
+        "Akira Jackson (Day)",
+        "Noah Toth (Fisher)",
+        "Mitchell Cole (Tyler)",
+        "Jenny Doyle (Fisher's Mom (voice))",
+        "Jon Linstad (Interrogated Man)",
+        "Ian Weir (Lost Man)",
+        "Alexander Ullom (Passenger)"
+      ],
+      "tramaTmdb": "Quattro amici appena diplomati partono per un giro in auto a tarda notte, sperando di godersi un’ultima serata insieme prima che le loro vie si dividano, ma si ritrovano intrappolati in una misteriosa strada senza fine, circondati da fenomeni inspiegabili e presenze terrificanti. Mentre la realtà sembra sgretolarsi intorno a loro, dovranno decidere se accettare il proprio destino o tentare una fuga impossibile.",
+      "impronta": "It Ends|414|Alexander Ullom"
+    },
+    {
+      "id": "tmdb-1400940",
+      "tmdbId": 1400940,
+      "imdbId": "tt34890576",
+      "titolo": "Clayface",
+      "titoloOriginale": null,
+      "anno": "2026",
+      "uscitaItalia": "2026-10-22",
+      "regia": "James Watkins",
+      "generi": [
+        "Horror",
+        "Thriller",
+        "Fantascienza"
+      ],
+      "paesi": [
+        "United States"
+      ],
+      "durata": 109,
+      "tagline": "Guarda la paura in faccia",
+      "cast": [
+        "Tom Rhys Harries (Matt Hagen)",
+        "Naomi Ackie (Caitlyn Corr)",
+        "Eddie Marsan (Frank Fitzpatrick)",
+        "Max Minghella (John Borrelli)",
+        "David Dencik (Markos Szabo)",
+        "Tim Faraday (Limo Driver)",
+        "Naomi Joy Todd (Dialogue Coach)",
+        "Melanie-Joyce Bermudez (Makeup Artist)"
+      ],
+      "tramaTmdb": "La terrificante discesa di un uomo, da astro nascente di Hollywood a mostro assetato di vendetta, in una storia che esplora la perdita di identità e umanità, l’amore corrosivo e il lato oscuro dell’ambizione scientifica.",
+      "impronta": "Clayface|220|James Watkins"
+    },
+    {
+      "id": "tmdb-1503762",
+      "tmdbId": 1503762,
+      "imdbId": "tt13609648",
+      "titolo": "Ragione e sentimento",
+      "titoloOriginale": null,
+      "anno": "2026",
+      "uscitaItalia": "2026-10-22",
+      "regia": "Georgia Oakley",
+      "generi": [
+        "Dramma",
+        "Romance"
+      ],
+      "paesi": [
+        "Gran Bretagna",
+        "United States"
+      ],
+      "durata": 132,
+      "tagline": "No one knows your heart like a sister.",
+      "cast": [
+        "Daisy Edgar-Jones (Elinor Dashwood)",
+        "Esmé Creed-Miles (Marianne Dashwood)",
+        "Caitríona Balfe (Mrs. Dashwood)",
+        "George MacKay (Edward Ferrars)",
+        "Herbert Nordrum (Colonel Brandon)",
+        "Frank Dillane (John Willoughby)",
+        "Fiona Shaw (Mrs. Jennings)",
+        "Bodhi Rae Breathnach (Margaret Dashwood)"
+      ],
+      "tramaTmdb": "La storia segue le vicende delle sorelle Elinor e Marianne Dashwood che, insieme alla madre e alla sorella minore Margaret, si ritrovano improvvisamente in ristrettezze economiche dopo la morte del padre, la cui eredità passa interamente al fratellastro John a causa delle leggi dell’epoca. Sfrattate dalla loro casa di famiglia nel Sussex, le donne Dashwood si trasferiscono in un modesto cottage nel Devonshire. Qui le due sorelle maggiori, profondamente diverse per temperamento – Elinor è guidata dalla prudenza e dal controllo delle emozioni (sense, la ragione), Marianne dall’impulso e dalla passione romantica (sensibility, il sentimento) –, dovranno navigare tra le rigide convenzioni sociali e i dolori dei loro rispettivi e tormentati primi amori, incarnati dalle figure di Edward Ferrars, John Willoughby e del colonnello Brandon.",
+      "impronta": "Ragione e sentimento|841|Georgia Oakley"
+    },
+    {
+      "id": "tmdb-791523",
+      "tmdbId": 791523,
+      "imdbId": "tt2056785",
+      "titolo": "Wildwood - I segreti del bosco proibito",
+      "titoloOriginale": null,
+      "anno": "2026",
+      "uscitaItalia": "2026-10-22",
+      "regia": "Travis Knight",
+      "generi": [
+        "Animazione",
+        "Avventura",
+        "Fantasy"
+      ],
+      "paesi": [
+        "United States"
+      ],
+      "durata": 132,
+      "tagline": "How far would you go for those you love?",
+      "cast": [
+        "Peyton Elizabeth Lee (Prue McKeel (voice))",
+        "Jacob Tremblay (Curtis Mehlberg (voice))",
+        "Carey Mulligan (Alexandra (voice))",
+        "Mahershala Ali (Brenden (voice))",
+        "Richard E. Grant (Owl Rex (voice))",
+        "Angela Bassett (The General (voice))",
+        "Awkwafina (Septima (voice))",
+        "Amandla Stenberg (Niamh (voice))"
+      ],
+      "tramaTmdb": "Wildwood, nei dintorni di Portland, è un posto da cui tenersi lontani e che dovrebbe rimanere nascosto a tutti. Prue McKeel, tuttavia, è costretta a raggiungerlo dopo che il fratellino Mac è stato rapito da uno stormo di corvi e trasportato nei meandri della foresta. Insieme allo sfortunato compagno di classe Curtis, Prue corre a salvare Mac da un pericolo che sembra uscito dalle pagine di una favola.",
+      "impronta": "Wildwood - I segreti del bosco proibito|404|Travis Knight"
+    },
+    {
+      "id": "tmdb-858035",
+      "tmdbId": 858035,
+      "imdbId": "tt14371256",
+      "titolo": "Klara e il sole",
+      "titoloOriginale": null,
+      "anno": "2026",
+      "uscitaItalia": "2026-10-22",
+      "regia": "Taika Waititi",
+      "generi": [
+        "Fantascienza",
+        "Dramma"
+      ],
+      "paesi": [
+        "Gran Bretagna",
+        "United States"
+      ],
+      "durata": 116,
+      "tagline": "Il futuro dell'amicizia è qui",
+      "cast": [
+        "Jenna Ortega (Klara)",
+        "Amy Adams (Chrissy)",
+        "Mia Tharia (Josie)",
+        "Aran Murphy (Rick)",
+        "Steve Buscemi (Capaldi)",
+        "Natasha Lyonne (Store Manager)",
+        "Rachel House (Melania)",
+        "Jesse Griffin (Scarecrow)"
+      ],
+      "tramaTmdb": "La storia di Klara, un'Amica Artificiale il cui unico desiderio è trovare la casa perfetta. Quando Klara incontra Josie, le due scoprono fin da subito una forte affinità e, sebbene la ragazza viva un rapporto conflittuale con la madre segnato da un grave lutto, lo stupore innocente e l'incrollabile lealtà di Klara inizieranno a sanare le ferite della famiglia, riportando la luce nel complicato mondo di Josie.",
+      "impronta": "Klara e il sole|412|Taika Waititi"
+    },
+    {
+      "id": "tmdb-1153576",
+      "tmdbId": 1153576,
+      "imdbId": "tt27419420",
+      "titolo": "Street Fighter",
+      "titoloOriginale": null,
+      "anno": "2026",
+      "uscitaItalia": "2026-10-15",
+      "regia": "Kitao Sakurai",
+      "generi": [
+        "Azione",
+        "Fantasy"
+      ],
+      "paesi": [
+        "Giappone",
+        "United States"
+      ],
+      "durata": 120,
+      "tagline": "Ready. Set. Fight.",
+      "cast": [
+        "Andrew Koji (Ryu)",
+        "Noah Centineo (Ken Masters)",
+        "Callina Liang (Chun-Li)",
+        "David Dastmalchian (M. Bison)",
+        "Andrew Schulz (Dan Hibiki)",
+        "Cody Rhodes (Guile)",
+        "Mel Jarnson (Cammy)",
+        "Joe Anoa'i (Akuma)"
+      ],
+      "tramaTmdb": "1993. Un’epoca di sale giochi, monete consumate e leggende nate a colpi di joystick. Ryu (Andrew Koji) e Ken Masters (Noah Centineo), Street Fighters un tempo inseparabili, oggi sono lontani, divisi da scelte e ferite mai rimarginate. Il destino li richiama sul ring quando la misteriosa Chun-Li (Callina Liang) li arruola per il nuovo World Warrior Tournament: un torneo spietato dove i pugni decidono il futuro e la furia riscrive il destino. Ma dietro lo spettacolo della battle royale si muove un’ombra. Una cospirazione letale che costringerà Ryu e Ken non solo a combattere tra loro, ma a guardare in faccia i demoni del passato. Perché qui non esistono seconde possibilità: se perdi, è GAME OVER.",
+      "impronta": "Street Fighter|703|Kitao Sakurai"
+    },
+    {
+      "id": "tmdb-1255833",
+      "tmdbId": 1255833,
+      "imdbId": "tt28535715",
+      "titolo": "Whalefall - Nella balena",
+      "titoloOriginale": null,
+      "anno": "2026",
+      "uscitaItalia": "2026-10-15",
+      "regia": "Brian Duffield",
+      "generi": [
+        "Thriller"
+      ],
+      "paesi": [
+        "United States"
+      ],
+      "durata": 106,
+      "tagline": "Trattieni il respiro",
+      "cast": [
+        "Austin Abrams (Jay Gardiner)",
+        "Josh Brolin (Mitt Gardiner)",
+        "Elisabeth Shue (Zara Gardiner)",
+        "John Ortiz (Hewey)",
+        "Jane Levy (Eva Gardiner)",
+        "Emily Rudd (Nan Gardiner)",
+        "Kamy D. Bruder (Whale Watcher Man)",
+        "Mark Meloro Jr. (Whale Watcher Man)"
+      ],
+      "tramaTmdb": "Dopo la morte di suo padre, Jay Gardiner si immerge al largo della costa centrale della California alla ricerca dei suoi resti, ma viene inghiottito da un'enorme balena. Mentre è intrappolato nel suo ventre con solo un’ora di ossigeno a disposizione, Jay si rende conto che le lezioni apprese a fatica dal padre potrebbero essere la chiave per la sua fuga.",
+      "impronta": "Whalefall - Nella balena|356|Brian Duffield"
+    }
+  ]
 }

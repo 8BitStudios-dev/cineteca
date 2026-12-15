@@ -38,13 +38,24 @@ const PerTe = (() => {
     const tutti = Store.all();
     const esito = Consiglia.classifica(tutti, { quanti: 10 });
 
-    const percorsi = atmosfere(tutti);
     if (!esito.pronti) {
-      root.innerHTML = percorsi + `<p class="empty">Servono almeno 3 film visti per capire i tuoi gusti.<br>
-        Al momento ne ho ${esito.visti}.</p>`;
+      const preferenze = Consiglia.preferenze();
+      const suggeriti = tutti.filter(m => !m.user.seen)
+        .sort((a,b) => preferenze.punti(b) - preferenze.punti(a)).slice(0,3);
+      const generi = Store.profilo().generi;
+      root.innerHTML = `<h2>Stasera per te</h2>
+        ${generi.length ? `<p class="nota">I tuoi generi · ${F.esc(generi.join(' · '))}</p>` : ''}
+        ${suggeriti.length ? `<div class="scelte">${suggeriti.map(film =>
+          `<button class="scelta" data-open="${F.esc(film.id)}">
+            ${film.poster ? `<img alt="" src="${F.esc(F.poster(film,'w342'))}">` : ''}
+            <span><strong>${F.esc(film.title)}</strong>${F.esc(preferenze.motivo(film) || film.director || '')}</span>
+          </button>`).join('')}</div>` : ''}
+        <p class="nota">Segna tre film come visti per iniziare a costruire il tuo ritratto.</p>
+        <button class="btn btn-primary" data-status="scopri">Scopri le uscite</button>`;
       return;
     }
 
+    const percorsi = atmosfere(tutti);
     // Pesco fra i primi dieci per affinità, non fra tutti: resta
     // una proposta sensata, ma cambia faccia ogni giorno.
     const divano = pescaOggi(
