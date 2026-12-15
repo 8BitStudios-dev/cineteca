@@ -43,6 +43,7 @@
     info.querySelector('p').textContent = testo.join('\n');
     info.querySelector('button').hidden = !online || stato === 'invio';
     const p = Store.profilo();
+    if (p) info.querySelector('strong').textContent = p.avatar + ' ' + p.nick;
     if (p) account.querySelector('strong').textContent = p.avatar + ' ' + p.nick;
   }
   function apri(visibile) {
@@ -155,6 +156,7 @@
   }
   account.innerHTML = '<strong></strong><div class="acc-azioni"><button class="btn btn-ghost" data-sessione="modifica">Modifica profilo</button><button class="btn btn-ghost" data-sessione="backup">Esporta dati</button><button class="btn btn-ghost" data-sessione="esci">Esci</button></div>';
   document.querySelectorAll('[data-sessione]').forEach(btn => btn.onclick = () => {
+    apri(false);
     if (btn.dataset.sessione === 'esci') return esci();
     if (!attivo) return;
     if (btn.dataset.sessione === 'backup') return esporta(Store.stato());
