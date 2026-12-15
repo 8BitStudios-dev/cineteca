@@ -1,6 +1,5 @@
 #!/bin/bash
 # Aggiornamento automatico del catalogo (TMDB + OMDb).
-# Lanciato dal LaunchAgent com.mike.cineteca, ma anche eseguibile a mano.
 set -uo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"

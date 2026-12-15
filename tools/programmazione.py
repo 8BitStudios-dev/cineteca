@@ -33,16 +33,20 @@ def cartellone(percorso, giorno):
 
 def registra(dati, sale, giorno):
     storico = dict(dati.get("storico", {}))
+    per_sala = dict(dati.get("storicoSale", {}))
     for elenco in (dati.get("sale", {}), sale):
         per_giorno = {}
-        for film in elenco.values():
+        for nome, film in elenco.items():
+            if film:
+                per_sala.setdefault(film[0]["finoAl"], {})[nome] = [v["titolo"] for v in film]
             for voce in film:
                 conteggi = per_giorno.setdefault(voce["finoAl"], {})
                 titolo = voce["titolo"]
                 conteggi[titolo] = conteggi.get(titolo, 0) + 1
         storico.update(per_giorno)
     limite = (date.fromisoformat(giorno) - timedelta(days=14)).isoformat()
-    return {"sale": sale, "storico": {d: storico[d] for d in sorted(storico) if limite <= d <= giorno}}
+    return {"sale": sale, "storicoSale": {d: per_sala[d] for d in sorted(per_sala) if limite <= d <= giorno},
+            "storico": {d: storico[d] for d in sorted(storico) if limite <= d <= giorno}}
 
 
 if __name__ == "__main__":

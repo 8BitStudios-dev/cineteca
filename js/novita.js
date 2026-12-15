@@ -29,23 +29,23 @@ const Novita = (() => {
   const LETTE = `${KEY}:voci-lette`;
   const impronta = v => `${v.id}|${v.tipo}|${v.testo}`.replace(/<[^>]+>/g, '');
   const vociLette = () => {
-    try { return new Set(JSON.parse(localStorage.getItem(LETTE)) || []); }
+    try { return new Set(JSON.parse(localStorage.getItem(Store.chiave(LETTE))) || []); }
     catch { return new Set(); }
   };
   const archivia = voci => {
     try {
       const insieme = new Set([...vociLette(), ...voci.map(impronta)]);
-      localStorage.setItem(LETTE, JSON.stringify([...insieme].slice(-400)));
+      localStorage.setItem(Store.chiave(LETTE), JSON.stringify([...insieme].slice(-400)));
     } catch { /* pazienza */ }
   };
 
   const leggi = () => {
-    try { return JSON.parse(localStorage.getItem(KEY)) || null; }
+    try { return JSON.parse(localStorage.getItem(Store.chiave(KEY))) || null; }
     catch { return null; }
   };
 
   const salva = films => {
-    try { localStorage.setItem(KEY, JSON.stringify({ quando: Date.now(), film: istantanea(films) })); }
+    try { localStorage.setItem(Store.chiave(KEY), JSON.stringify({ quando: Date.now(), film: istantanea(films) })); }
     catch { /* quota piena, pazienza */ }
   };
 
@@ -215,7 +215,7 @@ const Novita = (() => {
   }
 
   /* Utile per provare il meccanismo senza aspettare giorni. */
-  const dimentica = () => { localStorage.removeItem(KEY); localStorage.removeItem(LETTE); };
+  const dimentica = () => { localStorage.removeItem(Store.chiave(KEY)); localStorage.removeItem(Store.chiave(LETTE)); };
 
   return { render, dimentica, confronta };
 })();

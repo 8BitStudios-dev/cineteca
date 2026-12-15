@@ -14,7 +14,9 @@ const Divano = (() => {
       .sort((a,b) => (a[1] ?? Infinity) - (b[1] ?? Infinity));
     const inclusi = elenco(o.inclusi || []);
     const gratis = elenco(o.gratis || []);
-    return { inclusi, gratis, noleggi, minimo:noleggi[0]?.[1] ?? null };
+    const preferiti = typeof Store === 'undefined' ? [] : Store.profilo()?.servizi || [];
+    const miei = preferiti.filter(s => inclusi.includes(s));
+    return { inclusi, gratis, miei, noleggi, minimo:noleggi[0]?.[1] ?? null };
   }
 
   // Loghi del catalogo italiano JustWatch, inclusi i canali venduti a parte.
@@ -37,6 +39,7 @@ const Divano = (() => {
   function filtri(o) {
     if (!o) return [];
     const servizi = new Set(o.inclusi);
+    if (o.miei.length) servizi.add('I miei abbonamenti');
     if (o.noleggi.some(([n]) => nome(n) === 'Apple TV Store')) servizi.add('Apple TV');
     if (o.gratis.length) servizi.add('Gratis');
     if (o.noleggi.length) servizi.add('Noleggio');
@@ -53,7 +56,9 @@ const Divano = (() => {
       const noleggi = apple ? o.noleggi.filter(([n]) => nome(n) === 'Apple TV Store') : o.noleggi;
       const soloNoleggio = filtro === 'Noleggio' || filtro === 'Fino a 0,99 €';
       const incluso = o.inclusi.includes(filtro);
-      if (o.gratis.length && !apple && !incluso && !soloNoleggio) {
+      if (o.miei.length && (!filtro || filtro === 'I miei abbonamenti')) {
+        tipo = 'stream'; titolo = 'Nel tuo piano'; servizi = o.miei;
+      } else if (o.gratis.length && !apple && !incluso && !soloNoleggio) {
         tipo = 'stream'; titolo = 'Gratis'; servizi = o.gratis;
       } else if (incluso || (o.inclusi.length && !soloNoleggio && !apple)) {
         tipo = 'stream'; titolo = 'Incluso'; servizi = incluso ? [filtro] : o.inclusi;
@@ -87,7 +92,7 @@ const Divano = (() => {
     const righe = [];
     if (o) {
       for (const [tipo, servizi] of [['Gratis',o.gratis], ['Incluso',o.inclusi]]) {
-        for (const s of servizi) righe.push(`<div>${logo(s, true)}<small>${tipo}</small></div>`);
+        for (const s of servizi) righe.push(`<div>${logo(s, true)}<small>${tipo === 'Incluso' && o.miei.includes(s) ? 'Nel tuo piano' : tipo}</small></div>`);
       }
       for (const [s, cent] of o.noleggi) {
         const basso = cent != null && cent <= 99;

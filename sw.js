@@ -8,8 +8,9 @@
    quando la rete non c'è.
    ══════════════════════════════════════════════════════════ */
 
-const CACHE = 'cineteca-v202612150832';
+const CACHE = 'cineteca-v202612150913';
 const SHELL = [
+  './css/accesso.css','./css/profilo.css','./js/profilo.js','./js/sincronizza.js',
   ...['amazon', 'amazonhbomax', 'amazoniwonderfull', 'amazonmgmplus', 'amazonparamountplus', 'amazonprimevideo', 'appletvplus', 'cgtv', 'chili', 'disneyplus', 'itunes', 'max', 'netflix', 'nowtv', 'paramountplus', 'skygo', 'timvision', 'wuaki'].map(n => `./assets/servizi/${n}.webp`),
   './', './index.html', './css/styles.css',
   './js/avviso.js', './js/programmazione.js', './js/store.js', './js/divano.js', './js/freschezza.js', './js/format.js', './js/charts.js',
@@ -37,7 +38,9 @@ self.addEventListener('fetch', e => {
   const { request } = e;
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
-  if (url.origin !== self.location.origin) return;
+  if (url.origin !== self.location.origin || !url.href.startsWith(self.registration.scope)) return;
+  // Mai archiviare callback di accesso con codici o parametri personali.
+  if (request.mode === 'navigate' && url.search) return;
 
   e.respondWith(
     fetch(request)

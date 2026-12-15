@@ -8,29 +8,37 @@ const Uscite = (() => {
   let limite = 6;
   let stato = 'caricamento';
 
-  function affinita(m) {
-    if (['Robert Eggers', 'David Fincher', 'Denis Villeneuve', 'Christopher Nolan', 'Aaron Sorkin'].includes(m.director))
-      return [3, `La regia è di ${m.director}, tra gli autori che segui.`];
-    const genere = m.genres.find(g => ['Horror', 'Thriller'].includes(g));
-    if (genere) return [2, null];
-    if (m.saga) return [2, `Fa parte della saga ${m.saga.replace(/ - (Collezione|Collection)$/i, '')}.`];
-    if (m.genres.includes('Dramma')) return [1, null];
-    return [0, null];
+  // Integra il calendario con il catalogo locale, senza duplicare le riedizioni.
+  let proposte = new Map();
+  function candidati() {
+    const indice = new Map();
+    for (const m of [...Store.catalogo(), ...film]) {
+      if (Number.isSafeInteger(m.tmdbId) && m.tmdbId > 0) indice.set(m.tmdbId, m);
+    }
+    for (const m of Store.all()) indice.delete(m.tmdbId);
+    return indice;
   }
 
   let ultimoElenco;
   function render() {
     if (box.hidden) return;
     const oggi = Programmazione.oggi();
-    const disponibili = film.filter(m => !Store.haFilm(m.tmdbId) && !Store.scartato(m.tmdbId)
-      && (ricerca ? [m.title, m.originalTitle, m.director, ...m.cast].some(v => v?.toLocaleLowerCase('it').includes(ricerca))
-        : Store.inProgrammazione(m) || (m.suggeribile !== false && m.release > oggi)));
+    const preferenze = Consiglia.preferenze();
+    proposte = candidati();
+    const disponibili = [...proposte.values()].filter(m => !Store.scartato(m.tmdbId)
+      && (ricerca ? [m.title, m.originalTitle, m.director, ...(m.cast || [])].some(v =>
+          (typeof v === 'string' ? v : v?.name)?.toLocaleLowerCase('it').includes(ricerca))
+        : Store.inProgrammazione(m) || (m.suggeribile !== false && m.releaseFonte === 'IT' && m.release > oggi)));
     disponibili.sort((a, b) => {
       const sala = Number(Store.inProgrammazione(b)) - Number(Store.inProgrammazione(a));
-      return sala || (a.release || '9999').localeCompare(b.release || '9999') || a.title.localeCompare(b.title, 'it');
+      const data = (a.release || '9999').localeCompare(b.release || '9999');
+      const affinita = preferenze.punti(b) - preferenze.punti(a);
+      return sala || (Store.inProgrammazione(a) ? affinita || data : data || affinita)
+        || a.title.localeCompare(b.title, 'it');
     });
+    altri.textContent = ricerca ? 'Altri risultati' : 'Mostra altre uscite';
     const testo = { caricamento: 'Caricamento delle uscite…', errore: 'Calendario non disponibile. Riapri Scopri per riprovare.',
-      pronto: ricerca ? 'Nessun altro film nel catalogo Scopri.' : 'Hai esaminato tutte le uscite disponibili.' };
+      pronto: ricerca ? 'Nessun altro titolo nel catalogo.' : 'Hai esaminato tutte le uscite disponibili.' };
     let gruppo;
     const html = disponibili.slice(0, limite).map(m => {
       const orari = Store.statoSale(m) === 'in-verifica' ? 'Orari in attesa' : 'In sala oggi';
@@ -50,8 +58,9 @@ const Uscite = (() => {
       const fineFrase = testoTrama.search(/[.!?](?=\s|$)/);
       const breve = fineFrase < 0 ? testoTrama : testoTrama.slice(0, fineFrase + 1);
       const seguito = fineFrase < 0 ? '' : testoTrama.slice(fineFrase + 1).trim();
-      const motivo = presentazione?.contesto || affinita(m)[1];
-      const cast = (m.cast || []).slice(0, 2).join(', ');
+      const motivo = presentazione?.contesto || preferenze.motivo(m);
+      const interpreti = (m.cast || []).map(c => typeof c === 'string' ? c : c.name);
+      const cast = interpreti.slice(0, 2).join(', ');
       const dati = [...m.genres.slice(0, 2), m.runtime && F.durata(m.runtime)].filter(Boolean);
       return `${intestazione}<article class="uscita">
         ${immagine ? `<img class="uscita-luce" loading="lazy" src="${F.esc(immagine)}" alt="" onerror="this.remove()">` : ''}
@@ -69,12 +78,13 @@ const Uscite = (() => {
         <details><summary>Dettagli</summary>
         ${motivo ? `<p>${F.esc(motivo)}</p>` : ''}
         ${seguito ? `<p>${F.esc(seguito)}</p>` : ''}
-        ${(m.cast || []).length > 2 ? `<p>Nel cast anche ${F.esc(m.cast.slice(2).join(', '))}</p>` : ''}
+        ${interpreti.length > 2 ? `<p>Nel cast anche ${F.esc(interpreti.slice(2).join(', '))}</p>` : ''}
         <a target="_blank" rel="noopener" href="https://www.themoviedb.org/movie/${Number(m.tmdbId)}">TMDB</a>
         ${m.fonteIt ? ` · <a target="_blank" rel="noopener" href="${F.esc(m.fonteIt)}">Data confermata da MYmovies</a>` : ''}</details>
         </div>
         <div class="uscita-azioni"><button class="btn btn-primary" data-aggiungi="${m.tmdbId}" data-lista="${lista}">+ ${lista === 'cinema' ? 'Al cinema' : 'Sul divano'}</button>
         ${m.trailer ? `<a class="btn btn-ghost" target="_blank" rel="noopener" href="${F.esc(m.trailer)}"><span aria-hidden="true"></span> Trailer</a>` : ''}
+        ${ricerca ? `<button class="btn btn-ghost" data-aggiungi="${m.tmdbId}" data-lista="visto">✓ Visto</button>` : ''}
         <button class="uscita-salta" data-salta="${m.tmdbId}">Non mi interessa</button></div></article>`;
     }).join('') || `<p>${testo[stato]}</p>`;
     if (html !== ultimoElenco) {
@@ -105,7 +115,7 @@ const Uscite = (() => {
     const btn = evento.target.closest('button');
     if (!btn) return;
     const id = Number(btn.dataset.aggiungi || btn.dataset.salta);
-    const m = film.find(m => m.tmdbId === id);
+    const m = proposte.get(id);
     if (!m || Store.haFilm(id) || Store.scartato(id)) return;
     if (btn.dataset.aggiungi) {
       const aggiunto = Store.aggiungi(m, btn.dataset.lista);

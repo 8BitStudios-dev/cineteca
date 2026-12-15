@@ -152,15 +152,15 @@ function decidiUscita(film, d) {
 }
 
 /* ── arricchimento di un singolo film ────────────────── */
-async function arricchisci(film, giaInLibreria = new Set()) {
+async function arricchisci(film) {
   // Se l'ID è già stato verificato a mano, niente ricerca: nessun rischio di sbagliare film.
   const hit = film.tmdbId ? { id: film.tmdbId } : await trova(film);
   if (!hit) {
-    console.warn(`  ? nessun risultato TMDB per "${film.title}" — tengo i dati di Notion`);
+    console.warn(`  ? nessun risultato TMDB per "${film.title}" — tengo i dati di base`);
     return { ...film, tmdbId: null };
   }
 
-  const d = await tmdb(`/movie/${hit.id}`, { append_to_response: 'credits,videos,release_dates' });
+  const d = await tmdb(`/movie/${hit.id}`, { append_to_response: 'credits,videos,release_dates,recommendations' });
 
   const registi = (d.credits?.crew || []).filter(c => c.job === 'Director').map(c => c.name);
   const castDetail = (d.credits?.cast || []).slice(0, 12).map(c => ({
@@ -188,8 +188,8 @@ async function arricchisci(film, giaInLibreria = new Set()) {
     console.warn(`    ! OMDb non raggiungibile per ${film.title}: ${err.message}`);
   }
 
-  /* Sospetto di film sbagliato: se conosco già regista o cast da
-     Notion e TMDB ne dà altri, la ricerca per titolo ha probabilmente
+  /* Sospetto di film sbagliato: se conosco già regista o cast dal
+     catalogo e TMDB ne dà altri, la ricerca per titolo ha probabilmente
      agganciato un omonimo. È successo con "Couture", finito su un
      documentario intitolato "Couture to the Max". */
   if (!film.tmdbId) {
@@ -197,7 +197,7 @@ async function arricchisci(film, giaInLibreria = new Set()) {
     const castTmdb = castDetail.map(c => c.name.toLowerCase());
     const dubbi = [];
     if (film.director && registiTmdb.length && !registiTmdb.includes(film.director.toLowerCase()))
-      dubbi.push(`regista: tu "${film.director}", TMDB "${registi[0]}"`);
+      dubbi.push(`regista: catalogo "${film.director}", TMDB "${registi[0]}"`);
     if (film.cast?.length && castTmdb.length && !film.cast.some(a => castTmdb.includes(a.toLowerCase())))
       dubbi.push(`nessun attore in comune`);
     if (dubbi.length)
@@ -219,7 +219,7 @@ async function arricchisci(film, giaInLibreria = new Set()) {
     tmdbId: d.id,
     imdbId: d.imdb_id || null,
     ...esterni,
-    // I dati di Notion restano prioritari: TMDB riempie solo i buchi.
+    // I dati di base restano prioritari: TMDB riempie solo i buchi.
     release: uscita.data,
     releaseFonte: uscita.fonte,          // manuale | IT | US | globale
     releaseGlobale: d.release_date || null,
@@ -239,60 +239,17 @@ async function arricchisci(film, giaInLibreria = new Set()) {
     budget:     d.budget  || null,
     revenue:    d.revenue || null,
     tagline,
-    // Le scoperte compaiono solo sulla scheda di un film già visto:
-    // calcolarle per gli altri gonfierebbe il catalogo per niente.
-    scoperte: film.lista === 'visto' ? await scoperte(d, giaInLibreria) : [],
+    // Stessi metadati per ogni film. La libreria viene filtrata nel browser.
+    scoperte: (d.recommendations?.results || [])
+      .filter(x => x.id !== d.id && !x.adult && x.poster_path && x.vote_count >= 50)
+      .slice(0, 8)
+      .map(x => ({
+        tmdbId: x.id, titolo: x.title, poster: x.poster_path, tipo: 'simile',
+        anno: x.release_date ? Number(x.release_date.slice(0, 4)) : null,
+        voto: x.vote_average || null, votanti: x.vote_count
+      })),
     castDetail
   };
-}
-
-/* ── scoperte: film FUORI dalla libreria da proporre ─────
-   Due strade complementari: i film che TMDB associa a questo,
-   e le altre interpretazioni dei suoi attori principali.
-   ──────────────────────────────────────────────────────── */
-function scheda(x, extra = {}) {
-  return {
-    tmdbId: x.id,
-    titolo: x.title,
-    poster: x.poster_path || null,
-    anno: x.release_date ? Number(x.release_date.slice(0, 4)) : null,
-    voto: x.vote_average || null,
-    votanti: x.vote_count || 0,
-    ...extra
-  };
-}
-
-async function scoperte(d, giaInLibreria) {
-  const fuori = x => x.id !== d.id && !giaInLibreria.has(x.id)
-    && x.poster_path && (x.vote_count || 0) >= 50;
-
-  const trovate = new Map();
-
-  /* 1. i consigli di TMDB per questo film */
-  try {
-    const { results = [] } = await tmdb(`/movie/${d.id}/recommendations`);
-    for (const x of results.filter(fuori).slice(0, 8)) {
-      trovate.set(x.id, scheda(x, { tipo: 'simile' }));
-    }
-  } catch { /* pazienza */ }
-
-  /* 2. le altre interpretazioni dei due attori di punta */
-  for (const attore of (d.credits?.cast || []).slice(0, 2)) {
-    try {
-      const cr = await tmdb(`/person/${attore.id}/movie_credits`);
-      const suoi = (cr.cast || [])
-        .filter(fuori)
-        .filter(x => (x.popularity || 0) > 5)
-        .sort((a, b) => (b.vote_count || 0) - (a.vote_count || 0))
-        .slice(0, 3);
-      for (const x of suoi) {
-        // Se un film arriva da entrambe le strade, l'attore è l'aggancio più parlante.
-        trovate.set(x.id, scheda(x, { tipo: 'attore', attore: attore.name }));
-      }
-    } catch { /* pazienza */ }
-  }
-
-  return [...trovate.values()].slice(0, 14);
 }
 
 /* ── main ────────────────────────────────────────────── */
@@ -301,28 +258,22 @@ const seed = JSON.parse(await readFile(join(ROOT, 'data', 'seed.json'), 'utf8'))
 
 if (!OMDB_KEY) console.warn('· OMDB_KEY assente: salto Rotten Tomatoes, Metacritic e IMDb.\n');
 /* Catalogo precedente: su errore di rete è meglio tenere il dato
-   vecchio che retrocedere ai soli campi di Notion. */
+   vecchio che retrocedere ai soli campi di base. */
 let precedenti = new Map();
 try {
   const vecchio = JSON.parse(await readFile(join(ROOT, 'data', 'movies.json'), 'utf8'));
   precedenti = new Map(vecchio.movies.map(m => [m.id, m]));
 } catch { /* prima esecuzione */ }
 
-/* Serve per non proporre come "scoperta" un film che hai già in lista. */
-const giaInLibreria = new Set([
-  ...seed.movies.map(m => m.tmdbId).filter(Boolean),
-  ...[...precedenti.values()].map(m => m.tmdbId).filter(Boolean)
-]);
-
 console.log(`Arricchisco ${seed.movies.length} film…`);
 const movies = [];
 for (const film of seed.movies) {
   try {
-    movies.push(await arricchisci(film, giaInLibreria));
+    movies.push(await arricchisci(film));
   } catch (err) {
     const vecchio = precedenti.get(film.id);
-    console.warn(`  ✗ ${film.title}: ${err.message} — ${vecchio ? 'tengo i dati precedenti' : 'tengo i dati di Notion'}`);
-    // I campi di Notion restano freschi, il resto viene dall'ultimo arricchimento riuscito.
+    console.warn(`  ✗ ${film.title}: ${err.message} — ${vecchio ? 'tengo i dati precedenti' : 'tengo i dati di base'}`);
+    // I campi di base restano freschi, il resto viene dall'ultimo arricchimento riuscito.
     movies.push(vecchio ? { ...vecchio, ...film } : film);
   }
 }

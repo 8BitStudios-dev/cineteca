@@ -67,7 +67,7 @@ test('Il passaggio a Da vedere è automatico e non altera i record sincronizzati
       extra: { 'tmdb-1': { id: 'tmdb-1', title: 'Extra', lista: 'cinema' } } }
   });
   const { Store } = b;
-  await Store.init();
+  await Store.init("test", {m:{lista:"cinema"},v:{lista:"cinema"},r:{lista:"cinema"}});
   const prima = JSON.stringify(Store.stato());
   assert.equal(Store.byId('m').lista, 'cinema');
   assert.equal(Store.byId('tmdb-1').lista, 'cinema');
@@ -117,7 +117,7 @@ test('Ultima occasione solo con un calo osservato; uscita solo con cartellone ag
 test('Una ripresa senza novità non richiede un ridisegno, anche offline nelle sale', async () => {
   const movies = [{ id: '1', title: 'Evento', lista: 'cinema' }];
   const { Store, cambiaDati, salvataggi } = browser({ movies });
-  await Store.init();
+  await Store.init("test");
   const prima = salvataggi();
   assert.equal((await Store.refresh()).cambiato, false);
   cambiaDati({ sale: { 'uci-bicocca': [{ titolo: 'Evento', finoAl: '2026-12-11' }] } });
@@ -133,7 +133,7 @@ test('Una ripresa senza novità non richiede un ridisegno, anche offline nelle s
 
 test('Le aggiunte e gli annullamenti sopravvivono allo scambio tra due browser', async () => {
   const a = browser().Store, b = browser().Store;
-  await Promise.all([a.init(), b.init()]);
+  await Promise.all([a.init('m'), b.init('m')]);
   const id = a.aggiungi({ tmdbId: 808, title: 'Shrek' }, 'cinema');
   b.aggiungi({ tmdbId: 1408208, title: 'Exit 8' }, 'cinema');
   a.fondi(b.stato());
@@ -163,9 +163,9 @@ test('Timeline con date italiane e cambio di anno', async () => {
 
 test('Supabase rilegge una modifica concorrente prima di salvare e mantiene i voti', async () => {
   const Store = browser().Store;
-  await Store.init();
+  await Store.init("test");
   Store.aggiungi({ tmdbId: 808, title: 'Shrek' }, 'cinema');
-  const cloudJS = await readFile(new URL('../js/cloud.js', import.meta.url), 'utf8');
+  const cloudJS = await readFile(new URL('../js/sincronizza.js', import.meta.url), 'utf8');
   let sessione, tentativi = 0;
   let riga = { updated_at: 'v1', data: { movies: {} } };
   const client = {
@@ -188,19 +188,14 @@ test('Supabase rilegge una modifica concorrente prima di salvare e mantiene i vo
       };
     }
   };
-  const Cloud = vm.runInNewContext(cloudJS + '\nCloud', {
-    Store, Event, SUPABASE_URL: 'test', SUPABASE_ANON_KEY: 'test',
-    setTimeout() {}, clearTimeout() {},
-    document: { getElementById() {}, addEventListener() {}, dispatchEvent() {} },
-    window: { addEventListener() {}, supabase: { createClient: () => client } }
-  });
-  sessione('SIGNED_IN', { user: { id: 'a' } });
-  await Cloud.scarica();
+  const sync = vm.runInNewContext(cloudJS + '\nsincronizza', { Store });
+  const esegui = () => sync(client, 'a', () => true, dati => Store.fondi(dati));
+  await esegui();
   assert.equal(tentativi, 2);
   assert.equal(riga.data.movies.altro.myRating, 5);
   assert.equal(riga.data.movies.altro.seen, true);
   assert.equal(riga.data.extra['tmdb-808'].title, 'Shrek');
-  await Cloud.scarica();
+  await esegui();
   assert.equal(tentativi, 2);
 });
 
@@ -211,7 +206,7 @@ test('Una scrittura locale fallita viene segnalata fino al salvataggio successiv
     fetch: async () => ({ ok: true, json: async () => ({ movies: [] }) }),
     Programmazione: browser().Programmazione
   });
-  await Store.init();
+  await Store.init("test");
   assert.equal(Store.localeOk(), true);
   localStorage.setItem = () => { throw new Error('Spazio esaurito'); };
   Store.scarta(808);
@@ -231,4 +226,48 @@ test('Un cartellone scaduto non annuncia proiezioni né sposta i film prima dell
   assert.equal(p.stato({ title: 'Prima di oggi', release: oggi }, indice, oggi), 'in-verifica');
   assert.equal(p.stato({ title: 'Già fuori', release: '2026-11-12' }, indice, oggi), null);
   assert.equal(p.stato({ title: 'Futuro', release: '2026-12-16' }, indice, oggi), 'in-uscita');
+});
+
+test('Due profili nello stesso browser, catalogo comune e copia legacy separata', async () => {
+  const archivio = new Map([['cineteca:v1',JSON.stringify({movies:{a:{seen:true,note:'vecchia'}}})]]);
+  const localStorage = {getItem:k=>archivio.get(k),setItem:(k,v)=>archivio.set(k,v),removeItem:k=>archivio.delete(k)};
+  const movies = [{id:'a',tmdbId:1,title:'Film',lista:'visto'}, {id:'b',tmdbId:2,title:'Altro',lista:'cinema'}];
+  const sale = {'uci-bicocca': [{titolo:'Altro', finoAl:'2099-12-31'}]};
+  const carica = async (id,base) => {
+    const store = vm.runInNewContext(storeJS+'\nStore', {localStorage, Programmazione:browser().Programmazione,
+      fetch: async url=>({ok:true,json:async()=>url.includes('programmazione')?{sale}:{movies}})});
+    await store.init(id,base);
+    return store;
+  };
+  const base = {a:{lista:'visto'},b:{lista:'cinema'}};
+  const a = await carica('a',base);
+  assert.equal(a.all().length,2);
+  assert.equal(a.byId('a').user.note,'');
+  a.setNote('a','privata');
+  a.salvaProfilo({nome:'A',sale:['uci-bicocca']});
+  assert.equal(a.byId('b').lista,'cinema');
+  const b = await carica('b',{});
+  assert.equal(b.all().length,0);
+  assert.equal(b.catalogo().length,2);
+  assert.equal(b.haFilm(1),false);
+  assert.equal(b.profilo(),null);
+  assert.equal(b.aggiungi(movies[0],'casa'),'a');
+  assert.equal(b.byId('a').user.note,'');
+  assert.equal(b.byId('a').user.seen,false);
+  b.salvaProfilo({nome:'B',sale:[]});
+  assert.equal(b.inProgrammazione(movies[1]),false);
+  b.disfaAggiunta('a');
+  assert.equal(b.haFilm(1),false);
+  assert.equal((await carica('a',base)).byId('a').user.note,'privata');
+  assert.equal((await carica('b',{})).all().length,0);
+  assert.notEqual(a.chiave('news'),b.chiave('news'));
+  await assert.rejects(b.init('a',base));
+});
+
+test('Il cambio di identità interrompe una lettura ancora in volo', async () => {
+  const codice = await readFile(new URL('../js/sincronizza.js', import.meta.url), 'utf8');
+  const sync = vm.runInNewContext(codice+'\nsincronizza');
+  let attivo=true;
+  const sb = {from(){return this;},select(){return this;},eq(){return this;},async maybeSingle(){attivo=false;return {data:{data:{movies:{}}}};}};
+  await sync(sb,'a',()=>attivo,()=>assert.fail('stato di un altro account'));
 });

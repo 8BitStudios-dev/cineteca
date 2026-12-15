@@ -193,7 +193,7 @@ const Detail = (() => {
      al tuo voto. Se l'hai detestato, tacere è meglio che
      insistere con altri film uguali. */
   function scoperte(m) {
-    const pool = m.scoperte || [];
+    const pool = (m.scoperte || []).filter(s => !Store.haFilm(s.tmdbId) && !Store.scartato(s.tmdbId));
     if (!pool.length) return '';
 
     const voto = m.user.myRating;

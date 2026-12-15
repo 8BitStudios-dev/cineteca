@@ -2,7 +2,7 @@
    app.js — filtri, griglia, hero, avvio
    ══════════════════════════════════════════════════════════ */
 
-(() => {
+function avviaCineteca() {
   const $ = sel => document.querySelector(sel);
 
   const grid    = $('#grid');
@@ -229,7 +229,7 @@
   /* ── render principale ───────────────────────────────── */
   const avvisiSale = $('#avvisi-sale');
   let lettiSale = {};
-  try { lettiSale = JSON.parse(localStorage.getItem('cineteca:avvisi-sale')) || {}; } catch {}
+  try { lettiSale = JSON.parse(localStorage.getItem(Store.chiave('cineteca:avvisi-sale'))) || {}; } catch {}
   function mostraAvvisi(films) {
     const usciti = films.filter(m => m.avvisoSale?.tipo === 'uscito' && lettiSale[m.id] !== m.avvisoSale.data);
     avvisiSale.hidden = !usciti.length;
@@ -240,7 +240,7 @@
     const btn = evento.target.closest('[data-letto]');
     if (!btn) return;
     lettiSale[btn.dataset.letto] = btn.dataset.data;
-    try { localStorage.setItem('cineteca:avvisi-sale', JSON.stringify(lettiSale)); } catch {}
+    try { localStorage.setItem(Store.chiave('cineteca:avvisi-sale'), JSON.stringify(lettiSale)); } catch {}
     mostraAvvisi(Store.all());
   };
 
@@ -257,7 +257,7 @@
       }
     }
     if (!gruppi.has(servizio)) servizio = '';
-    const ordine = ['', 'Apple TV', 'Netflix', 'Prime Video', 'Disney+', 'HBO Max', 'Noleggio', 'Gratis', 'Fino a 0,99 €'];
+    const ordine = ['', 'I miei abbonamenti', ...Store.profilo().servizi, 'Apple TV', 'Netflix', 'Prime Video', 'Disney+', 'HBO Max', 'Noleggio', 'Gratis', 'Fino a 0,99 €'];
     const posizione = k => ordine.includes(k) ? ordine.indexOf(k) : ordine.length;
     const html = [...gruppi.keys()].sort((a,b) => posizione(a) - posizione(b) || a.localeCompare(b)).map(k => `<button data-servizio="${F.esc(k)}" aria-pressed="${servizio === k}">${Divano.logo(k || 'Tutti i servizi', k === 'Apple TV')}</button>`).join('');
     if (servizi.innerHTML !== html) servizi.innerHTML = html;
@@ -336,7 +336,15 @@
     $('#lista-titolo').textContent = cercando ? 'Risultati' : { cinema: 'Al cinema', scopri: 'Scopri', casa: 'Sul divano' }[filtro.status];
     $('#view-library').dataset.lista = cercando ? 'ricerca' : filtro.status;
     grid.hidden = scopri;
-    emptyEl.hidden = scopri || films.length > 0;
+    emptyEl.hidden = scopri || films.length > 0 || cercando;
+    if (!emptyEl.hidden) {
+      const nome = Store.profilo().nick || Store.profilo().nome;
+      const titolo = !tot ? (nome ? `Ciao ${F.esc(nome)}, scegli il tuo primo film.` : 'Scegli il tuo primo film.')
+        : filtro.status === 'cinema' ? 'Quale film vuoi vedere in sala?' : 'Cosa vuoi guardare a casa?';
+      emptyEl.innerHTML = `<strong>${titolo}</strong><br><br>
+        Cerca un titolo o esplora le uscite e aggiungilo alla tua lista.<br><br>
+        <button class="btn btn-primary" data-status="scopri">Scopri le uscite</button>`;
+    }
     countEl.parentElement.hidden = scopri;
     $('.controls-right').hidden = scopri;
     const etichetta = { cinema: 'da vedere al cinema', casa: 'da vedere a casa', seen: 'già visti' };
@@ -546,7 +554,7 @@
 
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape' && Detail.isOpen()) return Detail.close();
-    if (e.key === '/' && document.activeElement !== qInput) { e.preventDefault(); qInput.focus(); }
+    if (e.key === '/' && !e.target.closest?.('input,textarea,select,[contenteditable]')) { e.preventDefault(); qInput.focus(); }
   });
 
   /* Ogni modifica allo stato personale ridisegna la libreria. */
@@ -554,11 +562,11 @@
 
   function aggiornaFooter() {
     if (!meta.enriched) {
-      $('#footer-meta').textContent = 'Catalogo base da Notion — lancia tools/enrich.mjs per locandine, voti e statistiche';
+      $('#footer-meta').textContent = 'Catalogo di base · Alcune schede potrebbero essere incomplete';
       return;
     }
     // Cito OMDb solo se i suoi voti sono davvero nel catalogo.
-    const conOmdb = Store.all().some(m => m.rtScore != null || m.imdbRating);
+    const conOmdb = Store.catalogo().some(m => m.rtScore != null || m.imdbRating);
     $('#footer-meta').textContent =
       `Dati aggiornati al ${new Date(meta.enrichedAt).toLocaleDateString('it-IT')} · `
       + (conOmdb ? 'fonti TMDB e OMDb' : 'fonte TMDB');
@@ -582,7 +590,7 @@
   });
 
   /* ── avvio ───────────────────────────────────────────── */
-  Promise.all([Store.init(), Schede.carica()])
+  return Promise.all([Store.refresh(), Schede.carica()])
     .then(([info]) => {
       meta = info;
       render();
@@ -592,12 +600,6 @@
     })
     .catch(err => {
       console.error(err);
-      grid.innerHTML = `<p class="empty">${F.esc(err.message)}<br><br>
-        Se hai aperto il file con doppio clic: serve un server locale.<br>
-        Nella cartella del progetto lancia <code>python3 -m http.server 8080</code></p>`;
+      grid.innerHTML = '<p class="empty">Catalogo non disponibile. Riprova quando torna la connessione.</p>';
     });
-
-  if ('serviceWorker' in navigator) {
-    window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
-  }
-})();
+}

@@ -1,14 +1,19 @@
-# CINETECA
+# Cineteca
 
-Biblioteca cinematografica personale. Statica, vanilla, PWA — stessa filosofia dell'app gym.
+PWA statica in JavaScript con profili privati su invito. Il sito, il codice e il catalogo comune sono pubblici. La schermata iniziale richiede un link personale via email, da aprire nello stesso browser. Supabase verifica l’identità e l’ammissione prima di caricare la libreria.
 
-## Avvio
+## Accesso e dati
 
-```bash
-node tools/serve.mjs
-```
+- [Migrazione e amministrazione](supabase/README.md). Preparare il database prima della pubblicazione. Conservare una copia privata dei dati precedenti. Il passaggio non cancella vecchie revisioni Git o copie già scaricate.
+- Il titolare recupera la libreria precedente e può unire la copia locale. Il secondo profilo parte vuoto. Le scelte personali si fanno nell’app. Per modificare il profilo, esportare i dati o uscire aprire Per te.
+- L’avvio richiede rete. In una sessione aperta si può continuare offline. Il browser conserva una copia per account anche dopo l’uscita. Su dispositivi condivisi usare profili browser separati. Le applicazioni sulla stessa origine web condividono l’accesso alla memoria del browser.
+- La sincronizzazione conserva la modifica più recente per film e per profilo, con controllo della versione sul server. Controllare il LED prima di cambiare dispositivo.
 
-Poi apri http://localhost:8123 (serve un server: aprendo `index.html` col doppio clic il browser blocca il caricamento del catalogo).
+## Sviluppo
+
+Usare Node 22 e Python 3. Avviare con `python3 -m http.server 8000`. Per i test usare dati fittizi e un progetto isolato. Non autorizzare indirizzi di sviluppo sul progetto reale.
+
+Consulta [CINETECA.md](CINETECA.md) per catalogo, automazioni e test e [CLAUDE.md](CLAUDE.md) per la routine editoriale.
 
 ## Al cinema e Sul divano
 
@@ -32,171 +37,8 @@ data ISO dell'ultima proiezione pubblicata. Per esempio:
 Senza una programmazione disponibile, Cinema mostra le prossime uscite.
 I test con `node --test` coprono il cambio di lista e la conservazione dello stato.
 
-## Come sono organizzati i dati
-
-| File | Ruolo |
-|---|---|
-| `data/seed.json` | Export dalla pagina Notion "Movies". Base di partenza. |
-| `data/movies.json` | Catalogo arricchito con TMDB. È quello che l'app legge davvero. |
-| `localStorage` | **Stato personale**: visto, preferito, voto, note, film aggiunti da te, film scartati. Vive nel tuo browser (e in Supabase, se accedi). |
-| `data/libreria-mia.json` | Il tuo stato personale portato nel repository (`tools/libreria-mia.mjs`): visti, stelle, film aggiunti, scartati. Niente note. |
-| `data/notizie.json` | La rassegna stampa e i trailer della settimana (`tools/notizie.mjs`). |
-| `data/scoperte.json` | I dieci film del giorno per costruire la cineteca virtuale (`tools/scoperte.mjs`). |
-| `data/da-curare.json` → `data/curatela.json` | Rassegna da riscrivere → riscritta (redazione). |
-| `data/da-redigere.json` → `data/schede.json` | Schede dei film da scrivere → scritte (redazione). |
-| `data/da-presentare.json` → `data/presentazioni.json` | Trailer e scoperte da presentare → contesto e trama (redazione). |
-
-L'app legge `data/movies.json` e, se non c'è, ripiega su `data/seed.json`.
-Lo stato personale è indicizzato per `id` del film, quindi rigenerare il catalogo
-non cancella voti e note.
-
-## Arricchimento
-
-Due fonti, entrambe con key gratuita, entrambe usate solo in locale.
-
-**TMDB** — locandine, backdrop, voto, budget/incassi, cast con foto, trailer YouTube, durate mancanti.
-Key su https://www.themoviedb.org/settings/api
-
-**OMDb** — Rotten Tomatoes, Metacritic, IMDb. Rotten Tomatoes non ha un'API pubblica:
-OMDb ne riporta il punteggio agganciandosi all'IMDb ID che TMDB ci fornisce.
-Key gratuita (1000 chiamate/giorno) su https://www.omdbapi.com/apikey.aspx
-
-1. Crea `.env.local` nella cartella del progetto:
-   ```
-   TMDB_KEY=la_tua_chiave
-   OMDB_KEY=la_tua_chiave
-   ```
-   Senza `OMDB_KEY` lo script gira lo stesso e salta i voti RT/Metacritic/IMDb.
-2. Lancia:
-   ```bash
-   node tools/enrich.mjs
-   ```
-
-Su errore di rete lo script **non retrocede**: tiene i dati dell'ultimo arricchimento
-riuscito e aggiorna solo i campi che arrivano da Notion.
-
-## Aggiornamento dei voti
-
-I film non ancora usciti non hanno voti da nessuna parte. Appena escono, i voti
-compaiono rilanciando `node tools/enrich.mjs`.
-
-All'apertura dell'app (e a ogni ritorno da background) il catalogo viene riletto,
-quindi i voti nuovi si vedono senza ricaricare la pagina a mano. Il countdown
-dell'uscita è vivo, aggiornato ogni secondo.
-
-`.env.local` è in `.gitignore`: la chiave non finisce mai nel sito pubblicato.
-Nel JSON vanno solo dati pubblici (percorsi immagine su image.tmdb.org, voti, numeri).
-
-I dati presi da Notion hanno la precedenza: TMDB riempie solo i campi vuoti.
-
-## Struttura
-
-```
-index.html          guscio e markup
-css/styles.css      tutto lo stile
-sw.js               service worker: prima la rete, la cache è il paracadute
-
-js/store.js         catalogo + stato personale (localStorage)
-js/format.js        date, durate, valute, helper
-js/app.js           filtri, griglia, hero, avvio
-js/detail.js        scheda film
-js/avviso.js        il messaggio con "annulla" in fondo allo schermo
-js/novita.js        cosa è cambiato da quando non ci sei
-js/notizie.js       la rassegna stampa
-js/charts.js        i grafici, disegnati a mano in SVG
-js/stats.js         vista statistiche
-js/consiglia.js     il consigliere: perché sì e perché no
-js/persone.js       la libreria vista dalle persone (regia + cast)
-js/ciechi.js        gli angoli bui: i buchi della libreria
-js/perte.js         la scheda "Per te"
-js/cloud.js         accesso e sincronia via Supabase (facoltativa)
-
-tools/enrich.mjs    arricchimento TMDB + OMDb
-tools/notizie.mjs   rassegna stampa italiana + trailer della settimana
-tools/schede.mjs    prepara le schede che la redazione deve scrivere
-tools/libreria-mia.mjs  legge la tua riga Supabase e scrive data/libreria-mia.json
-tools/libreria.mjs  fonde catalogo Notion + stato dell'app (usato da schede, notizie, scoperte)
-tools/scoperte.mjs  i dieci film del giorno + trailer e scoperte da presentare
-tools/importa.mjs   importa in seed.json le nuove voci di lista.json
-tools/versione.mjs  allinea il `?v=` degli asset e la cache del service worker
-tools/serve.mjs     server statico di sviluppo
-```
-
-## La redazione
-
-Il calendario previsto per Claude Code è martedì alle 18 e giovedì alle 12,
-ora di Roma. Lo scheduler è esterno al repository. La routine usa
-`node tools/redazione.mjs` per leggere solo le novità e pubblica su `main`
-le risposte. Il push attiva `rassegna.yml`. Vedi [CLAUDE.md](CLAUDE.md).
-
-| Legge | Scrive | Cosa |
-|---|---|---|
-| `data/da-curare.json` | `data/curatela.json` | titolo, sommario, "perché ti riguarda" e sezione di ogni articolo |
-| `data/da-redigere.json` | `data/schede.json` | trama, "ti piacerà perché", vibes, "dopo la sala", nota di ogni film in libreria |
-| `data/da-presentare.json` | `data/presentazioni.json` | per ogni trailer e ogni scoperta: una riga di contesto e due o tre righe di trama |
-
-Formato di `data/presentazioni.json`, chiave = `id` del film (`tmdb-<id>`):
-
-```json
-{ "tmdb-1248832": {
-    "contesto": "Tom Cruise per la prima volta con Iñárritu, in una commedia",
-    "trama": "Due o tre frasi: premessa, tono, di che film si tratta. Niente spoiler.",
-    "impronta": "copia esatta del campo impronta del film",
-    "scritta": "YYYY-MM-DD" } }
-```
-
-`contesto` è la riga che dice perché se ne parla o cos'è — "il nuovo film di…",
-"l'atteso ritorno di…", "esordio di…", "nuovo horror che…" — agganciata al
-lettore quando il legame è vero; max 120 caratteri. `trama` 180–320 caratteri,
-solo primo atto; se la sinossi TMDB manca e il film non si conosce, si dice cosa
-promette il progetto dai dati, senza inventare.
-
-## Costruire la cineteca virtuale
-
-Nella rassegna, sotto i trailer, ogni giorno ci sono dieci film già usciti che
-non hai in libreria (`tools/scoperte.mjs`): dai registi e attori che segui, dai
-tuoi generi, dai classici, da quello che gira adesso. Per ciascuno dici una cosa
-sola — **visto** (e compaiono subito le stelle), **da vedere**, oppure **no** —
-e il film entra nel tuo stato personale come quelli aggiunti dai trailer.
-I film esclusi restano nascosti fino alla riammissione in Statistiche.
-Un film non giudicato non viene riproposto per quattro mesi.
-
-Quello che fai nell'app arriva anche alla redazione: i workflow entrano in
-Supabase con le tue credenziali (secrets `CINETECA_EMAIL` e `CINETECA_PASSWORD`,
-stesso accesso dell'app, quindi solo la tua riga) e scrivono `data/libreria-mia.json`.
-Da lì schede, rassegna e scoperte ragionano sulla libreria completa: i film aggiunti
-dai trailer hanno la loro scheda, i visti con le stelle entrano nel ritratto, gli
-scartati non tornano. Senza i secrets tutto funziona come prima, solo con Notion.
-
 ## Scorciatoie
 
 - `/` — vai alla ricerca
 - `Esc` — chiudi la scheda film
 - il nome di una persona, ovunque compaia, porta ai suoi film in libreria
-
-## Quando tocchi il codice
-
-Ogni asset è caricato con un `?v=…` e il service worker nomina la cache
-allo stesso modo. Il workflow notturno lo aggiorna da solo **quando cambiano
-i dati**; se invece hai cambiato codice, fallo a mano:
-
-```bash
-node tools/versione.mjs
-```
-
-Senza, un telefono che ha già aperto la cineteca continua a servire il
-JavaScript vecchio. Lo script avvisa anche se hai aggiunto uno script
-all'index dimenticandolo nell'elenco `SHELL` di `sw.js`.
-
-## Scopri le prossime uscite
-
-Dalla libreria apri **Scopri**, tra **Al cinema** e **Sul divano**. I film visti sono in **Statistiche → Visti**. Le proposte coprono i prossimi
-60 giorni. **+ Al cinema** salva il film nella libreria personale sincronizzata.
-**Non mi interessa** vale anche per le scoperte della rassegna. Entrambe le
-azioni si possono annullare dal messaggio di conferma.
-
-Il workflow Nuove uscite italiane aggiorna ogni giorno `data/uscite.json`.
-Parte dai candidati popolari di TMDB, verifica nel dettaglio del film una data
-italiana di tipo 3 (uscita in sala) e cerca titolo e data nel calendario
-MYmovies. La scheda collega la seconda fonte quando le date coincidono.
-Locandina, cast, trama e trailer disponibili provengono da TMDB.

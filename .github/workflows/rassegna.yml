@@ -2,12 +2,13 @@ name: Rassegna stampa
 
 # Tre passaggi aggiuntivi. La raccolta del mattino la fa già
 # l'aggiornamento quotidiano (aggiorna.yml) alle 7 di Roma; questo
-# workflow serve al passo dopo: la routine mattutina di Claude Code
+# workflow serve al passo dopo: la routine editoriale di Claude Code
 # scrive data/curatela.json e fa push, e quel push fa ripartire la
 # rassegna subito, così le traduzioni si vedono al momento. (I push
 # del bot stesso non rifanno partire niente: GitHub ignora i propri.)
 on:
   push:
+    branches: [main]
     paths:
       - 'data/curatela.json'
       - 'data/schede.json'
@@ -35,12 +36,6 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Leggi la tua libreria dall'app (Supabase)
-        env:
-          CINETECA_EMAIL: ${{ secrets.CINETECA_EMAIL }}
-          CINETECA_PASSWORD: ${{ secrets.CINETECA_PASSWORD }}
-        run: node tools/libreria-mia.mjs
-
       - name: Prepara le schede da redigere
         run: node tools/schede.mjs
 
@@ -59,11 +54,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          node tools/catalogo.test.mjs
           git config user.name  "Cineteca bot"
           git config user.email "actions@github.com"
           git add data/notizie.json data/da-curare.json data/curatela.json data/da-redigere.json data/schede.json \
                   data/scoperte.json data/da-presentare.json data/presentazioni.json
-          if [ -f data/libreria-mia.json ]; then git add data/libreria-mia.json; fi
           if git diff --cached --quiet; then
             echo "Nessuna novità."
           else

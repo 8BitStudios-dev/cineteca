@@ -14,9 +14,10 @@ const Programmazione = (() => {
   const dataValida = data => typeof data === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(data)
     && new Date(data).toJSON()?.slice(0, 10) === data;
 
-  function indicizza(dati) {
+  function indicizza(dati, preferite = sale) {
     const finoAl = new Map();
     for (const id of sale) {
+      if (!preferite.includes(id)) continue;
       const film = dati?.sale?.[id];
       if (!Array.isArray(film)) continue;
       for (const voce of film) {
@@ -43,7 +44,19 @@ const Programmazione = (() => {
     return null;
   }
 
-  function storia(dati) {
+  function storia(dati, preferite = sale) {
+    // I vecchi totali aggregati sono attendibili solo per la selezione completa.
+    if (!sale.every(id => preferite.includes(id))) {
+      const storico = {};
+      for (const [giorno, cinema] of Object.entries(dati?.storicoSale || {})) {
+        const titoli = {};
+        for (const id of preferite) {
+          for (const t of cinema[id] || []) titoli[t] = (titoli[t] || 0) + 1;
+        }
+        storico[giorno] = titoli;
+      }
+      dati = { storico };
+    }
     return Object.entries(dati?.storico || {}).filter(([d]) => dataValida(d))
       .sort(([a],[b]) => b.localeCompare(a))
       .map(([data, titoli]) => ({ data, conteggi: new Map(Object.entries(titoli).map(([t,n]) => [chiave(t), n])) }));

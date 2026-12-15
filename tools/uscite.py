@@ -79,26 +79,22 @@ def raccogli():
             candidati[esatti[0]["id"]] = esatti[0]
     notizie = json.loads((ROOT / "data/notizie.json").read_text())
     citati = {s["tmdbId"] for n in notizie["notizie"] for s in n.get("soggetti", [])
-              if s.get("tipo") == "film" and s.get("tmdbId") and not s.get("inLibreria")}
+              if s.get("tipo") == "film" and s.get("tmdbId")}
     candidati.update(dict.fromkeys(citati))
     proposte = []
     for identita in candidati:
-        d = tmdb(f"movie/{identita}", append_to_response="release_dates,credits,videos,keywords", include_video_language="it,en,null")
+        d = tmdb(f"movie/{identita}", append_to_response="release_dates,credits,videos", include_video_language="it,en,null")
         date = sorted({r["release_date"][:10] for paese in d["release_dates"]["results"] if paese["iso_3166_1"] == "IT"
                        for r in paese["release_dates"] if r["type"] == 3 and ((identita in in_sala or identita in citati) or oggi.isoformat() <= r["release_date"][:10] <= fine.isoformat())})
         if not date and identita not in in_sala and identita not in citati:
             continue
         generi = [g["name"] for g in d["genres"]]
         regia = next((c["name"] for c in d["credits"]["crew"] if c["job"] == "Director"), "")
-        parole = {p["name"] for p in d["keywords"]["keywords"]}
-        escluso = "jumanji" in d["title"].casefold() or ("superhero" in parole and identita != 969681) or "Famiglia" in generi or ("Commedia" in generi and any(p["iso_3166_1"] == "IT" for p in d["production_countries"]))
-        if escluso and identita not in in_sala and identita not in citati:
-            continue
         trailer = sorted((v for v in d["videos"]["results"] if v["site"] == "YouTube" and v["type"] == "Trailer"), key=lambda v: v["iso_639_1"] != "it")
         uscita = next((data for data in date if data >= oggi.isoformat()), date[-1] if date else None)
         fonte = calendario_it.get((normalizza(d["title"]), uscita))
         cast = d["credits"]["cast"][:8]
-        proposte.append(dict(tmdbId=identita, title=d["title"], originalTitle=d["original_title"], release=uscita, releaseFonte="IT" if uscita else None, suggeribile=not escluso and bool(uscita and oggi.isoformat() <= uscita <= fine.isoformat()),
+        proposte.append(dict(tmdbId=identita, title=d["title"], originalTitle=d["original_title"], release=uscita, releaseFonte="IT" if uscita else None, suggeribile=bool(uscita and oggi.isoformat() <= uscita <= fine.isoformat()),
                              countries=[PAESI.get(c["iso_3166_1"], c["name"]) for c in d.get("production_countries", []) if c.get("name")],
                              fonteIt=fonte, saga=(d.get("belongs_to_collection") or {}).get("name"), director=regia, genres=generi, cast=[c["name"] for c in cast], castDetail=[
                                  dict(name=c["name"], character=c["character"], profile=c["profile_path"]) for c in cast],

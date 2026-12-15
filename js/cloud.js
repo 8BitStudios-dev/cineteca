@@ -1,292 +1,234 @@
-/* ══════════════════════════════════════════════════════════
-   cloud.js — accesso e sincronizzazione via Supabase
+/* Il server decide l'ammissione. Mai inizializzare Store prima della verifica. */
+(() => {
+  const el = id => document.getElementById(id);
+  const porta = el('accesso'), app = el('cineteca'), messaggio = el('accesso-info');
+  const account = el('account'), form = el('accesso-form'), cambia = porta.querySelector('[data-sessione]');
+  const led = el('stato-dati'), info = el('dati-info');
+  const url = new URL('./', location.href).href;
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+  el('riprova').onclick = () => location.replace(url);
+  function blocca(testo) {
+    app.hidden = app.inert = true;
+    porta.hidden = false;
+    Profilo.chiudi();
+    el('importazione').hidden = form.hidden = true;
+    messaggio.textContent = testo;
+    el('riprova').hidden = false;
+  }
+  let sb;
+  try {
+    sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
+      auth:{storageKey:'cineteca-auth-v3', flowType:'pkce', persistSession:true}
+    });
+  } catch {
+    blocca('Accesso non disponibile. Controlla la rete e la memoria del browser.');
+    return;
+  }
+  let uid, ruolo, base, attivo = false, avviato = false, fusione = false;
+  let timer, revisione = 0, coda = Promise.resolve(), ultima = '', stato = 'invio';
+  const etichette = { collegato:'Sincronizzato', invio:'Sincronizzo', errore:'Errore', offline:'Offline' };
 
-   Il login è facoltativo: senza, l'app funziona esattamente
-   come prima e i dati restano nel browser. Da loggato, voti e
-   stato viaggiano nella tua riga di `cineteca_states` e li
-   ritrovi su qualsiasi dispositivo.
-
-   Regola di fusione: film per film vince la modifica più
-   recente. Così Mac e iPhone si sommano invece di sovrascriversi.
-   ══════════════════════════════════════════════════════════ */
-
-const Cloud = (() => {
-  const pronto = typeof window.supabase !== 'undefined' && typeof SUPABASE_URL !== 'undefined';
-  const led = document.getElementById('stato-dati');
-  const info = document.getElementById('dati-info');
-  let stato = pronto ? 'attesa' : 'assente';
-  let utente = null;
-  let ultima = '';
-  const offline = () => window.navigator?.onLine === false;
-
-  function aggiornaLed() {
-    if (!led) return;
-    const locale = Store.localeOk();
-    const rete = offline() ? 'Offline' : 'Online';
-    const copia = locale === false ? 'Salvataggio locale non riuscito' :
-      locale ? 'Memoria locale disponibile' : 'Verifica memoria locale';
-    const cloud = {
-      assente: 'Supabase non disponibile. Ricarica quando sei online.',
-      attesa: 'Verifica accesso',
-      scollegato: 'Le modifiche restano in questo browser. Accedi con lo stesso account sugli altri dispositivi.',
-      invio: 'Sincronizzazione in corso',
-      collegato: 'Sincronizzato con Supabase',
-      errore: 'Sincronizzazione non riuscita'
-    };
-    const sync = offline() && utente ? 'Sincronizzazione sospesa' : cloud[stato];
-    led.dataset.stato = locale === false ? 'errore' : offline() ? 'offline' :
-      !locale ? 'attesa' : stato;
-    led.querySelector('.brand-stato').textContent = {
-      assente: 'Senza cloud', attesa: 'Verifica', scollegato: 'Solo locale',
-      invio: 'Sincronizzo', collegato: 'Sincronizzato', offline: 'Offline', errore: 'Errore'
-    }[led.dataset.stato];
-    const testo = [rete, copia, sync];
-    if (ultima && utente) testo.push('Ultima conferma ' + ultima);
+  function segnala(nuovo) {
+    stato = nuovo;
+    if (nuovo === 'collegato') ultima = new Date().toLocaleString('it-IT', {dateStyle:'short',timeStyle:'short'});
+    const online = navigator.onLine;
+    const spia = !Store.localeOk() ? 'errore' : !online ? 'offline' : stato;
+    led.dataset.stato = spia;
+    led.querySelector('.brand-stato').textContent = etichette[spia];
+    const testo = [online ? 'Online' : 'Offline', Store.localeOk() ? 'Copia locale disponibile' : 'Errore nel salvataggio locale',
+      online ? etichette[stato] : 'Sincronizzazione in pausa'];
+    if (ultima) testo.push('Ultima conferma ' + ultima);
     led.title = testo.join(' · ');
-    led.setAttribute('aria-label', 'Cineteca · ' + led.title);
+    led.setAttribute('aria-label','Cineteca · ' + led.title);
     info.querySelector('p').textContent = testo.join('\n');
-    const azione = info.querySelector('button');
-    azione.textContent = utente ? 'Sincronizza ora' : 'Accedi';
-    azione.hidden = offline() || (!utente && stato !== 'scollegato') || stato === 'invio';
+    info.querySelector('button').hidden = !online || stato === 'invio';
+    const p = Store.profilo();
+    if (p) account.querySelector('strong').textContent = p.avatar + ' ' + p.nick;
   }
-  if (led) {
-    function apri(visibile) {
-      info.hidden = !visibile;
-      led.setAttribute('aria-expanded', String(visibile));
-      if (visibile) aggiornaLed();
+  function apri(visibile) {
+    info.hidden = !visibile;
+    led.setAttribute('aria-expanded',String(visibile));
+  }
+  led.onclick = () => apri(info.hidden);
+  document.addEventListener('click', e => {
+    if (!led.contains(e.target) && !info.contains(e.target)) apri(false);
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && !info.hidden) { apri(false); led.focus(); }
+  });
+
+  function ferma(testo) {
+    attivo = false;
+    clearTimeout(timer);
+    blocca(testo);
+  }
+  async function permesso() {
+    const { data, error } = await sb.rpc('cineteca_accesso');
+    if (error) throw error;
+    if (!data || data.user_id !== uid || !['titolare','invitato'].includes(data.ruolo)) {
+      ferma('Questo account non ha un invito attivo per Cineteca.');
+      return null;
     }
-    led.addEventListener('click', () => apri(info.hidden));
-    document.addEventListener('click', e => {
-      if (!info.contains(e.target) && !led.contains(e.target)) apri(false);
-    });
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape' && !info.hidden) { apri(false); led.focus(); }
-    });
-    info.querySelector('button').addEventListener('click', e => {
-      if (utente) { led.focus(); scarica(); return; }
-      e.stopPropagation();
-      apri(false);
-      document.querySelector('.tab[data-view="perte"]').click();
-      guscio.querySelector('[data-acc-pannello]').hidden = false;
-      guscio.querySelector('[data-acc-email]').focus();
-    });
-    window.addEventListener('offline', () => {
-      if (utente) segnala('offline');
-      else aggiornaLed();
-    });
-    window.addEventListener('online', aggiornaLed);
-    document.addEventListener('DOMContentLoaded', aggiornaLed);
-    Store.subscribe(aggiornaLed);
-    aggiornaLed();
+    return data;
   }
-  if (!pronto) {
-    document.getElementById('account').textContent = 'Solo su questo dispositivo · sincronizzazione non disponibile';
-    console.warn('[cloud] Supabase non disponibile: la cineteca resta solo locale.');
-    return { disponibile: false, render: () => {} };
+  function unisci(remoto) {
+    fusione = true;
+    try {
+      if (Store.fondi(remoto) && avviato) document.dispatchEvent(new Event('cineteca:aggiornato'));
+    } finally { fusione = false; }
   }
-
-  const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
-  const TABELLA = 'cineteca_states';
-
-  let coda = Promise.resolve();
-  let fusione = false;
-  let timerPush = null;
-  let revisione = 0;
-
-  const guscio = document.getElementById('account');
-
-  // Una richiesta alla volta. Se un altro dispositivo scrive fra la
-  // lettura e l'aggiornamento, rileggi prima di riprovare.
-  function scarica() {
-    const id = utente?.id;
-    if (!id) return;
-    clearTimeout(timerPush);
-    timerPush = null;
+  function sincronizzaOra() {
+    clearTimeout(timer);
     coda = coda.then(async () => {
-      if (utente?.id !== id) return;
-      if (offline()) return segnala('offline');
+      if (!attivo) return;
+      if (!navigator.onLine) { segnala('offline'); return; }
+      const versione = revisione;
       segnala('invio');
-      for (let tentativo = 0; tentativo < 3; tentativo++) {
-        const { data: riga, error } = await sb.from(TABELLA)
-          .select('data,updated_at').eq('user_id', id).maybeSingle();
-        if (utente?.id !== id) return;
-        if (error) throw error;
-        const remoto = riga?.data || {};
-        fusione = true;
-        let cambiato;
-        try { cambiato = Store.fondi({ ...remoto, movies: remoto.movies || {} }); }
-        finally { fusione = false; }
-        if (cambiato) {
-          document.dispatchEvent(new Event('cineteca:aggiornato'));
-        }
-        const locale = Store.stato();
-        const uguali = (a, b) => {
-          if (a === b) return true;
-          if (!a || !b || typeof a !== 'object' || typeof b !== 'object') return false;
-          return Object.keys(a).length === Object.keys(b).length &&
-            Object.keys(a).every(k => uguali(a[k], b[k]));
-        };
-        const campi = ['movies', 'extra', 'scartati', 'riammessi', 'titoliEsclusi'];
-        if (campi.every(k => uguali(locale[k] || {}, remoto[k] || {}))) return segnala('collegato');
-        const data = { ...remoto, ...locale };
-        const inviata = revisione;
-        const scrittura = riga
-          ? sb.from(TABELLA).update({ data }).eq('user_id', id).eq('updated_at', riga.updated_at)
-          : sb.from(TABELLA).insert({ user_id: id, data });
-        const esito = await scrittura.select('updated_at').maybeSingle();
-        if (utente?.id !== id) return;
-        if (esito.error?.code === '23505') continue;
-        if (esito.error) throw esito.error;
-        if (esito.data) return segnala(inviata === revisione ? 'collegato' : 'invio');
-      }
-      throw new Error('Modifiche simultanee. Riprova la sincronizzazione.');
+      const accesso = await permesso();
+      if (!attivo || !accesso) return;
+      if (ruolo !== accesso.ruolo) return ferma('Autorizzazioni cambiate. Riapri Cineteca.');
+      await sincronizza(sb, uid, () => attivo, unisci);
+      if (attivo) segnala(versione === revisione ? 'collegato' : 'invio');
     }).catch(err => {
-      if (utente?.id === id) segnala('errore', err.message);
+      if (err?.code === '42501') ferma('Accesso non autorizzato. Verifica il tuo invito.');
+      if (attivo) segnala('errore');
     });
     return coda;
   }
-
-  function programmaInvio() {
-    clearTimeout(timerPush);
+  Store.subscribe(() => {
+    if (!attivo || fusione) return;
     revisione++;
-    segnala(offline() ? 'offline' : 'invio');
-    timerPush = setTimeout(scarica, 350);
-  }
+    segnala('invio');
+    clearTimeout(timer);
+    timer = setTimeout(sincronizzaOra, 400);
+  });
+  info.querySelector('button').onclick = sincronizzaOra;
+  window.addEventListener('online', sincronizzaOra);
+  window.addEventListener('offline', () => { if (attivo) segnala('offline'); });
+  document.addEventListener('visibilitychange', () => {
+    if (attivo && (!document.hidden || stato === 'invio')) sincronizzaOra();
+  });
+  window.addEventListener('pageshow', e => { if (e.persisted) location.reload(); });
+  window.addEventListener('pagehide', () => { app.hidden = true; });
 
-  /* ── accesso ─────────────────────────────────────────── */
-  async function entra(email, password) {
-    const { error } = await sb.auth.signInWithPassword({ email, password });
-    return error?.message || null;
+  function esporta(dati) {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([JSON.stringify({ base, dati })], {type:'application/json'}));
+    a.download = 'cineteca-privata-' + Programmazione.oggi() + '.json';
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 5000);
   }
-
-  async function registra(email, password) {
-    const { data, error } = await sb.auth.signUp({ email, password });
-    if (error) return error.message;
-    if (!data.session) return 'Ti ho mandato una mail: confermala e poi accedi.';
-    return null;
+  // Nessun dato del vecchio browser passa automaticamente a chi accede per primo.
+  async function importa() {
+    if (ruolo !== 'titolare') return;
+    const flag = Store.chiave('importazione');
+    if (localStorage.getItem(flag)) return;
+    const copia = JSON.parse(localStorage.getItem('cineteca:v1') || 'null');
+    if (!copia?.movies) return;
+    messaggio.textContent = 'C’è una copia della vecchia Cineteca in questo browser. Se è tua, uniscila al cloud. Per ciascun film si conserva la modifica più recente. La copia precedente rimane intatta.';
+    el('importazione').hidden = false;
+    el('archivio').onclick = () => esporta(copia);
+    const accetta = await new Promise(resolve => {
+      el('unisci').onclick = () => resolve(true);
+      el('ignora').onclick = () => resolve(false);
+    });
+    el('importazione').hidden = true;
+    if (!attivo) return;
+    if (accetta) {
+      unisci(copia);
+      await sincronizzaOra();
+      if (stato !== 'collegato' || !attivo) throw Error('Importazione sospesa');
+    }
+    localStorage.setItem(flag,accetta ? 'unita' : 'ignorata');
   }
 
   async function esci() {
-    await sb.auth.signOut();
+    if (attivo && avviato) {
+      await sincronizzaOra();
+      if (attivo && stato !== 'collegato' &&
+        !confirm('Sincronizzazione non confermata. Esci conservando la copia in questo browser?')) return;
+    }
+    ferma('Chiusura della sessione.');
+    const {error} = await sb.auth.signOut({scope:'local'});
+    if (error) return blocca('Uscita non confermata. Riprova con la rete attiva.');
+    location.replace(url);
   }
+  account.innerHTML = '<strong></strong><div class="acc-azioni"><button class="btn btn-ghost" data-sessione="modifica">Modifica profilo</button><button class="btn btn-ghost" data-sessione="backup">Esporta dati</button><button class="btn btn-ghost" data-sessione="esci">Esci</button></div>';
+  document.querySelectorAll('[data-sessione]').forEach(btn => btn.onclick = () => {
+    if (btn.dataset.sessione === 'esci') return esci();
+    if (!attivo) return;
+    if (btn.dataset.sessione === 'backup') return esporta(Store.stato());
+    Profilo.apri(Store.profilo(), p => {
+      Store.salvaProfilo(p);
+      document.dispatchEvent(new Event('cineteca:aggiornato'));
+    }, () => {});
+  });
 
-  async function reimposta(email) {
-    const { error } = await sb.auth.resetPasswordForEmail(email, { redirectTo: location.href });
-    return error?.message || 'Ti ho mandato una mail per reimpostare la password.';
-  }
-
-  /* ── interfaccia ─────────────────────────────────────── */
-  const ETICHETTE = {
-    offline: 'Offline · sincronizzazione sospesa',
-    scollegato: 'Non sincronizzato',
-    collegato:  'Sincronizzato',
-    invio:      'Sincronizzo…',
-    errore:     'Errore di sincronia'
+  form.onsubmit = async e => {
+    e.preventDefault();
+    const bottone = form.querySelector('button');
+    bottone.disabled = true;
+    try {
+      const {error} = await sb.auth.signInWithOtp({email:el('email-invito').value.trim(),
+        options:{shouldCreateUser:false,emailRedirectTo:url}});
+      if (error?.status === 429) messaggio.textContent = 'Attendi un minuto prima di richiedere un altro link.';
+      else if (error && (!error.status || error.status >= 500)) throw error;
+      else messaggio.textContent = 'Se il tuo indirizzo è abilitato, riceverai un link. Aprilo nello stesso browser da cui lo hai richiesto.';
+    } catch { messaggio.textContent = 'Invio non riuscito. Controlla la connessione e riprova.'; }
+    finally { bottone.disabled = false; }
   };
-
-  let messaggio = '';
-  function segnala(nuovo, msg = '') {
-    stato = utente && offline() ? 'offline' : nuovo;
-    if (stato === 'collegato') ultima = new Date().toLocaleString('it-IT', {dateStyle:'short', timeStyle:'short'});
-    aggiornaLed();
-    messaggio = msg;
-    render();
+  async function entra(id) {
+    uid = id;
+    cambia.hidden = false;
+    form.hidden = true;
+    const accesso = await permesso();
+    if (!accesso || uid !== id) return;
+    ruolo = accesso.ruolo;
+    base = ruolo === 'titolare' ? accesso.base : {};
+    await Store.init(id,base);
+    if (uid !== id) return;
+    attivo = true;
+    await sincronizzaOra();
+    if (!attivo) return;
+    if (stato !== 'collegato') throw Error('Lettura non confermata');
+    await importa();
+    if (!attivo) return;
+    if (!Store.profilo()) {
+      const iniziale = ruolo === 'titolare' ? {sale:['uci-bicocca','the-space-vimercate','notorious-merlata','notorious-sesto']} : {};
+      const p = await new Promise(resolve => Profilo.apri(iniziale,resolve,() => resolve(null)));
+      if (!attivo) return;
+      if (!p) return esci();
+      Store.salvaProfilo(p);
+      await sincronizzaOra();
+    }
+    if (!attivo) return;
+    await avviaCineteca();
+    if (!attivo) return;
+    avviato = true;
+    segnala(stato);
+    porta.hidden = true;
+    app.hidden = app.inert = false;
   }
-
-  function render() {
-    if (!guscio) return;
-    const aperto = guscio.querySelector('[data-acc-pannello]:not([hidden])');
-    guscio.innerHTML = utente ? dentro() : fuori();
-    if (utente && aperto) guscio.querySelector('[data-acc-pannello]').hidden = false;
-  }
-
-  const dentro = () => `
-    <button class="acc-chip is-${stato}" data-acc="apri" title="${F.esc(utente.email)}">
-      <i class="acc-spia"></i>
-      <span>${F.esc(ETICHETTE[stato])}</span>
-    </button>
-    <div class="acc-pannello" hidden data-acc-pannello>
-      <p class="acc-titolo">${F.esc(ETICHETTE[stato])}</p>
-      <p class="acc-mail">${F.esc(utente.email)}</p>
-      ${messaggio ? `<p class="acc-errore">${F.esc(messaggio)}</p>` : ''}
-      <p class="acc-nota">Aggiunte, liste e voti si sincronizzano sui dispositivi collegati a questo account.</p>
-      <div class="acc-azioni">
-        <button class="btn btn-ghost" data-acc="scarica">Sincronizza ora</button>
-        <button class="btn btn-ghost" data-acc="esci">Esci</button>
-      </div>
-    </div>`;
-
-  const fuori = () => `
-    <button class="acc-chip is-scollegato" data-acc="apri">
-      <i class="acc-spia"></i><span class="acc-nome">Solo locale · Accedi</span>
-    </button>
-    <div class="acc-pannello" hidden data-acc-pannello>
-      <p class="acc-titolo">Sincronizza la libreria</p>
-      <p class="acc-nota">Senza accesso le aggiunte e i voti restano solo in questo browser.</p>
-      <label class="acc-campo"><span>Email</span><input type="email" data-acc-email autocomplete="email"></label>
-      <label class="acc-campo"><span>Password</span><input type="password" data-acc-pw autocomplete="current-password"></label>
-      ${messaggio ? `<p class="acc-errore">${F.esc(messaggio)}</p>` : ''}
-      <div class="acc-azioni">
-        <button class="btn btn-primary" data-acc="entra">Accedi</button>
-        <button class="btn btn-ghost" data-acc="registra">Crea account</button>
-      </div>
-      <button class="acc-link" data-acc="reimposta">Password dimenticata</button>
-    </div>`;
-
-  /* ── eventi ──────────────────────────────────────────── */
-  document.addEventListener('click', async e => {
-    const pannello = guscio?.querySelector('[data-acc-pannello]');
-    const b = e.target.closest('[data-acc]');
-
-    if (!b) {
-      if (pannello && !e.target.closest('#account')) pannello.hidden = true;
+  const callback = location.search.includes('code=') || location.hash.includes('error');
+  sb.auth.onAuthStateChange((evento, sessione) => {
+    const nuovo = sessione?.user?.id;
+    if (uid && nuovo !== uid) {
+      uid = null;
+      ferma('Sessione cambiata.');
+      location.replace(url);
       return;
     }
-
-    const email = () => guscio.querySelector('[data-acc-email]')?.value.trim() || '';
-    const pw    = () => guscio.querySelector('[data-acc-pw]')?.value || '';
-
-    switch (b.dataset.acc) {
-      case 'apri':
-        pannello.hidden = !pannello.hidden;
-        break;
-      case 'entra': {
-        const err = await entra(email(), pw());
-        if (err) segnala(stato, err);
-        break;
-      }
-      case 'registra': {
-        const err = await registra(email(), pw());
-        if (err) segnala(stato, err);
-        break;
-      }
-      case 'reimposta':
-        segnala(stato, await reimposta(email()));
-        break;
-      case 'scarica':
-        await scarica();
-        break;
-      case 'esci':
-        await esci();
-        break;
+    if (uid) return;
+    if (!nuovo) {
+      form.hidden = false;
+      messaggio.textContent = callback ? 'Link non valido o scaduto. Richiedine uno nuovo in questo browser.' :
+        'Solo su invito. Inserisci la tua email per ricevere un link personale, senza password.';
+      return;
     }
+    // Supabase rilascia il lock di autenticazione al termine del callback.
+    uid = nuovo;
+    setTimeout(() => {
+      if (uid === nuovo) entra(nuovo).catch(() => ferma('Impossibile verificare il profilo. Controlla la rete o contatta chi ti ha invitato.'));
+    }, 0);
   });
-
-  /* Ogni modifica locale parte verso il cloud, con un attimo di respiro
-     per non fare una chiamata per ogni stella premuta. */
-  Store.subscribe(() => { if (utente && !fusione) programmaInvio(); });
-
-  window.addEventListener('online', scarica);
-  document.addEventListener('visibilitychange', () => {
-    if (!document.hidden || timerPush) scarica();
-  });
-  sb.auth.onAuthStateChange((_evento, sessione) => {
-    if (utente?.id !== sessione?.user?.id) ultima = '';
-    utente = sessione?.user || null;
-    if (utente) { messaggio = ''; programmaInvio(); }
-    else { clearTimeout(timerPush); segnala('scollegato'); }
-  });
-
-  render();
-  return { disponibile: true, render, scarica };
 })();

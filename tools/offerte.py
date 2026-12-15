@@ -100,7 +100,7 @@ def main():
     uscite = json.loads((DATA / 'uscite.json').read_text())
     oggi = dt.date.today().isoformat()
     indice = {str(m['tmdbId']): m for m in uscite + films
-              if m.get('tmdbId') and m.get('lista') != 'visto' and (m.get('release') or '') <= oggi}
+              if m.get('tmdbId') and (m.get('release') or '') <= oggi}
     with concurrent.futures.ThreadPoolExecutor(2) as pool:
         risultati = pool.map(aggiorna, [(m, precedenti.get(k, {})) for k, m in indice.items()])
         out = {k: v for k, v in risultati if v}

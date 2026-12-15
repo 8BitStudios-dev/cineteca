@@ -76,12 +76,6 @@
       "tmdbVotes": 6799,
       "popularity": 8.9303,
       "trailer": "https://www.youtube.com/watch?v=4b52A3sKz-I",
-      "fonte": "avventura: il tuo terreno",
-      "categoria": "il tuo genere",
-      "perche": "avventura: il tuo terreno",
-      "motivi": [
-        "avventura: il tuo terreno"
-      ],
       "proposto": "2026-12-15"
     }
   ],
@@ -429,23 +423,5 @@
     "1439930": "2026-09-18",
     "1560520": "2026-09-17",
     "1765072": "2026-12-11"
-  },
-  "persone": {
-    "Denis Villeneuve": 137427,
-    "David Frankel": 5065,
-    "Anne Hathaway": 1813,
-    "Emily Blunt": 5081,
-    "Colin Trevorrow": 930707,
-    "Javier Bardem": 3810,
-    "Christopher Nolan": 525,
-    "Chris Pratt": 73457,
-    "Ryan Gosling": 30614,
-    "Timothée Chalamet": 1190668,
-    "Paul Mescal": 2326151,
-    "Curry Barker": 2381985,
-    "Joseph Kosinski": 86270,
-    "James Cameron": 2710,
-    "Chloé Zhao": 1395183,
-    "Bryce Dallas Howard": 18997
   }
 }

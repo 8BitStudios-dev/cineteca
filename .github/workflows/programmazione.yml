@@ -24,6 +24,7 @@ jobs:
         run: |
           if git diff --quiet -- data/programmazione.json; then exit 0; fi
           node tools/versione.mjs
+          node tools/catalogo.test.mjs
           git add data/programmazione.json index.html sw.js
           git config user.name "Cineteca bot"
           git config user.email "actions@github.com"

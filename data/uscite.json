@@ -1722,7 +1722,7 @@
     "originalTitle": "Avengers: Doomsday",
     "release": "2026-12-16",
     "releaseFonte": "IT",
-    "suggeribile": false,
+    "suggeribile": true,
     "countries": [
       "USA"
     ],
@@ -1874,7 +1874,7 @@
     "originalTitle": "Mary Anning, chasseuse de fossiles",
     "release": "2026-12-17",
     "releaseFonte": "IT",
-    "suggeribile": false,
+    "suggeribile": true,
     "countries": [
       "Switzerland",
       "Belgium"

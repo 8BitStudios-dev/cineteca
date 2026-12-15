@@ -1,37 +1,5 @@
 {
   "preparato": "2026-12-15T07:01:34.341Z",
-  "gusti": {
-    "generi": [
-      "Avventura",
-      "Dramma",
-      "Fantascienza",
-      "Thriller"
-    ],
-    "registi": [
-      "Denis Villeneuve",
-      "Christopher Nolan",
-      "Joseph Kosinski",
-      "Colin Trevorrow",
-      "James Cameron",
-      "Chloé Zhao",
-      "David Frankel",
-      "Curry Barker",
-      "Kane Parsons",
-      "Steven Spielberg"
-    ],
-    "attori": [
-      "Timothée Chalamet",
-      "Chris Pratt",
-      "Emily Blunt",
-      "Ryan Gosling",
-      "Javier Bardem",
-      "Bryce Dallas Howard",
-      "Paul Mescal",
-      "Anne Hathaway",
-      "Matt Damon",
-      "Tom Holland"
-    ]
-  },
   "articoli": [
     {
       "link": "https://variety.com/2026/film/news/chris-evans-chris-hemsworth-avengers-doomsday-set-privileges-1236974896/",
@@ -45,8 +13,7 @@
         "Avengers: Doomsday",
         "Chris Evans",
         "Chris Hemsworth"
-      ],
-      "radar": "fantascienza e avventura: il tuo terreno"
+      ]
     },
     {
       "link": "https://variety.com/gallery/avengers-doomsday-premiere-photos-robert-downey-jr-chris-evans/",
@@ -62,8 +29,7 @@
         "Robert Downey Jr.",
         "Pedro Pascal",
         "Chris Evans"
-      ],
-      "radar": "fantascienza e avventura: il tuo terreno"
+      ]
     },
     {
       "link": "https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793/",
@@ -76,8 +42,7 @@
       "soggetti": [
         "Avengers: Doomsday",
         "Robert Downey Jr."
-      ],
-      "radar": "fantascienza e avventura: il tuo terreno"
+      ]
     },
     {
       "link": "https://www.slashfilm.com/2345493/zero-ad-the-birth-of-christ-top-box-office-spot-the-hunger-games/",
@@ -88,9 +53,8 @@
       "sommario": "The Hunger Games: Sunrise on the Reaping lost its box office crown over the weekend as a new contender stepped up and earned more money domestically.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Hunger Games - L'alba sulla mietitura (in libreria)"
-      ],
-      "radar": null
+        "Hunger Games - L'alba sulla mietitura"
+      ]
     },
     {
       "link": "https://deadline.com/video/danny-boyle-video-interview-ink-oscars/",
@@ -102,8 +66,7 @@
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
         "Danny Boyle"
-      ],
-      "radar": "regia di Danny Boyle, di cui hai visto un film"
+      ]
     },
     {
       "link": "https://variety.com/2026/film/news/marvel-patrick-stewart-tribute-avengers-doomsday-premiere-1236974223/",
@@ -115,8 +78,7 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Avengers: Doomsday"
-      ],
-      "radar": "fantascienza e avventura: il tuo terreno"
+      ]
     },
     {
       "link": "https://deadline.com/2026/12/marvel-tribute-patrick-stewart-avengers-doomsday-movie-release-1237250439/",
@@ -128,8 +90,7 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Avengers: Doomsday"
-      ],
-      "radar": "fantascienza e avventura: il tuo terreno"
+      ]
     },
     {
       "link": "https://deadline.com/gallery/clone-avengers-doomsday-los-angeles-premiere-photos-marvel/",
@@ -144,8 +105,7 @@
         "Florence Pugh",
         "Robert Downey Jr.",
         "Pedro Pascal"
-      ],
-      "radar": "fantascienza e avventura: il tuo terreno"
+      ]
     },
     {
       "link": "https://variety.com/2026/film/news/avengers-director-joe-russo-martin-scorsese-marvel-movie-criticisms-1236974404/",
@@ -157,8 +117,7 @@
       "sezioneProvvisoria": "curiosita",
       "soggetti": [
         "Avengers: Doomsday"
-      ],
-      "radar": "fantascienza e avventura: il tuo terreno"
+      ]
     },
     {
       "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-first-reactions-1236776874/",
@@ -170,8 +129,7 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Avengers: Doomsday"
-      ],
-      "radar": "fantascienza e avventura: il tuo terreno"
+      ]
     },
     {
       "link": "https://variety.com/2026/film/news/jesse-eisenberg-julianne-moore-scared-the-debut-script-1236974899/",
@@ -183,8 +141,7 @@
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
         "The Debut - La grande occasione"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://www.slashfilm.com/2337949/top-gun-glen-powell-fighter-pilot-movie-marvel-actor-jonathan-majors-devotion/",
@@ -195,9 +152,8 @@
       "sommario": "Glen Powell soared the skies with box office hit Top Gun: Maverick in 2022, but that same year he starred in another fighter pilot drama that flopped.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Top Gun: Maverick (in libreria, visto)"
-      ],
-      "radar": null
+        "Top Gun: Maverick"
+      ]
     },
     {
       "link": "https://www.slashfilm.com/2345756/avengers-doomsday-directors-cillian-murphy-doctor-doom/",
@@ -209,8 +165,7 @@
       "sezioneProvvisoria": "curiosita",
       "soggetti": [
         "Avengers: Doomsday"
-      ],
-      "radar": "fantascienza e avventura: il tuo terreno"
+      ]
     },
     {
       "link": "https://www.slashfilm.com/2345500/steve-rogers-no-superhero-suit-avengers-doomsday-explained/",
@@ -223,8 +178,7 @@
       "soggetti": [
         "Avengers: Doomsday",
         "Chris Evans"
-      ],
-      "radar": "fantascienza e avventura: il tuo terreno"
+      ]
     },
     {
       "link": "https://www.slashfilm.com/2345453/the-lord-of-the-rings-the-hunt-for-gollum-trailer-jamie-dornan-aragorn/",
@@ -236,8 +190,7 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Anya Taylor-Joy"
-      ],
-      "radar": "c'è Anya Taylor-Joy, che hai visto 2 volte"
+      ]
     },
     {
       "link": "https://variety.com/2026/film/news/christopher-nolan-bans-politics-movies-1236973829/",
@@ -249,8 +202,7 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Christopher Nolan"
-      ],
-      "radar": "regia di Christopher Nolan, di cui hai visto 2 film"
+      ]
     },
     {
       "link": "https://www.slashfilm.com/2337701/dune-part-three-best-format-watch-not-imax/",
@@ -261,9 +213,8 @@
       "sommario": "IMAX is a great way to go when it comes to seeing Dune: Part Three in theaters. However, if that's not an option, there's another, equally immersive format.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Dune - Parte tre (in libreria)"
-      ],
-      "radar": null
+        "Dune - Parte tre"
+      ]
     },
     {
       "link": "https://deadline.com/2026/12/wga-ineligible-screenplays-wild-horse-nine-i-play-rocky-1237249835/",
@@ -276,8 +227,7 @@
       "soggetti": [
         "La bola negra",
         "Rocky sono io"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://deadline.com/2026/12/the-odyssey-read-christopher-nolan-screenplay-1237249507/",
@@ -289,8 +239,7 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Christopher Nolan"
-      ],
-      "radar": "regia di Christopher Nolan, di cui hai visto 2 film"
+      ]
     },
     {
       "link": "https://www.slashfilm.com/2343938/scarlett-johansson-christmas-movie-sequel-home-alone-3-role/",
@@ -302,8 +251,7 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Scarlett Johansson"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://www.hollywoodreporter.com/movies/movie-news/spider-verse-star-shameik-moore-signs-with-iag-untitled-1236776220/",
@@ -314,9 +262,8 @@
       "sommario": "He'll wrap the role of Mile Morales with next year's 'Beyond the Spider-Verse.'",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Spider-Man: Brand New Day (in libreria)"
-      ],
-      "radar": null
+        "Spider-Man: Brand New Day"
+      ]
     },
     {
       "link": "https://variety.com/2026/film/news/shah-rukh-khan-king-trailer-1236974926/",
@@ -326,8 +273,7 @@
       "titolo": "Shah Rukh Khan Unveils Action Packed Trailer for ‘King’",
       "sommario": "Shah Rukh Khan has released the first trailer for “King,” Siddharth Anand’s action thriller that pairs the Bollywood superstar with his daughter Suhana Khan, nine days before the film opens in cinemas worldwide on Dec. 24. The trailer, which went live Tuesday, is action packed, replete with bone-crunching fights and ex",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://deadline.com/2026/12/artists-equity-partnership-cine-vaquero-films-1237249821/",
@@ -339,8 +285,7 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Matt Damon"
-      ],
-      "radar": "c'è Matt Damon, che hai visto 2 volte"
+      ]
     },
     {
       "link": "https://deadline.com/2026/12/gore-verbinski-the-saint-paramount-1237249763/",
@@ -350,8 +295,7 @@
       "titolo": "Gore Verbinski Set To Direct New Take On ‘The Saint’ For Paramount",
       "sommario": "EXCLUSIVE: We can tell you that Oscar winner Gore Verbinski is attached to direct an entirely new take on The Saint for Paramount, based on a pitch the Rango and Pirates of the Caribbean filmmaker brought to the studio. Patrick Aison, who wrote Prey and Predator: Badlands, will pen the screenplay. Producers are Lorenzo",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.hollywoodreporter.com/movies/movie-news/zendaya-ongoing-battle-tom-holland-costumes-1236776872/",
@@ -362,12 +306,11 @@
       "sommario": "And it has to do with their costumes, 'Spider-Man' and 'Dune,' specifically.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Dune - Parte tre (in libreria)",
-        "Spider-Man: Brand New Day (in libreria)",
+        "Dune - Parte tre",
+        "Spider-Man: Brand New Day",
         "Tom Holland",
         "Zendaya"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://www.slashfilm.com/2343885/star-trek-creator-gene-roddenberry-theory-cast-stay-close/",
@@ -377,8 +320,7 @@
       "titolo": "Star Trek Creator Gene Roddenberry Had A Theory About Why The Cast Stayed Close",
       "sommario": "Years after the original Star Trek series went off the air, creator Gene Roddenberry reflected on why he thought the cast had stayed so close.",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.slashfilm.com/2345763/chris-evans-mckenna-grace-drama-gifted-streaming-netflix/",
@@ -391,8 +333,7 @@
       "soggetti": [
         "Mckenna Grace",
         "Chris Evans"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://www.hollywoodreporter.com/lists/oscar-predictions-2027-feinberg-forecast-ahead-christmas/",
@@ -402,8 +343,7 @@
       "titolo": "Oscar Predictions via Feinberg Forecast: Scott’s Updated Picks Ahead of Christmas Break",
       "sommario": "The Hollywood Reporter's executive editor of awards coverage updates his picks for all 24 categories.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.hollywoodreporter.com/movies/movie-news/gore-verbinski-to-direct-the-saint-reboot-paramount-1236776130/",
@@ -413,8 +353,7 @@
       "titolo": "Gore Verbinski to Direct ‘The Saint’ Reboot at Paramount",
       "sommario": "Patrick Aison is writing the script for the film, based on the classic novels about a \"debonair gentleman crook.\"",
       "sezioneProvvisoria": "passato",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.slashfilm.com/2342196/hollywood-2026-box-office-lessons/",
@@ -424,8 +363,7 @@
       "titolo": "5 Biggest Lessons Hollywood Learned From The 2026 Box Office",
       "sommario": "2026 will be the first year of the 2020s where the domestic box office tops $10 billion. What can we learn from all of this?",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.slashfilm.com/2345101/sandra-bullock-nicole-kidman-fantasy-movie-practical-magic-2-streaming-hbo-max/",
@@ -437,8 +375,7 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Nicole Kidman"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://www.slashfilm.com/2344846/cameron-diaz-action-comedy-bad-day-streaming-netflix/",
@@ -450,8 +387,7 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Cameron Diaz"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://deadline.com/2026/12/snoop-dogg-lenny-s-savage-lands-executive-producers-1237249690/",
@@ -461,8 +397,7 @@
       "titolo": "Snoop Dogg & Roc Nation’s Lenny S. Join South Florida-Set Hip-Hop Feature ‘Savage Lands’ As Executive Producers",
       "sommario": "EXCLUSIVE: Snoop Dogg and Roc Nation executive Lenny “Lenny S.” Santiago have joined Savage Lands, a South Florida-set feature about hip-hop culture, as executive producers. The film’s synopsis reads: Savage Lands follows a volatile young rapper and an aspiring filmmaker as they force their way through South Florida’s ",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://deadline.com/2026/12/les-arcs-industry-village-2026-winners-mikko-myllylahti-1237249737/",
@@ -472,8 +407,7 @@
       "titolo": "Les Arcs Industry Village Winners: Mikko Myllylahti’s ‘Mystery Of The Autumn Killer’ Scoops Top Development Prize",
       "sommario": "Finnish director Mikko Myllylahti’s upcoming thriller Mystery Of The Autumn Killer has clinched one of the top prizes at the Les Arcs Industry Village, the €20,000 Eurimages Coproduction Development Award. The film, which is Myllylahti’s second feature after 2022 Cannes Critics’ Week-selected The Woodcutter Story, is b",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.slashfilm.com/2341375/doctor-doom-iron-man-connection-explained/",
@@ -485,8 +419,7 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Robert Downey Jr."
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://www.hollywoodreporter.com/movies/movie-news/inde-navarrette-paul-feig-lionsgate-pretend-film-1236776036/",
@@ -496,8 +429,7 @@
       "titolo": "Inde Navarrette to Star in ‘Pretend’ Film Adaptation For Paul Feig, Lionsgate",
       "sommario": "Laura Fischer will produce the Temple Fury book-to-film project alongside Feig through their Pretty Dangerous Pictures banner.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://movieplayer.it/news/avengers-doomsday-magneto-sfida-dottor-destino-nuovo-video_172446/",
@@ -509,8 +441,7 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Avengers: Doomsday"
-      ],
-      "radar": "fantascienza e avventura: il tuo terreno"
+      ]
     },
     {
       "link": "https://www.everyeye.it/notizie/fortnite-accoglie-doctor-doom-regala-teaser-esclusivo-avengers-doomsday-916722.html",
@@ -522,8 +453,7 @@
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
         "Avengers: Doomsday"
-      ],
-      "radar": "fantascienza e avventura: il tuo terreno"
+      ]
     },
     {
       "link": "https://www.cineblog.it/post/resident-evil-requiem-espansione-data",
@@ -534,9 +464,8 @@
       "sommario": "Capcom annuncia l'espansione Echoes of Spencer per Resident Evil Requiem con uscita il 19 marzo 2027, oltre a crossover e roadmap del franchise.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Resident Evil (in libreria)"
-      ],
-      "radar": null
+        "Resident Evil"
+      ]
     },
     {
       "link": "https://www.cineblog.it/post/fine-oak-street-blu-ray-4k-uhd",
@@ -547,10 +476,9 @@
       "sommario": "La fine di Oak Street con Anne Hathaway arriva in Blu-ray, 4K UHD e Steelbook dal 3 novembre 2026. Thriller di David Robert Mitchell disponibile in edizione limitata.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "La Fine di Oak Street (in libreria)",
+        "La Fine di Oak Street",
         "Anne Hathaway"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://movieplayer.it/news/avengers-doomsday-fratelli-russo-facile-affrontare-morti-personaggi_172450/",
@@ -562,8 +490,7 @@
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
         "Avengers: Doomsday"
-      ],
-      "radar": "fantascienza e avventura: il tuo terreno"
+      ]
     },
     {
       "link": "https://movieplayer.it/news/resident-evil-video-dietro-quinte-mostra-inquietanti-creature_172449/",
@@ -574,10 +501,9 @@
       "sommario": "La sequenza ambientata nel reparto maternità nascondeva un lavoro sugli effetti pratici molto più articolato di quanto si sia visto sullo schermo. Tra le immagini più disturbanti del nuovo Resident Evil di Zach Cregger ce n'è una che dura pochissimo, ma lascia intuire quanto sarebbe potuta diventare terrificante. Duran",
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
-        "Resident Evil (in libreria)",
+        "Resident Evil",
         "Zach Cregger"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://movieplayer.it/news/werwulf-aaron-taylor-johnson-robert-eggers-rimpicciolirmi-testicoli_172447/",
@@ -588,9 +514,8 @@
       "sommario": "Durante un'intervista al Jimmy Kimmel Live!, l'attore ha svelato un curioso retroscena delle riprese del nuovo horror: dopo una scena di nudo integrale, il regista gli avrebbe proposto di intervenire digitalmente sulle sue parti intime perché troppo visibili nell'inquadratura. Robert Eggers non ha mai avuto particolare",
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
-        "Werwulf (in libreria)"
-      ],
-      "radar": null
+        "Werwulf"
+      ]
     },
     {
       "link": "https://www.everyeye.it/notizie/quando-uscira-remake-resident-evil-zero-ultime-indiscrezioni-noto-leaker-916785.html",
@@ -601,9 +526,8 @@
       "sommario": "Il leaker Dusk Golem condivide delle interessanti voci di corridoio in merito all'attuale stadio di sviluppo del remake di Resident Evil Zero Le scene dello spaventoso trailer di Resident Evil Veronica continuano a riecheggiare nella mente dei fan della serie, ma in tanti si chiedono quali saranno i prossimi progetti l",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Resident Evil (in libreria)"
-      ],
-      "radar": null
+        "Resident Evil"
+      ]
     },
     {
       "link": "https://www.screenweek.it/dune-parte-tre-la-trilogia-si-chiude-con-uno-spettacolo-greve-e-monumentale/",
@@ -614,11 +538,10 @@
       "sommario": "Denis Villeneuve è costretto a mediare tra la sua autorialità e le esigenze di Hollywood, esplorando le implicazioni storiche della personalizzazione del potere.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Dune - Parte tre (in libreria)",
-        "Dune (in libreria, visto)",
+        "Dune - Parte tre",
+        "Dune",
         "Denis Villeneuve"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://www.badtaste.it/articoli/giuliano-taviani-e-carmelo-travia-firmano-la-colonna-sonora-di-nella-gioia-e-nel-dolore-di-ozpetek",
@@ -630,8 +553,7 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Nella gioia e nel dolore"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://www.cineblog.it/post/game-awards-2026-capcom-ace-attorney-tifa",
@@ -642,9 +564,8 @@
       "sommario": "Capcom sorprende ai Game Awards 2026 con un nuovo Ace Attorney e l'arrivo di Tifa in Street Fighter 6 il 26 gennaio. Scopri tutti gli annunci.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Street Fighter (in libreria)"
-      ],
-      "radar": null
+        "Street Fighter"
+      ]
     },
     {
       "link": "https://www.badtaste.it/articoli/il-signore-degli-anelli-caccia-a-gollum-il-primo-trailer-svela-lerede-dellaragorn-di-viggo-mortensen",
@@ -654,8 +575,7 @@
       "titolo": "Il Signore degli Anelli: Caccia a Gollum, il primo trailer svela l’erede dell’Aragorn di Viggo Mortensen",
       "sommario": "Il primo trailer de Il Signore degli Anelli: La caccia a Gollum svela Jamie Dornan nei panni di Aragorn, il personaggio reso immortale da Viggo Mortensen nella trilogia di Peter Jackson.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://movieplayer.it/news/megan-fox-michele-morrone-insieme-divano-primo-teaaser-corto-erotico_172445/",
@@ -665,8 +585,7 @@
       "titolo": "Megan Fox e Michele Morrone insieme sul divano infiammano il primo teaser del corto erotico",
       "sommario": "Dopo Subservience, i due attori tornano a condividere lo schermo in un cortometraggio diretto da Cibelle Levi: Fox ha anticipato il progetto su Instagram con una breve clip che li mostra seduti uno accanto all'altra, non propriamente a guardare la televisione. Megan Fox e Michele Morrone tornano a fare coppia sullo sch",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/articoli/robert-downey-jr-il-no-a-marvel-su-iron-man-quella-frase-su-tony-stark-che-cambio-tutto-nel-film",
@@ -678,8 +597,7 @@
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
         "Robert Downey Jr."
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://www.screenweek.it/il-signore-degli-anelli-la-caccia-a-gollum-il-teaser-trailer-del-film-di-andy-serkis/",
@@ -689,8 +607,7 @@
       "titolo": "Il Signore degli Anelli - La caccia a Gollum, il teaser trailer del film di Andy Serkis",
       "sommario": "Elijah Wood racconta il film al CCXP di San Paolo: \"Un'immersione più profonda nella psiche di Gollum\". Al cinema a dicembre 2027",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://movieplayer.it/news/denis-villeneuve-non-paura-dirigere-nuovo-james-bond-libero_172443/",
@@ -701,11 +618,10 @@
       "sommario": "Dopo aver concluso il lavoro sulla trilogia di Dune, il regista canadese si prepara a raccogliere l'eredità di Daniel Craig e a guidare Robert Pattinson nella prossima avventura di 007. Denis Villeneuve non vuole sentirsi schiacciato dal peso di James Bond. Anzi, è proprio la sensazione di libertà maturata lavorando a ",
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
-        "Dune (in libreria, visto)",
+        "Dune",
         "Denis Villeneuve",
         "Robert Pattinson"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://movieplayer.it/news/quentin-tarantino-attacca-divi-hollywood-oggi-impossibile-veri-uomini_172442/",
@@ -717,8 +633,7 @@
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
         "Quentin Tarantino"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://www.cineblog.it/post/signore-anelli-legolas-videogioco-crystal-dynamics",
@@ -730,8 +645,7 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Il Signore degli Anelli - La caccia a Gollum"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://www.cineblog.it/post/laceno-oro-film-festival-51-shanghai-daughter",
@@ -741,8 +655,7 @@
       "titolo": "Laceno d’Oro 51, Shanghai Daughter trionfa al festival irpino",
       "sommario": "La 51ª edizione del Laceno d'Oro Film Festival si conclude il 13 dicembre 2026. Shanghai Daughter trionfa tra 8 lungometraggi in concorso.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.cineblog.it/post/paper-tiger-film-scorsese-james-gray",
@@ -752,8 +665,7 @@
       "titolo": "Scorsese celebra James Gray: Paper Tiger trionfa a Cannes tra i maestri del cinema contemporaneo",
       "sommario": "Paper Tiger, il crime-thriller di James Gray presentato a Cannes 2026, conquista Martin Scorsese che lo definisce un'opera di vera maestria con cast stellare.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.cineblog.it/post/ace-attorney-next-chapter-game-awards-2026",
@@ -763,8 +675,7 @@
       "titolo": "Capcom annuncia Ace Attorney: Next Chapter ai The Game Awards 2026",
       "sommario": "Capcom ha rivelato ufficialmente Ace Attorney: Next Chapter durante i The Game Awards 2026, con Shu Takumi come direttore e Phoenix Wright protagonista.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/articoli/quentin-tarantino-celebra-i-divi-della-vecchia-hollywood-e-lancia-una-provocazione-non-ci-sono-piu-uomini-cosi",
@@ -776,8 +687,7 @@
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
         "Quentin Tarantino"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://www.badtaste.it/articoli/merv-spiegazione-del-finale-il-cane-muore-la-verita-sul-destino-del-cucciolo-di-russ-e-anna",
@@ -787,8 +697,7 @@
       "titolo": "Merv, spiegazione del finale, il cane muore? La verità sul destino del cucciolo di Russ e Anna",
       "sommario": "Merv, spiegazione del finale: il cane muore davvero? Ecco cosa succede a Merv nella scena più intensa del film e quale sarà il suo destino.",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/articoli/la-legge-dei-piu-forti-come-finisce-il-film-con-naomie-harris-la-verita-su-malone-e-il-futuro-di-alicia",
@@ -798,8 +707,7 @@
       "titolo": "La legge dei più forti, come finisce il film con Naomie Harris: la verità su Malone e il futuro di Alicia",
       "sommario": "La legge dei più forti, come finisce il film con Naomie Harris? Il finale svela il destino di Alicia, il ruolo di Mouse e l'arresto di Malone.",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/recensioni/i-swear-la-recensione-ritrovare-una-voce-per-abitare-il-mondo",
@@ -809,8 +717,7 @@
       "titolo": "I Swear, la recensione: ritrovare una voce per abitare il mondo",
       "sommario": "Il film su John Davidson arriva nei cinema italiani e porta con sé una forza espressiva davvero peculiare. Ecco le nostre considerazioni su I Swear.",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.cineblog.it/post/gta-vi-game-awards-2026-otto-premi",
@@ -820,8 +727,7 @@
       "titolo": "Grand Theft Auto VI domina i The Game Awards 2026 con otto premi, nuovo record per i videogiochi",
       "sommario": "Grand Theft Auto VI trionfa ai The Game Awards 2026 conquistando otto premi e stabilendo un record nella storia della manifestazione.",
       "sezioneProvvisoria": "curiosita",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.everyeye.it/notizie/cosa-aspettiamo-signore-anelli-legolas-vogliamo-nemesis-system-916629.html",
@@ -833,8 +739,7 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Il Signore degli Anelli - La caccia a Gollum"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://www.everyeye.it/notizie/the-witcher-4-personaggio-interpreta-travis-fimmel-916637.html",
@@ -844,8 +749,7 @@
       "titolo": "The Witcher 4: quale personaggio interpreta Travis Fimmel?",
       "sommario": "Scopriamo i primi dettagli sul personaggio interpretato da Travis Fimmel in The Witcher 4, tra i protagonisti del nuovo trailer. C'è un motivo per cui la presentazione di The Witcher 4 sul palco dei Game Awards 2026 ha avuto un successo pazzesco: al presenza di tanti volti noti nel cast. Lo spettacolare trailer mostrat",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.cineblog.it/post/cinema-pellicola-libro-risuleo",
@@ -855,8 +759,7 @@
       "titolo": "Fulvio Risuleo racconta i cineasti che scelgono ancora la pellicola",
       "sommario": "Fulvio Risuleo presenta 'Il cinema in metri', un volume di conversazioni con 14 cineasti italiani che scelgono ancora la pellicola nel digitale contemporaneo.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.cineblog.it/post/commedia-italiana-cinema-bianco-nero",
@@ -866,8 +769,7 @@
       "titolo": "Bianco e Nero celebra la commedia italiana e i nuovi autori del cinema contemporaneo in due volumi",
       "sommario": "Bianco e Nero pubblica due volumi sulla commedia italiana cinema e i nuovi autori dal 2000 al 2025. Un'analisi critica di venticinque anni di cinema italiano.",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.cineblog.it/post/guerrilha-asfalto-edgar-pera",
@@ -877,8 +779,7 @@
       "titolo": "Guerrilha nel cemento di Edgar Pêra: l’ibrido punk tra intelligenza artificiale e documentario nel cinema portoghese",
       "sommario": "Guerrilha no Asfalto di Edgar Pêra fonde intelligenza artificiale, documentario e autobiografia in un ibrido radicale presentato a Locarno 2026 e Doclisboa.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.cineblog.it/post/documentario-liberta-iran-all-my-sisters-ridf",
@@ -888,8 +789,7 @@
       "titolo": "All my Sisters di Massoud Bakhshi trionfa al RIDF 2026: il documentario sulla libertà in Iran",
       "sommario": "All My Sisters di Massoud Bakhshi vince il Rome International Documentary Film Festival 2026. Un documentario sulla libertà di tre sorelle a Teheran attraverso 18 anni di",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.cineblog.it/post/festival-cortometraggi-roma-molo-2026",
@@ -899,8 +799,7 @@
       "titolo": "Molo Film Fest 2026, la settima edizione consolida Roma come laboratorio del cortometraggio contemporaneo",
       "sommario": "Il Molo Film Fest 2026 chiude la settima edizione a Roma confermando il ruolo della città come laboratorio del cortometraggio indipendente, con ingresso libero e competiz",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.cineblog.it/post/the-witcher-4-cast-travis-fimmel",
@@ -910,8 +809,7 @@
       "titolo": "Travis Fimmel entra in The Witcher 4: il nuovo Geralt dopo l’addio di Cavill",
       "sommario": "Travis Fimmel entra nel cast di The Witcher 4 nel ruolo di Zayin, un witcher della Scuola del Grifone. Scopri gli altri attori annunciati per il gioco.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.cineblog.it/post/adattamenti-letterari-cinema-criteri-richman",
@@ -921,8 +819,7 @@
       "titolo": "Jason Richman spiega come si sceglie un romanzo da adattare: il peso dei fan e il calcolo dei numeri",
       "sommario": "Jason Richman di UTA spiega come funziona il mercato degli adattamenti letterari cinema, dal ruolo del fandom alle vendite editoriali fino alla scelta dei romanzi per Hol",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/articoli/james-bond-robert-pattinson-parla-del-suo-futuro-da-007-e-ammette-non-mi-sembra-ancora-reale",
@@ -934,8 +831,7 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Robert Pattinson"
-      ],
-      "radar": "c'è Robert Pattinson, che hai visto 2 volte"
+      ]
     },
     {
       "link": "https://movieplayer.it/news/iron-man-gwyneth-paltrow-robert-downey-jr-strappava-sceneggiatura_172390/",
@@ -947,8 +843,7 @@
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
         "Robert Downey Jr."
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://movieplayer.it/news/madre-pensava-fossi-diavolo-collegamento-jennifer-lawrence-gesu_172389/",
@@ -960,8 +855,7 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Jennifer Lawrence"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://movieplayer.it/news/avengers-doomsday-fratelli-russo-non-vogliono-spoiler-segreti-pubblico_172378/",
@@ -973,8 +867,7 @@
       "sezioneProvvisoria": "curiosita",
       "soggetti": [
         "Avengers: Doomsday"
-      ],
-      "radar": "fantascienza e avventura: il tuo terreno"
+      ]
     },
     {
       "link": "https://www.badtaste.it/articoli/sei-mai-stata-sulla-luna-dove-e-stato-girato-il-film-con-raoul-bova-non-tutte-le-scene-sono-in-puglia",
@@ -984,8 +877,7 @@
       "titolo": "Sei mai stata sulla luna?, dove è stato girato il film con Raoul Bova: non tutte le scene sono in Puglia",
       "sommario": "Scopri dove è stato girato Sei mai stata sulla luna? con Raoul Bova: dalla vera Masseria Lupoli alle altre location tra Puglia, Milano, Roma e Parigi.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/recensioni/il-corsetto-la-recensione-una-gabbia-di-ferro-per-liberare-il-proprio-spirito",
@@ -995,8 +887,7 @@
       "titolo": "Il corsetto, la recensione: una gabbia di ferro per liberare il proprio spirito",
       "sommario": "Il corsetto di Louis Clichy, ex animatore Pixar, racconta gli anni '80 rurali francesi con grazia e verità: tra i migliori film del 2026",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/recensioni/puella-magi-madoka-magica-il-risveglio-di-walpurgis-la-recensione-di-santi-e-demoni",
@@ -1006,8 +897,7 @@
       "titolo": "Puella Magi Madoka Magica - Il risveglio di Walpurgis, la recensione: di Santi e demoni",
       "sommario": "Il film che riprende l'opera del Magica Quartet è una perla visiva: non convince fino in fondo con la sua gestione narrativa, ma continua ad affascinare mostrando tutto il suo potenziale.",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.everyeye.it/notizie/warrants-annunciato-tga-spin-off-single-player-ready-or-not-916238.html",
@@ -1017,8 +907,7 @@
       "titolo": "Warrants: annunciato ai TGA il nuovo spin-off single player di Ready or Not",
       "sommario": "Ai The Game Awards 2026 abbiamo scoperto Warrants: A Ready or Not Story, lo spin-off single player del noto sparatutto. Fra le sorprese dei The Game Awards 2026 c'è sicuramente Warrants: A Ready or Not Story , un gioco ambientato nello stesso universo del noto sparatutto tattico in prima persona, ma con un'impostazione",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.everyeye.it/notizie/lords-of-the-fallen-2-tga-draghi-sangue-azione-trailer-svela-data-uscita-916235.html",
@@ -1028,8 +917,7 @@
       "titolo": "Lords of the Fallen 2 ai TGA: draghi, sangue e azione nel trailer che svela la nuova data d'uscita",
       "sommario": "Il trailr di Lords of the Fallen 2 mostrato ai The Game Awards 2026 fissa la data d'uscita e svela i bonus delle varie edizioni. Come ampiamente anticipato, anche Lords of the Fallen 2 è stato fra i protagonisti dei TGA di questa notte, dov'è tornato a mostrarsi con un breve ma intenso trailer che svela edizioni e data",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.everyeye.it/notizie/atomic-heart-the-cube-mostra-esplosivo-trailer-tga-2026-916231.html",
@@ -1039,8 +927,7 @@
       "titolo": "Atomic Heart The CUBE si mostra in un esplosivo trailer ai TGA 2026",
       "sommario": "Ai The Game Awards 2026 abbiamo visto di nuovo in azione anche Atomic Heart The CUBE, lo sparatutto che strizza l'occhio a Destiny. Se già nei vecchi trailer si ipotizzava che Atomic Heart The CUBE potesse davvero essere un potenziale erede di Destiny 2 , il trailer mostrato in occasione della cerimonia dei Game Awards",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.everyeye.it/notizie/kingdom-hearts-4-casa-fantasmi-zootropolis-trailer-tga-916228.html",
@@ -1050,8 +937,7 @@
       "titolo": "Kingdom Hearts 4: La casa dei fantasmi e Zootropolis nel nuovo trailer dei TGA",
       "sommario": "Square Enix torna a mostrare Kingdom Hearts 4 ai The Game Awards 2026 con due nuovi mondi Disney e la conferma della finestra di lancio. Il viaggio di Sora tra i mondi Disney si arricchisce di nuove destinazioni. Nel corso dei The Game Awards 2026 , Square Enix ha presentato un nuovo trailer di Kingdom Hearts 4 , mostr",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.everyeye.it/notizie/the-witcher-4-ciri-torna-combattere-trailer-tga-uscita-confermata-2028-916226.html",
@@ -1061,8 +947,7 @@
       "titolo": "The Witcher 4: Ciri torna a combattere nel trailer dei TGA, uscita confermata nel 2028",
       "sommario": "Il nuovo trailer di The Witcher 4 mostra il gioco in tempo reale e rilancia l'interesse per atmosfere e direzione narrativa dell'atteso GDR. Proprio come promesso con il teaser diffuso nei giorni scorsi, CD Projekt RED è tornata a mostrare in azione The Witcher 4 . Lo Story Trailer che potete gustarvi in apertura ci ri",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.everyeye.it/notizie/personaggio-interpreta-lady-gaga-the-witcher-4-916290.html",
@@ -1072,8 +957,7 @@
       "titolo": "Che personaggio interpreta Lady Gaga in The Witcher 4?",
       "sommario": "The Witcher 4 sorprende ai The Game Awards con una novità che amplia il cast e accende la curiosità sul ruolo dei nuovi personaggi nella storia. Fra le più grandi sorprese dei The Game Awards , The Witcher 4 ha preso il sopravvento, con un nuovo trailer che tenta di regalarci uno spiraglio di luce circa quella che sarà",
       "sezioneProvvisoria": "curiosita",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/recensioni/trinity-recensione-serie-netflix",
@@ -1085,8 +969,7 @@
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
         "Gugu Mbatha-Raw"
-      ],
-      "radar": null
+      ]
     },
     {
       "link": "https://movieplayer.it/news/rossella-izzo-morta-doppiatrice-simona_172392/",
@@ -1096,8 +979,7 @@
       "titolo": "È morta Rossella Izzo, storica doppiatrice e sorella gemella di Simona",
       "sommario": "Rossella Izzo si è spenta a 73 anni al Policlinico Umberto I di Roma, dove era ricoverata dopo una caduta. Dal doppiaggio alla regia, una carriera lunga oltre cinquant'anni. Lutto nel mondo del cinema e dello spettacolo italiano. È morta a 73 anni Rossella Izzo, storica doppiatrice, dialoghista e regista, nonché sorell",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/articoli/leredita-fabio-conquista-un-montepremi-da-record-alla-ghigliottina-liorni-fa-portare-lo-spumante",
@@ -1107,8 +989,7 @@
       "titolo": "L'Eredità, Fabio conquista un montepremi da record alla Ghigliottina: Liorni fa portare lo spumante",
       "sommario": "Nella puntata de L'Eredità del 9 dicembre, Fabio conquista un montepremi da record alla Ghigliottina: la parola vincente e la festa con Marco Liorni e le Professoresse.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://movieplayer.it/news/francesca-manzini-intervista-cancellata-belve_172379/",
@@ -1118,8 +999,7 @@
       "titolo": "Belve, Francesca Manzini commenta l'intervista cancellata: \"Il silenzio è elegante\"",
       "sommario": "L'imitatrice ha commentato la decisione di non trasmettere la sua intervista a Francesca Fagnani. In passato era successo anche ad Anna Pettinelli, Elettra Lamborghini e altri ospiti Poche parole, ma sufficienti a far capire che non ha intenzione di alimentare discussioni. È questa la reazione di Francesca Manzini dopo",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.everyeye.it/notizie/umbreon-ex-valore-attuale-prezzo-record-914210.html",
@@ -1129,8 +1009,7 @@
       "titolo": "Carte Pokemon: Umbreon-ex, ecco il valore attuale rispetto al suo prezzo record",
       "sommario": "La carta simbolo di Evoluzioni Prismatiche resta tra le più ambite: il suo valore riflette le oscillazioni del mercato collezionistico. Tra le espansioni del GCC Pokémon più apprezzate dell'era Scarlatto e Violetto (quella che ha preceduto l'attuale Megaevoluzione) c'è senz'altro Evoluzioni Prismatiche , lanciata sul m",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/interviste/rider-dade-e-la-sua-milano-banlieue-volevamo-creare-un-immaginario-nuovo",
@@ -1140,8 +1019,7 @@
       "titolo": "Rider, Dade e la sua Milano banlieue: “Volevamo creare un immaginario nuovo”",
       "sommario": "Alla 25ª edizione del Festival del Cinema di Porretta Terme abbiamo intervistato il co-regista di Rider. Tanti i temi toccati: dal rapporto con Milano ai riferimenti dietro al film, passando per cosa significa, per un musicista, imparare a fare cinema.",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": [],
-      "radar": null
+      "soggetti": []
     }
   ]
 }
