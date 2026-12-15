@@ -15,10 +15,51 @@
     messaggio.textContent = testo;
     el('riprova').hidden = false;
   }
+  const installata = navigator.standalone || matchMedia('(display-mode: standalone)').matches;
+  const conferma = el('conferma-app');
+  const storageKey = 'cineteca-auth-v3';
+  const parametri = new URLSearchParams(location.search);
+  const codice = parametri.get('code');
+  const valido = valore => /^[a-zA-Z0-9._~-]{16,256}$/.test(valore);
+  // Safari e la web app iOS possono avere archivi separati. In Safari
+  // non consumare il codice né aprire una sessione già presente.
+  function haVerifica() {
+    const flusso = parametri.get('sb_flow_id');
+    return !!localStorage.getItem(storageKey + (flusso ? '-flow-' + flusso : '') + '-code-verifier');
+  }
+  function mostraPassaggio() {
+    history.replaceState(null, '', url);
+    el('titolo-accesso').textContent = 'Completa l’accesso nell’app';
+    messaggio.textContent = 'Copia il codice, riapri Cineteca dalla schermata Home e incollalo lì. Il codice è personale e monouso. Non condividerlo.';
+    el('passaggio').hidden = false;
+    el('torna-accesso').onclick = () => location.replace(url);
+    el('copia-accesso').onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(codice);
+        el('copia-accesso').textContent = 'Copiato ✓ Ora riapri l’app';
+      } catch {
+        const campo = el('codice-manuale');
+        campo.hidden = false;
+        campo.value = codice;
+        campo.focus();
+        campo.select();
+        messaggio.textContent = 'Copia il testo selezionato e incollalo in Cineteca dalla Home.';
+      }
+    };
+  }
+  function attendiCodice() {
+    form.hidden = true;
+    conferma.hidden = false;
+    messaggio.textContent = 'Apri l’ultimo link ricevuto via email. Se si apre Safari, tocca “Copia codice per l’app”, poi torna qui e incollalo.';
+  }
   let sb;
   try {
+    if (codice && valido(codice) && !haVerifica()) {
+      mostraPassaggio();
+      return;
+    }
     sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
-      auth:{storageKey:'cineteca-auth-v3', flowType:'pkce', persistSession:true}
+      auth:{storageKey, flowType:'pkce', persistSession:true}
     });
   } catch {
     blocca('Accesso non disponibile. Controlla la rete e la memoria del browser.');
@@ -175,11 +216,36 @@
         options:{shouldCreateUser:false,emailRedirectTo:url}});
       if (error?.status === 429) messaggio.textContent = 'Attendi un minuto prima di richiedere un altro link.';
       else if (error && (!error.status || error.status >= 500)) throw error;
+      else if (installata && !error) attendiCodice();
       else messaggio.textContent = 'Se il tuo indirizzo è abilitato, riceverai un link. Aprilo nello stesso browser da cui lo hai richiesto.';
     } catch { messaggio.textContent = 'Invio non riuscito. Controlla la connessione e riprova.'; }
     finally { bottone.disabled = false; }
   };
+  el('nuovo-link').onclick = () => {
+    conferma.reset();
+    conferma.hidden = true;
+    form.hidden = false;
+    messaggio.textContent = 'Richiedi un nuovo link da questa app.';
+  };
+  conferma.onsubmit = async e => {
+    e.preventDefault();
+    const valore = el('codice-app').value.trim();
+    if (!valido(valore)) {
+      messaggio.textContent = 'Incolla il codice copiato da Safari, senza il link dell’email.';
+      return;
+    }
+    const pulsante = conferma.querySelector('button');
+    pulsante.disabled = true;
+    try {
+      const {error} = await sb.auth.exchangeCodeForSession(valore);
+      if (error) throw error;
+      conferma.reset();
+    } catch {
+      messaggio.textContent = 'Codice scaduto o non valido per questa app. Richiedi un nuovo link.';
+    } finally { pulsante.disabled = false; }
+  };
   async function entra(id) {
+    conferma.hidden = true;
     uid = id;
     cambia.hidden = false;
     form.hidden = true;
@@ -222,6 +288,7 @@
     }
     if (uid) return;
     if (!nuovo) {
+      if (installata && !callback && haVerifica()) return attendiCodice();
       form.hidden = false;
       messaggio.textContent = callback ? 'Link non valido o scaduto. Richiedine uno nuovo in questo browser.' :
         'Solo su invito. Inserisci la tua email per ricevere un link personale, senza password.';
