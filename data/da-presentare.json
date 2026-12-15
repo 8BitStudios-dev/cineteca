@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-15T01:17:02.101Z",
+  "preparato": "2026-12-15T07:01:38.672Z",
   "ritratto": {
     "generi": [
       "Avventura (14)",
@@ -78,42 +78,6 @@
     ]
   },
   "film": [
-    {
-      "id": "tmdb-1090869",
-      "tmdbId": 1090869,
-      "imdbId": "tt32328070",
-      "origine": "trailer",
-      "titolo": "Il Signore degli Anelli - La caccia a Gollum",
-      "titoloOriginale": "The Lord of the Rings: The Hunt for Gollum",
-      "anno": "2027",
-      "uscitaItalia": "2027-12-15",
-      "regia": "Andy Serkis",
-      "generi": [
-        "Fantasy",
-        "Avventura",
-        "Azione"
-      ],
-      "paesi": [
-        "Nuova Zelanda",
-        "Regno Unito",
-        "USA"
-      ],
-      "durata": null,
-      "tagline": null,
-      "cast": [
-        "Andy Serkis (Gollum / Sméagol)",
-        "Ian McKellen (Gandalf)",
-        "Kate Winslet (Marigol)",
-        "Jamie Dornan (Strider)",
-        "Leo Woodall (Halvard)",
-        "Lee Pace (Thranduil)"
-      ],
-      "tramaTmdb": "Ambientata tra gli eventi de Lo Hobbit e quelli de Il Signore degli Anelli, la storia segue Gandalf e Aragorn nella ricerca di Gollum, nella speranza di scoprire ciò che sa sull'Anello trovato da Bilbo Baggins.",
-      "motivi": [
-        "c'è Anya Taylor-Joy, che hai visto 2 volte"
-      ],
-      "impronta": "Il Signore degli Anelli - La caccia a Gollum|210|Andy Serkis"
-    },
     {
       "id": "tmdb-1421967",
       "tmdbId": 1421967,
