@@ -153,9 +153,9 @@
       "releaseUS": "2026-05-01",
       "poster": "/6zF9Qk4zkG9wzq4y4fJDZv1OEJk.jpg",
       "backdrop": "/arNKUmatyuAjDsO8y3BNfu7jJZc.jpg",
-      "tmdbRating": 6.801,
-      "tmdbVotes": 1147,
-      "popularity": 11.487,
+      "tmdbRating": 6.803,
+      "tmdbVotes": 1148,
+      "popularity": 11.5662,
       "budget": 5000000,
       "revenue": 25023390,
       "tagline": "We've been expecting you.",
@@ -359,9 +359,9 @@
       "releaseUS": "2026-08-21",
       "poster": "/hz0ocSEECMbQch5532sQd7E1vVe.jpg",
       "backdrop": "/3KBNJDhN5SpcQxWCNHcvBS9IeXp.jpg",
-      "tmdbRating": 7.62,
-      "tmdbVotes": 1161,
-      "popularity": 21.1376,
+      "tmdbRating": 7.623,
+      "tmdbVotes": 1163,
+      "popularity": 20.1952,
       "budget": 18000000,
       "revenue": 171748099,
       "tagline": "L'orrore ha trovato una via d'uscita.",
@@ -887,9 +887,9 @@
       "releaseUS": "2026-10-09",
       "poster": "/ir1esRZZk49yKaLAVQd2FgvLxLf.jpg",
       "backdrop": "/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg",
-      "tmdbRating": 6.582,
-      "tmdbVotes": 787,
-      "popularity": 39.9385,
+      "tmdbRating": 6.583,
+      "tmdbVotes": 791,
+      "popularity": 36.634,
       "budget": 18000000,
       "revenue": 123247123,
       "tagline": "Your mommy won't save you.",
@@ -1127,8 +1127,8 @@
           "titolo": "The Shack",
           "poster": "/doAzav9kfdtsoSdw1MDFvjKq3J4.jpg",
           "anno": 2017,
-          "voto": 7.5,
-          "votanti": 2322,
+          "voto": 7.518,
+          "votanti": 2323,
           "tipo": "simile"
         },
         {
@@ -1190,7 +1190,7 @@
           "titolo": "Regretting You - Tutto quello che non ti ho detto",
           "poster": "/u9SjH9TpHNhd2Uxxh0M1IKEIPfM.jpg",
           "anno": 2025,
-          "voto": 7.045,
+          "voto": 7,
           "votanti": 629,
           "tipo": "simile"
         },
@@ -1589,8 +1589,8 @@
       "releaseUS": "2026-05-15",
       "poster": "/kwprCwsIV4LvAqJC1dmiTAdZDJ1.jpg",
       "backdrop": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-      "tmdbRating": 8.1,
-      "tmdbVotes": 6994,
+      "tmdbRating": 8.143,
+      "tmdbVotes": 6998,
       "popularity": 58.9424,
       "budget": 750000,
       "revenue": 524630039,
@@ -1628,8 +1628,8 @@
           "titolo": "Nosferatu",
           "poster": "/1SftujfE9iqZpGJfnREO4IBeeqV.jpg",
           "anno": 2024,
-          "voto": 6.7,
-          "votanti": 4259,
+          "voto": 6.741,
+          "votanti": 4263,
           "tipo": "simile"
         },
         {
@@ -1825,8 +1825,8 @@
           "titolo": "Strange Harvest",
           "poster": "/fYe0FNJNy0EIb8q4JUMLbbSmCth.jpg",
           "anno": 2025,
-          "voto": 6.536,
-          "votanti": 112,
+          "voto": 6.549,
+          "votanti": 113,
           "tipo": "simile"
         },
         {
@@ -1844,7 +1844,7 @@
           "poster": "/sudhrgCp0Pb4FnA66Qvq8WGIj7M.jpg",
           "anno": 2016,
           "voto": 6.388,
-          "votanti": 4348,
+          "votanti": 4349,
           "tipo": "simile"
         },
         {
@@ -1861,8 +1861,8 @@
           "titolo": "Doctor Strange",
           "poster": "/xSFDetkEgs2omBgLWtxpo2WgU71.jpg",
           "anno": 2016,
-          "voto": 7.425,
-          "votanti": 24380,
+          "voto": 7.4,
+          "votanti": 24381,
           "tipo": "attore",
           "attore": "Chiwetel Ejiofor"
         },
@@ -2107,8 +2107,8 @@
           "titolo": "A Quiet Place - Un posto tranquillo",
           "poster": "/sTwFYSbEJzZfBO0518Jl5Tsit4Z.jpg",
           "anno": 2018,
-          "voto": 7.392,
-          "votanti": 16078,
+          "voto": 7.393,
+          "votanti": 16080,
           "tipo": "attore",
           "attore": "Emily Blunt"
         },
@@ -2118,7 +2118,7 @@
           "poster": "/AbzpU4ookiyWFmiq1bTZwjNl7Y1.jpg",
           "anno": 2014,
           "voto": 7.646,
-          "votanti": 15900,
+          "votanti": 15902,
           "tipo": "attore",
           "attore": "Emily Blunt"
         },
@@ -2128,7 +2128,7 @@
           "poster": "/34r7kwVQh9UDGgAkA1EBDUWn7Sx.jpg",
           "anno": 2006,
           "voto": 7.429,
-          "votanti": 14548,
+          "votanti": 14549,
           "tipo": "attore",
           "attore": "Emily Blunt"
         },
@@ -2148,7 +2148,7 @@
           "poster": "/db8j0xU82lzWKX0SXrPY5tFrzwA.jpg",
           "anno": 2025,
           "voto": 7.216,
-          "votanti": 3204,
+          "votanti": 3206,
           "tipo": "attore",
           "attore": "Josh O'Connor"
         },
@@ -2284,7 +2284,7 @@
           "poster": "/6n8BiphW9fvqC6biB0RMfblqi43.jpg",
           "anno": 2004,
           "voto": 7.199,
-          "votanti": 11845,
+          "votanti": 11846,
           "tipo": "simile"
         },
         {
@@ -2385,8 +2385,8 @@
           "titolo": "Avengers: Infinity War",
           "poster": "/t24aimjQLa0dyoZQEbSws7XK1U0.jpg",
           "anno": 2018,
-          "voto": 8.245,
-          "votanti": 33648,
+          "voto": 8.246,
+          "votanti": 33650,
           "tipo": "attore",
           "attore": "Tom Holland"
         },
@@ -2396,7 +2396,7 @@
           "poster": "/xPou5Akx1FdBn20Z2prQaQKEgbU.jpg",
           "anno": 2019,
           "voto": 8.246,
-          "votanti": 29714,
+          "votanti": 29715,
           "tipo": "attore",
           "attore": "Tom Holland"
         },
@@ -2516,9 +2516,9 @@
       "releaseUS": "2026-07-10",
       "poster": "/9Mnn4EjYs3vaQNW7ja717fLAntX.jpg",
       "backdrop": "/o0jkkpcN81QqSl8DMLScBCXyUH9.jpg",
-      "tmdbRating": 7.521,
+      "tmdbRating": 7.5,
       "tmdbVotes": 2034,
-      "popularity": 18.2509,
+      "popularity": 17.6936,
       "budget": 20000000,
       "revenue": 71491178,
       "tagline": "Ogni famiglia ha i suoi demoni.",
@@ -2744,7 +2744,7 @@
       "poster": "/gPC1X3mwqwX50Ye3qwwPt7iW3Ma.jpg",
       "backdrop": "/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
       "tmdbRating": 8.601,
-      "tmdbVotes": 9283,
+      "tmdbVotes": 9286,
       "popularity": 71.7684,
       "budget": 200000000,
       "revenue": 684639091,
@@ -2765,7 +2765,7 @@
           "poster": "/4JpS1ClZ0JDbx4JolpzWssx9RuT.jpg",
           "anno": 2005,
           "voto": 6.692,
-          "votanti": 4490,
+          "votanti": 4491,
           "tipo": "simile"
         },
         {
@@ -2783,7 +2783,7 @@
           "poster": "/km1QPJeX93KCp6fqAcBf4Urijtc.jpg",
           "anno": 2014,
           "voto": 7.907,
-          "votanti": 30841,
+          "votanti": 30842,
           "tipo": "simile"
         },
         {
@@ -2818,8 +2818,8 @@
           "titolo": "La guerra dei mondi",
           "poster": "/reQUXXUd0WeoIJiSvYjlGLRGpXR.jpg",
           "anno": 2005,
-          "voto": 6.583,
-          "votanti": 9820,
+          "voto": 6.582,
+          "votanti": 9821,
           "tipo": "simile"
         },
         {
@@ -2828,7 +2828,7 @@
           "poster": "/cWYy1YTVaZRAuxLtX1tYNvtzAt1.jpg",
           "anno": 2016,
           "voto": 7.89,
-          "votanti": 18882,
+          "votanti": 18883,
           "tipo": "attore",
           "attore": "Ryan Gosling"
         },
@@ -2837,8 +2837,8 @@
           "titolo": "Drive",
           "poster": "/scTZGnrw4Rh9qm94LID6uxiTUHN.jpg",
           "anno": 2011,
-          "voto": 7.6,
-          "votanti": 14365,
+          "voto": 7.583,
+          "votanti": 14366,
           "tipo": "attore",
           "attore": "Ryan Gosling"
         },
@@ -2848,7 +2848,7 @@
           "poster": "/pu5Q3YuYgSkfkVIdkChJVZjAaI5.jpg",
           "anno": 2004,
           "voto": 7.885,
-          "votanti": 13155,
+          "votanti": 13156,
           "tipo": "attore",
           "attore": "Ryan Gosling"
         },
@@ -3237,7 +3237,7 @@
       "poster": "/et9WEOYIel2xTEPL1xwBkifgO2V.jpg",
       "backdrop": "/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
       "tmdbRating": 7.352,
-      "tmdbVotes": 2520,
+      "tmdbVotes": 2521,
       "popularity": 14.8334,
       "budget": 65000000,
       "revenue": 192406422,
@@ -3351,7 +3351,7 @@
           "poster": "/o6IvnjWsAjPja21JA1EHo0XcYTy.jpg",
           "anno": 2012,
           "voto": 8.087,
-          "votanti": 40681,
+          "votanti": 40682,
           "tipo": "attore",
           "attore": "Gwyneth Paltrow"
         },
@@ -3360,8 +3360,8 @@
           "titolo": "Avengers: Infinity War",
           "poster": "/t24aimjQLa0dyoZQEbSws7XK1U0.jpg",
           "anno": 2018,
-          "voto": 8.245,
-          "votanti": 33648,
+          "voto": 8.246,
+          "votanti": 33650,
           "tipo": "attore",
           "attore": "Gwyneth Paltrow"
         },
@@ -3371,7 +3371,7 @@
           "poster": "/xPou5Akx1FdBn20Z2prQaQKEgbU.jpg",
           "anno": 2019,
           "voto": 8.246,
-          "votanti": 29714,
+          "votanti": 29715,
           "tipo": "attore",
           "attore": "Gwyneth Paltrow"
         }
@@ -3587,16 +3587,6 @@
           "attore": "Jeremy Irvine"
         },
         {
-          "tmdbId": 411728,
-          "titolo": "Il professore e il pazzo",
-          "poster": "/cFtqSjKgLH625uTqltfUmT1HHCv.jpg",
-          "anno": 2019,
-          "voto": 7.108,
-          "votanti": 1348,
-          "tipo": "attore",
-          "attore": "Jeremy Irvine"
-        },
-        {
           "tmdbId": 320288,
           "titolo": "X-Men: Dark Phoenix",
           "poster": "/8S26XNWJXtOBWIOmUGTF87U0AqN.jpg",
@@ -3765,7 +3755,7 @@
       "backdrop": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
       "tmdbRating": 8.209,
       "tmdbVotes": 3017,
-      "popularity": 36.7163,
+      "popularity": 35.4425,
       "budget": 250000000,
       "revenue": 1148032461,
       "tagline": "Ciao! Giochiamo!",
@@ -4222,7 +4212,7 @@
       "poster": "/lVesXbaSnCh0e27punAv4ZKWkxk.jpg",
       "backdrop": "/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
       "tmdbRating": 7.655,
-      "tmdbVotes": 3793,
+      "tmdbVotes": 3794,
       "popularity": 38.5577,
       "budget": 150000000,
       "revenue": 1868208796,
@@ -4335,8 +4325,8 @@
       "releaseUS": "2026-04-03",
       "poster": "/3zdr031LjTG71QyeC7mWdyU19bE.jpg",
       "backdrop": "/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
-      "tmdbRating": 6.913,
-      "tmdbVotes": 2204,
+      "tmdbRating": 6.912,
+      "tmdbVotes": 2205,
       "popularity": 18.4083,
       "budget": 28000000,
       "revenue": 134670180,
@@ -4523,7 +4513,7 @@
       "title": "Super Mario Galaxy - Il film",
       "originalTitle": null,
       "release": "2026-04-01",
-      "director": "Aaron Horvath",
+      "director": "Michael Jelenic",
       "genres": [
         "Famiglia",
         "Commedia",
@@ -4916,7 +4906,7 @@
       "backdrop": "/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
       "tmdbRating": 8.09,
       "tmdbVotes": 2614,
-      "popularity": 22.3713,
+      "popularity": 21.3382,
       "budget": 150000000,
       "revenue": 389685783,
       "tagline": "Sii naturale.",
@@ -5482,8 +5472,8 @@
       "releaseUS": "2026-01-30",
       "poster": "/2edNFsucd6n8EMOi7dvVhDw0g4A.jpg",
       "backdrop": "/bpp58yHuQmpt6xwggI63mVRw7po.jpg",
-      "tmdbRating": 6.983,
-      "tmdbVotes": 2602,
+      "tmdbRating": 6.984,
+      "tmdbVotes": 2603,
       "popularity": 13.0939,
       "budget": 40000000,
       "revenue": 94041481,
@@ -5597,8 +5587,8 @@
       "releaseUS": "2026-01-23",
       "poster": "/zhNy3atrXo4DOwmbWbWJx1qy9Wh.jpg",
       "backdrop": "/gIClklFGYBe0uiOoiP2vtocJbss.jpg",
-      "tmdbRating": 7.05,
-      "tmdbVotes": 1874,
+      "tmdbRating": 7.051,
+      "tmdbVotes": 1875,
       "popularity": 12.6224,
       "budget": 60000000,
       "revenue": 54708061,
@@ -5711,8 +5701,8 @@
       "releaseUS": "2026-08-21",
       "poster": "/nJwhcJyoUipwf5TKf2mE460Tf98.jpg",
       "backdrop": "/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
-      "tmdbRating": 7.142,
-      "tmdbVotes": 299,
+      "tmdbRating": 7.145,
+      "tmdbVotes": 300,
       "popularity": 9.2345,
       "budget": 15000000,
       "revenue": 18131048,
@@ -5940,8 +5930,8 @@
       "releaseUS": "2026-11-20",
       "poster": "/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg",
       "backdrop": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "tmdbRating": 7.6,
-      "tmdbVotes": 724,
+      "tmdbRating": 7.604,
+      "tmdbVotes": 733,
       "popularity": 173.852,
       "budget": 150000000,
       "revenue": 527944274,
@@ -6361,8 +6351,8 @@
           "titolo": "1922",
           "poster": "/q4FQOiSRhTLWulHl5Vpg37FMArH.jpg",
           "anno": 2017,
-          "voto": 5.95,
-          "votanti": 3027,
+          "voto": 5.951,
+          "votanti": 3028,
           "tipo": "simile"
         },
         {
@@ -6371,7 +6361,7 @@
           "poster": "/uEDFRwKiTOsIsN5dkEPCj1laIAK.jpg",
           "anno": 2015,
           "voto": 7.236,
-          "votanti": 21272,
+          "votanti": 21273,
           "tipo": "attore",
           "attore": "Oscar Isaac"
         },
@@ -6381,7 +6371,7 @@
           "poster": "/ps86PNqw9qCEA9eJD53t6RuiCkW.jpg",
           "anno": 2018,
           "voto": 8.404,
-          "votanti": 18441,
+          "votanti": 18443,
           "tipo": "attore",
           "attore": "Oscar Isaac"
         },
@@ -6391,7 +6381,7 @@
           "poster": "/8qOzSPUWlBGfteuKFWJJTRpiFxI.jpg",
           "anno": 2017,
           "voto": 6.724,
-          "votanti": 17003,
+          "votanti": 17004,
           "tipo": "attore",
           "attore": "Oscar Isaac"
         },
@@ -6535,7 +6525,7 @@
       "poster": "/brgcJ6O5gC4k5kRuAClb72v0Fjk.jpg",
       "backdrop": "/2rIPm9RsSwlr3Zpf9uYY266pH1Q.jpg",
       "tmdbRating": 6.593,
-      "tmdbVotes": 3237,
+      "tmdbVotes": 3238,
       "popularity": 14.0674,
       "budget": 60000000,
       "revenue": 151308832,
@@ -6619,8 +6609,8 @@
           "titolo": "Avengers: Age of Ultron",
           "poster": "/pYEHarIwyYSM1bXs5FtpL2GZELy.jpg",
           "anno": 2015,
-          "voto": 7.276,
-          "votanti": 25533,
+          "voto": 7.3,
+          "votanti": 25535,
           "tipo": "attore",
           "attore": "Aaron Taylor-Johnson"
         },
@@ -6629,8 +6619,8 @@
           "titolo": "Captain America: The Winter Soldier",
           "poster": "/t8i8kRBQbRHapK317bEYr8F3lpQ.jpg",
           "anno": 2014,
-          "voto": 7.7,
-          "votanti": 20884,
+          "voto": 7.651,
+          "votanti": 20885,
           "tipo": "attore",
           "attore": "Aaron Taylor-Johnson"
         },
@@ -6640,7 +6630,7 @@
           "poster": "/1NCKfyOSS22hVbNUIMGGvAVxt2W.jpg",
           "anno": 2010,
           "voto": 7.125,
-          "votanti": 12886,
+          "votanti": 12887,
           "tipo": "attore",
           "attore": "Aaron Taylor-Johnson"
         }
@@ -6752,7 +6742,7 @@
       "poster": "/tGMs4Ji6CH33GIx5aHAXc0uhu3F.jpg",
       "backdrop": "/lkDYN0whyE82mcM20rwtwjbniKF.jpg",
       "tmdbRating": 7.832,
-      "tmdbVotes": 5170,
+      "tmdbVotes": 5172,
       "popularity": 31.9102,
       "budget": 300000000,
       "revenue": 634142436,
@@ -6808,7 +6798,7 @@
           "titolo": "Justice League",
           "poster": "/dKCpOcAFtuPjnzDXwjLfxEYLsKT.jpg",
           "anno": 2017,
-          "voto": 6.061,
+          "voto": 6.1,
           "votanti": 14196,
           "tipo": "simile"
         },
@@ -6999,7 +6989,7 @@
           "poster": "/cJpvTuOl4OV8TgDib4ilYqPVAfe.jpg",
           "anno": 2016,
           "voto": 7.009,
-          "votanti": 8114,
+          "votanti": 8115,
           "tipo": "simile"
         },
         {
@@ -7053,7 +7043,7 @@
           "poster": "/eX61VBYV1mh4AARjogZ4WIZeGaQ.jpg",
           "anno": 1999,
           "voto": 7.207,
-          "votanti": 7782,
+          "votanti": 7783,
           "tipo": "simile"
         },
         {
@@ -7091,8 +7081,8 @@
           "titolo": "Avengers: Infinity War",
           "poster": "/t24aimjQLa0dyoZQEbSws7XK1U0.jpg",
           "anno": 2018,
-          "voto": 8.245,
-          "votanti": 33646,
+          "voto": 8.246,
+          "votanti": 33650,
           "tipo": "attore",
           "attore": "Josh Brolin"
         },
@@ -7102,7 +7092,7 @@
           "poster": "/km1QPJeX93KCp6fqAcBf4Urijtc.jpg",
           "anno": 2014,
           "voto": 7.907,
-          "votanti": 30840,
+          "votanti": 30842,
           "tipo": "attore",
           "attore": "Josh Brolin"
         },
@@ -7111,8 +7101,8 @@
           "titolo": "Avengers: Endgame",
           "poster": "/xPou5Akx1FdBn20Z2prQaQKEgbU.jpg",
           "anno": 2019,
-          "voto": 8.246,
-          "votanti": 29712,
+          "voto": 8.2,
+          "votanti": 29714,
           "tipo": "attore",
           "attore": "Josh Brolin"
         }
@@ -7686,9 +7676,9 @@
       "releaseUS": "2024-03-01",
       "poster": "/nhdQxDCI64rMgypYZpsF7UvbdJA.jpg",
       "backdrop": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-      "tmdbRating": 8.1,
-      "tmdbVotes": 9258,
-      "popularity": 96.676,
+      "tmdbRating": 8.143,
+      "tmdbVotes": 9263,
+      "popularity": 97.9758,
       "budget": 190000000,
       "revenue": 714844358,
       "tagline": "Lunga vita ai combattenti",
@@ -7934,9 +7924,9 @@
       "releaseUS": "2023-07-21",
       "poster": "/fRtaxfyynWMJI6DhejyA6JOzVTB.jpg",
       "backdrop": "/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
-      "tmdbRating": 8.023,
-      "tmdbVotes": 13149,
-      "popularity": 72.1282,
+      "tmdbRating": 8,
+      "tmdbVotes": 13150,
+      "popularity": 70.4483,
       "budget": 100000000,
       "revenue": 952000000,
       "tagline": "Il mondo cambia per sempre",
@@ -8048,8 +8038,8 @@
           "titolo": "A Quiet Place - Un posto tranquillo",
           "poster": "/sTwFYSbEJzZfBO0518Jl5Tsit4Z.jpg",
           "anno": 2018,
-          "voto": 7.392,
-          "votanti": 16078,
+          "voto": 7.393,
+          "votanti": 16080,
           "tipo": "attore",
           "attore": "Emily Blunt"
         },
@@ -8059,7 +8049,7 @@
           "poster": "/AbzpU4ookiyWFmiq1bTZwjNl7Y1.jpg",
           "anno": 2014,
           "voto": 7.646,
-          "votanti": 15900,
+          "votanti": 15902,
           "tipo": "attore",
           "attore": "Emily Blunt"
         },
@@ -8069,7 +8059,7 @@
           "poster": "/34r7kwVQh9UDGgAkA1EBDUWn7Sx.jpg",
           "anno": 2006,
           "voto": 7.429,
-          "votanti": 14548,
+          "votanti": 14549,
           "tipo": "attore",
           "attore": "Emily Blunt"
         }
@@ -8182,8 +8172,8 @@
       "releaseUS": "2019-10-04",
       "poster": "/y1AthYH1r2j4N4cYn2HdrEGgrnJ.jpg",
       "backdrop": "/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
-      "tmdbRating": 8.11,
-      "tmdbVotes": 28899,
+      "tmdbRating": 8.1,
+      "tmdbVotes": 28904,
       "popularity": 29.37,
       "budget": 55000000,
       "revenue": 1078958629,
@@ -8297,7 +8287,7 @@
           "poster": "/9qHwCCDt2WIkK4CPoAufjkguk4n.jpg",
           "anno": 1990,
           "voto": 8.451,
-          "votanti": 15172,
+          "votanti": 15174,
           "tipo": "attore",
           "attore": "Robert De Niro"
         },
@@ -8307,7 +8297,7 @@
           "poster": "/jftmAcdl5D94eANbhHugbUJDULI.jpg",
           "anno": 1974,
           "voto": 8.575,
-          "votanti": 14757,
+          "votanti": 14759,
           "tipo": "attore",
           "attore": "Robert De Niro"
         },
@@ -8317,7 +8307,7 @@
           "poster": "/nun5m5ZnR5aSQPPpQdD38QvBHI9.jpg",
           "anno": 1976,
           "voto": 8.114,
-          "votanti": 14153,
+          "votanti": 14154,
           "tipo": "attore",
           "attore": "Robert De Niro"
         }
@@ -8430,7 +8420,7 @@
       "poster": "/tVBCG6qHQQaq2doZsOvpGNcwMuP.jpg",
       "backdrop": "/tOqIwliWMovSIZ9DyvHcHI7p2im.jpg",
       "tmdbRating": 6.578,
-      "tmdbVotes": 4981,
+      "tmdbVotes": 4982,
       "popularity": 16.435,
       "budget": 310000000,
       "revenue": 462180717,
@@ -8543,7 +8533,7 @@
           "titolo": "Training Day",
           "poster": "/osB00LWj3RHVLRxBwOu6QDGcrII.jpg",
           "anno": 2001,
-          "voto": 7.539,
+          "voto": 7.5,
           "votanti": 7106,
           "tipo": "attore",
           "attore": "Denzel Washington"
@@ -8782,7 +8772,7 @@
           "poster": "/cWYy1YTVaZRAuxLtX1tYNvtzAt1.jpg",
           "anno": 2016,
           "voto": 7.89,
-          "votanti": 18882,
+          "votanti": 18883,
           "tipo": "attore",
           "attore": "Ryan Gosling"
         },
@@ -8791,8 +8781,8 @@
           "titolo": "Drive",
           "poster": "/scTZGnrw4Rh9qm94LID6uxiTUHN.jpg",
           "anno": 2011,
-          "voto": 7.6,
-          "votanti": 14365,
+          "voto": 7.583,
+          "votanti": 14366,
           "tipo": "attore",
           "attore": "Ryan Gosling"
         },
@@ -8802,7 +8792,7 @@
           "poster": "/pu5Q3YuYgSkfkVIdkChJVZjAaI5.jpg",
           "anno": 2004,
           "voto": 7.885,
-          "votanti": 13155,
+          "votanti": 13156,
           "tipo": "attore",
           "attore": "Ryan Gosling"
         }
@@ -8913,7 +8903,7 @@
       "poster": "/2kwlQ0U5DuUnnYYgf2ZtjKrF8HG.jpg",
       "backdrop": "/46FRuCeAn6TrS4F1P4F9zhyCpyo.jpg",
       "tmdbRating": 7.748,
-      "tmdbVotes": 5093,
+      "tmdbVotes": 5095,
       "popularity": 10.5348,
       "budget": 3000000,
       "revenue": 57615635,
@@ -9076,7 +9066,7 @@
         {
           "name": "Samantha Morton",
           "character": "Mary",
-          "profile": "/8fSho8lcSQ2Q1GuIVpjaxSWRzcv.jpg"
+          "profile": "/kHSfnDFbfeKah823y0Gr14lbt31.jpg"
         },
         {
           "name": "Sathya Sridharan",
@@ -9234,8 +9224,8 @@
           "titolo": "La prima notte del giudizio",
           "poster": "/bF1SsBFi3tTF6aOtEvRrPQXVL0J.jpg",
           "anno": 2018,
-          "voto": 5.986,
-          "votanti": 4383,
+          "voto": 6,
+          "votanti": 4384,
           "tipo": "simile"
         },
         {
@@ -9274,7 +9264,7 @@
           "poster": "/ghM7AvW4MWY9casNIjltqzCMjJQ.jpg",
           "anno": 2005,
           "voto": 7.803,
-          "votanti": 23103,
+          "votanti": 23105,
           "tipo": "attore",
           "attore": "Ralph Fiennes"
         },
@@ -9284,7 +9274,7 @@
           "poster": "/mZDiE6gowRmcdm9ON5GPDRvmFRq.jpg",
           "anno": 2011,
           "voto": 8.08,
-          "votanti": 22913,
+          "votanti": 22914,
           "tipo": "attore",
           "attore": "Ralph Fiennes"
         },
@@ -9294,7 +9284,7 @@
           "poster": "/iXg8dcylRbYNREcdU1Y2EGxpxxe.jpg",
           "anno": 2007,
           "voto": 7.671,
-          "votanti": 21632,
+          "votanti": 21635,
           "tipo": "attore",
           "attore": "Ralph Fiennes"
         }
@@ -10311,8 +10301,8 @@
       "releaseUS": "2026-07-31",
       "poster": "/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
       "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-      "tmdbRating": 8.422,
-      "tmdbVotes": 7582,
+      "tmdbRating": 8.4,
+      "tmdbVotes": 7590,
       "popularity": 204.1415,
       "budget": 225000000,
       "revenue": 2533083000,
@@ -10769,7 +10759,7 @@
       "poster": "/kFxz2c6cmINliKSLoUm4r6m0B2B.jpg",
       "backdrop": "/ukPu5xYOBAnh5H46uK4aQOirW2b.jpg",
       "tmdbRating": 6.912,
-      "tmdbVotes": 1216,
+      "tmdbVotes": 1217,
       "popularity": 12.2061,
       "budget": 150000000,
       "revenue": 154291182,
@@ -11109,8 +11099,8 @@
       "releaseUS": "2024-10-04",
       "poster": "/9jaEJLT37Wp6a9jmiTNi6vEjU8p.jpg",
       "backdrop": "/AVWlQpVhpudyFsSh3OQIieHHYf.jpg",
-      "tmdbRating": 5.398,
-      "tmdbVotes": 3210,
+      "tmdbRating": 5.399,
+      "tmdbVotes": 3211,
       "popularity": 13.4194,
       "budget": 190000000,
       "revenue": 207500287,
@@ -11908,8 +11898,8 @@
       "releaseUS": "2022-02-18",
       "poster": "/aHWy5ipM0qGSgyi9R3PAxIYne13.jpg",
       "backdrop": "/fwrqW8Lp5VQuppFrODd4iJ8LySE.jpg",
-      "tmdbRating": 6.8,
-      "tmdbVotes": 7387,
+      "tmdbRating": 6.846,
+      "tmdbVotes": 7388,
       "popularity": 14.382,
       "budget": 120000000,
       "revenue": 407141258,
@@ -11992,8 +11982,8 @@
           "titolo": "Avengers: Infinity War",
           "poster": "/t24aimjQLa0dyoZQEbSws7XK1U0.jpg",
           "anno": 2018,
-          "voto": 8.245,
-          "votanti": 33648,
+          "voto": 8.246,
+          "votanti": 33650,
           "tipo": "attore",
           "attore": "Tom Holland"
         },
@@ -12003,7 +11993,7 @@
           "poster": "/xPou5Akx1FdBn20Z2prQaQKEgbU.jpg",
           "anno": 2019,
           "voto": 8.246,
-          "votanti": 29714,
+          "votanti": 29715,
           "tipo": "attore",
           "attore": "Tom Holland"
         },
@@ -12166,8 +12156,8 @@
           "titolo": "Allarme rosso",
           "poster": "/lqUtv5NYqm9n8tEq9gOzWfqvNPY.jpg",
           "anno": 1995,
-          "voto": 7.195,
-          "votanti": 2140,
+          "voto": 7.2,
+          "votanti": 2141,
           "tipo": "simile"
         },
         {
@@ -12239,7 +12229,7 @@
           "poster": "/AbzpU4ookiyWFmiq1bTZwjNl7Y1.jpg",
           "anno": 2014,
           "voto": 7.646,
-          "votanti": 15901,
+          "votanti": 15902,
           "tipo": "attore",
           "attore": "Tom Cruise"
         },
@@ -12249,7 +12239,7 @@
           "poster": "/rFl1MCcqwnkfaVUYB0GxDhx0UJK.jpg",
           "anno": 2013,
           "voto": 6.704,
-          "votanti": 12115,
+          "votanti": 12118,
           "tipo": "attore",
           "attore": "Tom Cruise"
         },
@@ -12258,8 +12248,8 @@
           "titolo": "Mission: Impossible - Protocollo fantasma",
           "poster": "/3Dw9tQDGQniwUyxCVIr0XzBPCd9.jpg",
           "anno": 2011,
-          "voto": 7.123,
-          "votanti": 11258,
+          "voto": 7.122,
+          "votanti": 11259,
           "tipo": "attore",
           "attore": "Tom Cruise"
         },
@@ -12414,8 +12404,8 @@
           "titolo": "Jurassic Park",
           "poster": "/y6JuwymU5jzxKx4oLTrlpFZg0vj.jpg",
           "anno": 1993,
-          "voto": 7.978,
-          "votanti": 18765,
+          "voto": 7.979,
+          "votanti": 18770,
           "tipo": "simile"
         },
         {
@@ -12423,8 +12413,8 @@
           "titolo": "Il mondo perduto - Jurassic Park",
           "poster": "/yO75s9Fx2yv4GNIOsjYCHI5wBr2.jpg",
           "anno": 1997,
-          "voto": 6.567,
-          "votanti": 9699,
+          "voto": 6.568,
+          "votanti": 9700,
           "tipo": "simile"
         },
         {
@@ -12433,7 +12423,7 @@
           "poster": "/pElqBfNwWZmAGQgClu0mmsNrLn9.jpg",
           "anno": 2001,
           "voto": 6.183,
-          "votanti": 8260,
+          "votanti": 8261,
           "tipo": "simile"
         },
         {
@@ -12442,7 +12432,7 @@
           "poster": "/bliMVin0cfdWAwOME4G1Se4b7hq.jpg",
           "anno": 2024,
           "voto": 7.016,
-          "votanti": 5041,
+          "votanti": 5042,
           "tipo": "simile"
         },
         {
@@ -12478,7 +12468,7 @@
           "poster": "/3kJGXe6E8sd8rYqBb4nmSSIzYNl.jpg",
           "anno": 2014,
           "voto": 5.975,
-          "votanti": 9127,
+          "votanti": 9129,
           "tipo": "simile"
         },
         {
@@ -12516,8 +12506,8 @@
           "titolo": "Spider-Man 3",
           "poster": "/qMbJaYKpMwWX621micQWiAYAGdi.jpg",
           "anno": 2007,
-          "voto": 6.49,
-          "votanti": 16149,
+          "voto": 6.5,
+          "votanti": 16151,
           "tipo": "attore",
           "attore": "Bryce Dallas Howard"
         },
@@ -12526,8 +12516,8 @@
           "titolo": "A Beautiful Mind",
           "poster": "/bsVAjDLllFLEkuS1HwU96bbvkw5.jpg",
           "anno": 2001,
-          "voto": 7.855,
-          "votanti": 11692,
+          "voto": 7.9,
+          "votanti": 11694,
           "tipo": "attore",
           "attore": "Bryce Dallas Howard"
         },
@@ -12650,7 +12640,7 @@
       "poster": "/4iGHioQuva4Q3KkeYNgohMP9kaR.jpg",
       "backdrop": "/gBmrsugfWpiXRh13Vo3j0WW55qD.jpg",
       "tmdbRating": 6.516,
-      "tmdbVotes": 13245,
+      "tmdbVotes": 13246,
       "popularity": 14.1729,
       "budget": 170000000,
       "revenue": 1310469037,
@@ -12754,8 +12744,8 @@
           "titolo": "Spider-Man 3",
           "poster": "/qMbJaYKpMwWX621micQWiAYAGdi.jpg",
           "anno": 2007,
-          "voto": 6.49,
-          "votanti": 16149,
+          "voto": 6.5,
+          "votanti": 16151,
           "tipo": "attore",
           "attore": "Bryce Dallas Howard"
         },
@@ -12764,8 +12754,8 @@
           "titolo": "A Beautiful Mind",
           "poster": "/bsVAjDLllFLEkuS1HwU96bbvkw5.jpg",
           "anno": 2001,
-          "voto": 7.855,
-          "votanti": 11692,
+          "voto": 7.9,
+          "votanti": 11694,
           "tipo": "attore",
           "attore": "Bryce Dallas Howard"
         },
@@ -13001,8 +12991,8 @@
           "titolo": "Spider-Man 3",
           "poster": "/qMbJaYKpMwWX621micQWiAYAGdi.jpg",
           "anno": 2007,
-          "voto": 6.49,
-          "votanti": 16149,
+          "voto": 6.5,
+          "votanti": 16151,
           "tipo": "attore",
           "attore": "Bryce Dallas Howard"
         },
@@ -13011,8 +13001,8 @@
           "titolo": "A Beautiful Mind",
           "poster": "/bsVAjDLllFLEkuS1HwU96bbvkw5.jpg",
           "anno": 2001,
-          "voto": 7.855,
-          "votanti": 11692,
+          "voto": 7.9,
+          "votanti": 11694,
           "tipo": "attore",
           "attore": "Bryce Dallas Howard"
         },
@@ -13211,7 +13201,7 @@
           "poster": "/98FJV1G1YEYTJ3nkJkBMPgPsMHc.jpg",
           "anno": 2019,
           "voto": 7.278,
-          "votanti": 10629,
+          "votanti": 10630,
           "tipo": "simile"
         },
         {
@@ -13383,7 +13373,7 @@
       "poster": "/idul2fSUPkk0EHP92EzmES6KGW4.jpg",
       "backdrop": "/8rpDcsfLJypbO6vREc0547VKqEv.jpg",
       "tmdbRating": 7.574,
-      "tmdbVotes": 15033,
+      "tmdbVotes": 15037,
       "popularity": 31.4377,
       "budget": 460000000,
       "revenue": 2334484620,
@@ -13395,7 +13385,7 @@
           "poster": "/zB9PgHUepL1aP6TJyZYuKTTUgWD.jpg",
           "anno": 2017,
           "voto": 7.606,
-          "votanti": 23923,
+          "votanti": 23925,
           "tipo": "simile"
         },
         {
@@ -13403,8 +13393,8 @@
           "titolo": "Il ritorno dello Jedi",
           "poster": "/rMcCqpaWEUBmATmpZilDTKOyVbL.jpg",
           "anno": 1983,
-          "voto": 7.912,
-          "votanti": 17699,
+          "voto": 7.913,
+          "votanti": 17700,
           "tipo": "simile"
         },
         {
@@ -13441,7 +13431,7 @@
           "poster": "/o17wrpF3m9w2blQjglcFd5japvV.jpg",
           "anno": 2021,
           "voto": 6.955,
-          "votanti": 8022,
+          "votanti": 8023,
           "tipo": "simile"
         },
         {
@@ -13633,7 +13623,7 @@
           "poster": "/qIhsgno1mjbzUbs4H6DaRjhskAR.jpg",
           "anno": 2008,
           "voto": 8.542,
-          "votanti": 37675,
+          "votanti": 37678,
           "tipo": "simile"
         },
         {
@@ -13642,7 +13632,7 @@
           "poster": "/p2JzxFRAlbxS4EvWMo4yiYZXu1W.jpg",
           "anno": 2012,
           "voto": 7.802,
-          "votanti": 25500,
+          "votanti": 25504,
           "tipo": "simile"
         },
         {
@@ -13705,7 +13695,17 @@
           "poster": "/ghM7AvW4MWY9casNIjltqzCMjJQ.jpg",
           "anno": 2005,
           "voto": 7.803,
-          "votanti": 23104,
+          "votanti": 23105,
+          "tipo": "attore",
+          "attore": "Robert Pattinson"
+        },
+        {
+          "tmdbId": 675,
+          "titolo": "Harry Potter e l'ordine della fenice",
+          "poster": "/iXg8dcylRbYNREcdU1Y2EGxpxxe.jpg",
+          "anno": 2007,
+          "voto": 7.671,
+          "votanti": 21635,
           "tipo": "attore",
           "attore": "Robert Pattinson"
         },
@@ -13715,17 +13715,7 @@
           "poster": "/n8nYzzKGP30M6u8sUon1YJmCgm8.jpg",
           "anno": 2008,
           "voto": 6.269,
-          "votanti": 14966,
-          "tipo": "attore",
-          "attore": "Robert Pattinson"
-        },
-        {
-          "tmdbId": 577922,
-          "titolo": "Tenet",
-          "poster": "/iKXqUiLFDgeIGozRR6JYRvFmD5A.jpg",
-          "anno": 2020,
-          "voto": 7.171,
-          "votanti": 11941,
+          "votanti": 14967,
           "tipo": "attore",
           "attore": "Robert Pattinson"
         },
@@ -13735,7 +13725,7 @@
           "poster": "/5gbm8m1gYvOmVGRcxteiplDLWdg.jpg",
           "anno": 2015,
           "voto": 7.644,
-          "votanti": 25119,
+          "votanti": 25122,
           "tipo": "attore",
           "attore": "Zoë Kravitz"
         },
@@ -13755,7 +13745,7 @@
           "poster": "/ps86PNqw9qCEA9eJD53t6RuiCkW.jpg",
           "anno": 2018,
           "voto": 8.404,
-          "votanti": 18440,
+          "votanti": 18443,
           "tipo": "attore",
           "attore": "Zoë Kravitz"
         }
@@ -14099,7 +14089,7 @@
       "poster": "/4XJQG11Ytl8mKfgbl2jkoY5ZuFX.jpg",
       "backdrop": "/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg",
       "tmdbRating": 7.617,
-      "tmdbVotes": 16233,
+      "tmdbVotes": 16234,
       "popularity": 38.78,
       "budget": 150000000,
       "revenue": 259239658,
@@ -14183,7 +14173,7 @@
           "poster": "/cWYy1YTVaZRAuxLtX1tYNvtzAt1.jpg",
           "anno": 2016,
           "voto": 7.89,
-          "votanti": 18882,
+          "votanti": 18883,
           "tipo": "attore",
           "attore": "Ryan Gosling"
         },
@@ -14192,8 +14182,8 @@
           "titolo": "Drive",
           "poster": "/scTZGnrw4Rh9qm94LID6uxiTUHN.jpg",
           "anno": 2011,
-          "voto": 7.6,
-          "votanti": 14365,
+          "voto": 7.583,
+          "votanti": 14366,
           "tipo": "attore",
           "attore": "Ryan Gosling"
         },
@@ -14203,7 +14193,7 @@
           "poster": "/pu5Q3YuYgSkfkVIdkChJVZjAaI5.jpg",
           "anno": 2004,
           "voto": 7.885,
-          "votanti": 13155,
+          "votanti": 13156,
           "tipo": "attore",
           "attore": "Ryan Gosling"
         },
@@ -14687,7 +14677,7 @@
       "backdrop": "/zdc2FBYjzHhkF1aFzHEjMPw1Ctj.jpg",
       "tmdbRating": null,
       "tmdbVotes": null,
-      "popularity": 5.4365,
+      "popularity": 5.6744,
       "budget": null,
       "revenue": null,
       "tagline": "Il male deve essere cacciato",
@@ -14912,7 +14902,7 @@
       "releaseUS": "2026-09-25",
       "poster": "/sqArsDFYFryd5iKuoxLvr4y5NZv.jpg",
       "backdrop": "/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
-      "tmdbRating": 6.668,
+      "tmdbRating": 6.7,
       "tmdbVotes": 585,
       "popularity": 22.485,
       "budget": 14500000,
@@ -15826,9 +15816,9 @@
       "releaseGlobale": "2026-10-13",
       "releaseUS": "2026-10-16",
       "poster": "/uKMRx1OQfzwTKtn8Wm4uIizxBzG.jpg",
-      "backdrop": "/9vNW8ysMKIbefbEQOFEZIKpMqwZ.jpg",
-      "tmdbRating": 6.499,
-      "tmdbVotes": 674,
+      "backdrop": "/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
+      "tmdbRating": 6.494,
+      "tmdbVotes": 679,
       "popularity": 73.4881,
       "budget": 82000000,
       "revenue": 102586573,
@@ -16053,8 +16043,8 @@
       "releaseUS": "2026-10-23",
       "poster": "/9pbXmKk4EgTkQKBdiCgiEdhI6eG.jpg",
       "backdrop": "/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
-      "tmdbRating": 6.106,
-      "tmdbVotes": 94,
+      "tmdbRating": 6.095,
+      "tmdbVotes": 95,
       "popularity": 55.4224,
       "budget": 20000000,
       "revenue": 1691141,
@@ -16686,7 +16676,7 @@
       "releaseGlobale": "2001-05-18",
       "releaseUS": "2001-05-18",
       "tmdbRating": 7.781,
-      "tmdbVotes": 19755,
+      "tmdbVotes": 19757,
       "popularity": 29.8769,
       "budget": 60000000,
       "revenue": 489676241,
@@ -16756,5 +16746,5 @@
       ]
     }
   ],
-  "enrichedAt": "2026-12-14T22:05:50.999Z"
+  "enrichedAt": "2026-12-15T01:16:28.625Z"
 }
