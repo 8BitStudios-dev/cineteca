@@ -106,7 +106,7 @@
       {
         "name": "Robert Pattinson",
         "character": "Bruce Wayne / The Batman",
-        "profile": "/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
+        "profile": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
       },
       {
         "name": "Zoë Kravitz",
@@ -682,6 +682,159 @@
     "poster": "/pxH7Hqg8dSROSunEQyUPLtTeEQy.jpg",
     "backdrop": "/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
     "trailer": "https://www.youtube.com/watch?v=9BqzYJ1rHbw"
+  },
+  {
+    "tmdbId": 1325734,
+    "title": "The Drama - Un segreto è per sempre",
+    "originalTitle": "The Drama",
+    "release": "2026-04-02",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "USA"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Kristoffer Borgli",
+    "genres": [
+      "Romance",
+      "Commedia",
+      "Dramma"
+    ],
+    "cast": [
+      "Zendaya",
+      "Robert Pattinson",
+      "Alana Haim",
+      "Mamoudou Athie",
+      "Hailey Benton Gates",
+      "Sydney Lemmon",
+      "Hannah Gross",
+      "Anna Baryshnikov"
+    ],
+    "castDetail": [
+      {
+        "name": "Zendaya",
+        "character": "Emma",
+        "profile": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
+      },
+      {
+        "name": "Robert Pattinson",
+        "character": "Charlie",
+        "profile": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
+      },
+      {
+        "name": "Alana Haim",
+        "character": "Rachel",
+        "profile": "/uOU4uueRxH5BYhzNjzPxJOxZStJ.jpg"
+      },
+      {
+        "name": "Mamoudou Athie",
+        "character": "Mike",
+        "profile": "/dUsJ41XjNUEHGQjQcGjBsytrGqo.jpg"
+      },
+      {
+        "name": "Hailey Benton Gates",
+        "character": "Misha",
+        "profile": "/q3GFo0wx7e0iz7P22dd9sSXZSwn.jpg"
+      },
+      {
+        "name": "Sydney Lemmon",
+        "character": "Pauline",
+        "profile": "/heGyUuth1HInFdywZ6y8gqjf0q6.jpg"
+      },
+      {
+        "name": "Hannah Gross",
+        "character": "Alice",
+        "profile": "/p94oyYrrywfSH3vkimTL1cbaWQt.jpg"
+      },
+      {
+        "name": "Anna Baryshnikov",
+        "character": "Sam",
+        "profile": "/a7zp0wIARHtWR8RokyGo7mzOYxj.jpg"
+      }
+    ],
+    "runtime": 106,
+    "plot": "Una coppia, nei giorni che precedono le nozze, attraversa una profonda crisi scaturita da una serie di rivelazioni inaspettate, che smentiscono quello che uno dei due futuri coniugi pensava di sapere dell'altro.",
+    "poster": "/3zdr031LjTG71QyeC7mWdyU19bE.jpg",
+    "backdrop": "/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
+    "trailer": "https://www.youtube.com/watch?v=9O0_pVjK17A"
+  },
+  {
+    "tmdbId": 1368337,
+    "title": "Odissea",
+    "originalTitle": "The Odyssey",
+    "release": "2026-07-16",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "Regno Unito",
+      "USA"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Christopher Nolan",
+    "genres": [
+      "Avventura",
+      "Azione",
+      "Fantasy"
+    ],
+    "cast": [
+      "Matt Damon",
+      "Tom Holland",
+      "Anne Hathaway",
+      "Robert Pattinson",
+      "Himesh Patel",
+      "Charlize Theron",
+      "John Leguizamo",
+      "Travis Scott"
+    ],
+    "castDetail": [
+      {
+        "name": "Matt Damon",
+        "character": "Odysseus",
+        "profile": "/aCvBXTAR9B1qRjIRzMBYhhbm1fR.jpg"
+      },
+      {
+        "name": "Tom Holland",
+        "character": "Telemachus",
+        "profile": "/jXNUz2higjqhQhf10TV9lMyJSce.jpg"
+      },
+      {
+        "name": "Anne Hathaway",
+        "character": "Penelope",
+        "profile": "/s6tflSD20MGz04ZR2R1lZvhmC4Y.jpg"
+      },
+      {
+        "name": "Robert Pattinson",
+        "character": "Antinous",
+        "profile": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
+      },
+      {
+        "name": "Himesh Patel",
+        "character": "Eurylochus",
+        "profile": "/icqsXLmU0FxBGTv63kkA0GcrecO.jpg"
+      },
+      {
+        "name": "Charlize Theron",
+        "character": "Calypso",
+        "profile": "/gd7ShD0yt4bsR2STeQ19KQ6hvXL.jpg"
+      },
+      {
+        "name": "John Leguizamo",
+        "character": "Eumaeus",
+        "profile": "/kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg"
+      },
+      {
+        "name": "Travis Scott",
+        "character": "Bard",
+        "profile": "/eBdm7HQS6lLGg4BocgfoJ5qB9yp.jpg"
+      }
+    ],
+    "runtime": 173,
+    "plot": "Ogni leggenda ha un prezzo. Ogni ritorno richiede un sacrificio. Mentre il mare diventa il suo più grande nemico, Ulisse affronta un cammino fatto di illusioni, battaglie e prove impossibili. Un'epica odissea che mette alla prova il coraggio di un uomo contro il volere degli dèi.",
+    "poster": "/qQhInj9fw3S2bMbiEujVldthgKe.jpg",
+    "backdrop": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
+    "trailer": "https://www.youtube.com/watch?v=A7OOx5-0iq8"
   },
   {
     "tmdbId": 969681,
@@ -1732,7 +1885,7 @@
     "runtime": 127,
     "plot": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’avventura che lo cambierà per sempre.",
     "poster": "/kexE91G0PoN3EnAfnHFTasiHnqR.jpg",
-    "backdrop": "/1ZEuaTo0pwpg3Gnzs52vwq3CeSX.jpg",
+    "backdrop": "/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
     "trailer": "https://www.youtube.com/watch?v=I6tMFYT9s7E"
   },
   {
@@ -1807,7 +1960,7 @@
     "runtime": 122,
     "plot": "Festaiolo così incallito da trasformare la sua passione in un lavoro come organizzatore di party esclusivi, Peter passa la sua vita muovendosi tra gli angoli più cool della scena gay di New York, in una serata dopo l'altra sempre attraversate da copiose dosi di musica, sesso e stupefacenti. Un giorno però riceve la visita di una donna che vuole affidargli un bambino sui dieci anni, Arlo, a suo dire figlio di Peter. L'uomo è doppiamente incredulo, non solo per la notizia improvvisa ma perché convinto di non essere mai stato con una donna. Per non abbandonare il piccolo Arlo, Peter si mette però di impegno in questa nuova veste genitoriale, cercando di conciliare uno stile di vita edonistico e dissoluto con una responsabilità che non aveva mai avuto.",
     "poster": "/bf6WZ3fxnI7wqr3cjHooEAzUrdE.jpg",
-    "backdrop": "/megaft44gjiiDm7KD074VsjXY4Q.jpg",
+    "backdrop": "/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
     "trailer": "https://www.youtube.com/watch?v=51EPh6iX0E0"
   },
   {
@@ -2303,7 +2456,7 @@
       {
         "name": "Kazunari Ninomiya",
         "character": "Lost Man",
-        "profile": "/4mxogZeEPZiVrnJ4L8ICvOJONfs.jpg"
+        "profile": "/e9MetEEFQ9QPmuxf20BajUMU7SF.jpg"
       },
       {
         "name": "河内大和",
@@ -2579,7 +2732,7 @@
     "originalTitle": "L'Ultimo Tiziano",
     "release": "2026-12-15",
     "releaseFonte": "IT",
-    "suggeribile": true,
+    "suggeribile": false,
     "countries": [],
     "fonteIt": "https://www.mymovies.it/film/2026/lultimo-tiziano/",
     "saga": null,
@@ -3018,6 +3171,89 @@
     "trailer": "https://www.youtube.com/watch?v=6ESrTTwDrHM"
   },
   {
+    "tmdbId": 1300926,
+    "title": "Angry Birds 3 - Terremoto in famiglia",
+    "originalTitle": "The Angry Birds Movie 3",
+    "release": "2026-12-23",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Finland",
+      "Giappone",
+      "USA",
+      "India",
+      "Hong Kong SAR China",
+      "Regno Unito"
+    ],
+    "fonteIt": null,
+    "saga": "Angry Birds - Collezione",
+    "director": "John Rice",
+    "genres": [
+      "Avventura",
+      "Animazione",
+      "Commedia",
+      "Famiglia",
+      "Fantascienza"
+    ],
+    "cast": [
+      "Jason Sudeikis",
+      "Josh Gad",
+      "Rachel Bloom",
+      "Emma Myers",
+      "Walker Scobell",
+      "Danny McBride",
+      "Marcello Hernández",
+      "Tim Robinson"
+    ],
+    "castDetail": [
+      {
+        "name": "Jason Sudeikis",
+        "character": "Red (voice)",
+        "profile": "/mtyHlptqMhIwnUhTGRQX55evvsz.jpg"
+      },
+      {
+        "name": "Josh Gad",
+        "character": "Chuck (voice)",
+        "profile": "/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg"
+      },
+      {
+        "name": "Rachel Bloom",
+        "character": "Silver (voice)",
+        "profile": "/hfnU70X7QOdiURFEd1hM7gQIe6J.jpg"
+      },
+      {
+        "name": "Emma Myers",
+        "character": "June (voice)",
+        "profile": "/v1Y8RP39135ZOary9M4MbkrCAdn.jpg"
+      },
+      {
+        "name": "Walker Scobell",
+        "character": "Glider (voice)",
+        "profile": "/gfIZFH6SpwpOU8zc04e5MkeJcj2.jpg"
+      },
+      {
+        "name": "Danny McBride",
+        "character": "Bomb (voice)",
+        "profile": "/sVFPzl2t5QlGudQKWAszIWZCXZv.jpg"
+      },
+      {
+        "name": "Marcello Hernández",
+        "character": "Kurt (voice)",
+        "profile": "/1HwInMPGpJ9Ne2eHe1Zirk6IDSN.jpg"
+      },
+      {
+        "name": "Tim Robinson",
+        "character": "Porkchop (voice)",
+        "profile": "/tS0CF1hO6sUd6GGdBnz5lkHpeaG.jpg"
+      }
+    ],
+    "runtime": 96,
+    "plot": "Red affronta la sua sfida più grande: sopravvivere alla paternità… salvando al contempo il mondo.",
+    "poster": "/qGJ3SUy7XYrgidCrfTCttbMlPn6.jpg",
+    "backdrop": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+    "trailer": "https://www.youtube.com/watch?v=qxgWThuCrU8"
+  },
+  {
     "tmdbId": 1599230,
     "title": "Elsinore",
     "originalTitle": "Elsinore",
@@ -3308,7 +3544,7 @@
       {
         "name": "Emilio Solfrizzi",
         "character": "",
-        "profile": "/qeVWFxMF0ydc9pkcs7VSeqLQcu.jpg"
+        "profile": null
       }
     ],
     "runtime": 0,
@@ -3519,88 +3755,6 @@
     "poster": "/k4ue4KZb2oIBg1jLllUzn4RfkuZ.jpg",
     "backdrop": "/mIzZFVQ5J8s9wEMZvNp6e0kXeRb.jpg",
     "trailer": null
-  },
-  {
-    "tmdbId": 1300926,
-    "title": "Angry Birds 3 - Terremoto in famiglia",
-    "originalTitle": "The Angry Birds Movie 3",
-    "release": "2027-01-01",
-    "releaseFonte": "IT",
-    "suggeribile": true,
-    "countries": [
-      "Finland",
-      "Giappone",
-      "USA",
-      "India",
-      "Hong Kong SAR China",
-      "Regno Unito"
-    ],
-    "fonteIt": "https://www.mymovies.it/film/2026/angry-birds-3-terremoto-in-famiglia/",
-    "saga": "Angry Birds - Collezione",
-    "director": "John Rice",
-    "genres": [
-      "Avventura",
-      "Animazione",
-      "Commedia",
-      "Famiglia"
-    ],
-    "cast": [
-      "Jason Sudeikis",
-      "Josh Gad",
-      "Rachel Bloom",
-      "Emma Myers",
-      "Walker Scobell",
-      "Danny McBride",
-      "Marcello Hernández",
-      "Tim Robinson"
-    ],
-    "castDetail": [
-      {
-        "name": "Jason Sudeikis",
-        "character": "Red (voice)",
-        "profile": "/mtyHlptqMhIwnUhTGRQX55evvsz.jpg"
-      },
-      {
-        "name": "Josh Gad",
-        "character": "Chuck (voice)",
-        "profile": "/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg"
-      },
-      {
-        "name": "Rachel Bloom",
-        "character": "Silver (voice)",
-        "profile": "/hfnU70X7QOdiURFEd1hM7gQIe6J.jpg"
-      },
-      {
-        "name": "Emma Myers",
-        "character": "June (voice)",
-        "profile": "/v1Y8RP39135ZOary9M4MbkrCAdn.jpg"
-      },
-      {
-        "name": "Walker Scobell",
-        "character": "Glider (voice)",
-        "profile": "/gfIZFH6SpwpOU8zc04e5MkeJcj2.jpg"
-      },
-      {
-        "name": "Danny McBride",
-        "character": "Bomb (voice)",
-        "profile": "/sVFPzl2t5QlGudQKWAszIWZCXZv.jpg"
-      },
-      {
-        "name": "Marcello Hernández",
-        "character": "Kurt (voice)",
-        "profile": "/1HwInMPGpJ9Ne2eHe1Zirk6IDSN.jpg"
-      },
-      {
-        "name": "Tim Robinson",
-        "character": "Porkchop (voice)",
-        "profile": "/tS0CF1hO6sUd6GGdBnz5lkHpeaG.jpg"
-      }
-    ],
-    "runtime": 96,
-    "plot": "Red affronta la sua sfida più grande: sopravvivere alla paternità… salvando al contempo il mondo.",
-    "poster": "/qGJ3SUy7XYrgidCrfTCttbMlPn6.jpg",
-    "backdrop": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-    "trailer": "https://www.youtube.com/watch?v=qxgWThuCrU8"
   },
   {
     "tmdbId": 1421903,
@@ -4151,6 +4305,80 @@
     "poster": "/wYlslVIdHrXV83GXxYSUAGGbrw7.jpg",
     "backdrop": "/sXkqpLj3Ew146Qxuq7SSodKW0xv.jpg",
     "trailer": "https://www.youtube.com/watch?v=lnk6ignKzI4"
+  },
+  {
+    "tmdbId": 1561508,
+    "title": "7 anniversari",
+    "originalTitle": "7 anniversari",
+    "release": "2027-01-14",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Italia"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Sabrina Iannucci",
+    "genres": [
+      "Dramma"
+    ],
+    "cast": [
+      "Lorenzo Zurzolo",
+      "Benedetta Porcaroli",
+      "Bruno Orlando",
+      "Luca Vannuccini",
+      "Gaja Masciale",
+      "Celeste Savino",
+      "Francesca Alice Antonini",
+      "Pia Lanciotti"
+    ],
+    "castDetail": [
+      {
+        "name": "Lorenzo Zurzolo",
+        "character": "",
+        "profile": "/kuBQoAnIuLI1wSuEVZST4vfEJhO.jpg"
+      },
+      {
+        "name": "Benedetta Porcaroli",
+        "character": "",
+        "profile": "/aYSJ87nrceznZJPScm9wF5LNt8E.jpg"
+      },
+      {
+        "name": "Bruno Orlando",
+        "character": "",
+        "profile": "/AlMnEoPDYbtklBZpjhrOsIYmiLX.jpg"
+      },
+      {
+        "name": "Luca Vannuccini",
+        "character": "",
+        "profile": "/uZmbslggSOJmyUwvP9jAcsoyxSg.jpg"
+      },
+      {
+        "name": "Gaja Masciale",
+        "character": "",
+        "profile": "/4wY9eUeGgRTdFqsM25UMojR9Bg9.jpg"
+      },
+      {
+        "name": "Celeste Savino",
+        "character": "",
+        "profile": "/zKBJroqo78yXWtYzc24W2osSWpk.jpg"
+      },
+      {
+        "name": "Francesca Alice Antonini",
+        "character": "",
+        "profile": "/kImgInMUDL8EKaubGBT1VFRjwiM.jpg"
+      },
+      {
+        "name": "Pia Lanciotti",
+        "character": "",
+        "profile": "/W3MG90wdvkxmnte69IoLf726f3.jpg"
+      }
+    ],
+    "runtime": 91,
+    "plot": "Teo, un nemico delle convenzioni, solitario ma pieno di creatività, è un rider con la passione per il design. Durante una consegna, incontra Emma, che però nasconde una profonda insicurezza. I due si notano subito per le loro peculiarità, e l’attrazione tra loro diventa inevitabile. Una serata molto intima incoraggia Emma ad aprirsi, confessando le paure che le impediscono di essere libera. Ciò che ha dovuto vedere con i propri occhi da bambina è stato così doloroso da rendere il suo cuore inaccessibile a chiunque. A questo punto, Teo ha un’idea e propone a Emma un patto: la loro relazione durerà sette anni. In questo modo, fin dall’inizio, entrambi sapranno quando sarà il momento di dirsi addio, e la paura di Emma di soffrire non avrà più motivo di esistere. Riusciranno a restare insieme fino al settimo anniversario?",
+    "poster": "/x7zfAVW6SrREaFe2OBXMvIOvspu.jpg",
+    "backdrop": null,
+    "trailer": null
   },
   {
     "tmdbId": 621304,
@@ -5042,7 +5270,84 @@
     "plot": "Aoko Aozaki, una normale liceale, è in realtà una maga che vive nel mondo moderno... anche se è ancora solo un'apprendista. Mentre passa le sue giornate al fianco della sua coinquilina, Alice Kuonji, si impegna per diventare una maga a tutti gli effetti...  La ragazza incontra un ragazzo.  È l'inizio della storia di una giovane, il racconto che parla di una strega.",
     "poster": "/skRd50uAbfx5F7N2JYlP2RPPKnP.jpg",
     "backdrop": "/eTs5EnaQtnMDfwawMFDoVZLs7Fp.jpg",
-    "trailer": "https://www.youtube.com/watch?v=a43mHXV5TBg"
+    "trailer": "https://www.youtube.com/watch?v=4yipz8czlbo"
+  },
+  {
+    "tmdbId": 1476614,
+    "title": "All'improvviso",
+    "originalTitle": "急に具合が悪くなる",
+    "release": "2027-02-04",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Giappone",
+      "Francia",
+      "Belgium",
+      "Germania"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2026/allimprovviso/",
+    "saga": null,
+    "director": "濱口竜介",
+    "genres": [
+      "Dramma"
+    ],
+    "cast": [
+      "Virginie Efira",
+      "岡本多緒",
+      "長塚京三",
+      "黒崎煌代",
+      "Jean-Charles Clichet",
+      "Marie Bunel",
+      "Romain Cottard",
+      "Marie Denarnaud"
+    ],
+    "castDetail": [
+      {
+        "name": "Virginie Efira",
+        "character": "Marie-Lou Fontaine",
+        "profile": "/sJFBDkZ2AMAkQBsSZricrUnZv50.jpg"
+      },
+      {
+        "name": "岡本多緒",
+        "character": "Mari Morisaki",
+        "profile": "/ztnb6OVslOSaTILOvGVpUOCY88W.jpg"
+      },
+      {
+        "name": "長塚京三",
+        "character": "Goro Kiyomiya",
+        "profile": "/k2tlJPqCuC7xFbGtvlE6CTtBxno.jpg"
+      },
+      {
+        "name": "黒崎煌代",
+        "character": "Tomoki Kubodera",
+        "profile": "/8fUHbgFm40c1iG8cVhAq3PVXklb.jpg"
+      },
+      {
+        "name": "Jean-Charles Clichet",
+        "character": "Olivier Maritania",
+        "profile": "/qEQewXh6NkMTpT4ZlOSPbLVee7S.jpg"
+      },
+      {
+        "name": "Marie Bunel",
+        "character": "Sophie Lefebvre",
+        "profile": "/o2dfyNcYoFn5cnYlbPcrGjZCshj.jpg"
+      },
+      {
+        "name": "Romain Cottard",
+        "character": "Damien",
+        "profile": "/dWLW4XqHMA6IFe36FUU52mBMOuC.jpg"
+      },
+      {
+        "name": "Marie Denarnaud",
+        "character": "Laurence",
+        "profile": "/98D4sB1blch3nrjeiURjhcPp4wW.jpg"
+      }
+    ],
+    "runtime": 197,
+    "plot": "Marie-Lou, direttrice di un'Ehpad (Struttura di accoglienza per anziani non autosufficienti), è votata al suo lavoro e ai più fragili. Non c'è spazio per altro. Marie-Lou vuole soltanto comprendere meglio le persone ed entrare in empatia con la vecchiaia. Nella sua residenza applica un nuovo metodo chiamato \"Humanitude\" e fondato su quattro pilastri relazionali: contatto visivo, tatto, parola e verticalità. Un approccio audace che ha un impatto positivo sui residenti con disabilità fisiche e spesso affetti da disturbi neurologici ma che richiede un'attenzione costante da parte degli operatori sanitari, già oberati da responsabilità e surmenage. Le tensioni tra Marie-Lou e il personale non tardano a farsi intendere. Considerate le risorse umane disponibili, il metodo pare poco realistico. Le pressioni finanziarie fanno il resto, togliendole il sonno.",
+    "poster": "/gniQjGg0LaLaiWQOqxdVJkMH0Jx.jpg",
+    "backdrop": "/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
+    "trailer": "https://www.youtube.com/watch?v=2AxtdPvDojA"
   },
   {
     "tmdbId": 1454680,
@@ -5429,8 +5734,84 @@
     "runtime": 0,
     "plot": "La storia segue Digory Kirke e Polly Plummer, due bambini che, grazie a degli anelli magici, vengono trasportati in un luogo misterioso. Qui scoprono mondi incantati e, inavvertitamente, risvegliano Jadis, la futura Strega Bianca. Con il canto del grande leone Aslan, assistono alla nascita di Narnia e scoprono l'origine dell'armadio magico che diventerà centrale nei racconti successivi.",
     "poster": "/udzbdcTMRLkn9paWizWhpZWApUO.jpg",
-    "backdrop": "/gL2T1p1XUBM6PwLeJyqYvMKhjqr.jpg",
-    "trailer": "https://www.youtube.com/watch?v=X1ndhxWwl5Q"
+    "backdrop": "/e6NgUQW7e2lEdkvC3rOsqkZALUu.jpg",
+    "trailer": "https://www.youtube.com/watch?v=59Cj35QDnGg"
+  },
+  {
+    "tmdbId": 1425859,
+    "title": "Rimani ancora",
+    "originalTitle": "Remain",
+    "release": "2027-02-14",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "USA"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "M. Night Shyamalan",
+    "genres": [
+      "Romance",
+      "Mistero",
+      "Horror"
+    ],
+    "cast": [
+      "Jake Gyllenhaal",
+      "Phoebe Dynevor",
+      "Ashley Walters",
+      "Julie Hagerty",
+      "Jay O. Sanders",
+      "Tracy Ifeachor",
+      "Hannah James",
+      "Caleb Ruminer"
+    ],
+    "castDetail": [
+      {
+        "name": "Jake Gyllenhaal",
+        "character": "Tate Gordon",
+        "profile": "/ct2Gh2sJSxd4yaMrSsqSt1HpIC3.jpg"
+      },
+      {
+        "name": "Phoebe Dynevor",
+        "character": "Wren",
+        "profile": "/cviluUTn94TaPy9rlVSkHpgGxRR.jpg"
+      },
+      {
+        "name": "Ashley Walters",
+        "character": "Oscar",
+        "profile": "/jSazpnwfMqbIuBGjnB8r0Yb5l7H.jpg"
+      },
+      {
+        "name": "Julie Hagerty",
+        "character": "Louise",
+        "profile": "/bQZ0bcFNyE4a3GDNfYMmfO7eWMl.jpg"
+      },
+      {
+        "name": "Jay O. Sanders",
+        "character": "Reece",
+        "profile": "/z8btmLryEZlLkBah2XhZFydmty4.jpg"
+      },
+      {
+        "name": "Tracy Ifeachor",
+        "character": "Theresa",
+        "profile": "/q29NohhVk5YnslKXXUxbwebkAnf.jpg"
+      },
+      {
+        "name": "Hannah James",
+        "character": "Tessa",
+        "profile": "/vsYHBHfnUgdTHsJDXnhRwmEIYAa.jpg"
+      },
+      {
+        "name": "Caleb Ruminer",
+        "character": "Griffin",
+        "profile": "/xt9fRft3oXDG4BfxM0Gf9dJcQI5.jpg"
+      }
+    ],
+    "runtime": 0,
+    "plot": "Quando il solitario architetto Tate Gordon si trasferisce in una piccola cittadina costiera per completare il suo ultimo progetto, incontra un'affascinante giovane donna che lo fa uscire dal suo guscio e lo trascina al centro di un mistero mortale che incombe sulla città.",
+    "poster": "/5qIj4WhbiQHXWN1veARe7ejJ4HC.jpg",
+    "backdrop": "/v7kL3an4ornAOWOxZucZilfTDbR.jpg",
+    "trailer": "https://www.youtube.com/watch?v=Fso81Ypg9T4"
   },
   {
     "tmdbId": 1401586,
@@ -5584,8 +5965,8 @@
     ],
     "runtime": 0,
     "plot": "Ambientata tra gli eventi de Lo Hobbit e quelli de Il Signore degli Anelli, la storia segue Gandalf e Aragorn nella ricerca di Gollum, nella speranza di scoprire ciò che sa sull'Anello trovato da Bilbo Baggins.",
-    "poster": "/aRtIVdlgVNtvcqFUnuhR3V1RQ7o.jpg",
-    "backdrop": "/aCubFc5ddEzeUVSjkwDAyAfzYnd.jpg",
+    "poster": "/wTOA3zswx4wBZpdqOBE17tFA53F.jpg",
+    "backdrop": "/utOHI8ahsSHVj4iDSTkfqUz4CMI.jpg",
     "trailer": "https://www.youtube.com/watch?v=xzusELQ8lJU"
   },
   {
@@ -5656,7 +6037,7 @@
       {
         "name": "Robert Pattinson",
         "character": "Bruce Wayne / The Batman",
-        "profile": "/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
+        "profile": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
       },
       {
         "name": "Jeffrey Wright",
