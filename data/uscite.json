@@ -131,7 +131,7 @@
       {
         "name": "John Turturro",
         "character": "Carmine Falcone",
-        "profile": "/6O9W9cJW0kCqMzYeLupV9oH0ftn.jpg"
+        "profile": "/ozBPdom7JRAIO1xdAmGBoAk1hne.jpg"
       },
       {
         "name": "Andy Serkis",
@@ -617,7 +617,7 @@
     ],
     "fonteIt": null,
     "saga": "Super Mario - Collezione",
-    "director": "Michael Jelenic",
+    "director": "Aaron Horvath",
     "genres": [
       "Famiglia",
       "Commedia",
@@ -1218,159 +1218,6 @@
     "trailer": "https://www.youtube.com/watch?v=yO7xhQ6VKak"
   },
   {
-    "tmdbId": 1678120,
-    "title": "Un tranquillo funerale di famiglia",
-    "originalTitle": "Un tranquillo funerale di famiglia",
-    "release": "2026-10-29",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Italia"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Massimiliano Bruno",
-    "genres": [
-      "Commedia"
-    ],
-    "cast": [
-      "Claudia Pandolfi",
-      "Pietro Sermonti",
-      "Diego Abatantuono",
-      "Stefania Sandrelli",
-      "Stefano Fresi",
-      "Beatrice Arnera",
-      "Edoardo Ferrario",
-      "Alessandro Mauthe"
-    ],
-    "castDetail": [
-      {
-        "name": "Claudia Pandolfi",
-        "character": "Daria Mancuso",
-        "profile": "/lAxrx6HhqEZQcJwHvP4f9iRZaxs.jpg"
-      },
-      {
-        "name": "Pietro Sermonti",
-        "character": "Riccardo Mancuso",
-        "profile": "/iXgW3HCdSFTXnRz2fbDUDBKui7l.jpg"
-      },
-      {
-        "name": "Diego Abatantuono",
-        "character": "Alfredo",
-        "profile": "/i7idHOw21i3RNO8IrVKkGlcAyOd.jpg"
-      },
-      {
-        "name": "Stefania Sandrelli",
-        "character": "Sandra",
-        "profile": "/FgC2JtlrNTMs0nCs6C6BADg7lb.jpg"
-      },
-      {
-        "name": "Stefano Fresi",
-        "character": "Osvaldo",
-        "profile": "/3fSieiXlYx5acP1FLdamy8Z7THq.jpg"
-      },
-      {
-        "name": "Beatrice Arnera",
-        "character": "Stefania",
-        "profile": "/pM3mEzto1eQPFUaFfMhkfL8z5jf.jpg"
-      },
-      {
-        "name": "Edoardo Ferrario",
-        "character": "Marco",
-        "profile": "/kaba4BVLj3rFQ0inXL7eh4ybD23.jpg"
-      },
-      {
-        "name": "Alessandro Mauthe",
-        "character": "Matteo",
-        "profile": "/iLjc0emda0hV5GbpJSLOqpozeEh.jpg"
-      }
-    ],
-    "runtime": 98,
-    "plot": "Nel giorno del funerale del patriarca della famiglia Mancuso, i due figli Daria e Riccardo si ritrovano a fare i conti con rancori mai sopiti e segreti inconfessati. Quella che dovrebbe essere una solenne cerimonia di commiato si trasforma presto in un imprevedibile susseguirsi di rivelazioni inattese ed equivoci grotteschi, destinati a far emergere tutte le fragilità e le contraddizioni di una famiglia tutt'altro che perfetta.",
-    "poster": "/iXtZ4Y28GTw1BJFHgcmHrICoyL1.jpg",
-    "backdrop": "/42qZHGWjOP2IDGPLRMhPMuucnRN.jpg",
-    "trailer": "https://www.youtube.com/watch?v=B1KICaU-WgA"
-  },
-  {
-    "tmdbId": 1117898,
-    "title": "Il gatto col cappello",
-    "originalTitle": "The Cat in the Hat",
-    "release": "2026-11-05",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Regno Unito",
-      "USA"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Erica Rivinoja",
-    "genres": [
-      "Animazione",
-      "Fantasy",
-      "Avventura",
-      "Famiglia",
-      "Commedia"
-    ],
-    "cast": [
-      "Bill Hader",
-      "Xochitl Gomez",
-      "Tiago Martinez",
-      "Matt Berry",
-      "Quinta Brunson",
-      "Bowen Yang",
-      "America Ferrera",
-      "Paula Pell"
-    ],
-    "castDetail": [
-      {
-        "name": "Bill Hader",
-        "character": "Cat in the Hat (voice)",
-        "profile": "/qyT50vQ9PQIEctE1IxDTEsBKstU.jpg"
-      },
-      {
-        "name": "Xochitl Gomez",
-        "character": "Gabby (voice)",
-        "profile": "/q39DOx44YHrGF1h88R9HxRNZS3.jpg"
-      },
-      {
-        "name": "Tiago Martinez",
-        "character": "Sebastian (voice)",
-        "profile": "/hqbi17NIqvNmBhI2KiazHtdpS8j.jpg"
-      },
-      {
-        "name": "Matt Berry",
-        "character": "Waffles (voice)",
-        "profile": "/1UCAuXgzQfeANlLnZFVSuq0OFhR.jpg"
-      },
-      {
-        "name": "Quinta Brunson",
-        "character": "Sherrie from HR (voice)",
-        "profile": "/1oEdBc88XAN3Z9n2pdNvH1XIT71.jpg"
-      },
-      {
-        "name": "Bowen Yang",
-        "character": "Gary (voice)",
-        "profile": "/qzjyaEe7jjLaKSmzQ2dmtcjyCpe.jpg"
-      },
-      {
-        "name": "America Ferrera",
-        "character": "Mom (Carmen) (voice)",
-        "profile": "/wbh7DIXy2ZOPcufeK2HUlYXP3YT.jpg"
-      },
-      {
-        "name": "Paula Pell",
-        "character": "Patty (voice)",
-        "profile": "/aQZsAcaac2zzLBMhb15O2mrSrpx.jpg"
-      }
-    ],
-    "runtime": 91,
-    "plot": "Scopri Il Gatto col Cappello come non l’hai mai visto prima! Dal meraviglioso e stravagante mondo di Dr. Seuss, Il Gatto col Cappello arriva per la prima volta sul grande schermo da protagonista di un film d’animazione: un’avventura epica, inedita e piena di brio, dove regnano magia, caos e tanta allegria. Facendo ciò che gli riesce meglio, il Gatto porta gioia ai bambini con il suo umorismo esilarante, unico e irriverente, trasportandoli in un viaggio fantastico verso un mondo mai visto prima.",
-    "poster": "/reGVZn7oCOXM5oaOTjV4MZhFwqT.jpg",
-    "backdrop": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-    "trailer": "https://www.youtube.com/watch?v=bCZo-8YVjgs"
-  },
-  {
     "tmdbId": 1583853,
     "title": "Se domani non torno",
     "originalTitle": "Se domani non torno",
@@ -1814,81 +1661,6 @@
     "trailer": "https://www.youtube.com/watch?v=qtqQVu0ReCY"
   },
   {
-    "tmdbId": 1452168,
-    "title": "Behemoth! - Una vita. Da ricomporre.",
-    "originalTitle": "Behemoth!",
-    "release": "2026-12-03",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "USA"
-    ],
-    "fonteIt": "https://www.mymovies.it/film/2026/behemoth/",
-    "saga": null,
-    "director": "Tony Gilroy",
-    "genres": [
-      "Musica",
-      "Dramma"
-    ],
-    "cast": [
-      "Pedro Pascal",
-      "Olivia Wilde",
-      "Eva Victor",
-      "Will Arnett",
-      "Erik Griffin",
-      "Kaya Ralls",
-      "Alexa Swinton",
-      "JoBeth Williams"
-    ],
-    "castDetail": [
-      {
-        "name": "Pedro Pascal",
-        "character": "Alex Serian",
-        "profile": "/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
-      },
-      {
-        "name": "Olivia Wilde",
-        "character": "Carol Spedding",
-        "profile": "/uNJOdMesDWGiv5Y3O10D2Axu3Es.jpg"
-      },
-      {
-        "name": "Eva Victor",
-        "character": "Nadia Hynes",
-        "profile": "/nlEirkGOQPVUVgNzIqEJysnt70q.jpg"
-      },
-      {
-        "name": "Will Arnett",
-        "character": "Andy Serian",
-        "profile": "/cXupYqk2ERP13XBkw816skYdVDO.jpg"
-      },
-      {
-        "name": "Erik Griffin",
-        "character": "Bobby Royster",
-        "profile": "/1YxirENyYn87iteQDQNiIZvkT.jpg"
-      },
-      {
-        "name": "Kaya Ralls",
-        "character": "Bronte",
-        "profile": "/ocbRqyzn2BNOE4qWeFFUmFG0HSw.jpg"
-      },
-      {
-        "name": "Alexa Swinton",
-        "character": "Viviana Glenn",
-        "profile": "/tSmHfRNqZNqBGH1FD43C1SYL3W4.jpg"
-      },
-      {
-        "name": "JoBeth Williams",
-        "character": "Ginnie Serian",
-        "profile": "/nL9ZdnI50y1yRVvmz0P61TxjZsF.jpg"
-      }
-    ],
-    "runtime": 127,
-    "plot": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’avventura che lo cambierà per sempre.",
-    "poster": "/kexE91G0PoN3EnAfnHFTasiHnqR.jpg",
-    "backdrop": "/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-    "trailer": "https://www.youtube.com/watch?v=I6tMFYT9s7E"
-  },
-  {
     "tmdbId": 1585239,
     "title": "Club Kid",
     "originalTitle": "Club Kid",
@@ -2040,84 +1812,6 @@
     "poster": "/7DHrQ1Ad8ozibrc8kdboruclHey.jpg",
     "backdrop": "/mr2LvZydvor6CDZhrpJLRYMCcBc.jpg",
     "trailer": "https://www.youtube.com/watch?v=XevRk94SJss"
-  },
-  {
-    "tmdbId": 1287520,
-    "title": "Novembre 1963 - L’assassinio di J.F. Kennedy",
-    "originalTitle": "November 1963",
-    "release": "2026-12-03",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "USA",
-      "Canada",
-      "Germania"
-    ],
-    "fonteIt": "https://www.mymovies.it/film/2026/novembre-1963/",
-    "saga": null,
-    "director": "Roland Joffé",
-    "genres": [
-      "Crime",
-      "Thriller",
-      "Dramma"
-    ],
-    "cast": [
-      "John Travolta",
-      "Dermot Mulroney",
-      "Mandy Patinkin",
-      "Jefferson White",
-      "Robert Carlyle",
-      "Riley Davis",
-      "Neil Jackson",
-      "David MacInnis"
-    ],
-    "castDetail": [
-      {
-        "name": "John Travolta",
-        "character": "Johnny Roselli",
-        "profile": "/ap8eEYfBKTLixmVVpRlq4NslDD5.jpg"
-      },
-      {
-        "name": "Dermot Mulroney",
-        "character": "Chuckie Nicoletti",
-        "profile": "/kkrMKD6b4vEdphVgKsenRY4NgiC.jpg"
-      },
-      {
-        "name": "Mandy Patinkin",
-        "character": "Anthony Accardo",
-        "profile": "/1PeZ6roZvkcoyZZbvoSIWTgGe3a.jpg"
-      },
-      {
-        "name": "Jefferson White",
-        "character": "Lee Harvey Oswald",
-        "profile": "/8QSrhrWpqTBGJN3rfijXCvmOcb5.jpg"
-      },
-      {
-        "name": "Robert Carlyle",
-        "character": "Jack Ruby",
-        "profile": "/dLNeFPfJACiCiUz3oEdAjeKIwvZ.jpg"
-      },
-      {
-        "name": "Riley Davis",
-        "character": "Turk",
-        "profile": "/7DFWO0dqsyI6WvV1JpV9xXeZD5m.jpg"
-      },
-      {
-        "name": "Neil Jackson",
-        "character": "Tippian",
-        "profile": "/gzRKy6Q4lU2euuBh1bXXQMFDyRk.jpg"
-      },
-      {
-        "name": "David MacInnis",
-        "character": "Officer McDonald",
-        "profile": "/sIqdonn5NvUvJoWQbTWO7NDCgE3.jpg"
-      }
-    ],
-    "runtime": 107,
-    "plot": "Il film narra le 48 ore successive all'assassinio del presidente John F. Kennedy, l'ipotetico coinvolgimento di Sam Giancana e della \"Chicago Outfit\", e una presunta promessa non mantenuta dopo che la mafia aveva contribuito all'elezione di Kennedy.",
-    "poster": "/2ijWA6uoodXUme0SdpVVU0xJoUz.jpg",
-    "backdrop": "/mFg8dG2mDA4MIHJ0Leu2FZvMCGJ.jpg",
-    "trailer": "https://www.youtube.com/watch?v=e2LvB9kOlEI"
   },
   {
     "tmdbId": 808,
@@ -2274,81 +1968,6 @@
     "poster": "/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
     "backdrop": "/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
     "trailer": "https://www.youtube.com/watch?v=sUXfbwSm43s"
-  },
-  {
-    "tmdbId": 1078446,
-    "title": "Un'altra notte violenta e silenziosa",
-    "originalTitle": "Violent Night 2",
-    "release": "2026-12-03",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "USA"
-    ],
-    "fonteIt": "https://www.mymovies.it/film/2026/unaltra-notte-violenta-e-silenziosa/",
-    "saga": "Una notte violenta e silenziosa - Collezione",
-    "director": "Tommy Wirkola",
-    "genres": [
-      "Azione",
-      "Commedia"
-    ],
-    "cast": [
-      "David Harbour",
-      "Jared Harris",
-      "Daniela Melchior",
-      "Kristen Bell",
-      "Joe Pantoliano",
-      "Maxwell Jacob Friedman",
-      "Andrew Bachelor",
-      "Maggie Robertson"
-    ],
-    "castDetail": [
-      {
-        "name": "David Harbour",
-        "character": "Santa Claus",
-        "profile": "/qMFtMWlYVtFVyBoBhX5IoA5sN5a.jpg"
-      },
-      {
-        "name": "Jared Harris",
-        "character": "Mason",
-        "profile": "/r9nIq0jPz1oBm4WwtlZhqlsX8p0.jpg"
-      },
-      {
-        "name": "Daniela Melchior",
-        "character": "Erica",
-        "profile": "/wsKvisvBIGEgFvdxNHu9vRo6NKF.jpg"
-      },
-      {
-        "name": "Kristen Bell",
-        "character": "Mrs. Claus",
-        "profile": "/rP74dJXl7EjinGM0shQtUOlH5s2.jpg"
-      },
-      {
-        "name": "Joe Pantoliano",
-        "character": "Hartman",
-        "profile": "/3OHUI3nX4SYGGItDk3xqeIvWtIf.jpg"
-      },
-      {
-        "name": "Maxwell Jacob Friedman",
-        "character": "Denny",
-        "profile": "/aeSCM8zH8ga8Wu7lPNTxur6FEZw.jpg"
-      },
-      {
-        "name": "Andrew Bachelor",
-        "character": "Greg",
-        "profile": "/dReXjimiVOydELw2ASQwRcStkbo.jpg"
-      },
-      {
-        "name": "Maggie Robertson",
-        "character": "Duff",
-        "profile": "/q4ZLrqW0pEoCJw8cC9zwdaiOHUN.jpg"
-      }
-    ],
-    "runtime": 110,
-    "plot": "Il non proprio bonario San Nicola torna in azione per fermare uno spietato boss della criminalità che sta seminando il terrore tra i negozianti del centro commerciale Silver Bell Mall. Ma quando Babbo Natale perde di vista il vero spirito del Natale, si ritrova nel cuore di una vivace comunità che anima il centro commerciale e che ha disperatamente bisogno del suo aiuto. Privato dei suoi poteri magici, dovrà trovare un nuovo modo per affrontare i criminali che minacciano il mall, mentre il tempo stringe. Per riuscirci dovrà ritrovare la fiducia nella bontà delle persone e chiedere l'aiuto dell'unica alleata che nessun malvivente vorrebbe mai affrontare: Mamma Natale,",
-    "poster": "/szO5Ym3jZtmdhW7pQEWDiEXuAyi.jpg",
-    "backdrop": "/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-    "trailer": "https://www.youtube.com/watch?v=Wu8NsD0eMRg"
   },
   {
     "tmdbId": 1317149,
@@ -2859,7 +2478,7 @@
     "runtime": 151,
     "plot": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
     "poster": "/6uOkzW0gF1ANWz2flhwXfTUQuLY.jpg",
-    "backdrop": "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+    "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
     "trailer": "https://www.youtube.com/watch?v=tdhPMRtwRik"
   },
   {
@@ -4625,7 +4244,8 @@
     "genres": [
       "Storia",
       "Dramma",
-      "Commedia"
+      "Commedia",
+      "Thriller"
     ],
     "cast": [
       "Andrew Garfield",
@@ -4679,8 +4299,8 @@
         "profile": "/8G4n5CMVhzKfYworKrc9Pd2QjHm.jpg"
       }
     ],
-    "runtime": 141,
-    "plot": "Quando l'informatico Ilya Sutskever e il pioniere dell'intelligenza artificiale Geoffrey Hinton faranno una svolta, sono certi che modificheranno l'umanità per sempre: le figure più importanti della Silicon Valley faranno a gara per diventare parte della loro visione. Anni dopo, dopo un incontro fortuito con Sam Altman, Sutskever e un gruppo di imprenditori idealisti creano OpenAI con il supporto di Elon Musk e l'assistenza dell'ingegnere Mira Murati.",
+    "runtime": 140,
+    "plot": "Nel novembre 2023, nel pieno del boom globale dell'intelligenza artificiale, il cofondatore di OpenAI Ilya Sutskever si alleò con il consiglio di amministrazione dell'azienda per prendere una delle decisioni più significative che hanno profondamente trasformato l'azienda così come la conosciamo oggi: il licenziamento dell'attuale CEO Sam Altman. Questa controversa decisione avrebbe provocato un'enorme reazione negativa, portando infine al ritorno di Altman cinque giorni dopo.",
     "poster": "/zD49DoQi6H6QRPVaipm9XRsqIwy.jpg",
     "backdrop": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
     "trailer": "https://www.youtube.com/watch?v=kHU6xA3l_Fw"
@@ -5734,7 +5354,7 @@
     "runtime": 0,
     "plot": "La storia segue Digory Kirke e Polly Plummer, due bambini che, grazie a degli anelli magici, vengono trasportati in un luogo misterioso. Qui scoprono mondi incantati e, inavvertitamente, risvegliano Jadis, la futura Strega Bianca. Con il canto del grande leone Aslan, assistono alla nascita di Narnia e scoprono l'origine dell'armadio magico che diventerà centrale nei racconti successivi.",
     "poster": "/udzbdcTMRLkn9paWizWhpZWApUO.jpg",
-    "backdrop": "/e6NgUQW7e2lEdkvC3rOsqkZALUu.jpg",
+    "backdrop": "/9qAgzcnMfuqIun0CBumMlCSmMAx.jpg",
     "trailer": "https://www.youtube.com/watch?v=59Cj35QDnGg"
   },
   {
@@ -5812,84 +5432,6 @@
     "poster": "/5qIj4WhbiQHXWN1veARe7ejJ4HC.jpg",
     "backdrop": "/v7kL3an4ornAOWOxZucZilfTDbR.jpg",
     "trailer": "https://www.youtube.com/watch?v=Fso81Ypg9T4"
-  },
-  {
-    "tmdbId": 1401586,
-    "title": "Sonic 4 - Il film",
-    "originalTitle": "Sonic the Hedgehog 4",
-    "release": "2027-03-18",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "USA",
-      "Giappone"
-    ],
-    "fonteIt": null,
-    "saga": "Sonic - Collezione",
-    "director": "Jeff Fowler",
-    "genres": [
-      "Commedia",
-      "Azione",
-      "Famiglia",
-      "Fantascienza"
-    ],
-    "cast": [
-      "Ben Schwartz",
-      "Jim Carrey",
-      "Colleen O'Shaughnessey",
-      "Kristen Bell",
-      "Idris Elba",
-      "Keanu Reeves",
-      "James Marsden",
-      "Tika Sumpter"
-    ],
-    "castDetail": [
-      {
-        "name": "Ben Schwartz",
-        "character": "Sonic (voice)",
-        "profile": "/hWEQe66jXUAGVhbU5dy8s0IrrAQ.jpg"
-      },
-      {
-        "name": "Jim Carrey",
-        "character": "Dr. Robotnik",
-        "profile": "/y3U9QfPN6sJaGl6l68xjwWj28ig.jpg"
-      },
-      {
-        "name": "Colleen O'Shaughnessey",
-        "character": "Tails (voice)",
-        "profile": "/y3Kl5tCX1XD6uyL9wefTRbEXTwj.jpg"
-      },
-      {
-        "name": "Kristen Bell",
-        "character": "Amy Rose (voice)",
-        "profile": "/rP74dJXl7EjinGM0shQtUOlH5s2.jpg"
-      },
-      {
-        "name": "Idris Elba",
-        "character": "Knuckles (voice)",
-        "profile": "/be1bVF7qGX91a6c5WeRPs5pKXln.jpg"
-      },
-      {
-        "name": "Keanu Reeves",
-        "character": "Shadow (voice)",
-        "profile": "/8RZLOyYGsoRe9p44q3xin9QkMHv.jpg"
-      },
-      {
-        "name": "James Marsden",
-        "character": "Tom Wachowski",
-        "profile": "/lf7OnfKZnMgNh9b98764tqSocGK.jpg"
-      },
-      {
-        "name": "Tika Sumpter",
-        "character": "Maddie Wachowski",
-        "profile": "/1zTXufyuQFPXVthryH7KVoZAfb7.jpg"
-      }
-    ],
-    "runtime": 0,
-    "plot": "Proprio quando la vita a Green Hills sembra tornata alla normalità, un misterioso riccio armato di martello di nome Amy arriva per lanciare un avvertimento: l'acerrimo nemico di Sonic, il Dr. Robotnik, è vivo e sta progettando di riscrivere la storia per governare il mondo. Ora tocca a Sonic e ai suoi amici, insieme a Shadow, intraprendere un emozionante viaggio ad alta velocità nel tempo per fermare Robotnik e la sua nuova creazione apparentemente inarrestabile.",
-    "poster": "/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
-    "backdrop": "/3BLIPBmB2sOozlFN5rBBgXSvZ3P.jpg",
-    "trailer": "https://www.youtube.com/watch?v=yASiKR3CqU0"
   },
   {
     "tmdbId": 1090869,
@@ -5970,42 +5512,6 @@
     "trailer": "https://www.youtube.com/watch?v=xzusELQ8lJU"
   },
   {
-    "tmdbId": 1756638,
-    "title": "Luxury Frames",
-    "originalTitle": "Luxury Frames",
-    "release": null,
-    "releaseFonte": null,
-    "suggeribile": false,
-    "countries": [],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Monica Bartolucci",
-    "genres": [
-      "Documentario"
-    ],
-    "cast": [
-      "Reyson Grumelli",
-      "Giulia Ragazzini"
-    ],
-    "castDetail": [
-      {
-        "name": "Reyson Grumelli",
-        "character": "attore narratore",
-        "profile": null
-      },
-      {
-        "name": "Giulia Ragazzini",
-        "character": "attrice narratrice",
-        "profile": null
-      }
-    ],
-    "runtime": 0,
-    "plot": "Luxury Frames è un docufilm ambientato tra l’Hotel Santavenere e il Marateale Premio Internazionale , che racconta il cinema oltre la luce dei riflettori.Attraverso le testimonianze di attori e professionisti del settore, il film esplora emozioni, fragilità, ambizioni e rinascite che si nascondono dietro lo spettacolo.Dal silenzio della preparazione fino al red carpet, Luxury Frames mostra il volto più autentico e umano del cinema, sospeso tra successo, vulnerabilità e verità.",
-    "poster": "/dnqwXatQOooTOSsJUTbXkAPAwQd.jpg",
-    "backdrop": null,
-    "trailer": null
-  },
-  {
     "tmdbId": 806704,
     "title": "The Batman: Part II",
     "originalTitle": "The Batman: Part II",
@@ -6080,79 +5586,5 @@
     "poster": "/r5fl4aMsmTjgc8DdDqQaM84roWp.jpg",
     "backdrop": "/4uaHnYDDpUTj0nCg6YqBKab50YW.jpg",
     "trailer": null
-  },
-  {
-    "tmdbId": 1765072,
-    "title": "You Can See Everything",
-    "originalTitle": "You Can See Everything",
-    "release": null,
-    "releaseFonte": null,
-    "suggeribile": false,
-    "countries": [
-      "USA"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Nathan Fielder",
-    "genres": [
-      "Documentario"
-    ],
-    "cast": [
-      "Elizabeth Holmes",
-      "Nathan Fielder",
-      "Billy Evans",
-      "Amanda Seyfried",
-      "Christopher Abbott",
-      "Lance Oppenheim",
-      "Christian Rasmus Holmes IV",
-      "Noel Anne Holmes"
-    ],
-    "castDetail": [
-      {
-        "name": "Elizabeth Holmes",
-        "character": "Self",
-        "profile": "/s7ej8dZ7zncd4nPBrkBUbArnTJl.jpg"
-      },
-      {
-        "name": "Nathan Fielder",
-        "character": "Self",
-        "profile": "/x0UOcjml8WnBfnb89QOh0iXM0w0.jpg"
-      },
-      {
-        "name": "Billy Evans",
-        "character": "Self",
-        "profile": "/tLOCcMkylvIES7ZKFv6Dks6XmD.jpg"
-      },
-      {
-        "name": "Amanda Seyfried",
-        "character": "Self / Elizabeth Holmes",
-        "profile": "/gtBUIpZ3dvLpOMIVORxE6sHSyZj.jpg"
-      },
-      {
-        "name": "Christopher Abbott",
-        "character": "Billy Evans",
-        "profile": "/bE7zzh60RXydH3p632ZZSmsTlcn.jpg"
-      },
-      {
-        "name": "Lance Oppenheim",
-        "character": "Self",
-        "profile": "/h12zgCaZ24imkZlw0nry9T9mjGD.jpg"
-      },
-      {
-        "name": "Christian Rasmus Holmes IV",
-        "character": "Self",
-        "profile": "/m27JLpdojcJXaRM9gGUaomSUz0a.jpg"
-      },
-      {
-        "name": "Noel Anne Holmes",
-        "character": "Self",
-        "profile": "/ja5uFBObNtfDTCq8ETefkoxoV47.jpg"
-      }
-    ],
-    "runtime": 175,
-    "plot": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condannata per frode si trasforma in un sorprendente viaggio di tre anni negli abissi di una realtà sempre più inquietante e difficile da decifrare.",
-    "poster": "/lX8xPx054bii3UFju5W8SExD7ie.jpg",
-    "backdrop": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-    "trailer": "https://www.youtube.com/watch?v=APL01D_3BRU"
   }
 ]
