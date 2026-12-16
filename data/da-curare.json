@@ -1,6 +1,22 @@
 {
-  "preparato": "2026-12-16T00:57:50.520Z",
+  "preparato": "2026-12-16T04:31:19.286Z",
   "articoli": [
+    {
+      "link": "https://deadline.com/gallery/robert-downey-jr-star-hollywood-walk-of-fame-avengers-doomsday-photos/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-16T02:30:41.000Z",
+      "titolo": "Robert Downey Jr. Receives Star On Walk Of Fame & Assembles ‘Avengers: Doomsday’ Cast, Jodie Foster, Jon Favreau & More (PHOTOS)",
+      "sommario": "Robert Downey Jr. was honored with a star on the Hollywood Walk of Fame and assembled the Avengers: Doomsday cast, who were there to celebrate him. Pedro Pascal, Anthony Mackie, Chris Hemsworth, Vanessa Kirby, and Chris Evans attended the ceremony honoring their Marvel Cinematic Universe co-star. Guests also included J",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Avengers: Doomsday",
+        "Robert Downey Jr.",
+        "Pedro Pascal",
+        "Chris Evans",
+        "Chris Hemsworth"
+      ]
+    },
     {
       "link": "https://deadline.com/2026/12/oscars-crafts-shortlist-2026-1237251153/",
       "fonte": "Deadline",
@@ -23,18 +39,6 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "You Can See Everything"
-      ]
-    },
-    {
-      "link": "https://variety.com/2026/film/awards/oscars-shortlists-2027-full-list-1236975202/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-15T19:03:35.000Z",
-      "titolo": "Oscar Shortlists: ‘The Odyssey’ Leads With Seven Mentions as Taylor Swift Advances and ‘Avengers: Doomsday’ Misses (Full List)",
-      "sommario": "The Academy of Motion Picture Arts and Sciences has unveiled its shortlists in 12 categories for the 99th Oscars, offering the first official look at which films are still standing as awards season heads into the holidays. “The Odyssey” leads all titles with seven mentions, appearing in every category open to it. “La B",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Avengers: Doomsday"
       ]
     },
     {
@@ -119,18 +123,6 @@
       ]
     },
     {
-      "link": "https://variety.com/2026/artisans/news/wild-horse-nine-martin-mcdonagh-mikkel-nielsen-editing-end-1236975426/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-15T21:01:00.000Z",
-      "titolo": "‘Wild Horse Nine’: Martin McDonagh and Mikkel Nielsen on Editing Film’s Climactic Ending",
-      "sommario": "Martin McDonagh’s “Wild Horse Nine,” a dark comedy following two CIA agents (played by John Malkovich and Sam Rockwell) who travel to Easter Island before the 1973 Chilean coup, is both a comedy and an emotional rollercoaster. With jokes about Russian intervention, who killed J.F.K. and cheese, Rockwell and Malkovich a",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Wild Horse Nine"
-      ]
-    },
-    {
       "link": "https://deadline.com/2026/12/oscar-shortlists-analysis-2027-1237251034/",
       "fonte": "Deadline",
       "lingua": "en",
@@ -164,6 +156,60 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Club Kid"
+      ]
+    },
+    {
+      "link": "https://variety.com/2026/film/news/emily-blunt-christopher-nolan-oppenheimer-director-shut-up-1236976250/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-16T03:13:10.000Z",
+      "titolo": "Emily Blunt Told Christopher Nolan Not to ‘Straightjacket’ Her ‘Oppenheimer’ Performance; He Then Asked, ‘Is That the Kind of Thing You’d Say to Your Husband on Set?’",
+      "sommario": "Earlier this month, Christopher Nolan made headlines after saying Emily Blunt told him to “shut up” because of his “unhelpful” directing while working on 2023’s “Oppenheimer.” Now, the Oscar-nominated actress is setting the record straight on what really transpired that day — and maintains she didn’t actually use those",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Oppenheimer",
+        "Christopher Nolan"
+      ]
+    },
+    {
+      "link": "https://www.slashfilm.com/2344001/dune-timothee-chalamet-florence-pugh-must-watch-2019-movie-little-women/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-16T01:45:00.000Z",
+      "titolo": "Timothée Chalamet And Florence Pugh Starred In A Must-Watch Movie Before Dune",
+      "sommario": "Before they reunited in the Dune sequels, Timothée Chalamet and Florence Pugh were a part of the terrific ensemble of this instant classic from 2019.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Dune",
+        "Florence Pugh",
+        "Timothée Chalamet"
+      ]
+    },
+    {
+      "link": "https://www.hollywoodreporter.com/movies/movie-features/i-play-rocky-annasophia-robb-exclusive-photos-interview-1236776818/",
+      "fonte": "Hollywood Reporter",
+      "lingua": "en",
+      "data": "2026-12-16T02:15:00.000Z",
+      "titolo": "See ‘I Play Rocky’ Through AnnaSophia Robb’s Lens",
+      "sommario": "The 33-year-old actress plays Sylvester Stallone's first wife Sasha Czack, who photographed the behind-the-scenes process of 'Rocky.'",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Rocky sono io",
+        "Sylvester Stallone"
+      ]
+    },
+    {
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-reviews-roundup-critics-1236777316/",
+      "fonte": "Hollywood Reporter",
+      "lingua": "en",
+      "data": "2026-12-16T02:07:37.000Z",
+      "titolo": "‘Avengers: Doomsday’ Reviews: Here’s What Critics Are Saying",
+      "sommario": "Critics are divided over the latest Marvel film releasing in theaters Friday, which brings together the Avengers, Fantastic Four, X-Men and more to face Robert Downey Jr.'s Doctor Doom.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Avengers: Doomsday",
+        "Robert Downey Jr.",
+        "Chris Evans"
       ]
     },
     {
@@ -204,18 +250,6 @@
         "Robert Downey Jr.",
         "Pedro Pascal",
         "Chris Evans"
-      ]
-    },
-    {
-      "link": "https://www.hollywoodreporter.com/movies/movie-features/brad-bird-ray-gunn-animation-30-year-journey-screen-1236775872/",
-      "fonte": "Hollywood Reporter",
-      "lingua": "en",
-      "data": "2026-12-15T16:15:00.000Z",
-      "titolo": "Brad Bird’s 30-Year Journey to Bring ‘Ray Gunn’ to the Screen",
-      "sommario": "The long-delayed animated noir from the director of 'The Incredibles' and 'Ratatouille' is the most ambitious expression yet of his career-long effort to push animation beyond the kids’ table — and make Hollywood see it as a medium for mainstream audiences.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Ray Gunn"
       ]
     },
     {
@@ -269,18 +303,6 @@
       ]
     },
     {
-      "link": "https://deadline.com/2026/12/tom-burke-jefferson-hall-zendaya-alex-garland-a24-1237249935/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-15T19:45:00.000Z",
-      "titolo": "Tom Burke And Jefferson Hall Join Zendaya In Alex Garland’s Next Film At A24",
-      "sommario": "EXCLUSIVE: Tom Burke and Jefferson Hall have joined the cast of the new untitled sci-fi film written and directed by Alex Garland for A24, also starring Emma D’Arcy, Zendaya and Ben Whishaw. Plot details for Garland’s latest are being kept under wraps. Shooting next year, it’ll continue a long-standing relationship bet",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": [
-        "Zendaya"
-      ]
-    },
-    {
       "link": "https://www.slashfilm.com/2343938/scarlett-johansson-christmas-movie-sequel-home-alone-3-role/",
       "fonte": "/Film",
       "lingua": "en",
@@ -290,18 +312,6 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Scarlett Johansson"
-      ]
-    },
-    {
-      "link": "https://variety.com/2026/film/awards/inde-navarrette-curry-barker-obsession-ending-x-men-1236975381/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-15T18:45:00.000Z",
-      "titolo": "A Dinner With Inde Navarrette and Curry Barker: ‘Obsession’ Breakouts Talk ‘X-Men’ and the $1 Billion Ending He Got Wrong",
-      "sommario": "Inde Navarrette shows up to dinner without eyebrows. Curry Barker notices right away. Sitting across from his “Obsession” star at the London West Hollywood, the filmmaker studies the bare brow line, seeing it for the first time, before he asks the obvious question: “Is that, like, an idea?” It is. Navarrette is testing",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Obsession"
       ]
     },
     {
@@ -369,17 +379,24 @@
       ]
     },
     {
-      "link": "https://www.slashfilm.com/2345500/steve-rogers-no-superhero-suit-avengers-doomsday-explained/",
-      "fonte": "/Film",
+      "link": "https://variety.com/2026/awards/awards/2026-biopics-famous-men-anthony-bourdain-michael-jackson-1236972918/",
+      "fonte": "Variety",
       "lingua": "en",
-      "data": "2026-12-14T17:42:09.000Z",
-      "titolo": "Why Steve Rogers Doesn't Wear A Superhero Suit In Avengers: Doomsday",
-      "sommario": "Chris Evans is back as Steve Rogers in Avengers: Doomsday, but don't expect him to put on a superhero suit during the film.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Avengers: Doomsday",
-        "Chris Evans"
-      ]
+      "data": "2026-12-16T03:05:00.000Z",
+      "titolo": "From Anthony Bourdain to Michael Jackson: How This Year’s Biopics Glamorized and Criticized Our Culture’s Famous Men",
+      "sommario": "Anthony Bourdain didn’t get to see this year’s cinematic snapshot of his youthful arrogance in A24’s “Tony,” but in a way, he gave its creators permission to not go easy on him. He had already been hard on himself. The film, from director Matthew Johnson, follows the famed chef and writer as a 19-year-old working […]",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://variety.com/2026/film/news/ramayana-heroine-sita-feature-neerja-director-ram-madhvani-1236973952/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-16T02:30:00.000Z",
+      "titolo": "‘Ramayana’ Heroine Sita Gets Feature Film From ‘Neerja,’ ‘Aarya’ Director Ram Madhvani and Collective Historyverse (EXCLUSIVE)",
+      "sommario": "Ram Madhvani, the filmmaker behind Indian National Film Award winner “Neerja” and “Aarya,” a series that earned an International Emmy nomination, is turning the life of Sita, the heroine of the Hindu epic the “Ramayana,” into a feature film titled “Jai Sita.” The project pairs Madhvani’s banner, Ram Madhvani Films, wit",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
     },
     {
       "link": "https://deadline.com/2026/12/possible-love-script-read-the-screenplay-lee-chang-dong-1237250128/",
@@ -422,6 +439,16 @@
       "titolo": "John Travolta to Be Honored by Princess Grace Foundation (EXCLUSIVE) — Film News in Brief",
       "sommario": "The Princess Grace Foundation-USA will honor John Travolta with the Prince Rainier III Award, recognizing his contributions to the arts. Across his career, which spans more than five decades, Travolta has starred in films including “Pulp Fiction,” “Saturday Night Fever,” “Grease,” “Urban Cowboy” and “Hairspray.” He als",
       "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://variety.com/2026/artisans/news/wild-horse-nine-martin-mcdonagh-mikkel-nielsen-editing-end-1236975426/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-15T21:01:00.000Z",
+      "titolo": "‘Wild Horse Nine’: Martin McDonagh and Mikkel Nielsen on Editing Film’s Climactic Ending",
+      "sommario": "Martin McDonagh’s “Wild Horse Nine,” a dark comedy following two CIA agents (played by John Malkovich and Sam Rockwell) who travel to Easter Island before the 1973 Chilean coup, is both a comedy and an emotional rollercoaster. With jokes about Russian intervention, who killed J.F.K. and cheese, Rockwell and Malkovich a",
+      "sezioneProvvisoria": "approfondimento",
       "soggetti": []
     },
     {
@@ -521,24 +548,12 @@
       ]
     },
     {
-      "link": "https://www.everyeye.it/notizie/fortnite-accoglie-doctor-doom-regala-teaser-esclusivo-avengers-doomsday-916722.html",
-      "fonte": "Everyeye",
+      "link": "https://www.cineblog.it/post/disney-plus-tiktok-integrazione-verts",
+      "fonte": "Cineblog",
       "lingua": "it",
-      "data": "2026-12-14T12:57:00.000Z",
-      "titolo": "Fortnite accoglie Doctor Doom e regala un teaser esclusivo di Avengers: Doomsday",
-      "sommario": "Fortnite e Marvel rilanciano la collaborazione con un evento speciale: una nuova modalità che intreccia il battle royale e il mondo dei supereroi. Epic Games e Marvel sono tornate a collaborare con Fortnite con un evento speciale che promette di essere uno dei crossover più importanti mai realizzati all’interno del bat",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Avengers: Doomsday"
-      ]
-    },
-    {
-      "link": "https://movieplayer.it/news/avengers-doomsday-magneto-sfida-dottor-destino-nuovo-video_172446/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-14T12:00:18.000Z",
-      "titolo": "Avengers: Doomsday, Magneto sfida Dottor Destino nel nuovo video e preannuncia una battaglia epica",
-      "sommario": "Un'altra anticipazione del film Marvel mostra lo scontro tra due dei personaggi più potenti del franchise: Magneto tenta di strappare la maschera al nemico, ma Doom blocca anche i suoi poteri mutanti grazie alla magia. Se Thor ha già scoperto quanto possa essere difficile affrontare Doctor Doom, adesso tocca a Magneto ",
+      "data": "2026-12-16T01:05:02.000Z",
+      "titolo": "Disney+ integra i contenuti TikTok dei creator fan nella strategia di lancio di Avengers: Doomsday",
+      "sommario": "Disney+ integra contenuti TikTok con i 'Verts', video verticali di creator fan per il lancio di Avengers: Doomsday a dicembre 2026.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Avengers: Doomsday"
@@ -591,18 +606,6 @@
       "soggetti": []
     },
     {
-      "link": "https://www.cineblog.it/post/resident-evil-requiem-espansione-data",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-14T09:47:00.000Z",
-      "titolo": "Resident Evil Requiem, Capcom annuncia l’espansione: data di uscita e la roadmap del franchise horror",
-      "sommario": "Capcom annuncia l'espansione Echoes of Spencer per Resident Evil Requiem con uscita il 19 marzo 2027, oltre a crossover e roadmap del franchise.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Resident Evil"
-      ]
-    },
-    {
       "link": "https://movieplayer.it/news/hunt-gollum-trailer-nasconde-indizio-ruolo-kate-winslet-smeagol_172462/",
       "fonte": "MoviePlayer",
       "lingua": "it",
@@ -610,16 +613,6 @@
       "titolo": "The Hunt for Gollum, il trailer nasconde un indizio sul ruolo di Kate Winslet legato a Smèagol",
       "sommario": "Il primo filmato del nuovo capitolo diretto da Andy Serkis potrebbe aver svelato qualcosa in più sul personaggio interpretato dall'attrice: il suo nome è Marigol e una canzone presente nel trailer, insieme ad alcuni riferimenti alla storia di Gollum, ha alimentato una teoria particolarmente interessante tra i fan di To",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/pragmata-brutto-inizio-rischiato-cancellato-sempre-916965.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-15T16:58:00.000Z",
-      "titolo": "Pragmata era così brutto all'inizio che ha rischiato di essere cancellato per sempre",
-      "sommario": "Lo sviluppo di Pragmata ha messo alla prova il team di Capcom: il percorso del gioco racconta le sfide di una nuova IP ambiziosa. Pragmata è riuscito a imporsi come uno dei videogiochi più apprezzati del 2026, ottenendo anche tre candidature ai The Game Awards , pur senza vincere in alcuna categoria. Prosegui la lettur",
-      "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
     {
@@ -647,14 +640,38 @@
       ]
     },
     {
-      "link": "https://www.everyeye.it/notizie/music-legends-italia-festival-celebra-leggende-musicali-gaming-916930.html",
+      "link": "https://www.everyeye.it/notizie/pragmata-brutto-inizio-rischiato-cancellato-sempre-916965.html",
       "fonte": "Everyeye",
       "lingua": "it",
-      "data": "2026-12-15T14:19:00.000Z",
-      "titolo": "Music Legends: in Italia il festival che celebra le leggende musicali del gaming",
-      "sommario": "Il festival dedicato alle colonne sonore dei videogiochi torna a Milano: due serate tra musica dal vivo e cultura videoludica. Si intitola Music Legends The World of Gaming ed è alla sua seconda edizione, parliamo del festival musicale nato per celebrare le musiche e le colonne sonore dei videogiochi grazie ad uno spet",
+      "data": "2026-12-15T16:58:00.000Z",
+      "titolo": "Pragmata era così brutto all'inizio che ha rischiato di essere cancellato per sempre",
+      "sommario": "Lo sviluppo di Pragmata ha messo alla prova il team di Capcom: il percorso del gioco racconta le sfide di una nuova IP ambiziosa. Pragmata è riuscito a imporsi come uno dei videogiochi più apprezzati del 2026, ottenendo anche tre candidature ai The Game Awards , pur senza vincere in alcuna categoria. Prosegui la lettur",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/fortnite-accoglie-doctor-doom-regala-teaser-esclusivo-avengers-doomsday-916722.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-14T12:57:00.000Z",
+      "titolo": "Fortnite accoglie Doctor Doom e regala un teaser esclusivo di Avengers: Doomsday",
+      "sommario": "Fortnite e Marvel rilanciano la collaborazione con un evento speciale: una nuova modalità che intreccia il battle royale e il mondo dei supereroi. Epic Games e Marvel sono tornate a collaborare con Fortnite con un evento speciale che promette di essere uno dei crossover più importanti mai realizzati all’interno del bat",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://movieplayer.it/news/avengers-doomsday-magneto-sfida-dottor-destino-nuovo-video_172446/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-14T12:00:18.000Z",
+      "titolo": "Avengers: Doomsday, Magneto sfida Dottor Destino nel nuovo video e preannuncia una battaglia epica",
+      "sommario": "Un'altra anticipazione del film Marvel mostra lo scontro tra due dei personaggi più potenti del franchise: Magneto tenta di strappare la maschera al nemico, ma Doom blocca anche i suoi poteri mutanti grazie alla magia. Se Thor ha già scoperto quanto possa essere difficile affrontare Doctor Doom, adesso tocca a Magneto ",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
     },
     {
       "link": "https://www.screenweek.it/dune-parte-tre-la-trilogia-si-chiude-con-uno-spettacolo-greve-e-monumentale/",
@@ -668,6 +685,26 @@
         "Dune - Parte tre",
         "Dune"
       ]
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/music-legends-italia-festival-celebra-leggende-musicali-gaming-916930.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-15T14:19:00.000Z",
+      "titolo": "Music Legends: in Italia il festival che celebra le leggende musicali del gaming",
+      "sommario": "Il festival dedicato alle colonne sonore dei videogiochi torna a Milano: due serate tra musica dal vivo e cultura videoludica. Si intitola Music Legends The World of Gaming ed è alla sua seconda edizione, parliamo del festival musicale nato per celebrare le musiche e le colonne sonore dei videogiochi grazie ad uno spet",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.cineblog.it/post/ballad-last-outlaw-les-arcs-award",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-16T00:59:00.000Z",
+      "titolo": "László Csuja trionfa a Les Arcs: Ballad of the Last Outlaw vince il TitraFilm Award",
+      "sommario": "László Csuja vince il TitraFilm Award a Les Arcs 2026 con Ballad of the Last Outlaw, slow western ungherese ambientato nella Puszta dell'Ottocento.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
     },
     {
       "link": "https://www.everyeye.it/notizie/ia-riuscira-creare-gioco-come-gta-6-tempi-record-coo-epic-games-convinto-916903.html",
@@ -724,26 +761,16 @@
       "soggetti": []
     },
     {
-      "link": "https://www.everyeye.it/notizie/quando-uscira-remake-resident-evil-zero-ultime-indiscrezioni-noto-leaker-916785.html",
-      "fonte": "Everyeye",
+      "link": "https://www.cineblog.it/post/resident-evil-requiem-espansione-data",
+      "fonte": "Cineblog",
       "lingua": "it",
-      "data": "2026-12-14T19:31:00.000Z",
-      "titolo": "Quando uscirà il remake di Resident Evil Zero? Le ultime indiscrezioni da un noto leaker",
-      "sommario": "Il leaker Dusk Golem condivide delle interessanti voci di corridoio in merito all'attuale stadio di sviluppo del remake di Resident Evil Zero Le scene dello spaventoso trailer di Resident Evil Veronica continuano a riecheggiare nella mente dei fan della serie, ma in tanti si chiedono quali saranno i prossimi progetti l",
+      "data": "2026-12-14T09:47:00.000Z",
+      "titolo": "Resident Evil Requiem, Capcom annuncia l’espansione: data di uscita e la roadmap del franchise horror",
+      "sommario": "Capcom annuncia l'espansione Echoes of Spencer per Resident Evil Requiem con uscita il 19 marzo 2027, oltre a crossover e roadmap del franchise.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Resident Evil"
       ]
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/lady-gaga-the-witcher-4-casting-divide-fan-polemiche-grandi-aspettative-916824.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-15T09:31:00.000Z",
-      "titolo": "Lady Gaga in The Witcher 4: il casting divide i fan tra polemiche e grandi aspettative",
-      "sommario": "La presenza di una celebre pop star nel nuovo capitolo divide i fan e riaccende il dibattito sull'effetto dei volti noti nei videogiochi. I The Game Awards , per quanto importanti sotto il profilo dei premi, con la conferma della vittoria di GTA 6 , sono stati teatro di alcune presentazioni che ancora oggi stanno facen",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/articoli/hit-man-killer-per-caso-come-finisce-il-film-con-glen-powell-la-verita-su-madison-e-il-destino-di-gary",
@@ -764,18 +791,6 @@
       "sommario": "Milly Carlucci e il cast di Ballando con le Stelle ospiti di Bruno Vespa per un doppio appuntamento su Rai 1, tra retroscena, polemiche e aspettative a pochi giorni dalla finalissima del 19 dicembre.",
       "sezioneProvvisoria": "approfondimento",
       "soggetti": []
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/giuliano-taviani-e-carmelo-travia-firmano-la-colonna-sonora-di-nella-gioia-e-nel-dolore-di-ozpetek",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-14T19:58:15.000Z",
-      "titolo": "Giuliano Taviani e Carmelo Travia firmano la colonna sonora di Nella Gioia e nel Dolore di Ozpetek",
-      "sommario": "Firmano la colonna sonora originale di Nella Gioia e nel Dolore, il nuovo film di Ferzan Ozpetek in uscita al cinema il 17 Dicembre 2026, Giuliano Taviani e Carmelo Travia.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Nella gioia e nel dolore"
-      ]
     },
     {
       "link": "https://www.badtaste.it/articoli/un-fantastico-via-vai-dove-stato-girato-la-arezzo-di-pieraccioni-tra-scorci-antichi-e-piazze-suggestive",
@@ -828,26 +843,16 @@
       "soggetti": []
     },
     {
-      "link": "https://www.cineblog.it/post/game-awards-2026-capcom-ace-attorney-tifa",
-      "fonte": "Cineblog",
+      "link": "https://www.everyeye.it/notizie/quando-uscira-remake-resident-evil-zero-ultime-indiscrezioni-noto-leaker-916785.html",
+      "fonte": "Everyeye",
       "lingua": "it",
-      "data": "2026-12-14T08:51:21.000Z",
-      "titolo": "The Game Awards 2026, Capcom sorprende con il nuovo Ace Attorney e l’arrivo di Tifa in Street Fighter 6",
-      "sommario": "Capcom sorprende ai Game Awards 2026 con un nuovo Ace Attorney e l'arrivo di Tifa in Street Fighter 6 il 26 gennaio. Scopri tutti gli annunci.",
+      "data": "2026-12-14T19:31:00.000Z",
+      "titolo": "Quando uscirà il remake di Resident Evil Zero? Le ultime indiscrezioni da un noto leaker",
+      "sommario": "Il leaker Dusk Golem condivide delle interessanti voci di corridoio in merito all'attuale stadio di sviluppo del remake di Resident Evil Zero Le scene dello spaventoso trailer di Resident Evil Veronica continuano a riecheggiare nella mente dei fan della serie, ma in tanti si chiedono quali saranno i prossimi progetti l",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Street Fighter"
+        "Resident Evil"
       ]
-    },
-    {
-      "link": "https://movieplayer.it/news/megan-fox-michele-morrone-insieme-divano-primo-teaaser-corto-erotico_172445/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-14T11:00:21.000Z",
-      "titolo": "Megan Fox e Michele Morrone insieme sul divano infiammano il primo teaser del corto erotico",
-      "sommario": "Dopo Subservience, i due attori tornano a condividere lo schermo in un cortometraggio diretto da Cibelle Levi: Fox ha anticipato il progetto su Instagram con una breve clip che li mostra seduti uno accanto all'altra, non propriamente a guardare la televisione. Megan Fox e Michele Morrone tornano a fare coppia sullo sch",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
     },
     {
       "link": "https://www.everyeye.it/notizie/kojima-productions-11-anni-indipendenza-arrivare-916957.html",
@@ -866,6 +871,70 @@
       "data": "2026-12-15T09:13:09.000Z",
       "titolo": "Uomini e Donne anticipazioni: Armando Incarnato contro Marina Brochetta e torna Sabrina Zago",
       "sommario": "Nuove tensioni nel Trono Over di Uomini e Donne: Armando Incarnato attacca duramente Antonino e Marina Brochetta, mentre Sabrina Zago torna nel parterre femminile. Ecco cosa è successo in registrazione. Nuovi colpi di scena arrivano dalle registrazioni di Uomini e Donne. Il dating show di Maria De Filippi continua a re",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.cineblog.it/post/serra-sundance-film-festival-2027",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-16T00:59:25.000Z",
+      "titolo": "Serra di Aulona Selmani in concorso al Sundance: l’esordio della regista svizzero-kosovara nella sezione World Cinema Dramatic",
+      "sommario": "Serra, il lungometraggio d'esordio della regista svizzero-kosovara Aulona Selmani, compete nella World Cinema Dramatic al Sundance Film Festival 2027.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.cineblog.it/post/animal-sundance-film-festival-teitelova",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-16T00:54:38.000Z",
+      "titolo": "Milada Těšitelová debutta a Sundance con Animal: body horror e maternità nella sezione NEXT",
+      "sommario": "Milada Těšitelová porta Animal al Sundance Film Festival 2027 nella sezione NEXT: coproduzione ceco-slovacca che ibridizza body horror e maternità.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/lady-gaga-the-witcher-4-casting-divide-fan-polemiche-grandi-aspettative-916824.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-15T09:31:00.000Z",
+      "titolo": "Lady Gaga in The Witcher 4: il casting divide i fan tra polemiche e grandi aspettative",
+      "sommario": "La presenza di una celebre pop star nel nuovo capitolo divide i fan e riaccende il dibattito sull'effetto dei volti noti nei videogiochi. I The Game Awards , per quanto importanti sotto il profilo dei premi, con la conferma della vittoria di GTA 6 , sono stati teatro di alcune presentazioni che ancora oggi stanno facen",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/giuliano-taviani-e-carmelo-travia-firmano-la-colonna-sonora-di-nella-gioia-e-nel-dolore-di-ozpetek",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-14T19:58:15.000Z",
+      "titolo": "Giuliano Taviani e Carmelo Travia firmano la colonna sonora di Nella Gioia e nel Dolore di Ozpetek",
+      "sommario": "Firmano la colonna sonora originale di Nella Gioia e nel Dolore, il nuovo film di Ferzan Ozpetek in uscita al cinema il 17 Dicembre 2026, Giuliano Taviani e Carmelo Travia.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Nella gioia e nel dolore"
+      ]
+    },
+    {
+      "link": "https://www.cineblog.it/post/game-awards-2026-capcom-ace-attorney-tifa",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-14T08:51:21.000Z",
+      "titolo": "The Game Awards 2026, Capcom sorprende con il nuovo Ace Attorney e l’arrivo di Tifa in Street Fighter 6",
+      "sommario": "Capcom sorprende ai Game Awards 2026 con un nuovo Ace Attorney e l'arrivo di Tifa in Street Fighter 6 il 26 gennaio. Scopri tutti gli annunci.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Street Fighter"
+      ]
+    },
+    {
+      "link": "https://movieplayer.it/news/megan-fox-michele-morrone-insieme-divano-primo-teaaser-corto-erotico_172445/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-14T11:00:21.000Z",
+      "titolo": "Megan Fox e Michele Morrone insieme sul divano infiammano il primo teaser del corto erotico",
+      "sommario": "Dopo Subservience, i due attori tornano a condividere lo schermo in un cortometraggio diretto da Cibelle Levi: Fox ha anticipato il progetto su Instagram con una breve clip che li mostra seduti uno accanto all'altra, non propriamente a guardare la televisione. Megan Fox e Michele Morrone tornano a fare coppia sullo sch",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
@@ -893,16 +962,6 @@
       "soggetti": [
         "Werwulf"
       ]
-    },
-    {
-      "link": "https://www.cineblog.it/post/animal-sundance-film-festival-teitelova",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-16T00:54:38.000Z",
-      "titolo": "Milada Těšitelová debutta a Sundance con Animal: body horror e maternità nella sezione NEXT",
-      "sommario": "Milada Těšitelová porta Animal al Sundance Film Festival 2027 nella sezione NEXT: coproduzione ceco-slovacca che ibridizza body horror e maternità.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
     },
     {
       "link": "https://movieplayer.it/news/quentin-tarantino-attacca-divi-hollywood-oggi-impossibile-veri-uomini_172442/",
@@ -980,60 +1039,6 @@
       "soggetti": [
         "Robert Downey Jr."
       ]
-    },
-    {
-      "link": "https://www.cineblog.it/post/signore-anelli-legolas-videogioco-crystal-dynamics",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-14T04:38:13.000Z",
-      "titolo": "Il Signore degli Anelli, Crystal Dynamics annuncia il gioco su Legolas mentre la community chiede il Nemesis System",
-      "sommario": "Crystal Dynamics annuncia il gioco su Legolas per Il Signore degli Anelli. La community chiede il Nemesis System mentre il titolo precedente sconta del 25%.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Il Signore degli Anelli - La caccia a Gollum"
-      ]
-    },
-    {
-      "link": "https://www.cineblog.it/post/paper-tiger-film-scorsese-james-gray",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-14T12:00:00.000Z",
-      "titolo": "Scorsese celebra James Gray: Paper Tiger trionfa a Cannes tra i maestri del cinema contemporaneo",
-      "sommario": "Paper Tiger, il crime-thriller di James Gray presentato a Cannes 2026, conquista Martin Scorsese che lo definisce un'opera di vera maestria con cast stellare.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.cineblog.it/post/ace-attorney-next-chapter-game-awards-2026",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-14T08:55:28.000Z",
-      "titolo": "Capcom annuncia Ace Attorney: Next Chapter ai The Game Awards 2026",
-      "sommario": "Capcom ha rivelato ufficialmente Ace Attorney: Next Chapter durante i The Game Awards 2026, con Shu Takumi come direttore e Phoenix Wright protagonista.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/quentin-tarantino-celebra-i-divi-della-vecchia-hollywood-e-lancia-una-provocazione-non-ci-sono-piu-uomini-cosi",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-14T14:21:09.000Z",
-      "titolo": "Quentin Tarantino celebra i divi della vecchia Hollywood e lancia una provocazione: \"Non ci sono più uomini così\"",
-      "sommario": "Quentin Tarantino rimpiange i divi della vecchia Hollywood e spiega perché oggi sarebbe difficile trovare attori come Charles Bronson e Jim Brown.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Quentin Tarantino"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/merv-spiegazione-del-finale-il-cane-muore-la-verita-sul-destino-del-cucciolo-di-russ-e-anna",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-14T20:30:06.000Z",
-      "titolo": "Merv, spiegazione del finale, il cane muore? La verità sul destino del cucciolo di Russ e Anna",
-      "sommario": "Merv, spiegazione del finale: il cane muore davvero? Ecco cosa succede a Merv nella scena più intensa del film e quale sarà il suo destino.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": []
     }
   ]
 }
