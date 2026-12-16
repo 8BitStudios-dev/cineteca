@@ -1,82 +1,827 @@
 {
-  "aggiornato": "2026-12-15T13:50:29.911Z",
-  "giorno": "2026-12-15",
+  "aggiornato": "2026-12-16T00:58:50.113Z",
+  "giorno": "2026-12-16",
   "film": [
     {
-      "tmdbId": 762,
-      "imdbId": "tt0071853",
-      "title": "Monty Python e il Sacro Graal",
-      "originalTitle": "Monty Python and the Holy Grail",
-      "release": "1976-05-07",
+      "tmdbId": 969681,
+      "imdbId": "tt22084616",
+      "title": "Spider-Man: Brand New Day",
+      "originalTitle": "Spider-Man: Brand New Day",
+      "release": "2026-07-29",
       "releaseFonte": "IT",
       "genres": [
-        "Avventura",
-        "Commedia",
-        "Fantasy"
+        "Fantascienza",
+        "Azione",
+        "Avventura"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 144,
+      "plot": "Sono trascorsi quattro anni dagli eventi di No Way Home e Peter è ormai un adulto che vive completamente da solo, essendosi volontariamente cancellato dalla vita e dai ricordi di coloro che ama. Combattendo il crimine in una New York che non conosce più il suo nome, si è dedicato interamente alla protezione della sua città. Uno Spider-Man a tempo pieno. Ma con l'intensificarsi delle richieste, la pressione innesca una sorprendente evoluzione fisica che minaccia la sua stessa esistenza, mentre, una strana nuova serie di crimini, dà origine a una delle minacce più potenti che abbia mai affrontat",
+      "tagline": "Un nuovo giorno inizia ora.",
+      "poster": "/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
+      "backdrop": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "director": "Destin Daniel Cretton",
+      "cast": [
+        "Tom Holland",
+        "Sadie Sink",
+        "Tramell Tillman",
+        "Zendaya",
+        "Jacob Batalon"
+      ],
+      "castDetail": [
+        {
+          "name": "Tom Holland",
+          "character": "Peter Parker / Spider-Man",
+          "profile": "/jXNUz2higjqhQhf10TV9lMyJSce.jpg"
+        },
+        {
+          "name": "Sadie Sink",
+          "character": "Jean Grey",
+          "profile": "/k7rP0YqnZfOy2UUDHfAsretHBnk.jpg"
+        },
+        {
+          "name": "Tramell Tillman",
+          "character": "William 'Bill' Metzger",
+          "profile": "/bEA15zMnkcXlRroYjKrFUWiiK7y.jpg"
+        },
+        {
+          "name": "Zendaya",
+          "character": "MJ",
+          "profile": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
+        },
+        {
+          "name": "Jacob Batalon",
+          "character": "Ned Leeds",
+          "profile": "/53YhaL4xw4Sb1ssoHkeSSBaO29c.jpg"
+        },
+        {
+          "name": "Jon Bernthal",
+          "character": "Frank Castle / Punisher",
+          "profile": "/aSH27tGD4PJoCO54RQnARSSSIQy.jpg"
+        },
+        {
+          "name": "Mark Ruffalo",
+          "character": "Bruce Banner / Hulk",
+          "profile": "/iYzEb3Aaz294F9QwXjqwNfXjLiG.jpg"
+        },
+        {
+          "name": "Florence Pugh",
+          "character": "Yelena Belova / Black Widow",
+          "profile": "/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
+        }
+      ],
+      "tmdbRating": 8.4,
+      "tmdbVotes": 7600,
+      "popularity": 201.6736,
+      "trailer": "https://www.youtube.com/watch?v=W2OheZ8Pj74",
+      "fonte": "se ne parla adesso",
+      "categoria": "di tendenza",
+      "perche": "se ne parla adesso",
+      "motivi": [
+        "se ne parla adesso"
+      ],
+      "proposto": "2026-12-16"
+    },
+    {
+      "tmdbId": 1241436,
+      "imdbId": "tt31434639",
+      "title": "Warfare - Tempo di guerra",
+      "originalTitle": "Warfare",
+      "release": "2025-08-21",
+      "releaseFonte": "IT",
+      "genres": [
+        "Guerra",
+        "Azione"
+      ],
+      "countries": [
+        "Regno Unito",
+        "USA"
+      ],
+      "runtime": 95,
+      "plot": "Le esperienze incredibili e indicibili che Ray Mendoza, veterano delle forze speciali della marina statunitense (i Navy SEAL), ha vissuto durante il periodo che ha trascorso in prima linea in Iraq.",
+      "tagline": "Un'esperienza. In tempo reale e senza filtri",
+      "poster": "/36RfRiZy91pXdCainL78wrmSpbn.jpg",
+      "backdrop": "/30jbD8Er4aB7FbfUbyZLORMDnJN.jpg",
+      "director": "Ray Mendoza",
+      "cast": [
+        "D'Pharaoh Woon-A-Tai",
+        "Will Poulter",
+        "Cosmo Jarvis",
+        "Kit Connor",
+        "Finn Bennett"
+      ],
+      "castDetail": [
+        {
+          "name": "D'Pharaoh Woon-A-Tai",
+          "character": "Ray",
+          "profile": "/ozEGeNK9r2EFn4rNU0DSuNQaia0.jpg"
+        },
+        {
+          "name": "Will Poulter",
+          "character": "Erik",
+          "profile": "/9blYMaj79VGC6BHTLmJp3V5S8r3.jpg"
+        },
+        {
+          "name": "Cosmo Jarvis",
+          "character": "Elliott",
+          "profile": "/1kgghZ558CxZCJip5ufO6BAqUGp.jpg"
+        },
+        {
+          "name": "Kit Connor",
+          "character": "Tommy",
+          "profile": "/1zx8xbJd8cUmNBertjzSuajCIGx.jpg"
+        },
+        {
+          "name": "Finn Bennett",
+          "character": "John",
+          "profile": "/p4ya77nmLlhS2cyPKUZi9zVD4Mu.jpg"
+        },
+        {
+          "name": "Taylor John Smith",
+          "character": "Frank",
+          "profile": "/6dXZRf8ePa1oxQN9a5hFGEjDoI0.jpg"
+        },
+        {
+          "name": "Michael Gandolfini",
+          "character": "Lt. MacDonald",
+          "profile": "/949lN8eoD3oXx1TmpjzmPQvt2TI.jpg"
+        },
+        {
+          "name": "Adain Bradley",
+          "character": "Sgt Laerrus",
+          "profile": "/qPe2AgBrIIOOv4uLK984dxgGzxE.jpg"
+        }
+      ],
+      "tmdbRating": 7.04,
+      "tmdbVotes": 1760,
+      "popularity": 9.8647,
+      "trailer": "https://www.youtube.com/watch?v=3PlBtM658wY",
+      "fonte": "guerra: tra i più votati",
+      "categoria": "per genere",
+      "perche": "guerra: tra i più votati",
+      "motivi": [
+        "guerra: tra i più votati"
+      ],
+      "proposto": "2026-12-16"
+    },
+    {
+      "tmdbId": 10229,
+      "imdbId": "tt0281358",
+      "title": "I passi dell'amore",
+      "originalTitle": "A Walk to Remember",
+      "release": "2002-08-30",
+      "releaseFonte": "IT",
+      "genres": [
+        "Dramma",
+        "Romance"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 100,
+      "plot": "Il popolare e ribelle teenager Landon Carter è costretto a partecipare alla recita della scuola. Durante il lavoro con la compagnia si innamora di Jamie Sullivan, la figlia del sacerdote del paese. Jamie gli sembra una ragazza assolutamente perfetta, ma in realtà ha un segreto che farà di tutto per tenergli nascosto...",
+      "tagline": "Uniti dalla passione. Divisi dal destino.",
+      "poster": "/iEFnUHB5JPpOGPVXy9LVfZEevLP.jpg",
+      "backdrop": "/uRdJx2p950EobLYuf7Oz39Wk7jd.jpg",
+      "director": "Adam Shankman",
+      "cast": [
+        "Mandy Moore",
+        "Shane West",
+        "Peter Coyote",
+        "Daryl Hannah",
+        "Lauren German"
+      ],
+      "castDetail": [
+        {
+          "name": "Mandy Moore",
+          "character": "Jamie Sullivan",
+          "profile": "/2n0rqUGojRNEHrmtPeCEptHREEY.jpg"
+        },
+        {
+          "name": "Shane West",
+          "character": "Landon Carter",
+          "profile": "/ojneb5n8o7THBxUdaJZb58MkGZ6.jpg"
+        },
+        {
+          "name": "Peter Coyote",
+          "character": "Reverend Sullivan",
+          "profile": "/AglpxXP9wBM567UMGL9DAMbid1V.jpg"
+        },
+        {
+          "name": "Daryl Hannah",
+          "character": "Cynthia Carter",
+          "profile": "/hwjKABJKTUap1F3MK8bgm5YKPlK.jpg"
+        },
+        {
+          "name": "Lauren German",
+          "character": "Belinda",
+          "profile": "/if1TbO8dSfPiDCMfy52nH7A2D7.jpg"
+        },
+        {
+          "name": "Clayne Crawford",
+          "character": "Dean",
+          "profile": "/r2ducg3w25bwuo0ywadIqLFmrRX.jpg"
+        },
+        {
+          "name": "Paz de la Huerta",
+          "character": "Tracie",
+          "profile": "/vgzUNYA69duvOjDT3F3cUnPbh0S.jpg"
+        },
+        {
+          "name": "Matt Lutz",
+          "character": "Clay Gephardt",
+          "profile": "/nRAgU08qZgOno2hCfMl3giN38Sb.jpg"
+        }
+      ],
+      "tmdbRating": 7.7,
+      "tmdbVotes": 4390,
+      "popularity": 7.0502,
+      "trailer": "https://www.youtube.com/watch?v=VQVoyKlbx8w",
+      "fonte": "romance: tra i più votati",
+      "categoria": "per genere",
+      "perche": "romance: tra i più votati",
+      "motivi": [
+        "romance: tra i più votati"
+      ],
+      "proposto": "2026-12-16"
+    },
+    {
+      "tmdbId": 12429,
+      "imdbId": "tt0876563",
+      "title": "Ponyo sulla scogliera",
+      "originalTitle": "崖の上のポニョ",
+      "release": "2009-03-20",
+      "releaseFonte": "IT",
+      "genres": [
+        "Animazione",
+        "Fantasy",
+        "Famiglia"
+      ],
+      "countries": [
+        "Giappone"
+      ],
+      "runtime": 100,
+      "plot": "Dal mare emerge una pesciolina rossa a bordo di una medusa. Rimasta intrappolata in un barattolo di vetro, viene soccorsa e liberata da Sosuke, un bimbo di cinque anni che vive in cima alla scogliera. La gratitudine della pesciolina, che Sosuke battezzerà col nome di Ponyo, si trasforma in tenera amicizia. L'idillio viene però interrotto da Fujimoto, padre di Ponyo e padrone-stregone dei fondali marini. Un tempo umano, Fujimoto ha lasciato la terra per l'acqua prendendo in moglie la Madre del Mare. Decisa a tentare la fuga e a scegliere per sé un destino umano, Ponyo rovescia accidentalmente l",
+      "tagline": "Benvenuto in un mondo dove tutto è possibile.",
+      "poster": "/ePApbNAzHyJD8ZBt9AkS6Pp0S0P.jpg",
+      "backdrop": "/1QmEcK0w2Ub4Hm094fHbZT8vA7o.jpg",
+      "director": "Hayao Miyazaki",
+      "cast": [
+        "神月柚莉愛",
+        "土井洋輝",
+        "所ジョージ",
+        "山口智子",
+        "天海祐希"
+      ],
+      "castDetail": [
+        {
+          "name": "神月柚莉愛",
+          "character": "Ponyo (voice)",
+          "profile": "/tCI0CLCBXFme17d8aiyc7oxiwlC.jpg"
+        },
+        {
+          "name": "土井洋輝",
+          "character": "Sosuke (voice)",
+          "profile": "/zWcRrhmnXjJosEhAp9KJUBICqSW.jpg"
+        },
+        {
+          "name": "所ジョージ",
+          "character": "Fujimoto (voice)",
+          "profile": "/bndtzl3ghsdYqjgGqsmp4oUtxtw.jpg"
+        },
+        {
+          "name": "山口智子",
+          "character": "Risa (voice)",
+          "profile": "/a6g8bSRKeKkFR7A1NP7mMTG3VSe.jpg"
+        },
+        {
+          "name": "天海祐希",
+          "character": "Gran Mamare (voice)",
+          "profile": "/h5OODF0k6lOomoA6T4BzyqFTcdL.jpg"
+        },
+        {
+          "name": "長嶋一茂",
+          "character": "Koichi (voice)",
+          "profile": "/vfC3O4DPPXI5RWnUmne1w25uOJf.jpg"
+        },
+        {
+          "name": "矢野顕子",
+          "character": "Ponyo's Sister (voice)",
+          "profile": "/hvxKBkHN0ycCRR5agukqq0bgldL.jpg"
+        },
+        {
+          "name": "羽鳥慎一",
+          "character": "Anchorman (voice)",
+          "profile": "/hU5C3QKuzZH1kTeuPCgjYds6EXk.jpg"
+        }
+      ],
+      "tmdbRating": 7.756,
+      "tmdbVotes": 5124,
+      "popularity": 12.6198,
+      "trailer": "https://www.youtube.com/watch?v=IV1djLEEi6c",
+      "fonte": "animazione: tra i più votati",
+      "categoria": "per genere",
+      "perche": "animazione: tra i più votati",
+      "motivi": [
+        "animazione: tra i più votati"
+      ],
+      "proposto": "2026-12-16"
+    },
+    {
+      "tmdbId": 162,
+      "imdbId": "tt0099487",
+      "title": "Edward mani di forbice",
+      "originalTitle": "Edward Scissorhands",
+      "release": "1991-04-25",
+      "releaseFonte": "IT",
+      "genres": [
+        "Fantasy",
+        "Dramma",
+        "Romance"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 105,
+      "plot": "La storia di Edward, un uomo creato da un inventore ma non terminato a causa della prematura morte di questi. In realtà Edward è un ragazzo come tanti altri, ma al posto delle mani ha delle forbici. Quando Peg troverà Edward e lo porterà a casa sua, inizieranno le avventure di questo uomo incredibilmente gentile.",
+      "tagline": "La storia di un uomo insolitamente gentile.",
+      "poster": "/tYen6ZbIRE1qCQ7DsuNnqvSUH3F.jpg",
+      "backdrop": "/uNLIMPxknsV4n3IAEDpS1iqF5dm.jpg",
+      "director": "Tim Burton",
+      "cast": [
+        "Johnny Depp",
+        "Winona Ryder",
+        "Dianne Wiest",
+        "Anthony Michael Hall",
+        "Kathy Baker"
+      ],
+      "castDetail": [
+        {
+          "name": "Johnny Depp",
+          "character": "Edward Scissorhands",
+          "profile": "/k2xt6EUxQDwYRKIyI4IBdZxfs8n.jpg"
+        },
+        {
+          "name": "Winona Ryder",
+          "character": "Kim",
+          "profile": "/8RVrlgtua8b53wmK7oZAAkm0N5O.jpg"
+        },
+        {
+          "name": "Dianne Wiest",
+          "character": "Peg",
+          "profile": "/p9mfzY68FtEbedOMNB5X4eBShhx.jpg"
+        },
+        {
+          "name": "Anthony Michael Hall",
+          "character": "Jim",
+          "profile": "/nLthzoCuNxxd3KteIrnnMg1066G.jpg"
+        },
+        {
+          "name": "Kathy Baker",
+          "character": "Joyce",
+          "profile": "/34zuI0qWTD5jdqmJRtPwaW70JcQ.jpg"
+        },
+        {
+          "name": "Robert Oliveri",
+          "character": "Kevin",
+          "profile": "/nVQaZ3cBGPXYzPheCoYpCV2Vz7I.jpg"
+        },
+        {
+          "name": "Conchata Ferrell",
+          "character": "Helen",
+          "profile": "/1CuSudlDbvrhFSpXPckzlMfzLiJ.jpg"
+        },
+        {
+          "name": "Caroline Aaron",
+          "character": "Marge",
+          "profile": "/7nnic1Dao3XoScrwX7Ac39N2BC1.jpg"
+        }
+      ],
+      "tmdbRating": 7.719,
+      "tmdbVotes": 14306,
+      "popularity": 16.9541,
+      "trailer": "https://www.youtube.com/watch?v=YEKjNy7f7Tw",
+      "fonte": "romance: tra i più votati",
+      "categoria": "per genere",
+      "perche": "romance: tra i più votati",
+      "motivi": [
+        "romance: tra i più votati"
+      ],
+      "proposto": "2026-12-16"
+    },
+    {
+      "tmdbId": 438631,
+      "imdbId": "tt1160419",
+      "title": "Dune",
+      "originalTitle": "Dune",
+      "release": "2021-09-16",
+      "releaseFonte": "IT",
+      "genres": [
+        "Fantascienza",
+        "Avventura"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 156,
+      "plot": "Paul Atreides, un brillante e dotato giovane nato per un grande destino oltre la sua comprensione, deve viaggiare sul pianeta più pericoloso dell'universo per garantire il futuro della sua famiglia e del suo popolo. Mentre forze malevole esplodono in conflitti per la riserva esclusiva del pianeta della risorsa più preziosa esistente, \"la spezia\", una merce capace di sbloccare il massimo potenziale dell'umanità, soltanto chi riesce a superare la propria paura sopravvivrà.",
+      "tagline": "L'inizio di un viaggio straordinario",
+      "poster": "/zolKD2yscZd86GviNa6pBPc6N9o.jpg",
+      "backdrop": "/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
+      "director": "Denis Villeneuve",
+      "cast": [
+        "Timothée Chalamet",
+        "Rebecca Ferguson",
+        "Oscar Isaac",
+        "Jason Momoa",
+        "Stellan Skarsgård"
+      ],
+      "castDetail": [
+        {
+          "name": "Timothée Chalamet",
+          "character": "Paul Atreides",
+          "profile": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+        },
+        {
+          "name": "Rebecca Ferguson",
+          "character": "Lady Jessica Atreides",
+          "profile": "/lJloTOheuQSirSLXNA3JHsrMNfH.jpg"
+        },
+        {
+          "name": "Oscar Isaac",
+          "character": "Duke Leto Atreides",
+          "profile": "/dW5U5yrIIPmMjRThR9KT2xH6nTz.jpg"
+        },
+        {
+          "name": "Jason Momoa",
+          "character": "Duncan Idaho",
+          "profile": "/rsdpJXHtKDq4oAlWQyF01N4neBV.jpg"
+        },
+        {
+          "name": "Stellan Skarsgård",
+          "character": "Baron Vladimir Harkonnen",
+          "profile": "/mW7xmtGV4y79kQGn0zkKVGDMAmw.jpg"
+        },
+        {
+          "name": "Stephen McKinley Henderson",
+          "character": "Thufir Hawat",
+          "profile": "/z2weSPo4sdMNj47tP5o0me41r2z.jpg"
+        },
+        {
+          "name": "Josh Brolin",
+          "character": "Gurney Halleck",
+          "profile": "/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
+        },
+        {
+          "name": "Javier Bardem",
+          "character": "Stilgar",
+          "profile": "/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg"
+        }
+      ],
+      "tmdbRating": 7.787,
+      "tmdbVotes": 16275,
+      "popularity": 82.8112,
+      "trailer": "https://www.youtube.com/watch?v=tVbbaQDN5zs",
+      "fonte": "se ne parla adesso",
+      "categoria": "di tendenza",
+      "perche": "se ne parla adesso",
+      "motivi": [
+        "se ne parla adesso"
+      ],
+      "proposto": "2026-12-16"
+    },
+    {
+      "tmdbId": 149870,
+      "imdbId": "tt2013293",
+      "title": "Si alza il vento",
+      "originalTitle": "風立ちぬ",
+      "release": "2014-09-13",
+      "releaseFonte": "IT",
+      "genres": [
+        "Animazione",
+        "Dramma",
+        "Storia",
+        "Romance"
+      ],
+      "countries": [
+        "Giappone"
+      ],
+      "runtime": 126,
+      "plot": "Jiro sogna di volare e progettare aeroplani ispirandosi al famoso ingegnere aeronautico italiano Gianni Caproni. Miope fin dalla giovane età e pertanto impossibilitato a  diventare pilota, nel 1927 entra a lavorare in  una delle principali  società  giapponesi  di  ingegneria  aeronautica, e progetta il famoso aereo da combattimento Mitsubishi A6M Zero usato dal suo paese durante l'attacco a Pearl Harbor nella Seconda guerra mondiale. Sono  anni  importanti quelli  per  Jiro, perché  ha  modo  di  mostrare  l’innato  talento  che  lo  farà  diventare  uno  dei  progettatori  aeronautici  più a",
+      "tagline": "Bisogna tentare di vivere",
+      "poster": "/2iPmnobEL2HMSzbQKWWqUPfYkrQ.jpg",
+      "backdrop": "/938lqhAQaO3hmLg44VbUR7OqlMs.jpg",
+      "director": "Hayao Miyazaki",
+      "cast": [
+        "Hideaki Anno",
+        "Hidetoshi Nishijima",
+        "瀧本美織",
+        "Masahiko Nishimura",
+        "Stephen Alpert"
+      ],
+      "castDetail": [
+        {
+          "name": "Hideaki Anno",
+          "character": "Jiro Horikoshi (voice)",
+          "profile": "/AfV9h1RW6uALpx751APdUoX8ONc.jpg"
+        },
+        {
+          "name": "Hidetoshi Nishijima",
+          "character": "Honjô (voice)",
+          "profile": "/3FBdbeMMWfyKmHS5j8IECwsZWcY.jpg"
+        },
+        {
+          "name": "瀧本美織",
+          "character": "Naoko Satomi (voice)",
+          "profile": "/6NeYcLSGP66tZZCkedaPXWQyARP.jpg"
+        },
+        {
+          "name": "Masahiko Nishimura",
+          "character": "Kurokawa (voice)",
+          "profile": "/qk7nO5RWFr2f3VeJNpf7sgsbsXR.jpg"
+        },
+        {
+          "name": "Stephen Alpert",
+          "character": "Castorp (voice)",
+          "profile": "/qGjXKt9E6lTpeMG82tp37yh6QET.jpg"
+        },
+        {
+          "name": "二世野村萬斎",
+          "character": "Giovanni Battista (voice)",
+          "profile": "/2ckdbJKCF7hE1rE2J4364gdklOh.jpg"
+        },
+        {
+          "name": "Jun Kunimura",
+          "character": "Hattori (voice)",
+          "profile": "/zC0GbuXQGPur7i8AkdPUWedmDKz.jpg"
+        },
+        {
+          "name": "志田未来",
+          "character": "Kayo Horikoshi (voice)",
+          "profile": "/8EsiYk1qTUsVfI8nn09qpgSPIgl.jpg"
+        }
+      ],
+      "tmdbRating": 7.782,
+      "tmdbVotes": 3587,
+      "popularity": 9.5231,
+      "trailer": "https://www.youtube.com/watch?v=wknMIrb79eE",
+      "fonte": "animazione: tra i più votati",
+      "categoria": "per genere",
+      "perche": "animazione: tra i più votati",
+      "motivi": [
+        "animazione: tra i più votati"
+      ],
+      "proposto": "2026-12-16"
+    },
+    {
+      "tmdbId": 12405,
+      "imdbId": "tt1010048",
+      "title": "The Millionaire",
+      "originalTitle": "Slumdog Millionaire",
+      "release": "2008-12-05",
+      "releaseFonte": "IT",
+      "genres": [
+        "Dramma",
+        "Romance"
       ],
       "countries": [
         "Regno Unito"
       ],
-      "runtime": 91,
-      "plot": "Avventure e guai tragicomici di re Artù e dei suoi cavalieri che vanno alla ricerca del santo Graal e fanno gli incontri più strani. Benché diseguale e sgangherato, per colpa della regia a due teste e dei mezzi insufficienti, i fan vi troveranno: ricchezza di gag, ritmo, gusto per il grottesco e l'anarchia.",
-      "tagline": "Ed ora! Finalmente! Un altro film completamente diverso da alcuni degli altri film che non sono proprio gli stessi di questo.",
-      "poster": "/4gh56SXcSlV7FermikuwWf8jGXx.jpg",
-      "backdrop": "/1KgXxv6tHXOnakqYvMPvFwYKWiw.jpg",
-      "director": "Terry Jones",
+      "runtime": 120,
+      "plot": "A Jamal Malik, un orfano diciottenne che vive negli slum di Mumbai (Bombay), manca solo una risposta per vincere la sbalorditiva somma di 20 milioni di rupie nello show della televisione indiana \"Chi vuol esser milionario?\". Arrestato perché sospettato di imbrogliare, racconta alla polizia la storia incredibile della sua vita vissuta per le strade, e della ragazza che ama e che ha perduto. Ma che ci fa un ragazzo senza alcun interesse per i soldi nello show? E come è possibile che conosca tutte le risposte?",
+      "tagline": "A Jamal Malik manca una risposta per vincere 20 milioni di rupie. Come ha fatto? A: Ha imbrogliato. B: È fortunato. C: È un genio. D: Era scritto.",
+      "poster": "/tXjkwbJEq9NxzRPiokjsi3CPNjI.jpg",
+      "backdrop": "/1wZoVT9RJsZmNjg8CecXqSgFUd9.jpg",
+      "director": "Danny Boyle",
       "cast": [
-        "Graham Chapman",
-        "John Cleese",
-        "Eric Idle",
-        "Terry Gilliam",
-        "Terry Jones"
+        "Dev Patel",
+        "Freida Pinto",
+        "Madhur Mittal",
+        "अनिल कपूर",
+        "महेश मांजरेकर"
       ],
       "castDetail": [
         {
-          "name": "Graham Chapman",
-          "character": "King Arthur / Voice of God / Middle Head / Hiccoughing Guard",
-          "profile": "/qmTXDGNxuuwQ4IGNHwxmCdjuTGk.jpg"
+          "name": "Dev Patel",
+          "character": "Older Jamal",
+          "profile": "/byAo6xoleVSG5O9YpGrQ5YuCRX7.jpg"
         },
         {
-          "name": "John Cleese",
-          "character": "Second Swallow-Savvy Guard / The Black Knight / Peasant 3 / Sir Launcelot the Brave / Taunting French Guard / Tim the Enchanter",
-          "profile": "/nQpBf77cStmR35V0XOinm2zZMWG.jpg"
+          "name": "Freida Pinto",
+          "character": "Older Latika",
+          "profile": "/tub18dfDNMxlempVIuPXh8fmZVs.jpg"
         },
         {
-          "name": "Eric Idle",
-          "character": "Dead Collector / Peasant 1 / Sir Robin the Not-Quite-So-Brave-as-Sir Launcelot / First Swamp Castle Guard / Concorde / Roger the Shrubber / Brother Maynard",
-          "profile": "/1Vj7Lvrl8OHby7AeOK1Z07JyeMp.jpg"
+          "name": "Madhur Mittal",
+          "character": "Older Salim",
+          "profile": "/zUAMHowKCKkmx1rM9il5t8B7fxt.jpg"
         },
         {
-          "name": "Terry Gilliam",
-          "character": "Patsy / Green Knight / Old Man from Scene 24 (Bridgekeeper) / Sir Bors / Animator / Gorilla Hand",
-          "profile": "/7qBkaXxANmnb6hqQCBc4iWqXEL6.jpg"
+          "name": "अनिल कपूर",
+          "character": "Prem",
+          "profile": "/dwvnpiwg9m2zj0VHzlgzEotFl0G.jpg"
         },
         {
-          "name": "Terry Jones",
-          "character": "Dennis's Mother / Sir Bedevere / Left Head / Prince Herbert / Voice of Cartoon Scribe",
-          "profile": "/lQQuz4YhDwDe0xJ1Sl5VB0aMqGD.jpg"
+          "name": "महेश मांजरेकर",
+          "character": "Javed",
+          "profile": "/4lFytre6m4SruIUpUIoyNjsMo7F.jpg"
         },
         {
-          "name": "Michael Palin",
-          "character": "First Swallow-Savvy Guard / Dennis / Peasant 2 / Right Head / Sir Galahad the Pure / Narrator / King of Swamp Castle / Brother Maynard's Brother / Leader of The Knights Who Say NI!",
-          "profile": "/gWz8S2FEUEm1f3LQrN8cSUjnfhu.jpg"
+          "name": "Saurabh Shukla",
+          "character": "Sergeant Srinivas",
+          "profile": "/uFGVBmRIHLAQkYYSI2lSXOxMi4f.jpg"
         },
         {
-          "name": "Connie Booth",
-          "character": "The Witch",
-          "profile": "/8YqBfz3rAJlffD5f0BAAN29Yknp.jpg"
+          "name": "Irrfan Khan",
+          "character": "Police Inspector",
+          "profile": "/qkA9PpWJRw3rNjVkWfNZdwLvRZx.jpg"
         },
         {
-          "name": "Carol Cleveland",
-          "character": "Zoot / Dingo",
-          "profile": "/woaXQdK0DZpWSxvRBCpmWZn7ZAn.jpg"
+          "name": "Ankur Vikal",
+          "character": "Maman",
+          "profile": "/bV4EkfFSyvDm2oYxjaZVcGdGV9C.jpg"
         }
       ],
-      "tmdbRating": 7.798,
-      "tmdbVotes": 6799,
-      "popularity": 8.9303,
-      "trailer": "https://www.youtube.com/watch?v=4b52A3sKz-I",
-      "proposto": "2026-12-15"
+      "tmdbRating": 7.726,
+      "tmdbVotes": 11847,
+      "popularity": 10.9811,
+      "trailer": "https://www.youtube.com/watch?v=uP8OHeaRZCk",
+      "fonte": "romance: tra i più votati",
+      "categoria": "per genere",
+      "perche": "romance: tra i più votati",
+      "motivi": [
+        "romance: tra i più votati"
+      ],
+      "proposto": "2026-12-16"
+    },
+    {
+      "tmdbId": 508943,
+      "imdbId": "tt12801262",
+      "title": "Luca",
+      "originalTitle": "Luca",
+      "release": "2024-04-25",
+      "releaseFonte": "IT",
+      "genres": [
+        "Animazione",
+        "Famiglia",
+        "Fantasy",
+        "Dramma",
+        "Commedia"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 96,
+      "plot": "Luca e il suo migliore amico Alberto vivono un'estate indimenticabile sulla Riviera italiana, ma tutto il divertimento è minacciato da un segreto profondamente custodito: sono mostri marini provenienti da un altro mondo appena sotto la superficie dell'acqua.",
+      "tagline": "Preparati per un viaggio indimenticabile.",
+      "poster": "/3r6pkASHMw47EVBbUshsqBB0jZj.jpg",
+      "backdrop": "/620hnMVLu6RSZW6a5rwO8gqpt0t.jpg",
+      "director": "Enrico Casarosa",
+      "cast": [
+        "Jacob Tremblay",
+        "Jack Dylan Grazer",
+        "Emma Berman",
+        "Saverio Raimondo",
+        "Maya Rudolph"
+      ],
+      "castDetail": [
+        {
+          "name": "Jacob Tremblay",
+          "character": "Luca Paguro (voice)",
+          "profile": "/h8CXDp86Y36CUENF4SXJq5ZRTsf.jpg"
+        },
+        {
+          "name": "Jack Dylan Grazer",
+          "character": "Alberto Scorfano (voice)",
+          "profile": "/wkLAOleFx9Pis97g6t3noJRhAwg.jpg"
+        },
+        {
+          "name": "Emma Berman",
+          "character": "Giulia Marcovaldo (voice)",
+          "profile": "/beQlO4CISBThaTjjPQpufbAoyoW.jpg"
+        },
+        {
+          "name": "Saverio Raimondo",
+          "character": "Ercole Visconti (voice)",
+          "profile": "/eGUEX5k06KDvM3ZN0L55haT54XO.jpg"
+        },
+        {
+          "name": "Maya Rudolph",
+          "character": "Daniela Paguro (voice)",
+          "profile": "/bpEVMFMyHEQ8wLdii9WKB279w8p.jpg"
+        },
+        {
+          "name": "Marco Barricelli",
+          "character": "Massimo Marcovaldo (voice)",
+          "profile": "/apuu59ph3HXqTXtdXKqUzSHO2OE.jpg"
+        },
+        {
+          "name": "Jim Gaffigan",
+          "character": "Lorenzo Paguro (voice)",
+          "profile": "/dhguhHxIrb26jvPznBt8y25Fb2U.jpg"
+        },
+        {
+          "name": "Peter Sohn",
+          "character": "Ciccio (voice)",
+          "profile": "/8cQGViF2lXlcsAIvFUMWboXYXIu.jpg"
+        }
+      ],
+      "tmdbRating": 7.762,
+      "tmdbVotes": 9306,
+      "popularity": 12.7865,
+      "trailer": "https://www.youtube.com/watch?v=ndwH42k8U70",
+      "fonte": "animazione: tra i più votati",
+      "categoria": "per genere",
+      "perche": "animazione: tra i più votati",
+      "motivi": [
+        "animazione: tra i più votati"
+      ],
+      "proposto": "2026-12-16"
+    },
+    {
+      "tmdbId": 86837,
+      "imdbId": "tt1602620",
+      "title": "Amour",
+      "originalTitle": "Amour",
+      "release": "2012-10-25",
+      "releaseFonte": "IT",
+      "genres": [
+        "Dramma",
+        "Romance"
+      ],
+      "countries": [
+        "Francia",
+        "Germania",
+        "Austria"
+      ],
+      "runtime": 127,
+      "plot": "George e Annes, ottantenni, sono due insegnanti di musica in pensione. La loro figlia, anche lei musicista, vive lontano con la sua famiglia. Un giorno Anne ha un malore e la stabilità del rapporto tra i due viene messa a dura prova.",
+      "tagline": null,
+      "poster": "/g6aBp5qGl5Trm60sVUzSoUw2mT6.jpg",
+      "backdrop": "/w7Z4BVMin49voNN61IUWyN9DopV.jpg",
+      "director": "Michael Haneke",
+      "cast": [
+        "Jean-Louis Trintignant",
+        "Emmanuelle Riva",
+        "Isabelle Huppert",
+        "Alexandre Tharaud",
+        "William Shimell"
+      ],
+      "castDetail": [
+        {
+          "name": "Jean-Louis Trintignant",
+          "character": "Georges",
+          "profile": "/wn6owr4wvkeaEvlsPtwXSldFGEW.jpg"
+        },
+        {
+          "name": "Emmanuelle Riva",
+          "character": "Anne",
+          "profile": "/rcDlExHIOoIWBLzgyZgDuEu8PXk.jpg"
+        },
+        {
+          "name": "Isabelle Huppert",
+          "character": "Eva",
+          "profile": "/wGG9v1Uci3sfrbjt0bRXkLrTqjY.jpg"
+        },
+        {
+          "name": "Alexandre Tharaud",
+          "character": "Alexandre",
+          "profile": "/hxzdqnBOYp6z9oAyWbDIWXKVwlt.jpg"
+        },
+        {
+          "name": "William Shimell",
+          "character": "Geoff",
+          "profile": "/w5LOSXe2Wtul1sUWVWpw8d7WHP6.jpg"
+        },
+        {
+          "name": "Ramon Agirre",
+          "character": "Concierge's Husband",
+          "profile": "/iDLBCTz6mANvckYPL3KDkUTLfl6.jpg"
+        },
+        {
+          "name": "Rita Blanco",
+          "character": "Concierge",
+          "profile": "/cAVhna69CqjUwVdPdk72AqaYCka.jpg"
+        },
+        {
+          "name": "Carole Franck",
+          "character": "Nurse #1",
+          "profile": "/zagqlSFymg7cdP4sbr5QJpGwfGC.jpg"
+        }
+      ],
+      "tmdbRating": 7.753,
+      "tmdbVotes": 1863,
+      "popularity": 4.9601,
+      "trailer": "https://www.youtube.com/watch?v=57M2M1ruzWQ",
+      "fonte": "romance: tra i più votati",
+      "categoria": "per genere",
+      "perche": "romance: tra i più votati",
+      "motivi": [
+        "romance: tra i più votati"
+      ],
+      "proposto": "2026-12-16"
     }
   ],
   "storico": {
@@ -110,6 +855,7 @@
     "129": "2026-10-10",
     "142": "2026-09-21",
     "155": "2026-09-28",
+    "162": "2026-12-16",
     "165": "2026-09-28",
     "185": "2026-10-23",
     "207": "2026-09-29",
@@ -219,6 +965,7 @@
     "9806": "2026-10-22",
     "10098": "2026-10-30",
     "10191": "2026-10-08",
+    "10229": "2026-12-16",
     "10376": "2026-10-11",
     "10386": "2026-10-04",
     "10494": "2026-09-30",
@@ -234,6 +981,8 @@
     "11621": "2026-11-27",
     "11878": "2026-09-21",
     "12155": "2026-09-15",
+    "12405": "2026-12-16",
+    "12429": "2026-12-16",
     "12444": "2026-10-10",
     "12445": "2026-09-30",
     "12477": "2026-09-16",
@@ -272,6 +1021,7 @@
     "77338": "2026-09-15",
     "82696": "2026-09-13",
     "84332": "2026-09-18",
+    "86837": "2026-12-16",
     "100402": "2026-10-01",
     "101299": "2026-11-24",
     "103663": "2026-09-18",
@@ -281,6 +1031,7 @@
     "131631": "2026-11-27",
     "137113": "2026-09-17",
     "146233": "2026-09-15",
+    "149870": "2026-12-16",
     "149871": "2026-10-08",
     "152601": "2026-09-12",
     "157336": "2026-09-29",
@@ -333,6 +1084,7 @@
     "402900": "2026-09-16",
     "406997": "2026-09-29",
     "411088": "2026-10-05",
+    "438631": "2026-12-16",
     "446893": "2026-10-26",
     "447332": "2026-09-17",
     "447362": "2026-10-11",
@@ -347,6 +1099,7 @@
     "503314": "2026-10-23",
     "504253": "2026-10-16",
     "508442": "2026-10-14",
+    "508943": "2026-12-16",
     "508965": "2026-10-21",
     "515042": "2026-12-12",
     "517814": "2026-10-23",
@@ -398,6 +1151,7 @@
     "950396": "2026-10-11",
     "961323": "2026-09-29",
     "965150": "2026-09-20",
+    "969681": "2026-12-16",
     "980431": "2026-09-14",
     "994108": "2026-09-29",
     "1007757": "2026-09-19",
@@ -410,6 +1164,7 @@
     "1204680": "2026-10-01",
     "1228710": "2026-09-23",
     "1239193": "2026-09-23",
+    "1241436": "2026-12-16",
     "1242898": "2026-10-04",
     "1263337": "2026-11-09",
     "1288445": "2026-10-04",

@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-15T13:50:29.912Z",
+  "preparato": "2026-12-16T00:58:50.114Z",
   "film": [
     {
       "id": "tmdb-1421967",
@@ -98,36 +98,345 @@
       "impronta": "Dune - Parte tre|419|Denis Villeneuve"
     },
     {
-      "id": "tmdb-762",
-      "tmdbId": 762,
-      "imdbId": "tt0071853",
+      "id": "tmdb-969681",
+      "tmdbId": 969681,
+      "imdbId": "tt22084616",
       "origine": "scoperta",
-      "titolo": "Monty Python e il Sacro Graal",
-      "titoloOriginale": "Monty Python and the Holy Grail",
-      "anno": "1976",
-      "uscitaItalia": "1976-05-07",
-      "regia": "Terry Jones",
+      "titolo": "Spider-Man: Brand New Day",
+      "titoloOriginale": "Spider-Man: Brand New Day",
+      "anno": "2026",
+      "uscitaItalia": "2026-07-29",
+      "regia": "Destin Daniel Cretton",
       "generi": [
-        "Avventura",
-        "Commedia",
-        "Fantasy"
+        "Fantascienza",
+        "Azione",
+        "Avventura"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 144,
+      "tagline": "Un nuovo giorno inizia ora.",
+      "cast": [
+        "Tom Holland (Peter Parker / Spider-Man)",
+        "Sadie Sink (Jean Grey)",
+        "Tramell Tillman (William 'Bill' Metzger)",
+        "Zendaya (MJ)",
+        "Jacob Batalon (Ned Leeds)",
+        "Jon Bernthal (Frank Castle / Punisher)"
+      ],
+      "tramaTmdb": "Sono trascorsi quattro anni dagli eventi di No Way Home e Peter è ormai un adulto che vive completamente da solo, essendosi volontariamente cancellato dalla vita e dai ricordi di coloro che ama. Combattendo il crimine in una New York che non conosce più il suo nome, si è dedicato interamente alla protezione della sua città. Uno Spider-Man a tempo pieno. Ma con l'intensificarsi delle richieste, la pressione innesca una sorprendente evoluzione fisica che minaccia la sua stessa esistenza, mentre, una strana nuova serie di crimini, dà origine a una delle minacce più potenti che abbia mai affrontat",
+      "motivi": [
+        "se ne parla adesso"
+      ],
+      "impronta": "Spider-Man: Brand New Day|600|Destin Daniel Cretton"
+    },
+    {
+      "id": "tmdb-1241436",
+      "tmdbId": 1241436,
+      "imdbId": "tt31434639",
+      "origine": "scoperta",
+      "titolo": "Warfare - Tempo di guerra",
+      "titoloOriginale": "Warfare",
+      "anno": "2025",
+      "uscitaItalia": "2025-08-21",
+      "regia": "Ray Mendoza",
+      "generi": [
+        "Guerra",
+        "Azione"
+      ],
+      "paesi": [
+        "Regno Unito",
+        "USA"
+      ],
+      "durata": 95,
+      "tagline": "Un'esperienza. In tempo reale e senza filtri",
+      "cast": [
+        "D'Pharaoh Woon-A-Tai (Ray)",
+        "Will Poulter (Erik)",
+        "Cosmo Jarvis (Elliott)",
+        "Kit Connor (Tommy)",
+        "Finn Bennett (John)",
+        "Taylor John Smith (Frank)"
+      ],
+      "tramaTmdb": "Le esperienze incredibili e indicibili che Ray Mendoza, veterano delle forze speciali della marina statunitense (i Navy SEAL), ha vissuto durante il periodo che ha trascorso in prima linea in Iraq.",
+      "motivi": [
+        "guerra: tra i più votati"
+      ],
+      "impronta": "Warfare - Tempo di guerra|197|Ray Mendoza"
+    },
+    {
+      "id": "tmdb-10229",
+      "tmdbId": 10229,
+      "imdbId": "tt0281358",
+      "origine": "scoperta",
+      "titolo": "I passi dell'amore",
+      "titoloOriginale": "A Walk to Remember",
+      "anno": "2002",
+      "uscitaItalia": "2002-08-30",
+      "regia": "Adam Shankman",
+      "generi": [
+        "Dramma",
+        "Romance"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 100,
+      "tagline": "Uniti dalla passione. Divisi dal destino.",
+      "cast": [
+        "Mandy Moore (Jamie Sullivan)",
+        "Shane West (Landon Carter)",
+        "Peter Coyote (Reverend Sullivan)",
+        "Daryl Hannah (Cynthia Carter)",
+        "Lauren German (Belinda)",
+        "Clayne Crawford (Dean)"
+      ],
+      "tramaTmdb": "Il popolare e ribelle teenager Landon Carter è costretto a partecipare alla recita della scuola. Durante il lavoro con la compagnia si innamora di Jamie Sullivan, la figlia del sacerdote del paese. Jamie gli sembra una ragazza assolutamente perfetta, ma in realtà ha un segreto che farà di tutto per tenergli nascosto...",
+      "motivi": [
+        "romance: tra i più votati"
+      ],
+      "impronta": "I passi dell'amore|320|Adam Shankman"
+    },
+    {
+      "id": "tmdb-12429",
+      "tmdbId": 12429,
+      "imdbId": "tt0876563",
+      "origine": "scoperta",
+      "titolo": "Ponyo sulla scogliera",
+      "titoloOriginale": "崖の上のポニョ",
+      "anno": "2009",
+      "uscitaItalia": "2009-03-20",
+      "regia": "Hayao Miyazaki",
+      "generi": [
+        "Animazione",
+        "Fantasy",
+        "Famiglia"
+      ],
+      "paesi": [
+        "Giappone"
+      ],
+      "durata": 100,
+      "tagline": "Benvenuto in un mondo dove tutto è possibile.",
+      "cast": [
+        "神月柚莉愛 (Ponyo (voice))",
+        "土井洋輝 (Sosuke (voice))",
+        "所ジョージ (Fujimoto (voice))",
+        "山口智子 (Risa (voice))",
+        "天海祐希 (Gran Mamare (voice))",
+        "長嶋一茂 (Koichi (voice))"
+      ],
+      "tramaTmdb": "Dal mare emerge una pesciolina rossa a bordo di una medusa. Rimasta intrappolata in un barattolo di vetro, viene soccorsa e liberata da Sosuke, un bimbo di cinque anni che vive in cima alla scogliera. La gratitudine della pesciolina, che Sosuke battezzerà col nome di Ponyo, si trasforma in tenera amicizia. L'idillio viene però interrotto da Fujimoto, padre di Ponyo e padrone-stregone dei fondali marini. Un tempo umano, Fujimoto ha lasciato la terra per l'acqua prendendo in moglie la Madre del Mare. Decisa a tentare la fuga e a scegliere per sé un destino umano, Ponyo rovescia accidentalmente l",
+      "motivi": [
+        "animazione: tra i più votati"
+      ],
+      "impronta": "Ponyo sulla scogliera|600|Hayao Miyazaki"
+    },
+    {
+      "id": "tmdb-162",
+      "tmdbId": 162,
+      "imdbId": "tt0099487",
+      "origine": "scoperta",
+      "titolo": "Edward mani di forbice",
+      "titoloOriginale": "Edward Scissorhands",
+      "anno": "1991",
+      "uscitaItalia": "1991-04-25",
+      "regia": "Tim Burton",
+      "generi": [
+        "Fantasy",
+        "Dramma",
+        "Romance"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 105,
+      "tagline": "La storia di un uomo insolitamente gentile.",
+      "cast": [
+        "Johnny Depp (Edward Scissorhands)",
+        "Winona Ryder (Kim)",
+        "Dianne Wiest (Peg)",
+        "Anthony Michael Hall (Jim)",
+        "Kathy Baker (Joyce)",
+        "Robert Oliveri (Kevin)"
+      ],
+      "tramaTmdb": "La storia di Edward, un uomo creato da un inventore ma non terminato a causa della prematura morte di questi. In realtà Edward è un ragazzo come tanti altri, ma al posto delle mani ha delle forbici. Quando Peg troverà Edward e lo porterà a casa sua, inizieranno le avventure di questo uomo incredibilmente gentile.",
+      "motivi": [
+        "romance: tra i più votati"
+      ],
+      "impronta": "Edward mani di forbice|314|Tim Burton"
+    },
+    {
+      "id": "tmdb-438631",
+      "tmdbId": 438631,
+      "imdbId": "tt1160419",
+      "origine": "scoperta",
+      "titolo": "Dune",
+      "titoloOriginale": "Dune",
+      "anno": "2021",
+      "uscitaItalia": "2021-09-16",
+      "regia": "Denis Villeneuve",
+      "generi": [
+        "Fantascienza",
+        "Avventura"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 156,
+      "tagline": "L'inizio di un viaggio straordinario",
+      "cast": [
+        "Timothée Chalamet (Paul Atreides)",
+        "Rebecca Ferguson (Lady Jessica Atreides)",
+        "Oscar Isaac (Duke Leto Atreides)",
+        "Jason Momoa (Duncan Idaho)",
+        "Stellan Skarsgård (Baron Vladimir Harkonnen)",
+        "Stephen McKinley Henderson (Thufir Hawat)"
+      ],
+      "tramaTmdb": "Paul Atreides, un brillante e dotato giovane nato per un grande destino oltre la sua comprensione, deve viaggiare sul pianeta più pericoloso dell'universo per garantire il futuro della sua famiglia e del suo popolo. Mentre forze malevole esplodono in conflitti per la riserva esclusiva del pianeta della risorsa più preziosa esistente, \"la spezia\", una merce capace di sbloccare il massimo potenziale dell'umanità, soltanto chi riesce a superare la propria paura sopravvivrà.",
+      "motivi": [
+        "se ne parla adesso"
+      ],
+      "impronta": "Dune|475|Denis Villeneuve"
+    },
+    {
+      "id": "tmdb-149870",
+      "tmdbId": 149870,
+      "imdbId": "tt2013293",
+      "origine": "scoperta",
+      "titolo": "Si alza il vento",
+      "titoloOriginale": "風立ちぬ",
+      "anno": "2014",
+      "uscitaItalia": "2014-09-13",
+      "regia": "Hayao Miyazaki",
+      "generi": [
+        "Animazione",
+        "Dramma",
+        "Storia",
+        "Romance"
+      ],
+      "paesi": [
+        "Giappone"
+      ],
+      "durata": 126,
+      "tagline": "Bisogna tentare di vivere",
+      "cast": [
+        "Hideaki Anno (Jiro Horikoshi (voice))",
+        "Hidetoshi Nishijima (Honjô (voice))",
+        "瀧本美織 (Naoko Satomi (voice))",
+        "Masahiko Nishimura (Kurokawa (voice))",
+        "Stephen Alpert (Castorp (voice))",
+        "二世野村萬斎 (Giovanni Battista (voice))"
+      ],
+      "tramaTmdb": "Jiro sogna di volare e progettare aeroplani ispirandosi al famoso ingegnere aeronautico italiano Gianni Caproni. Miope fin dalla giovane età e pertanto impossibilitato a  diventare pilota, nel 1927 entra a lavorare in  una delle principali  società  giapponesi  di  ingegneria  aeronautica, e progetta il famoso aereo da combattimento Mitsubishi A6M Zero usato dal suo paese durante l'attacco a Pearl Harbor nella Seconda guerra mondiale. Sono  anni  importanti quelli  per  Jiro, perché  ha  modo  di  mostrare  l’innato  talento  che  lo  farà  diventare  uno  dei  progettatori  aeronautici  più a",
+      "motivi": [
+        "animazione: tra i più votati"
+      ],
+      "impronta": "Si alza il vento|600|Hayao Miyazaki"
+    },
+    {
+      "id": "tmdb-12405",
+      "tmdbId": 12405,
+      "imdbId": "tt1010048",
+      "origine": "scoperta",
+      "titolo": "The Millionaire",
+      "titoloOriginale": "Slumdog Millionaire",
+      "anno": "2008",
+      "uscitaItalia": "2008-12-05",
+      "regia": "Danny Boyle",
+      "generi": [
+        "Dramma",
+        "Romance"
       ],
       "paesi": [
         "Regno Unito"
       ],
-      "durata": 91,
-      "tagline": "Ed ora! Finalmente! Un altro film completamente diverso da alcuni degli altri film che non sono proprio gli stessi di questo.",
+      "durata": 120,
+      "tagline": "A Jamal Malik manca una risposta per vincere 20 milioni di rupie. Come ha fatto? A: Ha imbrogliato. B: È fortunato. C: È un genio. D: Era scritto.",
       "cast": [
-        "Graham Chapman (King Arthur / Voice of God / Middle Head / Hiccoughing Guard)",
-        "John Cleese (Second Swallow-Savvy Guard / The Black Knight / Peasant 3 / Sir Launcelot the Brave / Taunting French Guard / Tim the Enchanter)",
-        "Eric Idle (Dead Collector / Peasant 1 / Sir Robin the Not-Quite-So-Brave-as-Sir Launcelot / First Swamp Castle Guard / Concorde / Roger the Shrubber / Brother Maynard)",
-        "Terry Gilliam (Patsy / Green Knight / Old Man from Scene 24 (Bridgekeeper) / Sir Bors / Animator / Gorilla Hand)",
-        "Terry Jones (Dennis's Mother / Sir Bedevere / Left Head / Prince Herbert / Voice of Cartoon Scribe)",
-        "Michael Palin (First Swallow-Savvy Guard / Dennis / Peasant 2 / Right Head / Sir Galahad the Pure / Narrator / King of Swamp Castle / Brother Maynard's Brother / Leader of The Knights Who Say NI!)"
+        "Dev Patel (Older Jamal)",
+        "Freida Pinto (Older Latika)",
+        "Madhur Mittal (Older Salim)",
+        "अनिल कपूर (Prem)",
+        "महेश मांजरेकर (Javed)",
+        "Saurabh Shukla (Sergeant Srinivas)"
       ],
-      "tramaTmdb": "Avventure e guai tragicomici di re Artù e dei suoi cavalieri che vanno alla ricerca del santo Graal e fanno gli incontri più strani. Benché diseguale e sgangherato, per colpa della regia a due teste e dei mezzi insufficienti, i fan vi troveranno: ricchezza di gag, ritmo, gusto per il grottesco e l'anarchia.",
-      "motivi": [],
-      "impronta": "Monty Python e il Sacro Graal|308|Terry Jones"
+      "tramaTmdb": "A Jamal Malik, un orfano diciottenne che vive negli slum di Mumbai (Bombay), manca solo una risposta per vincere la sbalorditiva somma di 20 milioni di rupie nello show della televisione indiana \"Chi vuol esser milionario?\". Arrestato perché sospettato di imbrogliare, racconta alla polizia la storia incredibile della sua vita vissuta per le strade, e della ragazza che ama e che ha perduto. Ma che ci fa un ragazzo senza alcun interesse per i soldi nello show? E come è possibile che conosca tutte le risposte?",
+      "motivi": [
+        "romance: tra i più votati"
+      ],
+      "impronta": "The Millionaire|512|Danny Boyle"
+    },
+    {
+      "id": "tmdb-508943",
+      "tmdbId": 508943,
+      "imdbId": "tt12801262",
+      "origine": "scoperta",
+      "titolo": "Luca",
+      "titoloOriginale": "Luca",
+      "anno": "2024",
+      "uscitaItalia": "2024-04-25",
+      "regia": "Enrico Casarosa",
+      "generi": [
+        "Animazione",
+        "Famiglia",
+        "Fantasy",
+        "Dramma",
+        "Commedia"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 96,
+      "tagline": "Preparati per un viaggio indimenticabile.",
+      "cast": [
+        "Jacob Tremblay (Luca Paguro (voice))",
+        "Jack Dylan Grazer (Alberto Scorfano (voice))",
+        "Emma Berman (Giulia Marcovaldo (voice))",
+        "Saverio Raimondo (Ercole Visconti (voice))",
+        "Maya Rudolph (Daniela Paguro (voice))",
+        "Marco Barricelli (Massimo Marcovaldo (voice))"
+      ],
+      "tramaTmdb": "Luca e il suo migliore amico Alberto vivono un'estate indimenticabile sulla Riviera italiana, ma tutto il divertimento è minacciato da un segreto profondamente custodito: sono mostri marini provenienti da un altro mondo appena sotto la superficie dell'acqua.",
+      "motivi": [
+        "animazione: tra i più votati"
+      ],
+      "impronta": "Luca|258|Enrico Casarosa"
+    },
+    {
+      "id": "tmdb-86837",
+      "tmdbId": 86837,
+      "imdbId": "tt1602620",
+      "origine": "scoperta",
+      "titolo": "Amour",
+      "titoloOriginale": "Amour",
+      "anno": "2012",
+      "uscitaItalia": "2012-10-25",
+      "regia": "Michael Haneke",
+      "generi": [
+        "Dramma",
+        "Romance"
+      ],
+      "paesi": [
+        "Francia",
+        "Germania",
+        "Austria"
+      ],
+      "durata": 127,
+      "tagline": null,
+      "cast": [
+        "Jean-Louis Trintignant (Georges)",
+        "Emmanuelle Riva (Anne)",
+        "Isabelle Huppert (Eva)",
+        "Alexandre Tharaud (Alexandre)",
+        "William Shimell (Geoff)",
+        "Ramon Agirre (Concierge's Husband)"
+      ],
+      "tramaTmdb": "George e Annes, ottantenni, sono due insegnanti di musica in pensione. La loro figlia, anche lei musicista, vive lontano con la sua famiglia. Un giorno Anne ha un malore e la stabilità del rapporto tra i due viene messa a dura prova.",
+      "motivi": [
+        "romance: tra i più votati"
+      ],
+      "impronta": "Amour|233|Michael Haneke"
     }
   ]
 }
