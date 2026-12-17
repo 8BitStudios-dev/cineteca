@@ -1,6 +1,18 @@
 {
-  "preparato": "2026-12-17T11:30:40.107Z",
+  "preparato": "2026-12-17T16:01:48.840Z",
   "articoli": [
+    {
+      "link": "https://variety.com/2026/film/news/jumanji-open-world-fortnite-roblox-steal-a-brainrot-1236976895/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-17T16:00:00.000Z",
+      "titolo": "‘Jumanji: Open World’ Sets Dual Fortnite-Roblox Tie-In Events With ‘Steal a Brainrot’ Game Creator (EXCLUSIVE)",
+      "sommario": "Sony’s “Jumanji: Open World” is launching a tie-in video game integration on both Fortnite and Roblox in partnership with the popular “Steal a Brainrot” franchise. The activation, which will debut across both platforms Saturday (Dec. 19), is supported by play-first advertising company Superplanet Media and user-generat",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Jumanji: Open World"
+      ]
+    },
     {
       "link": "https://variety.com/2026/film/news/tom-holland-fred-astaire-biopic-delayed-avengers-1236977638/",
       "fonte": "Variety",
@@ -12,6 +24,18 @@
       "soggetti": [
         "Spider-Man: Brand New Day",
         "Tom Holland"
+      ]
+    },
+    {
+      "link": "https://variety.com/2026/film/awards/london-critics-circle-film-awards-2027-nominations-1236977739/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-17T12:00:00.000Z",
+      "titolo": "‘The Odyssey’ and ‘The Invite’ Lead London Critics’ Circle Film Awards Nominations",
+      "sommario": "“The Odyssey” has the wind in its sails as it steers towards the 47th London Critics’ Circle Film Awards. Having already dominated the Golden Globes nominations, Christopher Nolan’s all-star epic now leads the pack of titles as voted for by U.K.’s leading film writers and broadcasters, with seven nominations, including",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Christopher Nolan"
       ]
     },
     {
@@ -29,14 +53,27 @@
       ]
     },
     {
-      "link": "https://variety.com/2026/film/news/avengers-doomsday-director-not-safe-made-for-fans-1236977556/",
-      "fonte": "Variety",
+      "link": "https://www.slashfilm.com/2347441/avengers-doomsday-rotten-tomatoes-score/",
+      "fonte": "/Film",
       "lingua": "en",
-      "data": "2026-12-17T02:22:58.000Z",
-      "titolo": "‘Avengers: Doomsday’ Director Says It’s ‘Not a Safe Movie’ and Was ‘Made’ for Fans: ‘Form Your Own Opinions. Get Angry. Argue. Take Ownership’",
-      "sommario": "“Avengers: Doomsday” director Joe Russo is telling fans to “form your own opinion” on the Marvel tentpole, which hits theaters Friday, following a slew of less-than-positive reviews. “‘Avengers: Doomsday’ is not a safe movie,” began Russo. “My brother and I didn’t come back for safe. And that’s not why you’re here toni",
+      "data": "2026-12-16T00:04:06.000Z",
+      "titolo": "Avengers: Doomsday's Rotten Tomatoes Score Sets A Disappointing Franchise Record",
+      "sommario": "Reviews are pouring in for Avengers: Doomsday, and, well, the Marvel film is certainly getting some passionate responses on Rotten Tomatoes.",
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://www.slashfilm.com/2349098/how-watch-spider-man-brand-new-day-extended-version-home/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-17T14:17:41.000Z",
+      "titolo": "How To Watch Spider-Man: Brand New Day's Extended Version At Home",
+      "sommario": "Spider-Man: Brand New Day's extended cut features more than just extra material connected to Avengers: Doomsday. Here's how you can watch it at home.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Spider-Man: Brand New Day",
         "Avengers: Doomsday"
       ]
     },
@@ -55,15 +92,15 @@
       ]
     },
     {
-      "link": "https://www.slashfilm.com/2347441/avengers-doomsday-rotten-tomatoes-score/",
-      "fonte": "/Film",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/the-odyssey-the-invite-london-critics-circle-film-awards-1236779131/",
+      "fonte": "Hollywood Reporter",
       "lingua": "en",
-      "data": "2026-12-16T00:04:06.000Z",
-      "titolo": "Avengers: Doomsday's Rotten Tomatoes Score Sets A Disappointing Franchise Record",
-      "sommario": "Reviews are pouring in for Avengers: Doomsday, and, well, the Marvel film is certainly getting some passionate responses on Rotten Tomatoes.",
+      "data": "2026-12-17T12:00:00.000Z",
+      "titolo": "‘The Odyssey,’ ‘The Invite’ Top Nominations for London Critics’ Circle Film Awards",
+      "sommario": "The actress of the year race is so competitive that the nominations have been bumped up from the usual five to six, with Julianne Moore, Inde Navarette, Sandra Hüller and Olivia Wilde all recognized.",
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
-        "Avengers: Doomsday"
+        "Christopher Nolan"
       ]
     },
     {
@@ -78,6 +115,20 @@
         "Dune - Parte tre",
         "Hunger Games - L'alba sulla mietitura",
         "Dune"
+      ]
+    },
+    {
+      "link": "https://www.slashfilm.com/2340843/howard-hughes-timothee-chalamet-paul-atreides-dune-part-thre-inspiration/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-15T15:00:00.000Z",
+      "titolo": "Timothée Chalamet's Historical Touchstone For Paul In Dune: Part Three Is Surprising (And Accurate)",
+      "sommario": "To tap into the complex character arc of Paul Atreides, actor Timothée Chalamet looked to a similarly complex real figure from history.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Dune - Parte tre",
+        "Dune",
+        "Timothée Chalamet"
       ]
     },
     {
@@ -101,6 +152,19 @@
       "soggetti": []
     },
     {
+      "link": "https://deadline.com/2026/12/denis-villeneuve-robert-pattinson-james-bond-inner-darkness-1237253037/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-17T12:06:49.000Z",
+      "titolo": "Denis Villeneuve Says Robert Pattinson Will Bring “Inner Darkness And Ambiguity” To James Bond",
+      "sommario": "Denis Villeneuve told BBC Radio during an interview on his Dune 3 press tour that he believes Robert Pattinson will bring a rock-and-roll style and an “inner darkness” to their next feature collaboration: James Bond. Villeneuve and Pattinson worked together on Dune 3, and last month it was announced that they will reun",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Dune",
+        "Robert Pattinson"
+      ]
+    },
+    {
       "link": "https://variety.com/2026/film/global/denis-villeneuve-robert-pattinson-rock-star-james-bond-1236977767/",
       "fonte": "Variety",
       "lingua": "en",
@@ -115,28 +179,16 @@
       ]
     },
     {
-      "link": "https://www.slashfilm.com/2340843/howard-hughes-timothee-chalamet-paul-atreides-dune-part-thre-inspiration/",
+      "link": "https://www.slashfilm.com/2347709/why-artificial-you-can-see-everything-perfect-double-feature/",
       "fonte": "/Film",
       "lingua": "en",
-      "data": "2026-12-15T15:00:00.000Z",
-      "titolo": "Timothée Chalamet's Historical Touchstone For Paul In Dune: Part Three Is Surprising (And Accurate)",
-      "sommario": "To tap into the complex character arc of Paul Atreides, actor Timothée Chalamet looked to a similarly complex real figure from history.",
+      "data": "2026-12-17T13:00:00.000Z",
+      "titolo": "Two Of 2026's Best Movies Make For The Perfect Double Feature",
+      "sommario": "Artificial and You Can See Everything are very similar in terms of their themes and how they play with their presentation, making them a fitting double feature.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Dune - Parte tre",
-        "Dune",
-        "Timothée Chalamet"
+        "You Can See Everything"
       ]
-    },
-    {
-      "link": "https://variety.com/2026/film/festivals/javier-bardem-beloved-india-ajanta-ellora-festival-1236976806/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-17T02:30:00.000Z",
-      "titolo": "Javier Bardem’s ‘The Beloved’ and Cannes Winner ‘Minotaur’ to Bookend India’s Ajanta-Ellora Festival (EXCLUSIVE)",
-      "sommario": "Rodrigo Sorogoyen’s “The Beloved,” starring Javier Bardem, will open the 12th Ajanta-Ellora International Film Festival (AIFF) in the western Indian state of Maharashtra, with Andrey Zvyagintsev’s Cannes Grand Prix winner “Minotaur” set as the closing film. The festival will run Jan. 20–24, 2027, in Chhatrapati Sambhaj",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
     },
     {
       "link": "https://www.slashfilm.com/2348703/avengers-doomsday-exclusive-post-credits-scene-staggering-betrayal/",
@@ -185,26 +237,6 @@
       ]
     },
     {
-      "link": "https://deadline.com/2026/12/2026-anchorage-film-festival-awards-1237252534/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-16T20:22:42.000Z",
-      "titolo": "‘Kikuyu Land’ Wins Outstanding Documentary Feature And Audience Award At Anchorage Film Festival",
-      "sommario": "The Anchorage International Film Festival has announced its jury and audience award winners after wrapping the 26th edition of the cinematic spectacle in Alaska’s biggest city. Kikuyu Land, directed by Andrew H. Brown and Bea Wangondu, claimed two prizes – both the Outstanding Documentary Feature Award and the Audience",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://deadline.com/2026/12/black-reel-awards-2027-nominations-list-is-god-is-1237252693/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-16T20:00:00.000Z",
-      "titolo": "Black Reel Awards 2027 Nominations: ‘Is God Is’ Leads Field Over ‘Clarissa’ & ‘Michael’ – Full List",
-      "sommario": "The Black Reel Awards are back for the ceremony’s 27th edition, celebrating Black excellence in cinema. On Wednesday, the Foundation for the Augmentation of African Americans in Film (FAAAF) announced the nominees for the 27th Black Reel Film Awards, recognizing extraordinary achievements of actors, filmmakers, writers",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
       "link": "https://www.hollywoodreporter.com/movies/movie-news/owen-cooper-ridley-scott-treasure-island-hugh-jackman-film-1236779137/",
       "fonte": "Hollywood Reporter",
       "lingua": "en",
@@ -213,6 +245,18 @@
       "sommario": "\"I am beyond excited for this and can’t wait to show the world,\" Cooper tells The Hollywood Reporter.",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
+    },
+    {
+      "link": "https://deadline.com/2026/12/tiktok-hit-2b-european-union-fine-addictive-features-1237253028/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-17T11:55:04.000Z",
+      "titolo": "TikTok Hit With $2B European Union Fine Over ‘Addictive Features’",
+      "sommario": "The European Union has slapped TikTok with a $2B ( €1.91B) fine and told to address “additive features” of the social media platform, which has some 189 million users in the 27-member political and economic bloc. A statement released by the European Commission pointed to the harmful nature of TikTok’s design features s",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "The Social: Il prezzo della verità"
+      ]
     },
     {
       "link": "https://deadline.com/video/behemoth-interview-tony-gilroy-john-gil-roy-pedro-pascal/",
@@ -251,18 +295,6 @@
       ]
     },
     {
-      "link": "https://deadline.com/2026/12/behemoth-script-read-the-screenplay-tony-gilroy-1237249735/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-16T20:45:00.000Z",
-      "titolo": "‘Behemoth!’: Read The Screenplay For Tony Gilroy’s Homage To Movie Scores And The Power Of Music And Memory",
-      "sommario": "Deadline’s Read the Screenplay series spotlighting the scripts behind awards season’s most talked-about films continues with Behemoth!, the latest from Oscar-nominated Michael Clayton, Rogue One: A Star Wars Story and Andor writer-director Tony Gilroy. Pedro Pascal, Alexa Swinton, Olivia Wilde, Will Arnett and Eva Vict",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Pedro Pascal"
-      ]
-    },
-    {
       "link": "https://www.slashfilm.com/2346667/avengers-doomsday-post-credits-scene-guide/",
       "fonte": "/Film",
       "lingua": "en",
@@ -287,28 +319,14 @@
       ]
     },
     {
-      "link": "https://www.slashfilm.com/2346340/how-watch-i-play-rocky-home/",
-      "fonte": "/Film",
+      "link": "https://variety.com/2026/film/global/don-johnson-alice-krige-supernatural-drama-kindred-spirits-1236977790/",
+      "fonte": "Variety",
       "lingua": "en",
-      "data": "2026-12-15T12:50:09.000Z",
-      "titolo": "How To Watch I Play Rocky At Home",
-      "sommario": "I Play Rocky, like Rocky itself, is a crowd-pleasing underdog movie. Here's how you can watch the critically-acclaimed film at home.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Rocky sono io"
-      ]
-    },
-    {
-      "link": "https://www.slashfilm.com/2346324/avengers-doomsday-first-reactions/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-15T12:18:42.000Z",
-      "titolo": "First Avengers: Doomsday Reactions Paint A Grim Picture Despite A Few Highlights",
-      "sommario": "Avengers: Doomsday held its first official screening and the reactions are flooding in. Is the ultimate Marvel mash-up worth the hype?",
+      "data": "2026-12-17T14:00:00.000Z",
+      "titolo": "Don Johnson and Alice Krige Join Supernatural Family Drama ‘Kindred Spirits’ (EXCLUSIVE)",
+      "sommario": "Veteran actors Don Johnson and Alice Krige are the latest names to be added to the cast of upcoming supernatural family drama “Kindred Spirits.” Now shooting in the U.K., the independent film is being produced by Oscar winner Hilary Swank, with Johnson (“Miami Vice”) and Krige (“She Will,” “Gretel and Hansel”) joining ",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Avengers: Doomsday"
-      ]
+      "soggetti": []
     },
     {
       "link": "https://variety.com/2026/film/global/berlinale-series-market-selects-2027-lineup-1236977762/",
@@ -316,21 +334,9 @@
       "lingua": "en",
       "data": "2026-12-17T11:12:04.000Z",
       "titolo": "Berlinale Series Market Selects 2027 Lineup Unveiled, Led by Lynn Novick and Ken Burns’ ‘Crime and Punishment in America’",
-      "sommario": "Weighty PBS doc “Crime and Punishment in America,” from Lynn Novick, Sam Pollard and Ken Burns, plus the latest from “Borgen” showrunner Adam Price and “The Killing” and “The Bridge” producer Piv Bernth have made the cut of 2027’s Berlinale Series Market Selects, a centrepiece part of Berlin Festival’s expansive TV ind",
+      "sommario": "Weighty PBS doc “Crime and Punishment in America,” from Lynn Novick, Sam Pollard and Ken Burns, plus the latest from “Borgen” showrunner Adam Price and “The Killing” and “The Bridge” producer Piv Bernth have made the cut of 2027’s Berlinale Series Market Selects, a centerpiece part of the Berlin Festival’s expansive TV",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
-    },
-    {
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/pixar-named-peta-2026-company-of-the-year-hoppers-toy-story-1236778607/",
-      "fonte": "Hollywood Reporter",
-      "lingua": "en",
-      "data": "2026-12-16T20:49:36.000Z",
-      "titolo": "Pixar Honored as PETA’s 2026 Company of the Year After ‘Hoppers,’ ‘Toy Story 5’ (Exclusive)",
-      "sommario": "\"Pixar has shown millions of young viewers that every animal is someone,\" notes the nonprofit.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Toy Story 5"
-      ]
     },
     {
       "link": "https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683/",
@@ -349,6 +355,16 @@
       "data": "2026-12-17T05:02:48.000Z",
       "titolo": "Robin Williams and Dustin Hoffman Told ‘Hook’ Child Actor to ‘Get Out’ of Hollywood ‘While You Still Can,’ He Says: ‘I Ended Up Taking Their Advice’",
       "sommario": "“Hook” child actor Charlie Korsmo is reflecting on his time working with the legendary Robin Williams. The two both appeared in the 1991 Steven Spielberg film, which saw an adult Peter Pan’s Neverland homecoming with the mission to rescue his children from Captain Hook (played by Dustin Hoffman). “Robin Williams was ab",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.slashfilm.com/2346348/narnia-the-magicians-nephew-trailer-netflix-meryl-streep-aslan-voice/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-15T13:03:07.000Z",
+      "titolo": "Narnia: The Magician's Nephew Trailer: Greta Gerwig's Netflix Fantasy Movie Reveals Meryl Streep's Aslan Voice",
+      "sommario": "Meryl Streep is God ... er, make that Aslan, in the latest trailer for Narnia: The Magician's Nephew, the Netflix fantasy epic directed by Greta Gerwig.",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
@@ -373,26 +389,6 @@
       "soggetti": []
     },
     {
-      "link": "https://deadline.com/2026/12/palm-springs-film-awards-2027-list-1237206429/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-16T22:08:00.000Z",
-      "titolo": "Palm Springs Film Awards Honorees: ‘Possible Love’ Star Jeon Do-yeon Set For Desert Palm Achievement Prize",
-      "sommario": "UPDATED, 1:05 PM: The Palm Springs Film Festival will present its the Desert Palm Achievement Award, Actress, to Jeon Do-yeon for her performance in Netflix’s Possible Love. Since drawing widespread attention with The Contact (1997), Jeon has established herself as one of Korea’s leading actresses through her unrivaled",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.slashfilm.com/2346348/narnia-the-magicians-nephew-trailer-netflix-meryl-streep-aslan-voice/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-15T13:03:07.000Z",
-      "titolo": "Narnia: The Magician's Nephew Trailer: Greta Gerwig's Netflix Fantasy Movie Reveals Meryl Streep's Aslan Voice",
-      "sommario": "Meryl Streep is God ... er, make that Aslan, in the latest trailer for Narnia: The Magician's Nephew, the Netflix fantasy epic directed by Greta Gerwig.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
       "link": "https://www.hollywoodreporter.com/lists/best-film-performances-2026/",
       "fonte": "Hollywood Reporter",
       "lingua": "en",
@@ -403,26 +399,39 @@
       "soggetti": []
     },
     {
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/focus-features-aneesh-chaganty-citizen-film-1236778566/",
-      "fonte": "Hollywood Reporter",
-      "lingua": "en",
-      "data": "2026-12-16T18:42:49.000Z",
-      "titolo": "Focus Features Boards Aneesh Chaganty’s ‘Citizen’ Heist Film",
-      "sommario": "The indie from the ‘Searching’ creative team is produced by Sev Ohanian, Ryan Coogler and Zinzi Coogler for Proximity Media and Search Party Pictures.",
+      "link": "https://www.screenweek.it/bentornati-al-sud-il-trailer-del-nuovo-film-con-siani-e-bisio/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-17T11:55:02.000Z",
+      "titolo": "Bentornati al Sud: il trailer del nuovo film con Siani e Bisio",
+      "sommario": "",
       "sezioneProvvisoria": "notizia",
-      "soggetti": []
+      "soggetti": [
+        "Bentornati al Sud"
+      ]
     },
     {
-      "link": "https://www.badtaste.it/recensioni/ray-gunn-la-recensione-come-sarebbe-blade-runner-senza-la-pioggia",
+      "link": "https://www.badtaste.it/articoli/frankenstein-di-guillermo-del-toro-sta-per-tornare-annunciata-la-versione-estesa-di-quasi-3-ore",
       "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-17T09:00:05.000Z",
-      "titolo": "Ray Gunn, la recensione: come sarebbe Blade Runner senza la pioggia?",
-      "sommario": "Brad Bird torna all'animazione con Ray Gunn, noir retro-futurista quasi per adulti con Sam Rockwell, Scarlett Johansson e Tom Waits",
+      "data": "2026-12-17T12:17:14.000Z",
+      "titolo": "Frankenstein di Guillermo del Toro sta per tornare: annunciata la versione estesa di quasi 3 ore",
+      "sommario": "Netflix porterà dal 1° gennaio 2027 Frankenstein: The Reborn Cut, la director’s cut del film di Guillermo del Toro con minuti inediti e il suo commento.",
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
-        "Ray Gunn",
-        "Scarlett Johansson"
+        "Frankenstein"
+      ]
+    },
+    {
+      "link": "https://movieplayer.it/news/avengers-doomsday-debutto-stellare-boxoffice-italia-4-milioni_172506/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-17T12:26:13.000Z",
+      "titolo": "Per Avengers: Doomsday debutto stellare in Italia con 4,1 milioni di euro, ma non supera Endgame",
+      "sommario": "Il nuovo capitolo del MCU conquista immediatamente la vetta del box office italiano nel primo giorno di programmazione, ottima partenza anche in Cina nonostante un'accoglienza critica tutt'altro che entusiasmante L'attesa per il ritorno degli Avengers si è tradotta in un esordio decisamente importante al botteghino ita",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Avengers: Doomsday"
       ]
     },
     {
@@ -452,6 +461,87 @@
       ]
     },
     {
+      "link": "https://www.screenweek.it/avengers-doomsday-le-origini-del-nuovo-costume-di-un-personaggio-molto-amato/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-17T14:16:36.000Z",
+      "titolo": "Avengers: Doomsday, le origini del nuovo costume di un personaggio molto amato",
+      "sommario": "Il ritorno di un personaggio amatissimo porta con sé un nuovo costume, le cui origini sono molto interessanti...",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://movieplayer.it/news/federica-sciarelli-sky-senza-di-me_172505/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-17T12:01:58.000Z",
+      "titolo": "Federica Sciarelli sbarca su Sky e TV8: annunciato \"Senza di me\", ecco di cosa parlerà",
+      "sommario": "Dopo 22 stagioni alla guida di Chi l'ha visto?, la giornalista si prepara a una nuova avventura televisiva. Il programma debutterà nel 2027 su TV8 e Sky e racconterà storie che hanno cambiato l'Italia. Dopo una lunga esperienza alla guida di Chi l'ha visto?, Federica Sciarelli si prepara a tornare in televisione con un",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/errore-di-regia-a-porta-a-porta-bruno-vespa-perde-le-staffe-in-diretta-video-virale-sui-social",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-17T11:11:20.000Z",
+      "titolo": "Errore di regia a Porta a Porta, Bruno Vespa perde le staffe in diretta: video virale sui social",
+      "sommario": "A Porta a Porta parte il servizio sbagliato e Bruno Vespa perde la pazienza in diretta: “Mandiamo in onda quello giusto”. Il video è virale sui social.",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/recensioni/ray-gunn-la-recensione-come-sarebbe-blade-runner-senza-la-pioggia",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-17T09:00:05.000Z",
+      "titolo": "Ray Gunn, la recensione: come sarebbe Blade Runner senza la pioggia?",
+      "sommario": "Brad Bird torna all'animazione con Ray Gunn, noir retro-futurista quasi per adulti con Sam Rockwell, Scarlett Johansson e Tom Waits",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Ray Gunn",
+        "Scarlett Johansson"
+      ]
+    },
+    {
+      "link": "https://movieplayer.it/news/avengers-doomsday-peggior-risultato-saga-rotten-tomatoes_172486/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-16T11:00:33.000Z",
+      "titolo": "Avengers: Doomsday, ha il peggior risultato della saga su Rotten Tomatoes",
+      "sommario": "Con oltre 80 recensioni raccolte, il film dei fratelli Russo si ritrova con un punteggio inferiore a quello di tutti i precedenti capitoli della saga e vicinissimo ai risultati meno brillanti dell'intero MCU. Il ritorno di Robert Downey Jr. nel mondo Marvel non è bastato a conquistare la critica. Avengers: Doomsday ha ",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Avengers: Doomsday",
+        "Robert Downey Jr."
+      ]
+    },
+    {
+      "link": "https://www.screenweek.it/la-bola-negra-trailer-ufficiale-italiano-del-film/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-17T13:22:02.000Z",
+      "titolo": "La bola negra: trailer ufficiale italiano del film",
+      "sommario": "",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.screenweek.it/dune-parte-tre-la-trilogia-si-chiude-con-uno-spettacolo-greve-e-monumentale/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-14T13:54:11.000Z",
+      "titolo": "Dune - Parte tre: la trilogia si chiude con uno spettacolo greve e monumentale",
+      "sommario": "Denis Villeneuve è costretto a mediare tra la sua autorialità e le esigenze di Hollywood, esplorando le implicazioni storiche della personalizzazione del potere.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Dune - Parte tre",
+        "Dune"
+      ]
+    },
+    {
       "link": "https://movieplayer.it/news/oscar-2027-shortlist-lestranea-strippoli-escluso_172481/",
       "fonte": "MoviePlayer",
       "lingua": "it",
@@ -465,13 +555,59 @@
       ]
     },
     {
-      "link": "https://www.badtaste.it/articoli/errore-di-regia-a-porta-a-porta-bruno-vespa-perde-le-staffe-in-diretta-video-virale-sui-social",
-      "fonte": "BadTaste",
+      "link": "https://fumettologica.it/2026/12/avengers-doomsday-fumetti-marvel-da-leggere/",
+      "fonte": "Fumettologica",
       "lingua": "it",
-      "data": "2026-12-17T11:11:20.000Z",
-      "titolo": "Errore di regia a Porta a Porta, Bruno Vespa perde le staffe in diretta: video virale sui social",
-      "sommario": "A Porta a Porta parte il servizio sbagliato e Bruno Vespa perde la pazienza in diretta: “Mandiamo in onda quello giusto”. Il video è virale sui social.",
-      "sezioneProvvisoria": "curiosita",
+      "data": "2026-12-16T13:14:37.000Z",
+      "titolo": "I fumetti Marvel da leggere prima di (o dopo) Avengers: Doomsday",
+      "sommario": "Una guida alla lettura dei fumetti Marvel per conoscere meglio Dottor Destino, approfondire la storia dei personaggi del film e scoprire le origini fumettistiche del multiverso. I fumetti Marvel da leggere prima di (o dopo) Avengers: Doomsday leggi l’articolo su Fumettologica .",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://www.screenweek.it/avengers-doomsday-cosa-succede-nella-scena-dopo-i-titoli-di-coda/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-16T13:42:23.000Z",
+      "titolo": "Avengers: Doomsday, cosa succede nella scena dopo i titoli di coda?",
+      "sommario": "Se avete visto il colossal dei Marvel Studios in una sala certificata Infinity Vision, alla fine dei titoli c'è una scena che anticipa qualcosa...",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://fumettologica.it/2026/12/avengers-doomsday-recensione-film/",
+      "fonte": "Fumettologica",
+      "lingua": "it",
+      "data": "2026-12-16T10:52:08.000Z",
+      "titolo": "Avengers: Doomsday e la fatica di stupire ancora",
+      "sommario": "Il nuovo film degli Avengers punta sul piacere di ritrovare i personaggi Marvel, sacrificando parte della sua capacità di sorprendere. Avengers: Doomsday e la fatica di stupire ancora leggi l’articolo su Fumettologica .",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/velocemente-finire-gta-6-record-mondiale-917189.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-16T21:12:00.000Z",
+      "titolo": "Quanto velocemente si può finire GTA 6? Ecco il nuovo record mondiale",
+      "sommario": "La community degli speedrunner mette alla prova la lunga campagna di GTA 6, in una sfida destinata a evolversi con nuove strategie e percorsi. Mentre molti giocatori stanno ancora esplorando Leonida , gli speedrunner hanno già trovato il modo di finire GTA 6 in meno di un giorno. A quasi un mese dal lancio, la communit",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/midnight-sequel-expedition-33-ultime-scoperte-sognare-fan-917180.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-16T20:08:00.000Z",
+      "titolo": "Expedition 33, Midnight sarà il nome del sequel? Le nuove scoperte infiammano i fan",
+      "sommario": "Indizi legati a un evento musicale alimentano le attese sul prossimo progetto di Sandfall Interactive, ancora avvolto nel mistero. Dopo aver conquistato la scena videoludica con l'uscita di Clair Obscur: Expedition 33 , Sandfall Interactive si trova impegnata sul suo prossimo progetto , attesissimo da chi ha apprezzato",
+      "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
     {
@@ -485,16 +621,25 @@
       "soggetti": []
     },
     {
-      "link": "https://movieplayer.it/news/avengers-doomsday-peggior-risultato-saga-rotten-tomatoes_172486/",
-      "fonte": "MoviePlayer",
+      "link": "https://www.everyeye.it/notizie/star-citizen-finita-trailer-svela-uscita-squadron-42-917169.html",
+      "fonte": "Everyeye",
       "lingua": "it",
-      "data": "2026-12-16T11:00:33.000Z",
-      "titolo": "Avengers: Doomsday, ha il peggior risultato della saga su Rotten Tomatoes",
-      "sommario": "Con oltre 80 recensioni raccolte, il film dei fratelli Russo si ritrova con un punteggio inferiore a quello di tutti i precedenti capitoli della saga e vicinissimo ai risultati meno brillanti dell'intero MCU. Il ritorno di Robert Downey Jr. nel mondo Marvel non è bastato a conquistare la critica. Avengers: Doomsday ha ",
+      "data": "2026-12-16T17:56:00.000Z",
+      "titolo": "Star Citizen, basta rinvii: il nuovo trailer svela l'uscita di Squadron 42!",
+      "sommario": "La campagna principale di Star Citizen è in dirittura d'arrivo, conferma Cloud Imperium Games con il video che annuncia la data di lancio di Squadron 42 Come suggerito nelle scorse settimane con l' approdo di Squadron 42 su Steam , la campagna principale di Star Citizen è in dirittura d'arrivo, e un'ulteriore conferma ",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.screenweek.it/avengers-doomsday-e-il-brutale-ottovolante-di-cui-i-marvel-studios-avevano-bisogno-recensione-senza-spoiler/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-16T07:04:06.000Z",
+      "titolo": "Avengers: Doomsday è il brutale ottovolante di cui i Marvel Studios avevano bisogno (recensione SENZA SPOILER)",
+      "sommario": "Due ore e mezza a rotta di collo, senza pause, per la missione più difficile: riportare l'entusiasmo nel cuore dei fan dell'MCU.",
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
-        "Avengers: Doomsday",
-        "Robert Downey Jr."
+        "Avengers: Doomsday"
       ]
     },
     {
@@ -523,96 +668,14 @@
       ]
     },
     {
-      "link": "https://www.screenweek.it/avengers-doomsday-cosa-succede-nella-scena-dopo-i-titoli-di-coda/",
-      "fonte": "ScreenWeek",
+      "link": "https://www.badtaste.it/articoli/altro-che-la-ricerca-della-felicita-su-netflix-la-storia-vera-di-un-figlio-ritrovato-dopo-50-anni",
+      "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-16T13:42:23.000Z",
-      "titolo": "Avengers: Doomsday, cosa succede nella scena dopo i titoli di coda?",
-      "sommario": "Se avete visto il colossal dei Marvel Studios in una sala certificata Infinity Vision, alla fine dei titoli c'è una scena che anticipa qualcosa...",
+      "data": "2026-12-17T15:30:02.000Z",
+      "titolo": "Altro che La ricerca della felicità: su Netflix, la storia vera di un figlio ritrovato dopo 50 anni",
+      "sommario": "Una pasticceria di Chicago, un figlio dato in adozione e un incontro inaspettato: il film Netflix racconta un incredibile ricongiungimento realmente accaduto.",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Avengers: Doomsday"
-      ]
-    },
-    {
-      "link": "https://www.screenweek.it/dune-parte-tre-la-trilogia-si-chiude-con-uno-spettacolo-greve-e-monumentale/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-14T13:54:11.000Z",
-      "titolo": "Dune - Parte tre: la trilogia si chiude con uno spettacolo greve e monumentale",
-      "sommario": "Denis Villeneuve è costretto a mediare tra la sua autorialità e le esigenze di Hollywood, esplorando le implicazioni storiche della personalizzazione del potere.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Dune - Parte tre",
-        "Dune"
-      ]
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/velocemente-finire-gta-6-record-mondiale-917189.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-16T21:12:00.000Z",
-      "titolo": "Quanto velocemente si può finire GTA 6? Ecco il nuovo record mondiale",
-      "sommario": "La community degli speedrunner mette alla prova la lunga campagna di GTA 6, in una sfida destinata a evolversi con nuove strategie e percorsi. Mentre molti giocatori stanno ancora esplorando Leonida , gli speedrunner hanno già trovato il modo di finire GTA 6 in meno di un giorno. A quasi un mese dal lancio, la communit",
-      "sezioneProvvisoria": "notizia",
       "soggetti": []
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/midnight-sequel-expedition-33-ultime-scoperte-sognare-fan-917180.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-16T20:08:00.000Z",
-      "titolo": "Expedition 33, Midnight sarà il nome del sequel? Le nuove scoperte infiammano i fan",
-      "sommario": "Indizi legati a un evento musicale alimentano le attese sul prossimo progetto di Sandfall Interactive, ancora avvolto nel mistero. Dopo aver conquistato la scena videoludica con l'uscita di Clair Obscur: Expedition 33 , Sandfall Interactive si trova impegnata sul suo prossimo progetto , attesissimo da chi ha apprezzato",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://movieplayer.it/news/avengers-doomsday-prime-reazioni-film-divide-critica_172463/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-15T11:00:50.000Z",
-      "titolo": "Avengers: Doomsday, arrivano le prime reazioni: Robert Downey Jr. convince, ma il film divide la critica",
-      "sommario": "Il nuovo kolossal Marvel ha debuttato a Los Angeles e i primi giudizi raccontano un film spettacolare, ricco di personaggi e momenti emotivamente intensi: c'è chi parla di un ritorno in grande stile per il MCU e chi, invece, critica l'eccesso di nostalgia, i troppi cameo e una sceneggiatura poco equilibrata. Dopo mesi ",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": [
-        "Avengers: Doomsday",
-        "Robert Downey Jr."
-      ]
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/star-citizen-finita-trailer-svela-uscita-squadron-42-917169.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-16T17:56:00.000Z",
-      "titolo": "Star Citizen, basta rinvii: il nuovo trailer svela l'uscita di Squadron 42!",
-      "sommario": "La campagna principale di Star Citizen è in dirittura d'arrivo, conferma Cloud Imperium Games con il video che annuncia la data di lancio di Squadron 42 Come suggerito nelle scorse settimane con l' approdo di Squadron 42 su Steam , la campagna principale di Star Citizen è in dirittura d'arrivo, e un'ulteriore conferma ",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.screenweek.it/avengers-doomsday-e-il-brutale-ottovolante-di-cui-i-marvel-studios-avevano-bisogno-recensione-senza-spoiler/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-16T07:04:06.000Z",
-      "titolo": "Avengers: Doomsday è il brutale ottovolante di cui i Marvel Studios avevano bisogno (recensione SENZA SPOILER)",
-      "sommario": "Due ore e mezza a rotta di collo, senza pause, per la missione più difficile: riportare l'entusiasmo nel cuore dei fan dell'MCU.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Avengers: Doomsday"
-      ]
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/biohazard-4d-executer-film-resident-evil-non-sentito-nominare-914628.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-16T09:59:00.000Z",
-      "titolo": "Biohazard 4D-Executer: il film di Resident Evil che forse non hai mai sentito nominare",
-      "sommario": "Ancora prima dei live-action con Milla Jovovich e le pellicole canoniche in CGI, Capcom offrì ai fan un curioso esperimento nel lontano 2000. Sono in tanti a considerare l'ottimo Resident Evil di Zach Cregger come il miglior film ispirato all'iconica serie Capcom davvero poco conosciuto . Prosegui la lettura",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Resident Evil"
-      ]
     },
     {
       "link": "https://www.cineblog.it/post/disney-plus-tiktok-integrazione-verts",
@@ -627,6 +690,26 @@
       ]
     },
     {
+      "link": "https://movieplayer.it/news/shinkai-makoto-nuovo-film-dopo-suzume-window-between-us_172503/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-17T12:00:42.000Z",
+      "titolo": "Shinkai Makoto svela il suo nuovo film dopo Suzume: si intitola Window Between Us",
+      "sommario": "Annunciati titolo, primo poster e cast vocale del prossimo lungometraggio del regista giapponese: protagonista sarà Inaho, una quindicenne che vive in un mondo lontano dalla Terra, dove un'antica radio e una misteriosa finestra sembrano destinati a cambiare il suo futuro. Dopo il successo internazionale di Suzume, Mako",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/nella-gioia-e-nel-dolore-dove-stato-girato-una-dimora-da-sogno-nel-cuore-della-toscana",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-17T13:00:39.000Z",
+      "titolo": "Nella gioia e nel dolore, dov'è stato girato? Una dimora da sogno nel cuore della Toscana",
+      "sommario": "Dalla capitale alla Val d'Orcia, scopri i borghi senesi e la dimora immersa nella campagna che hanno ospitato le riprese del nuovo film di Ferzan Ozpetek.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
       "link": "https://movieplayer.it/news/robin-williams-dustin-hoffman-giovane-attore-hook-scappa_172502/",
       "fonte": "MoviePlayer",
       "lingua": "it",
@@ -637,16 +720,6 @@
       "soggetti": []
     },
     {
-      "link": "https://www.badtaste.it/articoli/crisi-a-ok-il-prezzo-e-giusto-puntate-in-stand-by-dopo-il-flop-di-ascolti-andranno-in-onda",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-17T10:35:40.000Z",
-      "titolo": "Crisi a Ok, il prezzo è giusto, puntate in stand-by dopo il flop di ascolti: andranno in onda?",
-      "sommario": "Ok, il prezzo è giusto!: Canale 5 avrebbe invertito l'ordine delle puntate e accantonato quelle già registrate dopo le modifiche alla vetrina finale.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": []
-    },
-    {
       "link": "https://movieplayer.it/news/narnia-greta-gerwig-difende-scelta-affidare-alan-meryl-streep_172501/",
       "fonte": "MoviePlayer",
       "lingua": "it",
@@ -654,6 +727,16 @@
       "titolo": "Narnia, Greta Gerwig difende la scelta di affidare Alan a Meryl Streep: \"La sua voce è incredibile\"",
       "sommario": "Il primo trailer di Narnia: Il nipote del mago ha acceso il dibattito sulla scelta di affidare a un'attrice il doppiaggio del leone. Una parte dei fan contesta il casting e ha persino lanciato una petizione per chiedere a Netflix di sostituirla, ma la regista è entusiasta del risultato. Il primo trailer di Narnia: Il n",
       "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/crisi-a-ok-il-prezzo-e-giusto-puntate-in-stand-by-dopo-il-flop-di-ascolti-andranno-in-onda",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-17T10:35:40.000Z",
+      "titolo": "Crisi a Ok, il prezzo è giusto, puntate in stand-by dopo il flop di ascolti: andranno in onda?",
+      "sommario": "Ok, il prezzo è giusto!: Canale 5 avrebbe invertito l'ordine delle puntate e accantonato quelle già registrate dopo le modifiche alla vetrina finale.",
+      "sezioneProvvisoria": "approfondimento",
       "soggetti": []
     },
     {
@@ -677,18 +760,6 @@
       "soggetti": []
     },
     {
-      "link": "https://www.badtaste.it/recensioni/dune-parte-3-la-recensione-lestasi-del-re-folle",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-16T17:22:39.000Z",
-      "titolo": "Dune - Parte 3, la recensione: l’estasi del re folle",
-      "sommario": "Denis Villeneuve chiude la sua \"trilogia impossibile\" sulle opere di Frank Herbert con un film che si fa monito contro il potere. Un progetto maestoso, tanto caotico quanto affascinante nella sua incompiutezza.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Dune"
-      ]
-    },
-    {
       "link": "https://www.screenweek.it/7-anniversari-trailer-ufficiale-del-film/",
       "fonte": "ScreenWeek",
       "lingua": "it",
@@ -699,15 +770,16 @@
       "soggetti": []
     },
     {
-      "link": "https://movieplayer.it/news/avengers-doomsday-commovente-omaggio-marvel-patrick-stewart_172469/",
+      "link": "https://movieplayer.it/news/avengers-doomsday-prime-reazioni-film-divide-critica_172463/",
       "fonte": "MoviePlayer",
       "lingua": "it",
-      "data": "2026-12-15T12:58:20.000Z",
-      "titolo": "Avengers: Doomsday, il commovente omaggio della Marvel a Patrick Stewart svelato alla première",
-      "sommario": "Dai primi X-Men all'ultimo giorno di riprese nei panni del Professor X, Marvel Studios celebra la carriera di Patrick Stewart con un emozionante video tributo. Per intere generazioni di spettatori, il Professor X avrà sempre il volto di Patrick Stewart. A distanza di oltre venticinque anni dal suo debutto nell'universo",
+      "data": "2026-12-15T11:00:50.000Z",
+      "titolo": "Avengers: Doomsday, arrivano le prime reazioni: Robert Downey Jr. convince, ma il film divide la critica",
+      "sommario": "Il nuovo kolossal Marvel ha debuttato a Los Angeles e i primi giudizi raccontano un film spettacolare, ricco di personaggi e momenti emotivamente intensi: c'è chi parla di un ritorno in grande stile per il MCU e chi, invece, critica l'eccesso di nostalgia, i troppi cameo e una sceneggiatura poco equilibrata. Dopo mesi ",
       "sezioneProvvisoria": "curiosita",
       "soggetti": [
-        "Avengers: Doomsday"
+        "Avengers: Doomsday",
+        "Robert Downey Jr."
       ]
     },
     {
@@ -717,16 +789,6 @@
       "data": "2026-12-16T09:07:51.000Z",
       "titolo": "When the Sea Was Calm di Tkeshelashvili trionfa ad Animateka con Grand Prix e Premio del pubblico",
       "sommario": "Il cortometraggio georgiano di Tkeshelashvili trionfa ad Animateka 2026 con il Grand Prix e il Premio del pubblico. Stop-motion senza dialoghi su Sokhumi.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.cineblog.it/post/nuovo-batman-arkham-rocksteady-2027-2028",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-16T07:04:48.000Z",
-      "titolo": "Rocksteady annuncia il ritorno a Gotham: nuovo Batman Arkham in sviluppo per il 2027-2028",
-      "sommario": "Rocksteady Studios sviluppa un nuovo Batman Arkham single-player in arrivo tra il 2027 e il 2028. Scopri i dettagli sul ritorno dello studio a Gotham City.",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
@@ -761,14 +823,26 @@
       "soggetti": []
     },
     {
-      "link": "https://www.badtaste.it/articoli/maschi-contro-femmine-le-location-del-film-di-fausto-brizzi-i-luoghi-che-forse-non-hai-riconosciuto",
-      "fonte": "BadTaste",
+      "link": "https://www.cineblog.it/post/nuovo-batman-arkham-rocksteady-2027-2028",
+      "fonte": "Cineblog",
       "lingua": "it",
-      "data": "2026-12-16T18:30:37.000Z",
-      "titolo": "Maschi contro femmine, le location del film di Fausto Brizzi: i luoghi che forse non hai riconosciuto",
-      "sommario": "Scopri dove è stato girato Maschi contro femmine con Paola Cortellesi: da Torino alla finta Corsica, fino al sorprendente Polo Sud nelle Marche.",
+      "data": "2026-12-16T07:04:48.000Z",
+      "titolo": "Rocksteady annuncia il ritorno a Gotham: nuovo Batman Arkham in sviluppo per il 2027-2028",
+      "sommario": "Rocksteady Studios sviluppa un nuovo Batman Arkham single-player in arrivo tra il 2027 e il 2028. Scopri i dettagli sul ritorno dello studio a Gotham City.",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/biohazard-4d-executer-film-resident-evil-non-sentito-nominare-914628.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-16T09:59:00.000Z",
+      "titolo": "Biohazard 4D-Executer: il film di Resident Evil che forse non hai mai sentito nominare",
+      "sommario": "Ancora prima dei live-action con Milla Jovovich e le pellicole canoniche in CGI, Capcom offrì ai fan un curioso esperimento nel lontano 2000. Sono in tanti a considerare l'ottimo Resident Evil di Zach Cregger come il miglior film ispirato all'iconica serie Capcom davvero poco conosciuto . Prosegui la lettura",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Resident Evil"
+      ]
     },
     {
       "link": "https://www.cineblog.it/post/ballad-last-outlaw-les-arcs-award",
@@ -781,12 +855,68 @@
       "soggetti": []
     },
     {
+      "link": "https://www.badtaste.it/recensioni/dune-parte-3-la-recensione-lestasi-del-re-folle",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-16T17:22:39.000Z",
+      "titolo": "Dune - Parte 3, la recensione: l’estasi del re folle",
+      "sommario": "Denis Villeneuve chiude la sua \"trilogia impossibile\" sulle opere di Frank Herbert con un film che si fa monito contro il potere. Un progetto maestoso, tanto caotico quanto affascinante nella sua incompiutezza.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Dune"
+      ]
+    },
+    {
       "link": "https://www.everyeye.it/notizie/pok-mon-151-carte-crollo-clamoroso-valore-914929.html",
       "fonte": "Everyeye",
       "lingua": "it",
       "data": "2026-12-16T19:32:00.000Z",
       "titolo": "Pokémon 151: le carte che hanno subito il crollo più clamoroso di valore",
       "sommario": "Scopriamo quali sono le carte Pokémon 151 che più hanno accusato il crollo dei prezzi registrato nelle ultime settimane. Pare che le carte dell'espansione 30&deg; Anniversario di Pokémon non siano le uniche ad aver subito una pesante svalutazione , visto che anche quelle del set 151 stanno vedendo i loro prezzi crollar",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://movieplayer.it/news/avengers-doomsday-commovente-omaggio-marvel-patrick-stewart_172469/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-15T12:58:20.000Z",
+      "titolo": "Avengers: Doomsday, il commovente omaggio della Marvel a Patrick Stewart svelato alla première",
+      "sommario": "Dai primi X-Men all'ultimo giorno di riprese nei panni del Professor X, Marvel Studios celebra la carriera di Patrick Stewart con un emozionante video tributo. Per intere generazioni di spettatori, il Professor X avrà sempre il volto di Patrick Stewart. A distanza di oltre venticinque anni dal suo debutto nell'universo",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://www.screenweek.it/chalamet-e-guadagnino-di-nuovo-insieme-per-la-terza-volta/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-12T10:50:44.000Z",
+      "titolo": "Chalamet e Guadagnino, di nuovo insieme per la terza volta",
+      "sommario": "Si riforma la coppia di Chiamami col tuo nome e Bones and All.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Bones and All"
+      ]
+    },
+    {
+      "link": "https://www.cineblog.it/post/orso-oro-carriera-berlinale-van-sant",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-16T22:44:01.000Z",
+      "titolo": "Gus Van Sant riceve l’Orso d’Oro alla carriera alla Berlinale 2027",
+      "sommario": "Gus Van Sant riceve l'Orso d'Oro alla carriera alla Berlinale 2027. Il riconoscimento celebra il percorso del regista tra cinema indipendente e Hollywood.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/maschi-contro-femmine-le-location-del-film-di-fausto-brizzi-i-luoghi-che-forse-non-hai-riconosciuto",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-16T18:30:37.000Z",
+      "titolo": "Maschi contro femmine, le location del film di Fausto Brizzi: i luoghi che forse non hai riconosciuto",
+      "sommario": "Scopri dove è stato girato Maschi contro femmine con Paola Cortellesi: da Torino alla finta Corsica, fino al sorprendente Polo Sud nelle Marche.",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
@@ -804,6 +934,16 @@
       ]
     },
     {
+      "link": "https://www.cineblog.it/post/berlinale-2027-european-film-market-novita",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-16T08:57:56.000Z",
+      "titolo": "Berlinale 2027, l’EFM si trasforma: nuovo mercato per i diritti letterari e hub per i documentari",
+      "sommario": "L'European Film Market della Berlinale 2027 introduce un mercato dedicato ai diritti letterari e una piattaforma di pitching per documentari, con 25 proprietà intellettua",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
       "link": "https://movieplayer.it/news/uomini-e-donne-barbara-de-santi-torna-armando-marina_172480/",
       "fonte": "MoviePlayer",
       "lingua": "it",
@@ -814,13 +954,13 @@
       "soggetti": []
     },
     {
-      "link": "https://www.cineblog.it/post/orso-oro-carriera-berlinale-van-sant",
-      "fonte": "Cineblog",
+      "link": "https://www.screenweek.it/avengers-secret-wars-gia-girate-alcune-scene/",
+      "fonte": "ScreenWeek",
       "lingua": "it",
-      "data": "2026-12-16T22:44:01.000Z",
-      "titolo": "Gus Van Sant riceve l’Orso d’Oro alla carriera alla Berlinale 2027",
-      "sommario": "Gus Van Sant riceve l'Orso d'Oro alla carriera alla Berlinale 2027. Il riconoscimento celebra il percorso del regista tra cinema indipendente e Hollywood.",
-      "sezioneProvvisoria": "notizia",
+      "data": "2026-12-15T11:09:08.000Z",
+      "titolo": "Avengers: Secret Wars, già girate alcune scene",
+      "sommario": "E Kevin Feige apre al ritorno di James Gunn in futuro.",
+      "sezioneProvvisoria": "curiosita",
       "soggetti": []
     },
     {
@@ -842,18 +982,6 @@
       "sommario": "Caterina Varzi risponde alle polemiche sull'eredità di Tinto Brass e rivela alcuni retroscena sul patrimonio e sulla pensione del regista.",
       "sezioneProvvisoria": "approfondimento",
       "soggetti": []
-    },
-    {
-      "link": "https://www.screenweek.it/chalamet-e-guadagnino-di-nuovo-insieme-per-la-terza-volta/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-12T10:50:44.000Z",
-      "titolo": "Chalamet e Guadagnino, di nuovo insieme per la terza volta",
-      "sommario": "Si riforma la coppia di Chiamami col tuo nome e Bones and All.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Bones and All"
-      ]
     },
     {
       "link": "https://www.everyeye.it/notizie/capcom-street-fighter-dacci-darkstalkers-4-914953.html",
@@ -887,124 +1015,6 @@
       "titolo": "“Con amore e gratitudine, i tuoi allievi”: il tributo Marvel a Patrick Stewart commuove alla première mondiale",
       "sommario": "Marvel rende omaggio a Patrick Stewart alla première mondiale di Avengers: Doomsday con un video emozionante e le parole di Hugh Jackman e dei colleghi.",
       "sezioneProvvisoria": "curiosita",
-      "soggetti": [
-        "Avengers: Doomsday"
-      ]
-    },
-    {
-      "link": "https://www.cineblog.it/post/berlinale-2027-european-film-market-novita",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-16T08:57:56.000Z",
-      "titolo": "Berlinale 2027, l’EFM si trasforma: nuovo mercato per i diritti letterari e hub per i documentari",
-      "sommario": "L'European Film Market della Berlinale 2027 introduce un mercato dedicato ai diritti letterari e una piattaforma di pitching per documentari, con 25 proprietà intellettua",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/margot-robbie-su-prime-video-nel-film-che-sfida-se-mi-lasci-ti-cancello-ribalta-le-regole-dellamore",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-15T15:35:45.000Z",
-      "titolo": "Margot Robbie su Prime Video nel film che sfida Se mi lasci ti cancello: ribalta le regole dell'amore",
-      "sommario": "Un incontro inatteso, ricordi da rivivere e una storia d'amore fuori dagli schemi: Margot Robbie e Colin Farrell nel film disponibile su Prime Video.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.screenweek.it/avengers-secret-wars-gia-girate-alcune-scene/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-15T11:09:08.000Z",
-      "titolo": "Avengers: Secret Wars, già girate alcune scene",
-      "sommario": "E Kevin Feige apre al ritorno di James Gunn in futuro.",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.cineblog.it/post/serra-sundance-film-festival-2027",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-16T00:59:25.000Z",
-      "titolo": "Serra di Aulona Selmani in concorso al Sundance: l’esordio della regista svizzero-kosovara nella sezione World Cinema Dramatic",
-      "sommario": "Serra, il lungometraggio d'esordio della regista svizzero-kosovara Aulona Selmani, compete nella World Cinema Dramatic al Sundance Film Festival 2027.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.cineblog.it/post/animal-sundance-film-festival-teitelova",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-16T00:54:38.000Z",
-      "titolo": "Milada Těšitelová debutta a Sundance con Animal: body horror e maternità nella sezione NEXT",
-      "sommario": "Milada Těšitelová porta Animal al Sundance Film Festival 2027 nella sezione NEXT: coproduzione ceco-slovacca che ibridizza body horror e maternità.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://movieplayer.it/news/hunt-gollum-trailer-nasconde-indizio-ruolo-kate-winslet-smeagol_172462/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-15T10:00:58.000Z",
-      "titolo": "The Hunt for Gollum, il trailer nasconde un indizio sul ruolo di Kate Winslet legato a Smèagol",
-      "sommario": "Il primo filmato del nuovo capitolo diretto da Andy Serkis potrebbe aver svelato qualcosa in più sul personaggio interpretato dall'attrice: il suo nome è Marigol e una canzone presente nel trailer, insieme ad alcuni riferimenti alla storia di Gollum, ha alimentato una teoria particolarmente interessante tra i fan di To",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": []
-    },
-    {
-      "link": "https://movieplayer.it/news/avengers-doomsday-fratelli-russo-facile-affrontare-morti-personaggi_172450/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-14T15:00:11.000Z",
-      "titolo": "Avengers: Doomsday, i fratelli Russo trovano più facile affrontare le morti dei personaggi Marvel?",
-      "sommario": "Dopo le perdite di Iron Man e Vedova Nera in Endgame, i registi tornano a parlare del peso di eliminare personaggi amati dal pubblico, spiegando perché ogni scelta deve rispettare il percorso dei protagonisti. Chi non ha ancora superato la morte di Tony Stark e Natasha Romanoff potrebbe avere un altro motivo per prepar",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Avengers: Doomsday"
-      ]
-    },
-    {
-      "link": "https://movieplayer.it/news/resident-evil-video-dietro-quinte-mostra-inquietanti-creature_172449/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-14T14:00:12.000Z",
-      "titolo": "Resident Evil, il video dietro le quinte mostra alcune delle più inquietanti creature tagliate dal film",
-      "sommario": "La sequenza ambientata nel reparto maternità nascondeva un lavoro sugli effetti pratici molto più articolato di quanto si sia visto sullo schermo. Tra le immagini più disturbanti del nuovo Resident Evil di Zach Cregger ce n'è una che dura pochissimo, ma lascia intuire quanto sarebbe potuta diventare terrificante. Duran",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Resident Evil"
-      ]
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/pragmata-brutto-inizio-rischiato-cancellato-sempre-916965.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-15T16:58:00.000Z",
-      "titolo": "Pragmata era così brutto all'inizio che ha rischiato di essere cancellato per sempre",
-      "sommario": "Lo sviluppo di Pragmata ha messo alla prova il team di Capcom: il percorso del gioco racconta le sfide di una nuova IP ambiziosa. Pragmata è riuscito a imporsi come uno dei videogiochi più apprezzati del 2026, ottenendo anche tre candidature ai The Game Awards , pur senza vincere in alcuna categoria. Prosegui la lettur",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/fortnite-accoglie-doctor-doom-regala-teaser-esclusivo-avengers-doomsday-916722.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-14T12:57:00.000Z",
-      "titolo": "Fortnite accoglie Doctor Doom e regala un teaser esclusivo di Avengers: Doomsday",
-      "sommario": "Fortnite e Marvel rilanciano la collaborazione con un evento speciale: una nuova modalità che intreccia il battle royale e il mondo dei supereroi. Epic Games e Marvel sono tornate a collaborare con Fortnite con un evento speciale che promette di essere uno dei crossover più importanti mai realizzati all’interno del bat",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Avengers: Doomsday"
-      ]
-    },
-    {
-      "link": "https://movieplayer.it/news/avengers-doomsday-magneto-sfida-dottor-destino-nuovo-video_172446/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-14T12:00:18.000Z",
-      "titolo": "Avengers: Doomsday, Magneto sfida Dottor Destino nel nuovo video e preannuncia una battaglia epica",
-      "sommario": "Un'altra anticipazione del film Marvel mostra lo scontro tra due dei personaggi più potenti del franchise: Magneto tenta di strappare la maschera al nemico, ma Doom blocca anche i suoi poteri mutanti grazie alla magia. Se Thor ha già scoperto quanto possa essere difficile affrontare Doctor Doom, adesso tocca a Magneto ",
-      "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Avengers: Doomsday"
       ]
