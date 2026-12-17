@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-17T01:55:03.123Z",
+  "preparato": "2026-12-17T11:31:47.353Z",
   "film": [
     {
       "id": "tmdb-806704",
@@ -75,15 +75,16 @@
       "generi": [
         "Storia",
         "Dramma",
-        "Commedia"
+        "Commedia",
+        "Thriller"
       ],
       "paesi": [
         "Italia",
         "Gran Bretagna",
         "United States"
       ],
-      "durata": 141,
-      "tagline": "Save. Delete.",
+      "durata": 140,
+      "tagline": "Salva. Elimina.",
       "cast": [
         "Andrew Garfield (Sam Altman)",
         "Jura Borisov (Ilya Sutskever)",
@@ -94,8 +95,8 @@
         "Billie Lourd (Helen Toner)",
         "Zosia Mamet (Tasha McCauley)"
       ],
-      "tramaTmdb": "Quando l'informatico Ilya Sutskever e il pioniere dell'intelligenza artificiale Geoffrey Hinton faranno una svolta, sono certi che modificheranno l'umanità per sempre: le figure più importanti della Silicon Valley faranno a gara per diventare parte della loro visione. Anni dopo, dopo un incontro fortuito con Sam Altman, Sutskever e un gruppo di imprenditori idealisti creano OpenAI con il supporto di Elon Musk e l'assistenza dell'ingegnere Mira Murati.",
-      "impronta": "Artificial|455|Luca Guadagnino"
+      "tramaTmdb": "Nel novembre 2023, nel pieno del boom globale dell'intelligenza artificiale, il cofondatore di OpenAI Ilya Sutskever si alleò con il consiglio di amministrazione dell'azienda per prendere una delle decisioni più significative che hanno profondamente trasformato l'azienda così come la conosciamo oggi: il licenziamento dell'attuale CEO Sam Altman. Questa controversa decisione avrebbe provocato un'enorme reazione negativa, portando infine al ritorno di Altman cinque giorni dopo.",
+      "impronta": "Artificial|480|Luca Guadagnino"
     },
     {
       "id": "tmdb-1421903",
@@ -125,8 +126,8 @@
         "Ned Dennehy (Cave-Dwelling Friar)",
         "Jack Morris (Young Hunter)"
       ],
-      "tramaTmdb": "Un racconto straziante di devozione, dannazione e del diavolo che si cela dentro di noi.",
-      "impronta": "Werwulf|88|Robert Eggers"
+      "tramaTmdb": "Nella Gran Bretagna medievale, una creatura misteriosa si aggira per la campagna nebbiosa, trasformando il folklore locale in una realtà terrificante mentre gli abitanti del villaggio affrontano un'antica minaccia soprannaturale.",
+      "impronta": "Werwulf|229|Robert Eggers"
     },
     {
       "id": "tmdb-1170608",
