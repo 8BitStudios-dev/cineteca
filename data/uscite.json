@@ -75,82 +75,6 @@
     "trailer": "https://www.youtube.com/watch?v=tVbbaQDN5zs"
   },
   {
-    "tmdbId": 414906,
-    "title": "The Batman",
-    "originalTitle": "The Batman",
-    "release": "2022-03-03",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "USA"
-    ],
-    "fonteIt": null,
-    "saga": "The Batman - Collezione",
-    "director": "Matt Reeves",
-    "genres": [
-      "Crime",
-      "Mistero",
-      "Thriller"
-    ],
-    "cast": [
-      "Robert Pattinson",
-      "Zoë Kravitz",
-      "Jeffrey Wright",
-      "Colin Farrell",
-      "Paul Dano",
-      "John Turturro",
-      "Andy Serkis",
-      "Peter Sarsgaard"
-    ],
-    "castDetail": [
-      {
-        "name": "Robert Pattinson",
-        "character": "Bruce Wayne / The Batman",
-        "profile": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
-      },
-      {
-        "name": "Zoë Kravitz",
-        "character": "Selina Kyle",
-        "profile": "/n0mhAgmY6eJQmA7kaugsTZEJgHo.jpg"
-      },
-      {
-        "name": "Jeffrey Wright",
-        "character": "Lt. James Gordon",
-        "profile": "/yGcuHGW4glqRpOPxgiCvjcren7F.jpg"
-      },
-      {
-        "name": "Colin Farrell",
-        "character": "Oz / The Penguin",
-        "profile": "/5FdalJbrbZ5UCsED5rFrXpvbqJa.jpg"
-      },
-      {
-        "name": "Paul Dano",
-        "character": "The Riddler",
-        "profile": "/hGWZBC5dNrQJkcJ0JuhGp07eG6n.jpg"
-      },
-      {
-        "name": "John Turturro",
-        "character": "Carmine Falcone",
-        "profile": "/ozBPdom7JRAIO1xdAmGBoAk1hne.jpg"
-      },
-      {
-        "name": "Andy Serkis",
-        "character": "Alfred",
-        "profile": "/eNGqhebQ4cDssjVeNFrKtUvweV5.jpg"
-      },
-      {
-        "name": "Peter Sarsgaard",
-        "character": "District Attorney Gil Colson",
-        "profile": "/5UANyM4co2nwYPgSEmGeNlZRm7V.jpg"
-      }
-    ],
-    "runtime": 176,
-    "plot": "Quando un killer prende di mira l’élite di Gotham con una serie di malvagi stratagemmi, una scia di indizi criptici spinge il più grande detective del mondo a indagare nei bassifondi, incontrando personaggi come Selina Kyle alias Catwoman, Oswald Cobblepot alias il Pinguino, Carmine Falcone e Edward Nashton alias l’Enigmista. Mentre le prove iniziano a condurlo più vicino alla soluzione e la portata dei piani del malfattore diventa chiara, Batman deve stringere nuove alleanze, smascherare il colpevole e rendere giustizia all’abuso di potere e alla corruzione che da tempo affliggono Gotham City.",
-    "poster": "/kfrNjwHRw0ORsPx8Scr3JJQuy1I.jpg",
-    "backdrop": "/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
-    "trailer": "https://www.youtube.com/watch?v=JKjSqs5czLA"
-  },
-  {
     "tmdbId": 361743,
     "title": "Top Gun: Maverick",
     "originalTitle": "Top Gun: Maverick",
@@ -301,6 +225,83 @@
     "poster": "/cu6CTvQqVvaTUmWNGWydpf7EzmV.jpg",
     "backdrop": "/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
     "trailer": "https://www.youtube.com/watch?v=sBLr5IEJ2ZM"
+  },
+  {
+    "tmdbId": 791177,
+    "title": "Bones and All",
+    "originalTitle": "Bones and All",
+    "release": "2022-11-24",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "Italia",
+      "USA"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Luca Guadagnino",
+    "genres": [
+      "Horror",
+      "Romance",
+      "Dramma"
+    ],
+    "cast": [
+      "Taylor Russell",
+      "Timothée Chalamet",
+      "Mark Rylance",
+      "Anna Cobb",
+      "André Holland",
+      "David Gordon Green",
+      "Michael Stuhlbarg",
+      "Jessica Harper"
+    ],
+    "castDetail": [
+      {
+        "name": "Taylor Russell",
+        "character": "Maren",
+        "profile": "/wxY9vztrc69MolSJ1LDNg7sEADU.jpg"
+      },
+      {
+        "name": "Timothée Chalamet",
+        "character": "Lee",
+        "profile": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+      },
+      {
+        "name": "Mark Rylance",
+        "character": "Sully",
+        "profile": "/bztEZRyXrvW3Pg1fexNASXlZrq7.jpg"
+      },
+      {
+        "name": "Anna Cobb",
+        "character": "Kayla",
+        "profile": "/HD8s2xooPRZc3m2PnacuZTZ6T4.jpg"
+      },
+      {
+        "name": "André Holland",
+        "character": "Maren's Father",
+        "profile": "/riYqFOgYLYH4Hw8p2JYTw5lXGDE.jpg"
+      },
+      {
+        "name": "David Gordon Green",
+        "character": "Brad",
+        "profile": "/iLNt8WmQmlVJHO5N5V7EmvXoXxQ.jpg"
+      },
+      {
+        "name": "Michael Stuhlbarg",
+        "character": "Jake",
+        "profile": "/aYB3SQm3h6ZyAdlbGyiNfakjx56.jpg"
+      },
+      {
+        "name": "Jessica Harper",
+        "character": "Barbara Kerns",
+        "profile": "/oKwPtsJ8DcESvLXYe6Q05Q18YVB.jpg"
+      }
+    ],
+    "runtime": 130,
+    "plot": "Il film racconta la storia di un primo amore, quello che porta Maren, una giovane donna che impara a sopravvivere ai margini della società, e Lee, un reietto vagabondo dall’animo combattivo, a unirsi e intraprendere un’odissea di centinaia di chilometri nell'America di Ronald Reagan, tra botole, passaggi segreti e stradine di provincia. Tuttavia, per quanto si sforzino, qualunque strada sembra riportarli al loro tremendo passato, fino al momento finale che deciderà se il loro amore sia realmente in grado di sopravvivere al loro essere altro rispetto al mondo che li circonda.",
+    "poster": "/rWOZ9DVtdbRMgEq3XAnSerUnGiq.jpg",
+    "backdrop": "/8sPxa4sdRvjgRG3GgkO8RQxUR9P.jpg",
+    "trailer": "https://www.youtube.com/watch?v=zMrTn5lCyL0"
   },
   {
     "tmdbId": 76600,
@@ -617,7 +618,7 @@
     ],
     "fonteIt": null,
     "saga": "Super Mario - Collezione",
-    "director": "Aaron Horvath",
+    "director": "Michael Jelenic",
     "genres": [
       "Famiglia",
       "Commedia",
@@ -720,7 +721,7 @@
       {
         "name": "Robert Pattinson",
         "character": "Charlie",
-        "profile": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
+        "profile": "/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
       },
       {
         "name": "Alana Haim",
@@ -807,7 +808,7 @@
       {
         "name": "Robert Pattinson",
         "character": "Antinous",
-        "profile": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
+        "profile": "/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
       },
       {
         "name": "Himesh Patel",
@@ -835,82 +836,6 @@
     "poster": "/qQhInj9fw3S2bMbiEujVldthgKe.jpg",
     "backdrop": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
     "trailer": "https://www.youtube.com/watch?v=A7OOx5-0iq8"
-  },
-  {
-    "tmdbId": 969681,
-    "title": "Spider-Man: Brand New Day",
-    "originalTitle": "Spider-Man: Brand New Day",
-    "release": "2026-07-29",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "USA"
-    ],
-    "fonteIt": null,
-    "saga": "Spider-Man (MCU) - Collezione",
-    "director": "Destin Daniel Cretton",
-    "genres": [
-      "Fantascienza",
-      "Azione",
-      "Avventura"
-    ],
-    "cast": [
-      "Tom Holland",
-      "Sadie Sink",
-      "Tramell Tillman",
-      "Zendaya",
-      "Jacob Batalon",
-      "Jon Bernthal",
-      "Mark Ruffalo",
-      "Florence Pugh"
-    ],
-    "castDetail": [
-      {
-        "name": "Tom Holland",
-        "character": "Peter Parker / Spider-Man",
-        "profile": "/jXNUz2higjqhQhf10TV9lMyJSce.jpg"
-      },
-      {
-        "name": "Sadie Sink",
-        "character": "Jean Grey",
-        "profile": "/k7rP0YqnZfOy2UUDHfAsretHBnk.jpg"
-      },
-      {
-        "name": "Tramell Tillman",
-        "character": "William 'Bill' Metzger",
-        "profile": "/bEA15zMnkcXlRroYjKrFUWiiK7y.jpg"
-      },
-      {
-        "name": "Zendaya",
-        "character": "MJ",
-        "profile": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
-      },
-      {
-        "name": "Jacob Batalon",
-        "character": "Ned Leeds",
-        "profile": "/53YhaL4xw4Sb1ssoHkeSSBaO29c.jpg"
-      },
-      {
-        "name": "Jon Bernthal",
-        "character": "Frank Castle / Punisher",
-        "profile": "/aSH27tGD4PJoCO54RQnARSSSIQy.jpg"
-      },
-      {
-        "name": "Mark Ruffalo",
-        "character": "Bruce Banner / Hulk",
-        "profile": "/iYzEb3Aaz294F9QwXjqwNfXjLiG.jpg"
-      },
-      {
-        "name": "Florence Pugh",
-        "character": "Yelena Belova / Black Widow",
-        "profile": "/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
-      }
-    ],
-    "runtime": 144,
-    "plot": "Sono trascorsi quattro anni dagli eventi di No Way Home e Peter è ormai un adulto che vive completamente da solo, essendosi volontariamente cancellato dalla vita e dai ricordi di coloro che ama. Combattendo il crimine in una New York che non conosce più il suo nome, si è dedicato interamente alla protezione della sua città. Uno Spider-Man a tempo pieno. Ma con l'intensificarsi delle richieste, la pressione innesca una sorprendente evoluzione fisica che minaccia la sua stessa esistenza, mentre, una strana nuova serie di crimini, dà origine a una delle minacce più potenti che abbia mai affrontato.",
-    "poster": "/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
-    "backdrop": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-    "trailer": "https://www.youtube.com/watch?v=W2OheZ8Pj74"
   },
   {
     "tmdbId": 1101383,
@@ -1067,79 +992,81 @@
     "trailer": "https://www.youtube.com/watch?v=w_k72lFKSkc"
   },
   {
-    "tmdbId": 1281331,
-    "title": "The Social - Il prezzo della verità",
-    "originalTitle": "The Social Reckoning",
+    "tmdbId": 1412795,
+    "title": "L'estranea",
+    "originalTitle": "L'estranea",
     "release": "2026-10-08",
     "releaseFonte": "IT",
     "suggeribile": false,
     "countries": [
-      "USA"
+      "Belgium",
+      "Francia",
+      "Italia"
     ],
     "fonteIt": null,
-    "saga": "The Social Network - Collezione",
-    "director": "Aaron Sorkin",
+    "saga": null,
+    "director": "Paolo Strippoli",
     "genres": [
       "Dramma",
       "Thriller"
     ],
     "cast": [
-      "Mikey Madison",
-      "Jeremy Allen White",
-      "Jeremy Strong",
-      "Betty Gilpin",
-      "Wunmi Mosaku",
-      "Billy Magnussen",
-      "Bill Burr",
-      "Gbenga Akinnagbe"
+      "Jasmine Trinca",
+      "Romana Maggiora Vergano",
+      "Adriano Giannini",
+      "Valeria Bruni Tedeschi",
+      "Gabriella Telegrafo",
+      "Alessandro Carbonara",
+      "Mariandrea Cesari",
+      "Andrea Rossini"
     ],
     "castDetail": [
       {
-        "name": "Mikey Madison",
-        "character": "Frances",
-        "profile": "/nsWQNYBTBYE2TCzGpyXTpA0TTEz.jpg"
+        "name": "Jasmine Trinca",
+        "character": "Anna",
+        "profile": "/zpwHVGrExns5NA83m72lawDu3n4.jpg"
       },
       {
-        "name": "Jeremy Allen White",
-        "character": "Jeff",
-        "profile": "/zKk4vmDeUexdevtt6wm8WdMQ1TG.jpg"
+        "name": "Romana Maggiora Vergano",
+        "character": "Alice",
+        "profile": "/2tT5redcYdVbsgjd4kXXM4NspgU.jpg"
       },
       {
-        "name": "Jeremy Strong",
-        "character": "Mark",
-        "profile": "/jcMhXWICSi4QjQttJVhFSiKVvpF.jpg"
+        "name": "Adriano Giannini",
+        "character": "Walter",
+        "profile": "/8cyApt07EO7aaAtPTshe7whciSx.jpg"
       },
       {
-        "name": "Betty Gilpin",
-        "character": "Christina",
-        "profile": "/bNY6pwoztA95dzFCcvDQCs7TbbF.jpg"
+        "name": "Valeria Bruni Tedeschi",
+        "character": "Stranger",
+        "profile": "/ioMCjkUWngWjS0nXWYLqvBsm4mI.jpg"
       },
       {
-        "name": "Wunmi Mosaku",
-        "character": "Raya",
-        "profile": "/vp7qDA7cYZj0MDYk1k4wysmznnN.jpg"
+        "name": "Gabriella Telegrafo",
+        "character": "Alice (1999)",
+        "profile": null
       },
       {
-        "name": "Billy Magnussen",
-        "character": "Teddy",
-        "profile": "/ugyx7Wn2uAWsNlR5eX4yWFsGV2Y.jpg"
+        "name": "Alessandro Carbonara",
+        "character": "Tobia (1999)",
+        "profile": null
       },
       {
-        "name": "Bill Burr",
-        "character": "Charlie",
-        "profile": "/4U95TX23X97OK9csaKVwzqAjFUV.jpg"
+        "name": "Mariandrea Cesari",
+        "character": "Alice (2006)",
+        "profile": null
       },
       {
-        "name": "Gbenga Akinnagbe",
-        "character": "Andy",
-        "profile": "/vtoCsXFdvTCP1zkAZARpfnSZ9Pz.jpg"
+        "name": "Andrea Rossini",
+        "character": "Tobia (2006)",
+        "profile": null
       }
     ],
-    "runtime": 113,
-    "plot": "Frances Haugen, giovane ingegnere di Facebook, si avvale dell'aiuto di Jeff Horwitz, un reporter del Wall Street Journal, per intraprendere un pericoloso viaggio che finisce per rivelare i segreti più custoditi del social network.",
-    "poster": "/NXcOzUQ6McShl4aS53CTqhCtiW.jpg",
-    "backdrop": "/ycqTwRV7jUxjMospXxKTVS74nft.jpg",
-    "trailer": "https://www.youtube.com/watch?v=3haauYQZo9k"
+    "runtime": 115,
+    "plot": "La trama ruota attorno a una donna che si presenta all’improvviso a casa di sua figlia per raccontarle la verità sulla loro famiglia, segnata da un patto stretto molti anni prima con un’estranea. Un segreto custodito troppo a lungo, che ora torna a reclamare il suo prezzo.",
+    "poster": "/6GisyPsQBvnpgMKXqtPuwJqpZzl.jpg",
+    "backdrop": "/jsnatGViKLWlW3iqr2wrZNWSrRB.jpg",
+    "trailer": "https://www.youtube.com/watch?v=DC8LYmFn3TY"
   },
   {
     "tmdbId": 1153576,
@@ -2371,7 +2298,7 @@
       {
         "name": "Toni Servillo",
         "character": "",
-        "profile": "/zHMSH7YrfQJFcdPNbZ42l5sZRLn.jpg"
+        "profile": "/35bpNLVbfqWeRVbRf9FOJUq3jMd.jpg"
       },
       {
         "name": "Marina Abramović",
@@ -2411,7 +2338,7 @@
     "originalTitle": "Avengers: Doomsday",
     "release": "2026-12-16",
     "releaseFonte": "IT",
-    "suggeribile": true,
+    "suggeribile": false,
     "countries": [
       "USA"
     ],
@@ -2487,7 +2414,7 @@
     "originalTitle": "Dune: Part Three",
     "release": "2026-12-16",
     "releaseFonte": "IT",
-    "suggeribile": true,
+    "suggeribile": false,
     "countries": [
       "USA",
       "United Arab Emirates"
@@ -2790,89 +2717,6 @@
     "trailer": "https://www.youtube.com/watch?v=6ESrTTwDrHM"
   },
   {
-    "tmdbId": 1300926,
-    "title": "Angry Birds 3 - Terremoto in famiglia",
-    "originalTitle": "The Angry Birds Movie 3",
-    "release": "2026-12-23",
-    "releaseFonte": "IT",
-    "suggeribile": true,
-    "countries": [
-      "Finland",
-      "Giappone",
-      "USA",
-      "India",
-      "Hong Kong SAR China",
-      "Regno Unito"
-    ],
-    "fonteIt": null,
-    "saga": "Angry Birds - Collezione",
-    "director": "John Rice",
-    "genres": [
-      "Avventura",
-      "Animazione",
-      "Commedia",
-      "Famiglia",
-      "Fantascienza"
-    ],
-    "cast": [
-      "Jason Sudeikis",
-      "Josh Gad",
-      "Rachel Bloom",
-      "Emma Myers",
-      "Walker Scobell",
-      "Danny McBride",
-      "Marcello Hernández",
-      "Tim Robinson"
-    ],
-    "castDetail": [
-      {
-        "name": "Jason Sudeikis",
-        "character": "Red (voice)",
-        "profile": "/mtyHlptqMhIwnUhTGRQX55evvsz.jpg"
-      },
-      {
-        "name": "Josh Gad",
-        "character": "Chuck (voice)",
-        "profile": "/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg"
-      },
-      {
-        "name": "Rachel Bloom",
-        "character": "Silver (voice)",
-        "profile": "/hfnU70X7QOdiURFEd1hM7gQIe6J.jpg"
-      },
-      {
-        "name": "Emma Myers",
-        "character": "June (voice)",
-        "profile": "/v1Y8RP39135ZOary9M4MbkrCAdn.jpg"
-      },
-      {
-        "name": "Walker Scobell",
-        "character": "Glider (voice)",
-        "profile": "/gfIZFH6SpwpOU8zc04e5MkeJcj2.jpg"
-      },
-      {
-        "name": "Danny McBride",
-        "character": "Bomb (voice)",
-        "profile": "/sVFPzl2t5QlGudQKWAszIWZCXZv.jpg"
-      },
-      {
-        "name": "Marcello Hernández",
-        "character": "Kurt (voice)",
-        "profile": "/1HwInMPGpJ9Ne2eHe1Zirk6IDSN.jpg"
-      },
-      {
-        "name": "Tim Robinson",
-        "character": "Porkchop (voice)",
-        "profile": "/tS0CF1hO6sUd6GGdBnz5lkHpeaG.jpg"
-      }
-    ],
-    "runtime": 96,
-    "plot": "Red affronta la sua sfida più grande: sopravvivere alla paternità… salvando al contempo il mondo.",
-    "poster": "/qGJ3SUy7XYrgidCrfTCttbMlPn6.jpg",
-    "backdrop": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-    "trailer": "https://www.youtube.com/watch?v=qxgWThuCrU8"
-  },
-  {
     "tmdbId": 1599230,
     "title": "Elsinore",
     "originalTitle": "Elsinore",
@@ -2971,8 +2815,8 @@
       "Nunzia Schiano",
       "Nando Paone",
       "Salvatore Misticone",
-      "Francesca Bellamoli",
-      "Matteo Maiolani"
+      "Enzo Casertano",
+      "Giuseppe Pirozzi"
     ],
     "castDetail": [
       {
@@ -3006,17 +2850,17 @@
         "profile": "/yFJQxYrJ7n5zFiYwBnVpzc29Cwi.jpg"
       },
       {
-        "name": "Francesca Bellamoli",
-        "character": "",
-        "profile": null
+        "name": "Enzo Casertano",
+        "character": "Don Ciccio",
+        "profile": "/32fQ23s2M9xjEr8KcSx5tX0Gs2w.jpg"
       },
       {
-        "name": "Matteo Maiolani",
-        "character": "",
-        "profile": null
+        "name": "Giuseppe Pirozzi",
+        "character": "Edinson",
+        "profile": "/xAUUWVr525oWCVxybDep9qWGLSj.jpg"
       }
     ],
-    "runtime": 0,
+    "runtime": 105,
     "plot": "Alberto Colombo (Claudio Bisio), ora in pensione, torna a Castellabate per aiutare l'amico Mattia Volpe (Alessandro Siani) ad aprire un B&B in un vecchio edificio storico, sfidando un gruppo di agguerriti investitori svedesi.",
     "poster": "/9SLszcveyXSQZoaoX0XLhd0306R.jpg",
     "backdrop": "/t8A6jGZygpx09fh6w6LloRYPpBK.jpg",
@@ -3376,79 +3220,87 @@
     "trailer": null
   },
   {
-    "tmdbId": 1421903,
-    "title": "Licantropo",
-    "originalTitle": "Werwulf",
+    "tmdbId": 1300926,
+    "title": "Angry Birds 3 - Terremoto in famiglia",
+    "originalTitle": "The Angry Birds Movie 3",
     "release": "2027-01-01",
     "releaseFonte": "IT",
     "suggeribile": true,
     "countries": [
-      "Regno Unito",
-      "USA"
+      "Finland",
+      "Giappone",
+      "USA",
+      "India",
+      "Hong Kong SAR China",
+      "Regno Unito"
     ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Robert Eggers",
+    "fonteIt": "https://www.mymovies.it/film/2026/angry-birds-3-terremoto-in-famiglia/",
+    "saga": "Angry Birds - Collezione",
+    "director": "John Rice",
     "genres": [
-      "Horror"
+      "Avventura",
+      "Animazione",
+      "Commedia",
+      "Famiglia",
+      "Fantascienza"
     ],
     "cast": [
-      "Aaron Taylor-Johnson",
-      "Lily-Rose Depp",
-      "Willem Dafoe",
-      "Vidal Arzoni",
-      "Bodhi Rae Breathnach",
-      "Ralph Ineson",
-      "Ned Dennehy",
-      "Jack Morris"
+      "Jason Sudeikis",
+      "Josh Gad",
+      "Rachel Bloom",
+      "Emma Myers",
+      "Walker Scobell",
+      "Danny McBride",
+      "Marcello Hernández",
+      "Tim Robinson"
     ],
     "castDetail": [
       {
-        "name": "Aaron Taylor-Johnson",
-        "character": "Man",
-        "profile": "/pFtHhih2XEaFaD3qOFyQW6q83br.jpg"
+        "name": "Jason Sudeikis",
+        "character": "Red (voice)",
+        "profile": "/mtyHlptqMhIwnUhTGRQX55evvsz.jpg"
       },
       {
-        "name": "Lily-Rose Depp",
-        "character": "Woman",
-        "profile": "/fulxfCO2UjDTVX3lhy4mup4wXqM.jpg"
+        "name": "Josh Gad",
+        "character": "Chuck (voice)",
+        "profile": "/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg"
       },
       {
-        "name": "Willem Dafoe",
-        "character": "Old Hunter",
-        "profile": "/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
+        "name": "Rachel Bloom",
+        "character": "Silver (voice)",
+        "profile": "/hfnU70X7QOdiURFEd1hM7gQIe6J.jpg"
       },
       {
-        "name": "Vidal Arzoni",
-        "character": "Young Man",
-        "profile": "/dKyVt8FvccmqrMcP19aKGlnZykI.jpg"
+        "name": "Emma Myers",
+        "character": "June (voice)",
+        "profile": "/v1Y8RP39135ZOary9M4MbkrCAdn.jpg"
       },
       {
-        "name": "Bodhi Rae Breathnach",
-        "character": "Girl",
-        "profile": "/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg"
+        "name": "Walker Scobell",
+        "character": "Glider (voice)",
+        "profile": "/gfIZFH6SpwpOU8zc04e5MkeJcj2.jpg"
       },
       {
-        "name": "Ralph Ineson",
-        "character": "Tall Hunter",
-        "profile": "/sn3ONJw2pJxMHiCqPwvkaiWr5mc.jpg"
+        "name": "Danny McBride",
+        "character": "Bomb (voice)",
+        "profile": "/sVFPzl2t5QlGudQKWAszIWZCXZv.jpg"
       },
       {
-        "name": "Ned Dennehy",
-        "character": "Cave-Dwelling Friar",
-        "profile": "/gSEtkD9YwYnIPbnagDc797kMVJ2.jpg"
+        "name": "Marcello Hernández",
+        "character": "Kurt (voice)",
+        "profile": "/1HwInMPGpJ9Ne2eHe1Zirk6IDSN.jpg"
       },
       {
-        "name": "Jack Morris",
-        "character": "Young Hunter",
-        "profile": "/dQbK7ZBX1ERN2zxMnyWAkBmYAfX.jpg"
+        "name": "Tim Robinson",
+        "character": "Porkchop (voice)",
+        "profile": "/tS0CF1hO6sUd6GGdBnz5lkHpeaG.jpg"
       }
     ],
-    "runtime": 120,
-    "plot": "Un racconto straziante di devozione, dannazione e del diavolo che si cela dentro di noi.",
-    "poster": "/u7qY5rIgQ3tsrD2MLksgbiqs4Ym.jpg",
-    "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-    "trailer": "https://www.youtube.com/watch?v=fjmWhgB4ZFk"
+    "runtime": 96,
+    "plot": "Red affronta la sua sfida più grande: sopravvivere alla paternità… salvando al contempo il mondo.",
+    "poster": "/qGJ3SUy7XYrgidCrfTCttbMlPn6.jpg",
+    "backdrop": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+    "trailer": "https://www.youtube.com/watch?v=qxgWThuCrU8"
   },
   {
     "tmdbId": 1391239,
@@ -3525,6 +3377,81 @@
     "poster": "/cLCM5GuwOigbMdLrapDriCht2Ye.jpg",
     "backdrop": "/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
     "trailer": "https://www.youtube.com/watch?v=UpLX64oyWqU"
+  },
+  {
+    "tmdbId": 1421903,
+    "title": "Werwulf",
+    "originalTitle": "Werwulf",
+    "release": "2027-01-01",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Regno Unito",
+      "USA"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2026/werwulf/",
+    "saga": null,
+    "director": "Robert Eggers",
+    "genres": [
+      "Horror"
+    ],
+    "cast": [
+      "Aaron Taylor-Johnson",
+      "Lily-Rose Depp",
+      "Willem Dafoe",
+      "Vidal Arzoni",
+      "Bodhi Rae Breathnach",
+      "Ralph Ineson",
+      "Ned Dennehy",
+      "Jack Morris"
+    ],
+    "castDetail": [
+      {
+        "name": "Aaron Taylor-Johnson",
+        "character": "Man",
+        "profile": "/pFtHhih2XEaFaD3qOFyQW6q83br.jpg"
+      },
+      {
+        "name": "Lily-Rose Depp",
+        "character": "Woman",
+        "profile": "/fulxfCO2UjDTVX3lhy4mup4wXqM.jpg"
+      },
+      {
+        "name": "Willem Dafoe",
+        "character": "Old Hunter",
+        "profile": "/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
+      },
+      {
+        "name": "Vidal Arzoni",
+        "character": "Young Man",
+        "profile": "/dKyVt8FvccmqrMcP19aKGlnZykI.jpg"
+      },
+      {
+        "name": "Bodhi Rae Breathnach",
+        "character": "Girl",
+        "profile": "/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg"
+      },
+      {
+        "name": "Ralph Ineson",
+        "character": "Tall Hunter",
+        "profile": "/sn3ONJw2pJxMHiCqPwvkaiWr5mc.jpg"
+      },
+      {
+        "name": "Ned Dennehy",
+        "character": "Cave-Dwelling Friar",
+        "profile": "/gSEtkD9YwYnIPbnagDc797kMVJ2.jpg"
+      },
+      {
+        "name": "Jack Morris",
+        "character": "Young Hunter",
+        "profile": "/dQbK7ZBX1ERN2zxMnyWAkBmYAfX.jpg"
+      }
+    ],
+    "runtime": 120,
+    "plot": "Nella Gran Bretagna medievale, una creatura misteriosa si aggira per la campagna nebbiosa, trasformando il folklore locale in una realtà terrificante mentre gli abitanti del villaggio affrontano un'antica minaccia soprannaturale.",
+    "poster": "/u7qY5rIgQ3tsrD2MLksgbiqs4Ym.jpg",
+    "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+    "trailer": "https://www.youtube.com/watch?v=fjmWhgB4ZFk"
   },
   {
     "tmdbId": 1869792,
@@ -3774,6 +3701,56 @@
     "trailer": null
   },
   {
+    "tmdbId": 1882441,
+    "title": "Vietato ai minorati",
+    "originalTitle": "Vietato ai minorati",
+    "release": "2027-01-06",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Italia"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2027/vietato-ai-minorati/",
+    "saga": null,
+    "director": "Gennaro Nunziante",
+    "genres": [
+      "Commedia"
+    ],
+    "cast": [
+      "Angelo Duro",
+      "Luca Sala",
+      "Michele Maccagno",
+      "Giovanna Scotti"
+    ],
+    "castDetail": [
+      {
+        "name": "Angelo Duro",
+        "character": "",
+        "profile": "/tSf2YzSAtPQMWEfa13L5nx9X5iB.jpg"
+      },
+      {
+        "name": "Luca Sala",
+        "character": "",
+        "profile": null
+      },
+      {
+        "name": "Michele Maccagno",
+        "character": "",
+        "profile": null
+      },
+      {
+        "name": "Giovanna Scotti",
+        "character": "Irene Palumbo",
+        "profile": null
+      }
+    ],
+    "runtime": 84,
+    "plot": "Il film segna il ritorno al cinema di Duro con uno stile provocatorio e fuori dagli schemi, affrontando con ironia dissacrante i temi legati alla paternità e al mondo della sindrome di Down.",
+    "poster": "/6AUPTAtrUXATdcfSaHc0NRsQJoO.jpg",
+    "backdrop": "/pHbcrhNHcDVkH0KEfj4L0G0Rv1B.jpg",
+    "trailer": "https://www.youtube.com/watch?v=VrLgoVX_6yM"
+  },
+  {
     "tmdbId": 1698024,
     "title": "Delitto al Club Privé",
     "originalTitle": "Delitto al Club Privé",
@@ -3935,7 +3912,7 @@
     "countries": [
       "Italia"
     ],
-    "fonteIt": null,
+    "fonteIt": "https://www.mymovies.it/film/2027/7-anniversari/",
     "saga": null,
     "director": "Sabrina Iannucci",
     "genres": [
@@ -4222,7 +4199,7 @@
     ],
     "runtime": 159,
     "plot": "Il film esplora cosa significa essere gay in diverse epoche, concentrandosi su “tre esistenze” collegate dai temi della sessualità, del desiderio, del dolore e dell’eredità.",
-    "poster": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
+    "poster": "/bn8iuRIRUjt2JacUroWQzbEqf0U.jpg",
     "backdrop": "/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
     "trailer": "https://www.youtube.com/watch?v=lBVxKt0gKDY"
   },
@@ -4784,7 +4761,7 @@
       {
         "name": "Toni Servillo",
         "character": "Daniele Mallarico",
-        "profile": "/zHMSH7YrfQJFcdPNbZ42l5sZRLn.jpg"
+        "profile": "/35bpNLVbfqWeRVbRf9FOJUq3jMd.jpg"
       },
       {
         "name": "Lorenzo Perrotta",
@@ -4935,12 +4912,12 @@
       {
         "name": "長塚京三",
         "character": "Goro Kiyomiya",
-        "profile": "/k2tlJPqCuC7xFbGtvlE6CTtBxno.jpg"
+        "profile": "/ejb0i0ZRyBGmHSqr6Fmls6g6zAy.jpg"
       },
       {
         "name": "黒崎煌代",
         "character": "Tomoki Kubodera",
-        "profile": "/8fUHbgFm40c1iG8cVhAq3PVXklb.jpg"
+        "profile": "/wHxnjySQ9vz7ilS1Cj2oWMPjsaY.jpg"
       },
       {
         "name": "Jean-Charles Clichet",
@@ -4950,17 +4927,17 @@
       {
         "name": "Marie Bunel",
         "character": "Sophie Lefebvre",
-        "profile": "/o2dfyNcYoFn5cnYlbPcrGjZCshj.jpg"
+        "profile": "/2InGcNFZo08yNgRN5ffMAwJRbef.jpg"
       },
       {
         "name": "Romain Cottard",
         "character": "Damien",
-        "profile": "/dWLW4XqHMA6IFe36FUU52mBMOuC.jpg"
+        "profile": "/vMw8ald6rtwTRdeVUlKaqSkKuQy.jpg"
       },
       {
         "name": "Marie Denarnaud",
         "character": "Laurence",
-        "profile": "/98D4sB1blch3nrjeiURjhcPp4wW.jpg"
+        "profile": "/alWQiBl9rpFIlGE19YLNUDhbovp.jpg"
       }
     ],
     "runtime": 197,
@@ -5169,7 +5146,7 @@
       {
         "name": "Scarlett Johansson",
         "character": "Hester Pearl",
-        "profile": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
+        "profile": "/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg"
       },
       {
         "name": "Gavin Goudey",
@@ -5236,7 +5213,7 @@
       {
         "name": "Sandra Hüller",
         "character": "Rose",
-        "profile": "/eytKTAVD9fP8kklbW4dMilbceig.jpg"
+        "profile": "/jQfKXVCPTH9KEnzHHU4QemCnlMe.jpg"
       },
       {
         "name": "Caro Braun",
@@ -5295,8 +5272,8 @@
     "saga": null,
     "director": "Greta Gerwig",
     "genres": [
+      "Azione",
       "Fantasy",
-      "Avventura",
       "Famiglia"
     ],
     "cast": [
@@ -5351,7 +5328,7 @@
         "profile": "/6KNQjNWVdosnKAehV7FHpxQV2dD.jpg"
       }
     ],
-    "runtime": 0,
+    "runtime": 120,
     "plot": "La storia segue Digory Kirke e Polly Plummer, due bambini che, grazie a degli anelli magici, vengono trasportati in un luogo misterioso. Qui scoprono mondi incantati e, inavvertitamente, risvegliano Jadis, la futura Strega Bianca. Con il canto del grande leone Aslan, assistono alla nascita di Narnia e scoprono l'origine dell'armadio magico che diventerà centrale nei racconti successivi.",
     "poster": "/udzbdcTMRLkn9paWizWhpZWApUO.jpg",
     "backdrop": "/9qAgzcnMfuqIun0CBumMlCSmMAx.jpg",
@@ -5510,81 +5487,5 @@
     "poster": "/wTOA3zswx4wBZpdqOBE17tFA53F.jpg",
     "backdrop": "/utOHI8ahsSHVj4iDSTkfqUz4CMI.jpg",
     "trailer": "https://www.youtube.com/watch?v=xzusELQ8lJU"
-  },
-  {
-    "tmdbId": 806704,
-    "title": "The Batman: Part II",
-    "originalTitle": "The Batman: Part II",
-    "release": null,
-    "releaseFonte": null,
-    "suggeribile": false,
-    "countries": [
-      "USA"
-    ],
-    "fonteIt": null,
-    "saga": "The Batman - Collezione",
-    "director": "Matt Reeves",
-    "genres": [
-      "Mistero",
-      "Dramma",
-      "Crime"
-    ],
-    "cast": [
-      "Robert Pattinson",
-      "Jeffrey Wright",
-      "Andy Serkis",
-      "Colin Farrell",
-      "Jayme Lawson",
-      "Gil Perez-Abraham",
-      "Scarlett Johansson",
-      "Sebastian Stan"
-    ],
-    "castDetail": [
-      {
-        "name": "Robert Pattinson",
-        "character": "Bruce Wayne / The Batman",
-        "profile": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
-      },
-      {
-        "name": "Jeffrey Wright",
-        "character": "Lt. James Gordon",
-        "profile": "/yGcuHGW4glqRpOPxgiCvjcren7F.jpg"
-      },
-      {
-        "name": "Andy Serkis",
-        "character": "Alfred",
-        "profile": "/eNGqhebQ4cDssjVeNFrKtUvweV5.jpg"
-      },
-      {
-        "name": "Colin Farrell",
-        "character": "Oz / The Penguin",
-        "profile": "/5FdalJbrbZ5UCsED5rFrXpvbqJa.jpg"
-      },
-      {
-        "name": "Jayme Lawson",
-        "character": "Bella Reál",
-        "profile": "/1PQmquJ3LRnTnUnut0UZBLZuBuO.jpg"
-      },
-      {
-        "name": "Gil Perez-Abraham",
-        "character": "Officer Martinez",
-        "profile": "/qHSIqXt9uZtrHLv7vhAnQpxcLrw.jpg"
-      },
-      {
-        "name": "Scarlett Johansson",
-        "character": "Gilda Dent",
-        "profile": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
-      },
-      {
-        "name": "Sebastian Stan",
-        "character": "Harvey Dent",
-        "profile": "/v20RLWst39klatsqUgSrwHxhwee.jpg"
-      }
-    ],
-    "runtime": 0,
-    "plot": "",
-    "poster": "/r5fl4aMsmTjgc8DdDqQaM84roWp.jpg",
-    "backdrop": "/4uaHnYDDpUTj0nCg6YqBKab50YW.jpg",
-    "trailer": null
   }
 ]
