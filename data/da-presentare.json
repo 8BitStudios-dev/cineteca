@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-16T19:38:28.988Z",
+  "preparato": "2026-12-17T01:55:21.571Z",
   "film": [
     {
       "id": "tmdb-1421967",
@@ -98,345 +98,345 @@
       "impronta": "Dune - Parte tre|419|Denis Villeneuve"
     },
     {
-      "id": "tmdb-969681",
-      "tmdbId": 969681,
-      "imdbId": "tt22084616",
+      "id": "tmdb-687163",
+      "tmdbId": 687163,
+      "imdbId": "tt12042730",
       "origine": "scoperta",
-      "titolo": "Spider-Man: Brand New Day",
-      "titoloOriginale": "Spider-Man: Brand New Day",
+      "titolo": "L'ultima missione: Project Hail Mary",
+      "titoloOriginale": "Project Hail Mary",
       "anno": "2026",
-      "uscitaItalia": "2026-07-29",
-      "regia": "Destin Daniel Cretton",
+      "uscitaItalia": "2026-03-19",
+      "regia": "Phil Lord",
       "generi": [
         "Fantascienza",
-        "Azione",
-        "Avventura"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 144,
-      "tagline": "Un nuovo giorno inizia ora.",
-      "cast": [
-        "Tom Holland (Peter Parker / Spider-Man)",
-        "Sadie Sink (Jean Grey)",
-        "Tramell Tillman (William 'Bill' Metzger)",
-        "Zendaya (MJ)",
-        "Jacob Batalon (Ned Leeds)",
-        "Jon Bernthal (Frank Castle / Punisher)"
-      ],
-      "tramaTmdb": "Sono trascorsi quattro anni dagli eventi di No Way Home e Peter è ormai un adulto che vive completamente da solo, essendosi volontariamente cancellato dalla vita e dai ricordi di coloro che ama. Combattendo il crimine in una New York che non conosce più il suo nome, si è dedicato interamente alla protezione della sua città. Uno Spider-Man a tempo pieno. Ma con l'intensificarsi delle richieste, la pressione innesca una sorprendente evoluzione fisica che minaccia la sua stessa esistenza, mentre, una strana nuova serie di crimini, dà origine a una delle minacce più potenti che abbia mai affrontat",
-      "motivi": [
-        "se ne parla adesso"
-      ],
-      "impronta": "Spider-Man: Brand New Day|600|Destin Daniel Cretton"
-    },
-    {
-      "id": "tmdb-1241436",
-      "tmdbId": 1241436,
-      "imdbId": "tt31434639",
-      "origine": "scoperta",
-      "titolo": "Warfare - Tempo di guerra",
-      "titoloOriginale": "Warfare",
-      "anno": "2025",
-      "uscitaItalia": "2025-08-21",
-      "regia": "Ray Mendoza",
-      "generi": [
-        "Guerra",
-        "Azione"
-      ],
-      "paesi": [
-        "Regno Unito",
-        "USA"
-      ],
-      "durata": 95,
-      "tagline": "Un'esperienza. In tempo reale e senza filtri",
-      "cast": [
-        "D'Pharaoh Woon-A-Tai (Ray)",
-        "Will Poulter (Erik)",
-        "Cosmo Jarvis (Elliott)",
-        "Kit Connor (Tommy)",
-        "Finn Bennett (John)",
-        "Taylor John Smith (Frank)"
-      ],
-      "tramaTmdb": "Le esperienze incredibili e indicibili che Ray Mendoza, veterano delle forze speciali della marina statunitense (i Navy SEAL), ha vissuto durante il periodo che ha trascorso in prima linea in Iraq.",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "impronta": "Warfare - Tempo di guerra|197|Ray Mendoza"
-    },
-    {
-      "id": "tmdb-10229",
-      "tmdbId": 10229,
-      "imdbId": "tt0281358",
-      "origine": "scoperta",
-      "titolo": "I passi dell'amore",
-      "titoloOriginale": "A Walk to Remember",
-      "anno": "2002",
-      "uscitaItalia": "2002-08-30",
-      "regia": "Adam Shankman",
-      "generi": [
-        "Dramma",
-        "Romance"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 100,
-      "tagline": "Uniti dalla passione. Divisi dal destino.",
-      "cast": [
-        "Mandy Moore (Jamie Sullivan)",
-        "Shane West (Landon Carter)",
-        "Peter Coyote (Reverend Sullivan)",
-        "Daryl Hannah (Cynthia Carter)",
-        "Lauren German (Belinda)",
-        "Clayne Crawford (Dean)"
-      ],
-      "tramaTmdb": "Il popolare e ribelle teenager Landon Carter è costretto a partecipare alla recita della scuola. Durante il lavoro con la compagnia si innamora di Jamie Sullivan, la figlia del sacerdote del paese. Jamie gli sembra una ragazza assolutamente perfetta, ma in realtà ha un segreto che farà di tutto per tenergli nascosto...",
-      "motivi": [
-        "romance: tra i più votati"
-      ],
-      "impronta": "I passi dell'amore|320|Adam Shankman"
-    },
-    {
-      "id": "tmdb-12429",
-      "tmdbId": 12429,
-      "imdbId": "tt0876563",
-      "origine": "scoperta",
-      "titolo": "Ponyo sulla scogliera",
-      "titoloOriginale": "崖の上のポニョ",
-      "anno": "2009",
-      "uscitaItalia": "2009-03-20",
-      "regia": "Hayao Miyazaki",
-      "generi": [
-        "Animazione",
-        "Fantasy",
-        "Famiglia"
-      ],
-      "paesi": [
-        "Giappone"
-      ],
-      "durata": 100,
-      "tagline": "Benvenuto in un mondo dove tutto è possibile.",
-      "cast": [
-        "神月柚莉愛 (Ponyo (voice))",
-        "土井洋輝 (Sosuke (voice))",
-        "所ジョージ (Fujimoto (voice))",
-        "山口智子 (Risa (voice))",
-        "天海祐希 (Gran Mamare (voice))",
-        "長嶋一茂 (Koichi (voice))"
-      ],
-      "tramaTmdb": "Dal mare emerge una pesciolina rossa a bordo di una medusa. Rimasta intrappolata in un barattolo di vetro, viene soccorsa e liberata da Sosuke, un bimbo di cinque anni che vive in cima alla scogliera. La gratitudine della pesciolina, che Sosuke battezzerà col nome di Ponyo, si trasforma in tenera amicizia. L'idillio viene però interrotto da Fujimoto, padre di Ponyo e padrone-stregone dei fondali marini. Un tempo umano, Fujimoto ha lasciato la terra per l'acqua prendendo in moglie la Madre del Mare. Decisa a tentare la fuga e a scegliere per sé un destino umano, Ponyo rovescia accidentalmente l",
-      "motivi": [
-        "animazione: tra i più votati"
-      ],
-      "impronta": "Ponyo sulla scogliera|600|Hayao Miyazaki"
-    },
-    {
-      "id": "tmdb-162",
-      "tmdbId": 162,
-      "imdbId": "tt0099487",
-      "origine": "scoperta",
-      "titolo": "Edward mani di forbice",
-      "titoloOriginale": "Edward Scissorhands",
-      "anno": "1991",
-      "uscitaItalia": "1991-04-25",
-      "regia": "Tim Burton",
-      "generi": [
-        "Fantasy",
-        "Dramma",
-        "Romance"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 105,
-      "tagline": "La storia di un uomo insolitamente gentile.",
-      "cast": [
-        "Johnny Depp (Edward Scissorhands)",
-        "Winona Ryder (Kim)",
-        "Dianne Wiest (Peg)",
-        "Anthony Michael Hall (Jim)",
-        "Kathy Baker (Joyce)",
-        "Robert Oliveri (Kevin)"
-      ],
-      "tramaTmdb": "La storia di Edward, un uomo creato da un inventore ma non terminato a causa della prematura morte di questi. In realtà Edward è un ragazzo come tanti altri, ma al posto delle mani ha delle forbici. Quando Peg troverà Edward e lo porterà a casa sua, inizieranno le avventure di questo uomo incredibilmente gentile.",
-      "motivi": [
-        "romance: tra i più votati"
-      ],
-      "impronta": "Edward mani di forbice|314|Tim Burton"
-    },
-    {
-      "id": "tmdb-438631",
-      "tmdbId": 438631,
-      "imdbId": "tt1160419",
-      "origine": "scoperta",
-      "titolo": "Dune",
-      "titoloOriginale": "Dune",
-      "anno": "2021",
-      "uscitaItalia": "2021-09-16",
-      "regia": "Denis Villeneuve",
-      "generi": [
-        "Fantascienza",
-        "Avventura"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 156,
-      "tagline": "L'inizio di un viaggio straordinario",
-      "cast": [
-        "Timothée Chalamet (Paul Atreides)",
-        "Rebecca Ferguson (Lady Jessica Atreides)",
-        "Oscar Isaac (Duke Leto Atreides)",
-        "Jason Momoa (Duncan Idaho)",
-        "Stellan Skarsgård (Baron Vladimir Harkonnen)",
-        "Stephen McKinley Henderson (Thufir Hawat)"
-      ],
-      "tramaTmdb": "Paul Atreides, un brillante e dotato giovane nato per un grande destino oltre la sua comprensione, deve viaggiare sul pianeta più pericoloso dell'universo per garantire il futuro della sua famiglia e del suo popolo. Mentre forze malevole esplodono in conflitti per la riserva esclusiva del pianeta della risorsa più preziosa esistente, \"la spezia\", una merce capace di sbloccare il massimo potenziale dell'umanità, soltanto chi riesce a superare la propria paura sopravvivrà.",
-      "motivi": [
-        "se ne parla adesso"
-      ],
-      "impronta": "Dune|475|Denis Villeneuve"
-    },
-    {
-      "id": "tmdb-149870",
-      "tmdbId": 149870,
-      "imdbId": "tt2013293",
-      "origine": "scoperta",
-      "titolo": "Si alza il vento",
-      "titoloOriginale": "風立ちぬ",
-      "anno": "2014",
-      "uscitaItalia": "2014-09-13",
-      "regia": "Hayao Miyazaki",
-      "generi": [
-        "Animazione",
-        "Dramma",
-        "Storia",
-        "Romance"
-      ],
-      "paesi": [
-        "Giappone"
-      ],
-      "durata": 126,
-      "tagline": "Bisogna tentare di vivere",
-      "cast": [
-        "Hideaki Anno (Jiro Horikoshi (voice))",
-        "Hidetoshi Nishijima (Honjô (voice))",
-        "瀧本美織 (Naoko Satomi (voice))",
-        "Masahiko Nishimura (Kurokawa (voice))",
-        "Stephen Alpert (Castorp (voice))",
-        "二世野村萬斎 (Giovanni Battista (voice))"
-      ],
-      "tramaTmdb": "Jiro sogna di volare e progettare aeroplani ispirandosi al famoso ingegnere aeronautico italiano Gianni Caproni. Miope fin dalla giovane età e pertanto impossibilitato a  diventare pilota, nel 1927 entra a lavorare in  una delle principali  società  giapponesi  di  ingegneria  aeronautica, e progetta il famoso aereo da combattimento Mitsubishi A6M Zero usato dal suo paese durante l'attacco a Pearl Harbor nella Seconda guerra mondiale. Sono  anni  importanti quelli  per  Jiro, perché  ha  modo  di  mostrare  l’innato  talento  che  lo  farà  diventare  uno  dei  progettatori  aeronautici  più a",
-      "motivi": [
-        "animazione: tra i più votati"
-      ],
-      "impronta": "Si alza il vento|600|Hayao Miyazaki"
-    },
-    {
-      "id": "tmdb-12405",
-      "tmdbId": 12405,
-      "imdbId": "tt1010048",
-      "origine": "scoperta",
-      "titolo": "The Millionaire",
-      "titoloOriginale": "Slumdog Millionaire",
-      "anno": "2008",
-      "uscitaItalia": "2008-12-05",
-      "regia": "Danny Boyle",
-      "generi": [
-        "Dramma",
-        "Romance"
-      ],
-      "paesi": [
-        "Regno Unito"
-      ],
-      "durata": 120,
-      "tagline": "A Jamal Malik manca una risposta per vincere 20 milioni di rupie. Come ha fatto? A: Ha imbrogliato. B: È fortunato. C: È un genio. D: Era scritto.",
-      "cast": [
-        "Dev Patel (Older Jamal)",
-        "Freida Pinto (Older Latika)",
-        "Madhur Mittal (Older Salim)",
-        "अनिल कपूर (Prem)",
-        "महेश मांजरेकर (Javed)",
-        "Saurabh Shukla (Sergeant Srinivas)"
-      ],
-      "tramaTmdb": "A Jamal Malik, un orfano diciottenne che vive negli slum di Mumbai (Bombay), manca solo una risposta per vincere la sbalorditiva somma di 20 milioni di rupie nello show della televisione indiana \"Chi vuol esser milionario?\". Arrestato perché sospettato di imbrogliare, racconta alla polizia la storia incredibile della sua vita vissuta per le strade, e della ragazza che ama e che ha perduto. Ma che ci fa un ragazzo senza alcun interesse per i soldi nello show? E come è possibile che conosca tutte le risposte?",
-      "motivi": [
-        "romance: tra i più votati"
-      ],
-      "impronta": "The Millionaire|512|Danny Boyle"
-    },
-    {
-      "id": "tmdb-508943",
-      "tmdbId": 508943,
-      "imdbId": "tt12801262",
-      "origine": "scoperta",
-      "titolo": "Luca",
-      "titoloOriginale": "Luca",
-      "anno": "2024",
-      "uscitaItalia": "2024-04-25",
-      "regia": "Enrico Casarosa",
-      "generi": [
-        "Animazione",
-        "Famiglia",
-        "Fantasy",
-        "Dramma",
+        "Avventura",
         "Commedia"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 96,
-      "tagline": "Preparati per un viaggio indimenticabile.",
+      "durata": 156,
+      "tagline": "Credi nell'impossibile.",
       "cast": [
-        "Jacob Tremblay (Luca Paguro (voice))",
-        "Jack Dylan Grazer (Alberto Scorfano (voice))",
-        "Emma Berman (Giulia Marcovaldo (voice))",
-        "Saverio Raimondo (Ercole Visconti (voice))",
-        "Maya Rudolph (Daniela Paguro (voice))",
-        "Marco Barricelli (Massimo Marcovaldo (voice))"
+        "Ryan Gosling (Ryland Grace)",
+        "Sandra Hüller (Eva Stratt)",
+        "James Ortiz (Rocky (voice))",
+        "Lionel Boyce (Carl)",
+        "Milana Vayntrub (Olesya Ilyukhina)",
+        "Ken Leung (Yao)"
       ],
-      "tramaTmdb": "Luca e il suo migliore amico Alberto vivono un'estate indimenticabile sulla Riviera italiana, ma tutto il divertimento è minacciato da un segreto profondamente custodito: sono mostri marini provenienti da un altro mondo appena sotto la superficie dell'acqua.",
+      "tramaTmdb": "L’insegnante di scienze Ryland Grace si sveglia su un’astronave lontano anni luce da casa senza alcun ricordo di chi sia o di come sia arrivato lì. Con il riaffiorare della sua memoria, torna alla luce lo scopo della sua missione: risolvere l’enigma della misteriosa sostanza che sta causando il collasso del Sole. Dovrà fare affidamento sulle sue conoscenze scientifiche e sulle sue capacità di pensare fuori dagli schemi per salvare dall’estinzione la vita sulla Terra, mentre un'inaspettata amicizia gli farà capire che non è solo in questa impresa.",
       "motivi": [
-        "animazione: tra i più votati"
+        "un classico"
       ],
-      "impronta": "Luca|258|Enrico Casarosa"
+      "impronta": "L'ultima missione: Project Hail Mary|552|Phil Lord"
     },
     {
-      "id": "tmdb-86837",
-      "tmdbId": 86837,
-      "imdbId": "tt1602620",
+      "id": "tmdb-1153576",
+      "tmdbId": 1153576,
+      "imdbId": "tt27419420",
       "origine": "scoperta",
-      "titolo": "Amour",
-      "titoloOriginale": "Amour",
-      "anno": "2012",
-      "uscitaItalia": "2012-10-25",
-      "regia": "Michael Haneke",
+      "titolo": "Street Fighter",
+      "titoloOriginale": "Street Fighter",
+      "anno": "2026",
+      "uscitaItalia": "2026-10-15",
+      "regia": "Kitao Sakurai",
       "generi": [
-        "Dramma",
-        "Romance"
+        "Azione",
+        "Fantasy"
       ],
       "paesi": [
-        "Francia",
-        "Germania",
-        "Austria"
+        "Giappone",
+        "USA"
       ],
-      "durata": 127,
+      "durata": 120,
       "tagline": null,
       "cast": [
-        "Jean-Louis Trintignant (Georges)",
-        "Emmanuelle Riva (Anne)",
-        "Isabelle Huppert (Eva)",
-        "Alexandre Tharaud (Alexandre)",
-        "William Shimell (Geoff)",
-        "Ramon Agirre (Concierge's Husband)"
+        "Andrew Koji (Ryu)",
+        "Noah Centineo (Ken Masters)",
+        "Callina Liang (Chun-Li)",
+        "David Dastmalchian (M. Bison)",
+        "Andrew Schulz (Dan Hibiki)",
+        "Cody Rhodes (Guile)"
       ],
-      "tramaTmdb": "George e Annes, ottantenni, sono due insegnanti di musica in pensione. La loro figlia, anche lei musicista, vive lontano con la sua famiglia. Un giorno Anne ha un malore e la stabilità del rapporto tra i due viene messa a dura prova.",
+      "tramaTmdb": "1993. Un’epoca di sale giochi, monete consumate e leggende nate a colpi di joystick. Ryu (Andrew Koji) e Ken Masters (Noah Centineo), Street Fighters un tempo inseparabili, oggi sono lontani, divisi da scelte e ferite mai rimarginate. Il destino li richiama sul ring quando la misteriosa Chun-Li (Callina Liang) li arruola per il nuovo World Warrior Tournament: un torneo spietato dove i pugni decidono il futuro e la furia riscrive il destino. Ma dietro lo spettacolo della battle royale si muove un’ombra. Una cospirazione letale che costringerà Ryu e Ken non solo a combattere tra loro, ma a guard",
       "motivi": [
-        "romance: tra i più votati"
+        "se ne parla adesso"
       ],
-      "impronta": "Amour|233|Michael Haneke"
+      "impronta": "Street Fighter|600|Kitao Sakurai"
+    },
+    {
+      "id": "tmdb-1266127",
+      "tmdbId": 1266127,
+      "imdbId": "tt33978029",
+      "origine": "scoperta",
+      "titolo": "Finché morte non ci separi 2",
+      "titoloOriginale": "Ready or Not: Here I Come",
+      "anno": "2026",
+      "uscitaItalia": "2026-04-09",
+      "regia": "Matt Bettinelli-Olpin",
+      "generi": [
+        "Horror",
+        "Commedia"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 108,
+      "tagline": "Lascia o raddoppia.",
+      "cast": [
+        "Samara Weaving (Grace MacCaullay)",
+        "Kathryn Newton (Faith MacCaullay)",
+        "Sarah Michelle Gellar (Ursula Danforth)",
+        "Shawn Hatosy (Titus Danforth)",
+        "Elijah Wood (The Lawyer)",
+        "Nestor Carbonell (Ignacio El Caido)"
+      ],
+      "tramaTmdb": "Poco dopo essere sopravvissuta ad un attacco senza esclusione di colpi da parte della famiglia Le Domas, Grace (Samara Weaving) scopre di aver raggiunto il livello successivo di questo gioco da incubo, questa volta con al suo fianco la sorella Faith (Kathryn Newton) con cui non aveva più rapporti. Grace ha una sola possibilità per sopravvivere, per salvare la vita della sorella e rivendicare il Posto D’Onore del Consiglio che controlla il mondo. Quattro famiglie rivali le stanno dando la caccia per il trono, e chi vincerà governerà su tutto.",
+      "motivi": [
+        "horror: tra i più votati"
+      ],
+      "impronta": "Finché morte non ci separi 2|547|Matt Bettinelli-Olpin"
+    },
+    {
+      "id": "tmdb-936075",
+      "tmdbId": 936075,
+      "imdbId": "tt11378946",
+      "origine": "scoperta",
+      "titolo": "Michael",
+      "titoloOriginale": "Michael",
+      "anno": "2026",
+      "uscitaItalia": "2026-04-23",
+      "regia": "Antoine Fuqua",
+      "generi": [
+        "Musica",
+        "Dramma"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 127,
+      "tagline": "Scopri come nasce un re",
+      "cast": [
+        "Jaafar Jackson (Michael)",
+        "Colman Domingo (Joseph Jackson)",
+        "Nia Long (Katherine Jackson)",
+        "Juliano Valdi (Young Michael)",
+        "KeiLyn Durrel Jones (Bill Bray)",
+        "Miles Teller (John Branca)"
+      ],
+      "tramaTmdb": "La storia di Michael Jackson oltre la musica, il suo viaggio dalla scoperta del suo straordinario talento come protagonista dei Jackson Five all'artista precursore la cui ambizione creativa ha alimentato un'incessante ricerca per diventare il più grande intrattenitore del mondo. Seguendo la sua vita fuori dal palco e alcune delle performance più iconiche degli inizi della sua carriera da solista, il film offre al pubblico un posto in prima fila a Michael Jackson come mai prima d'ora.",
+      "motivi": [
+        "un classico"
+      ],
+      "impronta": "Michael|488|Antoine Fuqua"
+    },
+    {
+      "id": "tmdb-672",
+      "tmdbId": 672,
+      "imdbId": "tt0295297",
+      "origine": "scoperta",
+      "titolo": "Harry Potter e la camera dei segreti",
+      "titoloOriginale": "Harry Potter and the Chamber of Secrets",
+      "anno": "2002",
+      "uscitaItalia": "2002-12-06",
+      "regia": "Chris Columbus",
+      "generi": [
+        "Avventura",
+        "Fantasy"
+      ],
+      "paesi": [
+        "Regno Unito",
+        "USA",
+        "Germania"
+      ],
+      "durata": 161,
+      "tagline": "Qualcosa di oscuro è tornato ad Hogwarts",
+      "cast": [
+        "Daniel Radcliffe (Harry Potter)",
+        "Rupert Grint (Ron Weasley)",
+        "Emma Watson (Hermione Granger)",
+        "Kenneth Branagh (Gilderoy Lockhart)",
+        "Toby Jones (Dobby (voice))",
+        "Robbie Coltrane (Rubeus Hagrid)"
+      ],
+      "tramaTmdb": "Harry Potter sta trascorrendo noiose vacanze estive presso gli zii, oltretutto senza aver ricevuto nemmeno un messaggio dagli amici Ron e Hermione. Colpa di Dobby, elfo domestico che ha intercettato la posta per convincere il ragazzo a lasciare la scuola di magia di Hogwarts dove lo attenderebbe un terribile pericolo. L'arrivo all'accademia coincide in effetti con una serie di strani e paurosi fenomeni: esseri pietrificati, scritte di sangue sui muri e soprattutto l'accenno a una misteriosa \"camera dei segreti\" che conterrebbe qualcosa di malefico. Quando il pericolo comincerà a riguardare i s",
+      "motivi": [
+        "fantasy: tra i più votati"
+      ],
+      "impronta": "Harry Potter e la camera dei segreti|600|Chris Columbus"
+    },
+    {
+      "id": "tmdb-10020",
+      "tmdbId": 10020,
+      "imdbId": "tt0101414",
+      "origine": "scoperta",
+      "titolo": "La bella e la bestia",
+      "titoloOriginale": "Beauty and the Beast",
+      "anno": "1992",
+      "uscitaItalia": "1992-12-02",
+      "regia": "Gary Trousdale",
+      "generi": [
+        "Romance",
+        "Famiglia",
+        "Animazione",
+        "Fantasy"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 84,
+      "tagline": "La più bella storia d'amore mai raccontata.",
+      "cast": [
+        "Paige O'Hara (Belle (voice))",
+        "Robby Benson (Beast (voice))",
+        "Richard White (Gaston (voice))",
+        "Jerry Orbach (Lumiere (voice))",
+        "David Ogden Stiers (Cogsworth (voice))",
+        "Angela Lansbury (Mrs. Potts (voice))"
+      ],
+      "tramaTmdb": "In un villaggio della Francia del '700 vive la radiosa Belle appassionata alla lettura e un po' stanca della vita ripetitiva che le è toccato in sorte di condurre. Un giorno il padre (un anziano inventore un po' eccentrico) chiede asilo in un castello non sapendo che lì vive la Bestia. Costui è un Principe che, in seguito ad un atto di egoismo, è stato trasformato in un animale. L'incantesimo si romperà solo se una fanciulla si innamorerà di lui prima che una rosa, contenuta in una campana di cristallo, perda l'ultimo petalo. Belle, che è oppressa dalla corte di Gaston, il bello e bullo del vi",
+      "motivi": [
+        "fantasy: tra i più votati"
+      ],
+      "impronta": "La bella e la bestia|600|Gary Trousdale"
+    },
+    {
+      "id": "tmdb-872585",
+      "tmdbId": 872585,
+      "imdbId": "tt15398776",
+      "origine": "scoperta",
+      "titolo": "Oppenheimer",
+      "titoloOriginale": "Oppenheimer",
+      "anno": "2023",
+      "uscitaItalia": "2023-08-23",
+      "regia": "Christopher Nolan",
+      "generi": [
+        "Dramma",
+        "Storia",
+        "Guerra"
+      ],
+      "paesi": [
+        "Regno Unito",
+        "USA"
+      ],
+      "durata": 189,
+      "tagline": "Il mondo cambia per sempre",
+      "cast": [
+        "Cillian Murphy (J. Robert Oppenheimer)",
+        "Emily Blunt (Kitty Oppenheimer)",
+        "Matt Damon (Leslie Groves)",
+        "Robert Downey Jr. (Lewis Strauss)",
+        "Florence Pugh (Jean Tatlock)",
+        "Josh Hartnett (Ernest Lawrence)"
+      ],
+      "tramaTmdb": "La storia del ruolo di J. Robert Oppenheimer, i cui studi condussero alle scoperte legate alla bomba atomica, con il conseguente utilizzo durante le stragi di Hiroshima e Nagasaki durante la Seconda Guerra Mondiale.",
+      "motivi": [
+        "se ne parla adesso"
+      ],
+      "impronta": "Oppenheimer|215|Christopher Nolan"
+    },
+    {
+      "id": "tmdb-46838",
+      "tmdbId": 46838,
+      "imdbId": "tt1465522",
+      "origine": "scoperta",
+      "titolo": "Tucker & Dale vs. Evil",
+      "titoloOriginale": "Tucker and Dale vs. Evil",
+      "anno": "2010",
+      "uscitaItalia": "2010-01-22",
+      "regia": "Eli Craig",
+      "generi": [
+        "Commedia",
+        "Horror"
+      ],
+      "paesi": [
+        "Canada",
+        "USA"
+      ],
+      "durata": 89,
+      "tagline": null,
+      "cast": [
+        "Tyler Labine (Dale)",
+        "Alan Tudyk (Tucker)",
+        "Katrina Bowden (Allison)",
+        "Jesse Moss (Chad)",
+        "Philip Granger (Sheriff)",
+        "Brandon Jay McLaren (Jason)"
+      ],
+      "tramaTmdb": "Tucker e Dale sono due bravi ragazzi, amici per la pelle, che stanno trascorrendo le vacanze nella loro casa di montagna. Mentre sono lì, vengono confusi con due pericolosi montanari, da un gruppi di ragazzi del liceo che stanno campeggiando negli stessi boschi. Quando i due salvano la vita della bella Allison, i suoi amici si convincono che la ragazza sia stata rapita e cercano di salvarla..",
+      "motivi": [
+        "horror: tra i più votati"
+      ],
+      "impronta": "Tucker & Dale vs. Evil|395|Eli Craig"
+    },
+    {
+      "id": "tmdb-293670",
+      "tmdbId": 293670,
+      "imdbId": "tt5215952",
+      "origine": "scoperta",
+      "titolo": "Goksung - La presenza del diavolo",
+      "titoloOriginale": "곡성",
+      "anno": "2016",
+      "uscitaItalia": "2016-05-12",
+      "regia": "나홍진",
+      "generi": [
+        "Horror",
+        "Mistero"
+      ],
+      "paesi": [
+        "Corea del Sud",
+        "USA"
+      ],
+      "durata": 156,
+      "tagline": null,
+      "cast": [
+        "곽도원 (Jong-goo)",
+        "황정민 (Il-gwang)",
+        "천우희 (Moo-myeong)",
+        "Jun Kunimura (The Stranger)",
+        "Kim Hwan-hee (Hyo-jin)",
+        "허진 (Mother-in-Law)"
+      ],
+      "tramaTmdb": "Uno sconosciuto arriva in un villaggio. Da quel momento, iniziano a susseguirsi strani eventi la cui causa è da ricercare secondo la polizia nell'avvelenamento da funghi selvatici. Varie voci additano invece lo straniero come colpevole. L'agente di polizia Jong-Goo inizia a credere ai pettegolezzi dopo avere conosciuto Moo-Myeong. Quando sua figlia Hyo-Jin presenta gli stessi sintomi delle altre vittime, Jong-Goo chiede l'aiuto di uno sciamano.",
+      "motivi": [
+        "horror: tra i più votati"
+      ],
+      "impronta": "Goksung - La presenza del diavolo|448|나홍진"
+    },
+    {
+      "id": "tmdb-4232",
+      "tmdbId": 4232,
+      "imdbId": "tt0117571",
+      "origine": "scoperta",
+      "titolo": "Scream",
+      "titoloOriginale": "Scream",
+      "anno": "1997",
+      "uscitaItalia": "1997-09-11",
+      "regia": "Wes Craven",
+      "generi": [
+        "Crime",
+        "Horror",
+        "Mistero"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 111,
+      "tagline": "Ora tutti sono vittime e tutti sono sospettati!",
+      "cast": [
+        "Neve Campbell (Sidney)",
+        "Skeet Ulrich (Billy)",
+        "Rose McGowan (Tatum)",
+        "Matthew Lillard (Stuart)",
+        "David Arquette (Deputy Dewey)",
+        "Courteney Cox (Gale Weathers)"
+      ],
+      "tramaTmdb": "Attenti, ragazzi: un serial killer si aggira in mezzo a voi! Sidney si trova a dover affrontare qualcosa che supera le sue crisi adolescenziali. Sua madre infatti è stata assassinata un anno prima, il padre è sempre assente per lavoro e il suo ragazzo Billy la sta spingendo a fuggire di casa. Ci si mette anche un serial killer che ha iniziato a terrorizzare la città usando la sua passione per i film dell'orrore. Avvalendosi di tutte le sue conoscenze in materia, gioca con le sue vittime e riesce a sviare la polizia.  Il film sta tra lo scherzo e l'esercitazione sulla paura: un gioco di ragazzi",
+      "motivi": [
+        "horror: tra i più votati"
+      ],
+      "impronta": "Scream|600|Wes Craven"
     }
   ]
 }
