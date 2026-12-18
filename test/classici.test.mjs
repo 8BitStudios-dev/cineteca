@@ -21,3 +21,8 @@ test('la scheda porta trama e temi', () => {
   assert.equal(s.trama, 'Una storia.');
   assert.deepEqual(s.temi, ['storia vera']);
 });
+
+test('temi nuovi del questionario', () => {
+  assert.deepEqual(temi([{ name: 'investigative journalism' }, { name: 'espionage' }]), ['giornalismo', 'spionaggio']);
+  assert.deepEqual(temi([{ name: 'high school' }, { name: 'romantic comedy' }]), ['teen', 'sdolcinato']);
+});
