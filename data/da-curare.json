@@ -1,68 +1,268 @@
 {
-  "preparato": "2026-12-17T16:01:48.840Z",
+  "preparato": "2026-12-18T00:58:45.803Z",
   "articoli": [
     {
-      "link": "https://variety.com/2026/film/news/jumanji-open-world-fortnite-roblox-steal-a-brainrot-1236976895/",
+      "link": "https://variety.com/lists/2027-oscars-predictions/",
       "fonte": "Variety",
       "lingua": "en",
-      "data": "2026-12-17T16:00:00.000Z",
-      "titolo": "‘Jumanji: Open World’ Sets Dual Fortnite-Roblox Tie-In Events With ‘Steal a Brainrot’ Game Creator (EXCLUSIVE)",
-      "sommario": "Sony’s “Jumanji: Open World” is launching a tie-in video game integration on both Fortnite and Roblox in partnership with the popular “Steal a Brainrot” franchise. The activation, which will debut across both platforms Saturday (Dec. 19), is supported by play-first advertising company Superplanet Media and user-generat",
+      "data": "2026-12-18T00:05:00.000Z",
+      "titolo": "Oscar Predictions: ‘You Can See Everything,’ Christopher Nolan, John Malkovich and Julianne Moore Lead as Precursors Head Into Holiday Break",
+      "sommario": "Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies, curated by Variety chief awards editor Clayton Davis. The prediction pages reflect the current sta",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Dune - Parte tre",
+        "You Can See Everything",
+        "Christopher Nolan"
+      ]
+    },
+    {
+      "link": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-100-million-internationally-opening-day-1236978251/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-17T19:51:29.000Z",
+      "titolo": "Box Office: ‘Avengers: Doomsday’ Crosses $100 Million Internationally on Opening Day",
+      "sommario": "The Avengers are assembling some truly heroic box office grosses. Disney and Marvel’s “Avengers: Doomsday” has generated a massive $101.3 million from 28 international markets on Wednesday, its first day of release. Top territories are China with $39.1 million, the United Kingdom with $15.4 million, Germany with $5.6 m",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://variety.com/2026/film/awards/digger-oscars-best-picture-tom-cruise-inarritu-shortlists-1236978442/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-17T23:46:58.000Z",
+      "titolo": "Is ‘Digger’ Back From the Dead? Five Oscar Shortlists Have Tom Cruise’s Box Office Bomb in the Best Picture Conversation",
+      "sommario": "The obituaries for “Digger” ran before the movie even opened. The Academy’s craft branches have proved once again that they don’t care. The shortlists for the 99th Academy Awards landed earlier this week in 12 categories, and Alejandro G. Iñárritu’s comedic satire starring Tom Cruise as an oil tycoon turned up on five:",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Tom Cruise"
+      ]
+    },
+    {
+      "link": "https://variety.com/lists/dune-3-cast-part-three/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-17T23:45:00.000Z",
+      "titolo": "‘Dune 3’ Cast Guide: All the New and Returning Characters on Arrakis",
+      "sommario": "It’s time to visit Arrakis one last time. After much anticipation, Denis Villeneuve’s “Dune: Part Three” has finally arrived in theaters, capping off the epic space trilogy based on Frank Herbert’s sci-fi novels. It ends the story that began back in 2022 with Villeneuve’s original “Dune” movie and continued in 2024’s s",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Dune - Parte tre",
+        "Dune",
+        "Zendaya",
+        "Robert Pattinson",
+        "Timothée Chalamet"
+      ]
+    },
+    {
+      "link": "https://variety.com/lists/avengers-doomsday-cameos-wolverine-tobey-maguire/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-17T23:30:00.000Z",
+      "titolo": "‘Avengers: Doomsday’ Cameos: 14 Surprise Heroes From ‘X-Men,’ the MCU and Beyond",
+      "sommario": "SPOILER ALERT: This article contains major spoilers for “Avengers: Doomsday,” now playing in theaters. The MCU’s Multiverse Saga has been bringing heroes in from different dimensions, and “Avengers: Doomsday” is no different. The major characters brought into the mainline MCU world are from Fox’s “X-Men” movies, but th",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://deadline.com/2026/12/letitia-wright-marvel-cut-hella-fight-scenes-avengers-doomsday-1237253735/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-18T00:10:19.000Z",
+      "titolo": "Letitia Wright Says Marvel Cut “Hella Fight Scenes” From ‘Avengers: Doomsday’",
+      "sommario": "As Marvel fans assemble at movie theaters worldwide to see Avengers: Doomsday on the big screen, some are wondering about Letitia Wright’s appearance in the film. In an interview with Women’s Health UK, Wright and Vanessa Kirby discussed the training they underwent to prepare for the superhero movie’s action scenes. Ho",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://variety.com/2026/film/news/letitia-wright-avengers-doomsday-fight-scenes-cut-1236978417/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-17T22:07:25.000Z",
+      "titolo": "Letitia Wright Says ‘Hella Fight Scenes Were Cut’ From ‘Avengers: Doomsday’ and Tells Upset Fan to ‘Talk to the Studio’",
+      "sommario": "“Black Panther” star Letitia Wright is returning as the Wakandan hero in “Avengers: Doomsday,” but she has a much smaller role than she did in her original 2018 film and the 2022 sequel. On Instagram, she claimed that multiple fight scenes were cut, leading to her reduced part onscreen. In the comment section of a […]",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://variety.com/2026/film/columns/jumanji-dwayne-johnson-kevin-hart-open-world-last-film-1236977893/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-17T20:47:02.000Z",
+      "titolo": "‘Jumanji’ Stars Dwayne Johnson and Kevin Hart Insist ‘Open World’ Is Franchise’s Last Film: ‘Nobody Believes Us’",
+      "sommario": "The first two “Jumanji” movies, starring Dwayne Johnson, Jack Black, Kevin Hart and Karen Gillan, may have grossed close to $1.8 billion at the box office, but the cast and creatives insist the third film, “Open World,” is the final installment of the franchise. “I think it’s really the end of these,” Jake Kasdan, who ",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Jumanji: Open World"
       ]
     },
     {
-      "link": "https://variety.com/2026/film/news/tom-holland-fred-astaire-biopic-delayed-avengers-1236977638/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-17T04:21:55.000Z",
-      "titolo": "Tom Holland’s Fred Astaire Biopic Delayed Due to Script; ‘Everybody’s Still Working On It,’ Says Sony’s Tom Rothman",
-      "sommario": "Sony Pictures’ Motion Picture Group Chairman and CEO Tom Rothman is setting the record straight on why the studio’s Tom Holland-led Fred Astaire biopic was recently delayed until fall 2027. While some fans believed production had to be pushed because of Holland’s rumored commitment to reprise his role as Spider-Man in ",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Spider-Man: Brand New Day",
-        "Tom Holland"
-      ]
-    },
-    {
-      "link": "https://variety.com/2026/film/awards/london-critics-circle-film-awards-2027-nominations-1236977739/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-17T12:00:00.000Z",
-      "titolo": "‘The Odyssey’ and ‘The Invite’ Lead London Critics’ Circle Film Awards Nominations",
-      "sommario": "“The Odyssey” has the wind in its sails as it steers towards the 47th London Critics’ Circle Film Awards. Having already dominated the Golden Globes nominations, Christopher Nolan’s all-star epic now leads the pack of titles as voted for by U.K.’s leading film writers and broadcasters, with seven nominations, including",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Christopher Nolan"
-      ]
-    },
-    {
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-dune-part-three-dunesday-1236778758/",
-      "fonte": "Hollywood Reporter",
-      "lingua": "en",
-      "data": "2026-12-17T01:41:39.000Z",
-      "titolo": "‘Doomsday’ Explosion: How Did Marvel Studios Ignite the Box Office After Fatigue Debate?",
-      "sommario": "Warner Bros.' 'Dune: Part Three' also opens theatrically as the industry prepares for Dunesday's record-setting weekend.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Dune - Parte tre",
-        "Spider-Man: Brand New Day",
-        "Avengers: Doomsday"
-      ]
-    },
-    {
-      "link": "https://www.slashfilm.com/2347441/avengers-doomsday-rotten-tomatoes-score/",
+      "link": "https://www.slashfilm.com/2343513/dune-part-three-opening-battle-explained-director-denis-villeneuve/",
       "fonte": "/Film",
       "lingua": "en",
-      "data": "2026-12-16T00:04:06.000Z",
-      "titolo": "Avengers: Doomsday's Rotten Tomatoes Score Sets A Disappointing Franchise Record",
-      "sommario": "Reviews are pouring in for Avengers: Doomsday, and, well, the Marvel film is certainly getting some passionate responses on Rotten Tomatoes.",
+      "data": "2026-12-17T22:00:00.000Z",
+      "titolo": "Dune: Part Three Director Denis Villeneuve Explains The Movie's Intense Opening Battle [Exclusive Interview]",
+      "sommario": "We spoke with Dune: Part Three director Denis Villeneuve about that astounding opening battle sequence, and the most important element of the scene to him.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Dune - Parte tre",
+        "Dune"
+      ]
+    },
+    {
+      "link": "https://www.slashfilm.com/2348752/doctor-doom-wife-valeria-avengers-doomsday-actress-sandra-huller/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-18T00:45:00.000Z",
+      "titolo": "Who Plays Doctor Doom's Wife In Avengers: Doomsday?",
+      "sommario": "Project Hail Mary co-star and Anatomy of a Fall Oscar nominee Sandra Hüller is in Avengers: Doomsday, and she has a small but integral role to play.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://www.slashfilm.com/2347410/avengers-doomsday-patrick-stewart-tribute-explained/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-18T00:30:00.000Z",
+      "titolo": "Avengers: Doomsday's Patrick Stewart Tribute Explained",
+      "sommario": "Avengers: Doomsday marks the final time Sir Patrick Stewart plays Professor Charles Xavier, and Marvel Studios gave the actor a brief tribute in the film.",
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
         "Avengers: Doomsday"
       ]
+    },
+    {
+      "link": "https://www.slashfilm.com/2348672/avengers-doomsday-post-credits-scene-explained/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-18T00:15:00.000Z",
+      "titolo": "Avengers: Doomsday Post-Credits Scene Explained: A Whole New World",
+      "sommario": "The post-credits scene in Avengers: Doomsday has a couple things that no one was expecting, so let's break down what's going on here.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://www.slashfilm.com/2345009/dune-part-three-ending-explained-paul-final-choice/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-18T00:00:00.000Z",
+      "titolo": "Dune: Part Three Ending Explained: Paul's Final Choice Was Inevitable",
+      "sommario": "Dune: Part Three brings Paul Atreides' arc in the Dune trilogy to a fitting close, so let's discuss its ending (and what it means for the franchise's future).",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Dune - Parte tre"
+      ]
+    },
+    {
+      "link": "https://www.slashfilm.com/2348615/avengers-doomsday-ending-explained-tony-stark-return/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-18T00:00:00.000Z",
+      "titolo": "Avengers: Doomsday Ending Explained: [SPOILER] Returns",
+      "sommario": "What happens at the end of Avengers: Doomsday? We break it down and speculate on what this could mean for the upcoming Avengers: Secret Wars.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://www.slashfilm.com/2347268/steve-rogers-peggy-carter-son-avengers-doomsday-actor-wesley-holloway/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-17T23:00:00.000Z",
+      "titolo": "Who Plays Steve Rogers And Peggy Carter's Son In Avengers: Doomsday?",
+      "sommario": "Steve Rogers and Peggy Carter's son James is an important part of Avengers: Doomsday, but the actor who plays him is still a bit of a newcomer.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://www.slashfilm.com/2347185/avengers-doomsday-marvel-timeline-explained/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-17T21:00:00.000Z",
+      "titolo": "Avengers: Doomsday Timeline Explained – When Does The Marvel Movie Take Place?",
+      "sommario": "Between its time-travel and multiverse hijinks, the timeline for Avengers: Doomsday isn't always clear. Here's when the Marvel movie actually takes place.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://deadline.com/2026/12/narnia-petition-recast-aslan-male-voice-actor-meryl-streep-1237253658/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-17T23:19:51.000Z",
+      "titolo": "‘Narnia’ Trailer Sparks Another Petition To Recast Meryl Streep’s Aslan With “Male Voice Actor”",
+      "sommario": "Despite a seal of approval from her predecessor, Meryl Streep is facing continued backlash about her casting as the new voice of Aslan. Following the latest trailer for Greta Gerwig’s Narnia: The Magician’s Nephew, premiering Feb. 10 in theaters and April 2 on Netflix, the 3x Oscar-winning actress has sparked another p",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.slashfilm.com/2349868/avengers-doomsday-worst-reviewed-mcu-movie-director-response/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-17T20:44:23.000Z",
+      "titolo": "Avengers: Doomsday Becomes Worst-Reviewed MCU Movie Ever, Director Responds",
+      "sommario": "Critics haven't responded favorably to Avengers: Doomsday, making it the worst-reviewed MCU movie yet. Now, its directors, the Russo Brothers, have weighed in.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-christmas-movie-dwayne-johnson-dunesday-1236779354/",
+      "fonte": "Hollywood Reporter",
+      "lingua": "en",
+      "data": "2026-12-17T18:39:02.000Z",
+      "titolo": "‘Jumanji: Open World’ Is a Christmas Movie, According to Dwayne Johnson",
+      "sommario": "Johnson, Kevin Hart, Jack Black and Karen Gillan reunite for one last adventure, while also following \"Dunesday\" for a busy time at the box office.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Jumanji: Open World"
+      ]
+    },
+    {
+      "link": "https://deadline.com/2026/12/99th-oscar-nominated-shorts-program-stephen-colbert-1237252956/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-17T20:00:00.000Z",
+      "titolo": "Stephen Colbert To Present Roadside Attractions’ ‘99th Oscar-Nominated Shorts’ Program: “There Are No Small Films, Just Big Films That Are Short”",
+      "sommario": "EXCLUSIVE: Coming soon to a theater near you – Stephen Colbert, and the best short films of the year. Roadside Attractions announced Thursday the former Late Show host will present the 99th Oscar-Nominated Shorts program which Roadside plans to release in cinemas in the U.S. and Canada on February 19. What films can we",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://variety.com/2026/artisans/awards/being-heumann-casting-disabled-actors-2-1236977881/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-17T19:15:00.000Z",
+      "titolo": "‘Being Heumann’ Casting Directors Bernard Telsey and Adam Caldwell on Building an Authentic Ensemble of Disabled Actors",
+      "sommario": "When Siân Heder approached casting directors Bernard Telsey and Adam Caldwell with her latest project, “Being Heumann,” they didn’t hesitate — they were in. Caldwell says Heder urged them to read the script first. The film, based on the true story of pioneering disabled rights activist Judy Heumann, takes place in 1977",
+      "sezioneProvvisoria": "passato",
+      "soggetti": []
+    },
+    {
+      "link": "https://deadline.com/2026/12/cutting-through-rocks-pov-acquisition-1237252722/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-17T18:00:00.000Z",
+      "titolo": "‘POV’ Acquires ‘Cutting Through Rocks,’ Sets Broadcast Premiere For Oscar-Nominated Story Of Iranian Woman Who Shatters Norms",
+      "sommario": "EXCLUSIVE: POV has acquired the Oscar-nominated documentary Cutting Through Rocks as part of its continuing 39th season on public television. The film directed by Sara Khaki and Mohammadreza Eyni will make its broadcast premiere on POV on Monday, February 1 and will be available to stream until May 1 on pbs.org and the",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
     },
     {
       "link": "https://www.slashfilm.com/2349098/how-watch-spider-man-brand-new-day-extended-version-home/",
@@ -92,90 +292,15 @@
       ]
     },
     {
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/the-odyssey-the-invite-london-critics-circle-film-awards-1236779131/",
-      "fonte": "Hollywood Reporter",
-      "lingua": "en",
-      "data": "2026-12-17T12:00:00.000Z",
-      "titolo": "‘The Odyssey,’ ‘The Invite’ Top Nominations for London Critics’ Circle Film Awards",
-      "sommario": "The actress of the year race is so competitive that the nominations have been bumped up from the usual five to six, with Julianne Moore, Inde Navarette, Sandra Hüller and Olivia Wilde all recognized.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Christopher Nolan"
-      ]
-    },
-    {
-      "link": "https://deadline.com/feature/book-to-movie-adaptations-1236035322/",
+      "link": "https://deadline.com/2026/12/dylan-obrien-to-star-magic-sam-raimi-lionsgate-1237253247/",
       "fonte": "Deadline",
       "lingua": "en",
-      "data": "2026-12-17T03:04:51.000Z",
-      "titolo": "Book-To-Movie Adaptations Coming Out In 2027",
-      "sommario": "With Dune: Part Three rounding out the big book-to-movie adaptations coming out in 2026, there are many to look forward to in 2027. Suzanne Collins’ Hunger Games prequel novel, Sunrise on the Reaping, dominated at the box office after it hit theaters Nov. 20. Denis Villeneuve’s third Dune film will take elements from F",
+      "data": "2026-12-17T18:30:00.000Z",
+      "titolo": "Dylan O’Brien Reteaming With ‘Send Help’ Helmer Sam Raimi On His ‘Magic’ Reimagining For Lionsgate",
+      "sommario": "EXCLUSIVE: Dylan O’Brien is in final talks to star in Magic, Sam Raimi’s reimagining of William Goldman’s 1976 psychological horror novel for Lionsgate, Deadline has learned. O’Brien reteams with Raimi after the pair hit it off on Send Help, Raimi’s recent survival horror comedy for 20th, starring O’Brien and Rachel Mc",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Dune - Parte tre",
-        "Hunger Games - L'alba sulla mietitura",
-        "Dune"
-      ]
-    },
-    {
-      "link": "https://www.slashfilm.com/2340843/howard-hughes-timothee-chalamet-paul-atreides-dune-part-thre-inspiration/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-15T15:00:00.000Z",
-      "titolo": "Timothée Chalamet's Historical Touchstone For Paul In Dune: Part Three Is Surprising (And Accurate)",
-      "sommario": "To tap into the complex character arc of Paul Atreides, actor Timothée Chalamet looked to a similarly complex real figure from history.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Dune - Parte tre",
-        "Dune",
-        "Timothée Chalamet"
-      ]
-    },
-    {
-      "link": "https://deadline.com/2026/12/cast-crew-hugh-bonneville-film-tragedy-man-payment-delay-1237251866/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-17T07:50:20.000Z",
-      "titolo": "Cast & Crew On Hugh Bonneville Film ‘Tragedy Man’ Face Wait For Payment Amid Funding Issues",
-      "sommario": "EXCLUSIVE: Tragedy Man: The Making of Michael Reeves, the British indie film starring Downton Abbey actor Hugh Bonneville, has run into funding issues ahead of Christmas. The feature, which examines the cult work of Witchfinder General director Michael Reeves before his untimely death, has told cast and crew that they ",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": []
-    },
-    {
-      "link": "https://variety.com/2026/film/news/adivi-sesh-g2-spy-poster-emraan-hashmi-wamiqa-gabbi-1236977674/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-17T06:39:07.000Z",
-      "titolo": "Adivi Sesh’s Agent Gopi Look in Spy Sequel ‘G2’ Unveiled by Emraan Hashmi, Wamiqa Gabbi",
-      "sommario": "Bollywood star Emraan Hashmi and actor Wamiqa Gabbi have joined the producers of Indian spy thriller “G2” in releasing a new poster of their co-star Adivi Sesh as intelligence operative Gopi, timed to mark Sesh’s birthday. The image has Sesh dressed entirely in black, wearing a leather jacket and holding a gun as he cl",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://deadline.com/2026/12/denis-villeneuve-robert-pattinson-james-bond-inner-darkness-1237253037/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-17T12:06:49.000Z",
-      "titolo": "Denis Villeneuve Says Robert Pattinson Will Bring “Inner Darkness And Ambiguity” To James Bond",
-      "sommario": "Denis Villeneuve told BBC Radio during an interview on his Dune 3 press tour that he believes Robert Pattinson will bring a rock-and-roll style and an “inner darkness” to their next feature collaboration: James Bond. Villeneuve and Pattinson worked together on Dune 3, and last month it was announced that they will reun",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Dune",
-        "Robert Pattinson"
-      ]
-    },
-    {
-      "link": "https://variety.com/2026/film/global/denis-villeneuve-robert-pattinson-rock-star-james-bond-1236977767/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-17T10:24:49.000Z",
-      "titolo": "Denis Villeneuve Says Robert Pattinson Will Be a ‘Rock Star James Bond’",
-      "sommario": "Denis Villeneuve, the director of the next 007 movie, has said Robert Pattinson will be “a rock star James Bond.” Villeneuve, who worked with the British actor recently on “Dune: Part Three,” told the BBC that Pattinson will be “someone that will be extremely magnetic and someone that will have that inner darkness and ",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Dune - Parte tre",
-        "Dune",
-        "Robert Pattinson"
+        "Send Help"
       ]
     },
     {
@@ -191,6 +316,19 @@
       ]
     },
     {
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/robert-pattinson-the-hidden-remake-1236774853/",
+      "fonte": "Hollywood Reporter",
+      "lingua": "en",
+      "data": "2026-12-18T00:17:34.000Z",
+      "titolo": "Robert Pattinson, Matt Reeves to Produce ‘The Hidden’ Remake at New Line (Exclusive)",
+      "sommario": "Pattinson reteams with 'Primetime' writer Ajon Singh, who is penning the script with Tyler Falbo of the cult sci-fi classic.",
+      "sezioneProvvisoria": "passato",
+      "soggetti": [
+        "Primetime",
+        "Robert Pattinson"
+      ]
+    },
+    {
       "link": "https://www.slashfilm.com/2348703/avengers-doomsday-exclusive-post-credits-scene-staggering-betrayal/",
       "fonte": "/Film",
       "lingua": "en",
@@ -203,14 +341,16 @@
       ]
     },
     {
-      "link": "https://deadline.com/2026/12/alan-cumming-romy-michele-2-writer-make-sandy-gay-bi-1237252723/",
+      "link": "https://deadline.com/2026/12/curry-barker-the-coffee-table-english-remake-a24-caye-casas-1237253297/",
       "fonte": "Deadline",
       "lingua": "en",
-      "data": "2026-12-17T00:53:30.000Z",
-      "titolo": "Alan Cumming & ‘Romy & Michele 2’ Writer Agreed To Make Sandy “Gay Or Bi” In Sequel: “Sandy And I Have Both Blossomed”",
-      "sommario": "After 30 years, one of Alan Cumming’s most beloved roles is getting a romantic second act in Romy & Michele 2. The 2x Golden Globe nominee, who reprises his role as successful inventor Sandy Frink in the sequel, told returning writer Robin Schiff he’d rather the character “be gay or bi” in the followup, which […]",
+      "data": "2026-12-17T19:30:00.000Z",
+      "titolo": "Curry Barker Teaming With Caye Casas On ‘The Coffee Table’ English-Language Remake For A24",
+      "sommario": "EXCLUSIVE: Curry Barker, the filmmaker behind this year’s horror sensation Obsession, is teaming with Spanish filmmaker Caye Casas and A24 to develop an English-language remake of The Coffee Table (La Mesita del Comedor), the darkly comedic 2022 horror film from Casas. We understand that Casas will direct, though it’s ",
       "sezioneProvvisoria": "notizia",
-      "soggetti": []
+      "soggetti": [
+        "Obsession"
+      ]
     },
     {
       "link": "https://www.slashfilm.com/2348481/marvels-avengers-secret-wars-movie-advantage-over-doomsday-imax/",
@@ -237,165 +377,23 @@
       ]
     },
     {
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/owen-cooper-ridley-scott-treasure-island-hugh-jackman-film-1236779137/",
+      "link": "https://deadline.com/2026/12/the-invite-script-read-the-screenplay-olivia-wilde-movie-1237253511/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-17T23:00:00.000Z",
+      "titolo": "‘The Invite’: Read The Screenplay By Will McCormack & Rashida Jones That Finds Comedy In The Uncomfortable Realities Of Marriage",
+      "sommario": "Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts continues with The Invite, director Olivia Wilde’s dark comedy written by Will McCormack and Rashida Jones, based on Spanish filmmaker Cesc Gay’s 2020 film Sentimental. Starring Wilde, Seth Rogen, Penélope Cruz and Edward Norton, th",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/highways-lab-rideback-rise-fellows-1236778824/",
       "fonte": "Hollywood Reporter",
       "lingua": "en",
-      "data": "2026-12-17T10:10:05.000Z",
-      "titolo": "Owen Cooper Confirmed as Lead in Ridley Scott’s ‘Treasure Island’ Movie With Hugh Jackman, Hugh Grant",
-      "sommario": "\"I am beyond excited for this and can’t wait to show the world,\" Cooper tells The Hollywood Reporter.",
+      "data": "2026-12-17T20:00:00.000Z",
+      "titolo": "Highways Lab, Rideback Rise Unveil Director and Editor Development Program Fellows (Exclusive)",
+      "sommario": "The Highways Lab and Gloria Schoemann career development programs support underrepresented filmmakers from film development to production.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://deadline.com/2026/12/tiktok-hit-2b-european-union-fine-addictive-features-1237253028/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-17T11:55:04.000Z",
-      "titolo": "TikTok Hit With $2B European Union Fine Over ‘Addictive Features’",
-      "sommario": "The European Union has slapped TikTok with a $2B ( €1.91B) fine and told to address “additive features” of the social media platform, which has some 189 million users in the 27-member political and economic bloc. A statement released by the European Commission pointed to the harmful nature of TikTok’s design features s",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "The Social: Il prezzo della verità"
-      ]
-    },
-    {
-      "link": "https://deadline.com/video/behemoth-interview-tony-gilroy-john-gil-roy-pedro-pascal/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-16T23:00:00.000Z",
-      "titolo": "‘Behemoth!’ Tony & John Gilroy On Tapping Into Pedro Pascal’s Vulnerability & Charm To Play A World-Class Cellist — The Process",
-      "sommario": "For all his charm, Alex Serian (Pedro Pascal) has difficulty maintaining meaningful relationships outside the recording studio. A gifted cellist who has spent much of his life in the company of fellow musicians, Alex finds a sense of belonging in the collective experience of making music that often eludes him in his pe",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Pedro Pascal"
-      ]
-    },
-    {
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/narnia-trailer-fan-fury-meryl-streep-aslan-1236778990/",
-      "fonte": "Hollywood Reporter",
-      "lingua": "en",
-      "data": "2026-12-17T03:57:04.000Z",
-      "titolo": "Second ‘Narnia’ Trailer Sparks Backlash Over Meryl Streep’s Aslan",
-      "sommario": "A fan petition calls on Netflix to recast the lion with a male actor after the second look at Greta Gerwig's 'The Magician's Nephew' hit the internet.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.slashfilm.com/2344001/dune-timothee-chalamet-florence-pugh-must-watch-2019-movie-little-women/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-16T01:45:00.000Z",
-      "titolo": "Timothée Chalamet And Florence Pugh Starred In A Must-Watch Movie Before Dune",
-      "sommario": "Before they reunited in the Dune sequels, Timothée Chalamet and Florence Pugh were a part of the terrific ensemble of this instant classic from 2019.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Dune",
-        "Florence Pugh",
-        "Timothée Chalamet"
-      ]
-    },
-    {
-      "link": "https://www.slashfilm.com/2346667/avengers-doomsday-post-credits-scene-guide/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-15T23:05:00.000Z",
-      "titolo": "Does Avengers: Doomsday Have A Post-Credits Scene? A Spoiler-Free Guide",
-      "sommario": "Avengers: Doomsday is almost upon us. Will it follow the long-established Marvel tradition of providing us with a post-credits scene?",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Avengers: Doomsday"
-      ]
-    },
-    {
-      "link": "https://www.slashfilm.com/2347173/avengers-doomsday-marvel-movie-review/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-15T23:00:00.000Z",
-      "titolo": "Avengers: Doomsday Review: Marvel Hits A New Low With An Uninspired Infinity War Knock-Off",
-      "sommario": "Avengers: Doomsday is here. Does the film represent a new high for Marvel Studios, a nadir for the MCU, or something in between? Read our review to find out.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Avengers: Doomsday"
-      ]
-    },
-    {
-      "link": "https://variety.com/2026/film/global/don-johnson-alice-krige-supernatural-drama-kindred-spirits-1236977790/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-17T14:00:00.000Z",
-      "titolo": "Don Johnson and Alice Krige Join Supernatural Family Drama ‘Kindred Spirits’ (EXCLUSIVE)",
-      "sommario": "Veteran actors Don Johnson and Alice Krige are the latest names to be added to the cast of upcoming supernatural family drama “Kindred Spirits.” Now shooting in the U.K., the independent film is being produced by Oscar winner Hilary Swank, with Johnson (“Miami Vice”) and Krige (“She Will,” “Gretel and Hansel”) joining ",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://variety.com/2026/film/global/berlinale-series-market-selects-2027-lineup-1236977762/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-17T11:12:04.000Z",
-      "titolo": "Berlinale Series Market Selects 2027 Lineup Unveiled, Led by Lynn Novick and Ken Burns’ ‘Crime and Punishment in America’",
-      "sommario": "Weighty PBS doc “Crime and Punishment in America,” from Lynn Novick, Sam Pollard and Ken Burns, plus the latest from “Borgen” showrunner Adam Price and “The Killing” and “The Bridge” producer Piv Bernth have made the cut of 2027’s Berlinale Series Market Selects, a centerpiece part of the Berlin Festival’s expansive TV",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-17T06:59:20.000Z",
-      "titolo": "Shinkai Makoto Reveals ‘Suzume’ Follow-Up Is Titled ‘Window Between Us,’ Sets 2027 Japan Release",
-      "sommario": "Shinkai Makoto’s follow-up to “Suzume” is titled “Window Between Us,” and the Japanese animation filmmaker’s new feature will reach cinemas in 2027. Crunchyroll, Toho Co., CoMix Wave Films and Story Inc. revealed the title together with a teaser visual, a synopsis and the Japanese voice cast. Shinkai wrote and directed",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://variety.com/2026/film/news/robin-williams-dustin-hoffman-hook-child-actor-hollywood-1236977653/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-17T05:02:48.000Z",
-      "titolo": "Robin Williams and Dustin Hoffman Told ‘Hook’ Child Actor to ‘Get Out’ of Hollywood ‘While You Still Can,’ He Says: ‘I Ended Up Taking Their Advice’",
-      "sommario": "“Hook” child actor Charlie Korsmo is reflecting on his time working with the legendary Robin Williams. The two both appeared in the 1991 Steven Spielberg film, which saw an adult Peter Pan’s Neverland homecoming with the mission to rescue his children from Captain Hook (played by Dustin Hoffman). “Robin Williams was ab",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.slashfilm.com/2346348/narnia-the-magicians-nephew-trailer-netflix-meryl-streep-aslan-voice/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-15T13:03:07.000Z",
-      "titolo": "Narnia: The Magician's Nephew Trailer: Greta Gerwig's Netflix Fantasy Movie Reveals Meryl Streep's Aslan Voice",
-      "sommario": "Meryl Streep is God ... er, make that Aslan, in the latest trailer for Narnia: The Magician's Nephew, the Netflix fantasy epic directed by Greta Gerwig.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://deadline.com/feature/the-housemaid-2-movie-news-updates-sequel-adaptation-1237045522/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-17T02:12:18.000Z",
-      "titolo": "Everything We Know About ‘The Housemaid’s Secret’ Film So Far",
-      "sommario": "A sequel to Paul Feig’s The Housemaid will hit the big screen in 2027. The film started coming together at the beginning of 2026 when it was greenlit by Lionsgate. Several faces both in front of and behind the camera in the first film will return to reprise their roles for the second, titled The […]",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": []
-    },
-    {
-      "link": "https://deadline.com/2026/12/josephine-script-read-the-screenplay-beth-de-araujo-1237252049/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-16T23:30:00.000Z",
-      "titolo": "‘Josephine’: Read The Screenplay That Turns A Filmmaker’s Childhood Trauma Into A Coming-Of-Age Drama",
-      "sommario": "Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts continues with the psychological drama Josephine, from writer-director Beth de Araújo, starring newcomer Mason Reeves, Channing Tatum and Gemma Chan. The film had its world premiere in the U.S. Dramatic Competition at the 2026 Sunda",
-      "sezioneProvvisoria": "passato",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.hollywoodreporter.com/lists/best-film-performances-2026/",
-      "fonte": "Hollywood Reporter",
-      "lingua": "en",
-      "data": "2026-12-17T08:23:13.000Z",
-      "titolo": "The 25 Best Film Performances of 2026",
-      "sommario": "From John Turturro’s career-best showing to a plum big-screen role for a 'Widow’s Bay' scene-stealer to the standout among several Sandra Hüller turns, these were THR critics’ favorite pieces of acting this year.",
-      "sezioneProvvisoria": "approfondimento",
       "soggetti": []
     },
     {
@@ -411,6 +409,19 @@
       ]
     },
     {
+      "link": "https://www.badtaste.it/focus/dune-parte-tre-gli-orrori-degli-ultimi-due-secoli-rivivono-nel-film",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-17T16:39:25.000Z",
+      "titolo": "Dune - Parte Tre: gli orrori degli ultimi due secoli rivivono nel film",
+      "sommario": "Il film di Denis Villeneuve che chiude, per ora, la saga tratta dai romanzi di Frank Herbert è fantascienza purissima, ma riesce come pochi altri film a raccontare la realtà e la Storia dell’uomo nei suoi aspetti più nefasti.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Dune - Parte tre",
+        "Dune"
+      ]
+    },
+    {
       "link": "https://www.badtaste.it/articoli/frankenstein-di-guillermo-del-toro-sta-per-tornare-annunciata-la-versione-estesa-di-quasi-3-ore",
       "fonte": "BadTaste",
       "lingua": "it",
@@ -420,6 +431,18 @@
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
         "Frankenstein"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/recensioni/avengers-doomsday-la-recensione-tanto-rumore-per-nulla",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-17T16:54:50.000Z",
+      "titolo": "Avengers: Doomsday, la recensione: tanto rumore per nulla?",
+      "sommario": "Il giorno di Doctor Doom è arrivato, tra critiche e lodi: chi ne esce davvero vincitore?",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Avengers: Doomsday"
       ]
     },
     {
@@ -461,6 +484,16 @@
       ]
     },
     {
+      "link": "https://movieplayer.it/news/la-promessa-anticipazioni-trama-18-dicembre-curro-angela_172516/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-17T17:54:01.000Z",
+      "titolo": "La Promessa anticipazioni trama 18 dicembre: Curro annuncia il fidanzamento con Angela",
+      "sommario": "Curro e Angela ufficializzano il loro amore durante una cena di famiglia, quando Lorenzo nota l'anello della ragazza. Intanto Enora prepara le nozze con Tono nonostante il veto dello zio. Nuovo appuntamento con La Promessa, la soap opera spagnola in onda su Rete 4. Nella puntata del 18 dicembre 2026, Curro e Angela ann",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
       "link": "https://www.screenweek.it/avengers-doomsday-le-origini-del-nuovo-costume-di-un-personaggio-molto-amato/",
       "fonte": "ScreenWeek",
       "lingua": "it",
@@ -473,6 +506,16 @@
       ]
     },
     {
+      "link": "https://www.everyeye.it/notizie/gta-6-vinto-numero-impressionante-premi-game-awards-record-916268.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-17T22:32:00.000Z",
+      "titolo": "GTA 6 ha vinto un numero impressionante di premi ai Game Awards: è un record?",
+      "sommario": "Il successo di GTA 6 ai The Game Awards riporta al centro il tema dei record, tra premi conquistati e primati ancora imbattuti. I The Game Awards si sono conclusi e, come prevedibile, Grand Theft Auto 6 si è rivelato protagonista assoluto della scena. Il titolo Rockstar Games ha conquistato una quantità piuttosto corpo",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
       "link": "https://movieplayer.it/news/federica-sciarelli-sky-senza-di-me_172505/",
       "fonte": "MoviePlayer",
       "lingua": "it",
@@ -480,6 +523,39 @@
       "titolo": "Federica Sciarelli sbarca su Sky e TV8: annunciato \"Senza di me\", ecco di cosa parlerà",
       "sommario": "Dopo 22 stagioni alla guida di Chi l'ha visto?, la giornalista si prepara a una nuova avventura televisiva. Il programma debutterà nel 2027 su TV8 e Sky e racconterà storie che hanno cambiato l'Italia. Dopo una lunga esperienza alla guida di Chi l'ha visto?, Federica Sciarelli si prepara a tornare in televisione con un",
       "sezioneProvvisoria": "approfondimento",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.screenweek.it/dune-parte-tre-la-trilogia-si-chiude-con-uno-spettacolo-greve-e-monumentale/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-14T13:54:11.000Z",
+      "titolo": "Dune - Parte tre: la trilogia si chiude con uno spettacolo greve e monumentale",
+      "sommario": "Denis Villeneuve è costretto a mediare tra la sua autorialità e le esigenze di Hollywood, esplorando le implicazioni storiche della personalizzazione del potere.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Dune - Parte tre",
+        "Dune"
+      ]
+    },
+    {
+      "link": "https://www.screenweek.it/la-bola-negra-trailer-ufficiale-italiano-del-film/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-17T13:22:02.000Z",
+      "titolo": "La bola negra: trailer ufficiale italiano del film",
+      "sommario": "",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.cineblog.it/post/the-corrections-netflix-meryl-streep-kevin-kline",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-17T17:00:19.000Z",
+      "titolo": "Meryl Streep e Kevin Kline nel cast di The Corrections per Netflix",
+      "sommario": "Netflix completa il cast di The Corrections con Meryl Streep e Kevin Kline. Scopri i dettagli dell'adattamento del romanzo di Jonathan Franzen.",
+      "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
     {
@@ -506,52 +582,15 @@
       ]
     },
     {
-      "link": "https://movieplayer.it/news/avengers-doomsday-peggior-risultato-saga-rotten-tomatoes_172486/",
-      "fonte": "MoviePlayer",
+      "link": "https://www.screenweek.it/avengers-doomsday-cosa-succede-nella-scena-dopo-i-titoli-di-coda/",
+      "fonte": "ScreenWeek",
       "lingua": "it",
-      "data": "2026-12-16T11:00:33.000Z",
-      "titolo": "Avengers: Doomsday, ha il peggior risultato della saga su Rotten Tomatoes",
-      "sommario": "Con oltre 80 recensioni raccolte, il film dei fratelli Russo si ritrova con un punteggio inferiore a quello di tutti i precedenti capitoli della saga e vicinissimo ai risultati meno brillanti dell'intero MCU. Il ritorno di Robert Downey Jr. nel mondo Marvel non è bastato a conquistare la critica. Avengers: Doomsday ha ",
+      "data": "2026-12-16T13:42:23.000Z",
+      "titolo": "Avengers: Doomsday, cosa succede nella scena dopo i titoli di coda?",
+      "sommario": "Se avete visto il colossal dei Marvel Studios in una sala certificata Infinity Vision, alla fine dei titoli c'è una scena che anticipa qualcosa...",
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
-        "Avengers: Doomsday",
-        "Robert Downey Jr."
-      ]
-    },
-    {
-      "link": "https://www.screenweek.it/la-bola-negra-trailer-ufficiale-italiano-del-film/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-17T13:22:02.000Z",
-      "titolo": "La bola negra: trailer ufficiale italiano del film",
-      "sommario": "",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.screenweek.it/dune-parte-tre-la-trilogia-si-chiude-con-uno-spettacolo-greve-e-monumentale/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-14T13:54:11.000Z",
-      "titolo": "Dune - Parte tre: la trilogia si chiude con uno spettacolo greve e monumentale",
-      "sommario": "Denis Villeneuve è costretto a mediare tra la sua autorialità e le esigenze di Hollywood, esplorando le implicazioni storiche della personalizzazione del potere.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Dune - Parte tre",
-        "Dune"
-      ]
-    },
-    {
-      "link": "https://movieplayer.it/news/oscar-2027-shortlist-lestranea-strippoli-escluso_172481/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-16T08:09:59.000Z",
-      "titolo": "Oscar 2027, L'estranea di Paolo Strippoli escluso dalle shortlist: l'Italia spera in Guadagnino e Marianelli",
-      "sommario": "L'esclusione del film di Paolo Strippoli dalla corsa all'Oscar per il Miglior film internazionale riduce le speranze italiane, ma restano in gara Luca Guadagnino con Artificial e Dario Marianelli con Wildwood La corsa di L'estranea agli Oscar 2027 si ferma prima delle nomination. Il film di Paolo Strippoli, scelto per ",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "L'estranea",
-        "Artificial"
+        "Avengers: Doomsday"
       ]
     },
     {
@@ -561,18 +600,6 @@
       "data": "2026-12-16T13:14:37.000Z",
       "titolo": "I fumetti Marvel da leggere prima di (o dopo) Avengers: Doomsday",
       "sommario": "Una guida alla lettura dei fumetti Marvel per conoscere meglio Dottor Destino, approfondire la storia dei personaggi del film e scoprire le origini fumettistiche del multiverso. I fumetti Marvel da leggere prima di (o dopo) Avengers: Doomsday leggi l’articolo su Fumettologica .",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Avengers: Doomsday"
-      ]
-    },
-    {
-      "link": "https://www.screenweek.it/avengers-doomsday-cosa-succede-nella-scena-dopo-i-titoli-di-coda/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-16T13:42:23.000Z",
-      "titolo": "Avengers: Doomsday, cosa succede nella scena dopo i titoli di coda?",
-      "sommario": "Se avete visto il colossal dei Marvel Studios in una sala certificata Infinity Vision, alla fine dei titoli c'è una scena che anticipa qualcosa...",
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
         "Avengers: Doomsday"
@@ -591,46 +618,6 @@
       ]
     },
     {
-      "link": "https://www.everyeye.it/notizie/velocemente-finire-gta-6-record-mondiale-917189.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-16T21:12:00.000Z",
-      "titolo": "Quanto velocemente si può finire GTA 6? Ecco il nuovo record mondiale",
-      "sommario": "La community degli speedrunner mette alla prova la lunga campagna di GTA 6, in una sfida destinata a evolversi con nuove strategie e percorsi. Mentre molti giocatori stanno ancora esplorando Leonida , gli speedrunner hanno già trovato il modo di finire GTA 6 in meno di un giorno. A quasi un mese dal lancio, la communit",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/midnight-sequel-expedition-33-ultime-scoperte-sognare-fan-917180.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-16T20:08:00.000Z",
-      "titolo": "Expedition 33, Midnight sarà il nome del sequel? Le nuove scoperte infiammano i fan",
-      "sommario": "Indizi legati a un evento musicale alimentano le attese sul prossimo progetto di Sandfall Interactive, ancora avvolto nel mistero. Dopo aver conquistato la scena videoludica con l'uscita di Clair Obscur: Expedition 33 , Sandfall Interactive si trova impegnata sul suo prossimo progetto , attesissimo da chi ha apprezzato",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/la-ruota-della-fortuna-elena-punta-al-superpremio-da-300mila-euro-e-gerry-scotti-chiede-aiuto-alla-dietista",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-17T07:30:56.000Z",
-      "titolo": "La Ruota della Fortuna, Elena punta al superpremio da 300mila euro e Gerry Scotti chiede aiuto alla dietista",
-      "sommario": "Elena conquista il titolo di campionessa de La Ruota della Fortuna, mentre Gerry Scotti scherza con Samira Lui e chiede un parere alla sorella della concorrente.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/star-citizen-finita-trailer-svela-uscita-squadron-42-917169.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-16T17:56:00.000Z",
-      "titolo": "Star Citizen, basta rinvii: il nuovo trailer svela l'uscita di Squadron 42!",
-      "sommario": "La campagna principale di Star Citizen è in dirittura d'arrivo, conferma Cloud Imperium Games con il video che annuncia la data di lancio di Squadron 42 Come suggerito nelle scorse settimane con l' approdo di Squadron 42 su Steam , la campagna principale di Star Citizen è in dirittura d'arrivo, e un'ulteriore conferma ",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
       "link": "https://www.screenweek.it/avengers-doomsday-e-il-brutale-ottovolante-di-cui-i-marvel-studios-avevano-bisogno-recensione-senza-spoiler/",
       "fonte": "ScreenWeek",
       "lingua": "it",
@@ -643,39 +630,17 @@
       ]
     },
     {
-      "link": "https://www.badtaste.it/articoli/dune-parte-tre-dove-stato-girato-arrakis-esiste-davvero-ma-non-e-lunico-luogo-da-scoprire",
-      "fonte": "BadTaste",
+      "link": "https://movieplayer.it/news/avengers-doomsday-peggior-risultato-saga-rotten-tomatoes_172486/",
+      "fonte": "MoviePlayer",
       "lingua": "it",
-      "data": "2026-12-16T12:37:12.000Z",
-      "titolo": "Dune – Parte Tre, dov'è stato girato? Arrakis esiste davvero, ma non è l'unico luogo da scoprire",
-      "sommario": "Dalle immense dune degli Emirati alle coste vulcaniche islandesi: scopri i paesaggi reali scelti da Denis Villeneuve per il capitolo conclusivo della saga.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Dune - Parte tre",
-        "Dune"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/oscar-2027-lestranea-di-strippoli-non-passa-le-selezioni-italia-in-corsa-con-guadagnino-e-marianelli",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-16T12:33:58.000Z",
-      "titolo": "Oscar 2027, L'estranea di Strippoli non passa le selezioni: Italia in corsa con Guadagnino e Marianelli",
-      "sommario": "L'estranea di Paolo Strippoli è fuori dalle shortlist degli Oscar 2027 per il Miglior film internazionale. L'Italia resta in corsa con Guadagnino, Marianelli e non solo.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "L'estranea"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/altro-che-la-ricerca-della-felicita-su-netflix-la-storia-vera-di-un-figlio-ritrovato-dopo-50-anni",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-17T15:30:02.000Z",
-      "titolo": "Altro che La ricerca della felicità: su Netflix, la storia vera di un figlio ritrovato dopo 50 anni",
-      "sommario": "Una pasticceria di Chicago, un figlio dato in adozione e un incontro inaspettato: il film Netflix racconta un incredibile ricongiungimento realmente accaduto.",
+      "data": "2026-12-16T11:00:33.000Z",
+      "titolo": "Avengers: Doomsday, ha il peggior risultato della saga su Rotten Tomatoes",
+      "sommario": "Con oltre 80 recensioni raccolte, il film dei fratelli Russo si ritrova con un punteggio inferiore a quello di tutti i precedenti capitoli della saga e vicinissimo ai risultati meno brillanti dell'intero MCU. Il ritorno di Robert Downey Jr. nel mondo Marvel non è bastato a conquistare la critica. Avengers: Doomsday ha ",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": []
+      "soggetti": [
+        "Avengers: Doomsday",
+        "Robert Downey Jr."
+      ]
     },
     {
       "link": "https://www.cineblog.it/post/disney-plus-tiktok-integrazione-verts",
@@ -690,14 +655,37 @@
       ]
     },
     {
-      "link": "https://movieplayer.it/news/shinkai-makoto-nuovo-film-dopo-suzume-window-between-us_172503/",
-      "fonte": "MoviePlayer",
+      "link": "https://www.badtaste.it/articoli/confusi-e-felici-dove-e-stato-girato-il-film-con-marco-giallini-la-clinica-tedesca-non-e-dove-pensi",
+      "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-17T12:00:42.000Z",
-      "titolo": "Shinkai Makoto svela il suo nuovo film dopo Suzume: si intitola Window Between Us",
-      "sommario": "Annunciati titolo, primo poster e cast vocale del prossimo lungometraggio del regista giapponese: protagonista sarà Inaho, una quindicenne che vive in un mondo lontano dalla Terra, dove un'antica radio e una misteriosa finestra sembrano destinati a cambiare il suo futuro. Dopo il successo internazionale di Suzume, Mako",
+      "data": "2026-12-17T19:00:25.000Z",
+      "titolo": "Confusi e felici, dove è stato girato il film con Marco Giallini: la clinica tedesca non è dove pensi",
+      "sommario": "Scopri dove è stato girato Confusi e felici con Marco Giallini: dalla clinica tedesca, che nasconde un hotel a Fiuggi, alle location romane.",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/altro-che-la-ricerca-della-felicita-su-netflix-la-storia-vera-di-un-figlio-ritrovato-dopo-50-anni",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-17T15:30:02.000Z",
+      "titolo": "Altro che La ricerca della felicità: su Netflix, la storia vera di un figlio ritrovato dopo 50 anni",
+      "sommario": "Una pasticceria di Chicago, un figlio dato in adozione e un incontro inaspettato: il film Netflix racconta un incredibile ricongiungimento realmente accaduto.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": []
+    },
+    {
+      "link": "https://movieplayer.it/news/oscar-2027-shortlist-lestranea-strippoli-escluso_172481/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-16T08:09:59.000Z",
+      "titolo": "Oscar 2027, L'estranea di Paolo Strippoli escluso dalle shortlist: l'Italia spera in Guadagnino e Marianelli",
+      "sommario": "L'esclusione del film di Paolo Strippoli dalla corsa all'Oscar per il Miglior film internazionale riduce le speranze italiane, ma restano in gara Luca Guadagnino con Artificial e Dario Marianelli con Wildwood La corsa di L'estranea agli Oscar 2027 si ferma prima delle nomination. Il film di Paolo Strippoli, scelto per ",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "L'estranea",
+        "Artificial"
+      ]
     },
     {
       "link": "https://www.badtaste.it/articoli/nella-gioia-e-nel-dolore-dove-stato-girato-una-dimora-da-sogno-nel-cuore-della-toscana",
@@ -706,6 +694,16 @@
       "data": "2026-12-17T13:00:39.000Z",
       "titolo": "Nella gioia e nel dolore, dov'è stato girato? Una dimora da sogno nel cuore della Toscana",
       "sommario": "Dalla capitale alla Val d'Orcia, scopri i borghi senesi e la dimora immersa nella campagna che hanno ospitato le riprese del nuovo film di Ferzan Ozpetek.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://movieplayer.it/news/shinkai-makoto-nuovo-film-dopo-suzume-window-between-us_172503/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-17T12:00:42.000Z",
+      "titolo": "Shinkai Makoto svela il suo nuovo film dopo Suzume: si intitola Window Between Us",
+      "sommario": "Annunciati titolo, primo poster e cast vocale del prossimo lungometraggio del regista giapponese: protagonista sarà Inaho, una quindicenne che vive in un mondo lontano dalla Terra, dove un'antica radio e una misteriosa finestra sembrano destinati a cambiare il suo futuro. Dopo il successo internazionale di Suzume, Mako",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
@@ -730,13 +728,13 @@
       "soggetti": []
     },
     {
-      "link": "https://www.badtaste.it/articoli/crisi-a-ok-il-prezzo-e-giusto-puntate-in-stand-by-dopo-il-flop-di-ascolti-andranno-in-onda",
-      "fonte": "BadTaste",
+      "link": "https://www.everyeye.it/notizie/velocemente-finire-gta-6-record-mondiale-917189.html",
+      "fonte": "Everyeye",
       "lingua": "it",
-      "data": "2026-12-17T10:35:40.000Z",
-      "titolo": "Crisi a Ok, il prezzo è giusto, puntate in stand-by dopo il flop di ascolti: andranno in onda?",
-      "sommario": "Ok, il prezzo è giusto!: Canale 5 avrebbe invertito l'ordine delle puntate e accantonato quelle già registrate dopo le modifiche alla vetrina finale.",
-      "sezioneProvvisoria": "approfondimento",
+      "data": "2026-12-16T21:12:00.000Z",
+      "titolo": "Quanto velocemente si può finire GTA 6? Ecco il nuovo record mondiale",
+      "sommario": "La community degli speedrunner mette alla prova la lunga campagna di GTA 6, in una sfida destinata a evolversi con nuove strategie e percorsi. Mentre molti giocatori stanno ancora esplorando Leonida , gli speedrunner hanno già trovato il modo di finire GTA 6 in meno di un giorno. A quasi un mese dal lancio, la communit",
+      "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
     {
@@ -766,29 +764,6 @@
       "data": "2026-12-16T12:00:58.000Z",
       "titolo": "7 Anniversari: trailer ufficiale del film",
       "sommario": "",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://movieplayer.it/news/avengers-doomsday-prime-reazioni-film-divide-critica_172463/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-15T11:00:50.000Z",
-      "titolo": "Avengers: Doomsday, arrivano le prime reazioni: Robert Downey Jr. convince, ma il film divide la critica",
-      "sommario": "Il nuovo kolossal Marvel ha debuttato a Los Angeles e i primi giudizi raccontano un film spettacolare, ricco di personaggi e momenti emotivamente intensi: c'è chi parla di un ritorno in grande stile per il MCU e chi, invece, critica l'eccesso di nostalgia, i troppi cameo e una sceneggiatura poco equilibrata. Dopo mesi ",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": [
-        "Avengers: Doomsday",
-        "Robert Downey Jr."
-      ]
-    },
-    {
-      "link": "https://www.cineblog.it/post/when-sea-was-calm-animateka-grand-prix",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-16T09:07:51.000Z",
-      "titolo": "When the Sea Was Calm di Tkeshelashvili trionfa ad Animateka con Grand Prix e Premio del pubblico",
-      "sommario": "Il cortometraggio georgiano di Tkeshelashvili trionfa ad Animateka 2026 con il Grand Prix e il Premio del pubblico. Stop-motion senza dialoghi su Sokhumi.",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
@@ -823,6 +798,71 @@
       "soggetti": []
     },
     {
+      "link": "https://www.everyeye.it/notizie/midnight-sequel-expedition-33-ultime-scoperte-sognare-fan-917180.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-16T20:08:00.000Z",
+      "titolo": "Expedition 33, Midnight sarà il nome del sequel? Le nuove scoperte infiammano i fan",
+      "sommario": "Indizi legati a un evento musicale alimentano le attese sul prossimo progetto di Sandfall Interactive, ancora avvolto nel mistero. Dopo aver conquistato la scena videoludica con l'uscita di Clair Obscur: Expedition 33 , Sandfall Interactive si trova impegnata sul suo prossimo progetto , attesissimo da chi ha apprezzato",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/la-ruota-della-fortuna-elena-punta-al-superpremio-da-300mila-euro-e-gerry-scotti-chiede-aiuto-alla-dietista",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-17T07:30:56.000Z",
+      "titolo": "La Ruota della Fortuna, Elena punta al superpremio da 300mila euro e Gerry Scotti chiede aiuto alla dietista",
+      "sommario": "Elena conquista il titolo di campionessa de La Ruota della Fortuna, mentre Gerry Scotti scherza con Samira Lui e chiede un parere alla sorella della concorrente.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/star-citizen-finita-trailer-svela-uscita-squadron-42-917169.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-16T17:56:00.000Z",
+      "titolo": "Star Citizen, basta rinvii: il nuovo trailer svela l'uscita di Squadron 42!",
+      "sommario": "La campagna principale di Star Citizen è in dirittura d'arrivo, conferma Cloud Imperium Games con il video che annuncia la data di lancio di Squadron 42 Come suggerito nelle scorse settimane con l' approdo di Squadron 42 su Steam , la campagna principale di Star Citizen è in dirittura d'arrivo, e un'ulteriore conferma ",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/dune-parte-tre-dove-stato-girato-arrakis-esiste-davvero-ma-non-e-lunico-luogo-da-scoprire",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-16T12:37:12.000Z",
+      "titolo": "Dune – Parte Tre, dov'è stato girato? Arrakis esiste davvero, ma non è l'unico luogo da scoprire",
+      "sommario": "Dalle immense dune degli Emirati alle coste vulcaniche islandesi: scopri i paesaggi reali scelti da Denis Villeneuve per il capitolo conclusivo della saga.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Dune - Parte tre",
+        "Dune"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/oscar-2027-lestranea-di-strippoli-non-passa-le-selezioni-italia-in-corsa-con-guadagnino-e-marianelli",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-16T12:33:58.000Z",
+      "titolo": "Oscar 2027, L'estranea di Strippoli non passa le selezioni: Italia in corsa con Guadagnino e Marianelli",
+      "sommario": "L'estranea di Paolo Strippoli è fuori dalle shortlist degli Oscar 2027 per il Miglior film internazionale. L'Italia resta in corsa con Guadagnino, Marianelli e non solo.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "L'estranea"
+      ]
+    },
+    {
+      "link": "https://www.cineblog.it/post/when-sea-was-calm-animateka-grand-prix",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-16T09:07:51.000Z",
+      "titolo": "When the Sea Was Calm di Tkeshelashvili trionfa ad Animateka con Grand Prix e Premio del pubblico",
+      "sommario": "Il cortometraggio georgiano di Tkeshelashvili trionfa ad Animateka 2026 con il Grand Prix e il Premio del pubblico. Stop-motion senza dialoghi su Sokhumi.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
       "link": "https://www.cineblog.it/post/nuovo-batman-arkham-rocksteady-2027-2028",
       "fonte": "Cineblog",
       "lingua": "it",
@@ -831,6 +871,51 @@
       "sommario": "Rocksteady Studios sviluppa un nuovo Batman Arkham single-player in arrivo tra il 2027 e il 2028. Scopri i dettagli sul ritorno dello studio a Gotham City.",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
+    },
+    {
+      "link": "https://www.cineblog.it/post/ballad-last-outlaw-les-arcs-award",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-16T00:59:00.000Z",
+      "titolo": "László Csuja trionfa a Les Arcs: Ballad of the Last Outlaw vince il TitraFilm Award",
+      "sommario": "László Csuja vince il TitraFilm Award a Les Arcs 2026 con Ballad of the Last Outlaw, slow western ungherese ambientato nella Puszta dell'Ottocento.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/crisi-a-ok-il-prezzo-e-giusto-puntate-in-stand-by-dopo-il-flop-di-ascolti-andranno-in-onda",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-17T10:35:40.000Z",
+      "titolo": "Crisi a Ok, il prezzo è giusto, puntate in stand-by dopo il flop di ascolti: andranno in onda?",
+      "sommario": "Ok, il prezzo è giusto!: Canale 5 avrebbe invertito l'ordine delle puntate e accantonato quelle già registrate dopo le modifiche alla vetrina finale.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.screenweek.it/chalamet-e-guadagnino-di-nuovo-insieme-per-la-terza-volta/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-12T10:50:44.000Z",
+      "titolo": "Chalamet e Guadagnino, di nuovo insieme per la terza volta",
+      "sommario": "Si riforma la coppia di Chiamami col tuo nome e Bones and All.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Bones and All"
+      ]
+    },
+    {
+      "link": "https://movieplayer.it/news/avengers-doomsday-prime-reazioni-film-divide-critica_172463/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-15T11:00:50.000Z",
+      "titolo": "Avengers: Doomsday, arrivano le prime reazioni: Robert Downey Jr. convince, ma il film divide la critica",
+      "sommario": "Il nuovo kolossal Marvel ha debuttato a Los Angeles e i primi giudizi raccontano un film spettacolare, ricco di personaggi e momenti emotivamente intensi: c'è chi parla di un ritorno in grande stile per il MCU e chi, invece, critica l'eccesso di nostalgia, i troppi cameo e una sceneggiatura poco equilibrata. Dopo mesi ",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": [
+        "Avengers: Doomsday",
+        "Robert Downey Jr."
+      ]
     },
     {
       "link": "https://www.everyeye.it/notizie/biohazard-4d-executer-film-resident-evil-non-sentito-nominare-914628.html",
@@ -845,12 +930,12 @@
       ]
     },
     {
-      "link": "https://www.cineblog.it/post/ballad-last-outlaw-les-arcs-award",
+      "link": "https://www.cineblog.it/post/orso-oro-carriera-berlinale-van-sant",
       "fonte": "Cineblog",
       "lingua": "it",
-      "data": "2026-12-16T00:59:00.000Z",
-      "titolo": "László Csuja trionfa a Les Arcs: Ballad of the Last Outlaw vince il TitraFilm Award",
-      "sommario": "László Csuja vince il TitraFilm Award a Les Arcs 2026 con Ballad of the Last Outlaw, slow western ungherese ambientato nella Puszta dell'Ottocento.",
+      "data": "2026-12-16T22:44:01.000Z",
+      "titolo": "Gus Van Sant riceve l’Orso d’Oro alla carriera alla Berlinale 2027",
+      "sommario": "Gus Van Sant riceve l'Orso d'Oro alla carriera alla Berlinale 2027. Il riconoscimento celebra il percorso del regista tra cinema indipendente e Hollywood.",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
@@ -877,6 +962,16 @@
       "soggetti": []
     },
     {
+      "link": "https://www.screenweek.it/avengers-secret-wars-gia-girate-alcune-scene/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-15T11:09:08.000Z",
+      "titolo": "Avengers: Secret Wars, già girate alcune scene",
+      "sommario": "E Kevin Feige apre al ritorno di James Gunn in futuro.",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": []
+    },
+    {
       "link": "https://movieplayer.it/news/avengers-doomsday-commovente-omaggio-marvel-patrick-stewart_172469/",
       "fonte": "MoviePlayer",
       "lingua": "it",
@@ -887,28 +982,6 @@
       "soggetti": [
         "Avengers: Doomsday"
       ]
-    },
-    {
-      "link": "https://www.screenweek.it/chalamet-e-guadagnino-di-nuovo-insieme-per-la-terza-volta/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-12T10:50:44.000Z",
-      "titolo": "Chalamet e Guadagnino, di nuovo insieme per la terza volta",
-      "sommario": "Si riforma la coppia di Chiamami col tuo nome e Bones and All.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Bones and All"
-      ]
-    },
-    {
-      "link": "https://www.cineblog.it/post/orso-oro-carriera-berlinale-van-sant",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-16T22:44:01.000Z",
-      "titolo": "Gus Van Sant riceve l’Orso d’Oro alla carriera alla Berlinale 2027",
-      "sommario": "Gus Van Sant riceve l'Orso d'Oro alla carriera alla Berlinale 2027. Il riconoscimento celebra il percorso del regista tra cinema indipendente e Hollywood.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/articoli/maschi-contro-femmine-le-location-del-film-di-fausto-brizzi-i-luoghi-che-forse-non-hai-riconosciuto",
@@ -934,16 +1007,6 @@
       ]
     },
     {
-      "link": "https://www.cineblog.it/post/berlinale-2027-european-film-market-novita",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-16T08:57:56.000Z",
-      "titolo": "Berlinale 2027, l’EFM si trasforma: nuovo mercato per i diritti letterari e hub per i documentari",
-      "sommario": "L'European Film Market della Berlinale 2027 introduce un mercato dedicato ai diritti letterari e una piattaforma di pitching per documentari, con 25 proprietà intellettua",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
       "link": "https://movieplayer.it/news/uomini-e-donne-barbara-de-santi-torna-armando-marina_172480/",
       "fonte": "MoviePlayer",
       "lingua": "it",
@@ -951,16 +1014,6 @@
       "titolo": "Uomini e Donne anticipazioni: Barbara De Santi torna per Armando, Marina lo spinge",
       "sommario": "Nuove tensioni nel Trono Over: Barbara De Santi torna e si ripropone ad Armando Incarnato, mentre Marina Brochetta perde le staffe durante la sfilata e arriva allo scontro con il cavaliere. Nuove sorprese e momenti di forte tensione nelle registrazioni di Uomini e Donne. Il dating show di Maria De Filippi continua a re",
       "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.screenweek.it/avengers-secret-wars-gia-girate-alcune-scene/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-15T11:09:08.000Z",
-      "titolo": "Avengers: Secret Wars, già girate alcune scene",
-      "sommario": "E Kevin Feige apre al ritorno di James Gunn in futuro.",
-      "sezioneProvvisoria": "curiosita",
       "soggetti": []
     },
     {
@@ -972,52 +1025,6 @@
       "sommario": "Scopri dove è stato girato Cenerentola con Lily James: dalla foresta del primo incontro con il principe ai castelli e alle location reali del film Disney.",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/tinto-brass-la-moglie-caterina-varzi-fa-luce-sul-patrimonio-del-regista-e-spiazza-parlando-della-pensione",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-16T16:45:47.000Z",
-      "titolo": "Tinto Brass, la moglie Caterina Varzi fa luce sul patrimonio del regista e spiazza parlando della pensione",
-      "sommario": "Caterina Varzi risponde alle polemiche sull'eredità di Tinto Brass e rivela alcuni retroscena sul patrimonio e sulla pensione del regista.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/capcom-street-fighter-dacci-darkstalkers-4-914953.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-16T09:52:00.000Z",
-      "titolo": "Capcom, basta Street Fighter: dacci finalmente Darkstalkers 4!",
-      "sommario": "L'iconico Picchiaduro a base di demoni e vampiri manca dalle scene con un nuovo episodio da quasi 30 anni: è ora di tornare in scena. Street Fighter rappresenta l'eccellenza di casa Capcom : Street Fighter 6 è arrivato all'Anno 4 e in generale è considerato uno dei migliori Picchiaduro in assoluto di questa generazione",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Street Fighter"
-      ]
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/alfred-ashford-resident-evil-bello-cattivo-916871.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-15T11:14:00.000Z",
-      "titolo": "Il nuovo Alfred Ashford di Resident Evil è troppo bello per essere cattivo?",
-      "sommario": "Il remake di Resident Evil Code: Veronica si mostra con un nuovo trailer e il design dei personaggi accende subito la curiosità dei fan. Durante i The Game Awards 2026 , Capcom ha presentato un nuovo trailer dedicato a Resident Evil Veronica, il remake del classico di inizi duemila Resident Evil Code: Veronica. Il film",
-      "sezioneProvvisoria": "passato",
-      "soggetti": [
-        "Resident Evil"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/con-amore-e-gratitudine-i-tuoi-allievi-il-tributo-marvel-a-patrick-stewart-commuove-alla-premiere-mondiale",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-15T15:08:34.000Z",
-      "titolo": "“Con amore e gratitudine, i tuoi allievi”: il tributo Marvel a Patrick Stewart commuove alla première mondiale",
-      "sommario": "Marvel rende omaggio a Patrick Stewart alla première mondiale di Avengers: Doomsday con un video emozionante e le parole di Hugh Jackman e dei colleghi.",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": [
-        "Avengers: Doomsday"
-      ]
     }
   ]
 }

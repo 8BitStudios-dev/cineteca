@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-17T16:01:53.059Z",
+  "preparato": "2026-12-18T00:58:51.005Z",
   "film": [
     {
       "id": "tmdb-1421967",
@@ -98,345 +98,351 @@
       "impronta": "Dune - Parte tre|419|Denis Villeneuve"
     },
     {
-      "id": "tmdb-687163",
-      "tmdbId": 687163,
-      "imdbId": "tt12042730",
+      "id": "tmdb-686",
+      "tmdbId": 686,
+      "imdbId": "tt0118884",
       "origine": "scoperta",
-      "titolo": "L'ultima missione: Project Hail Mary",
-      "titoloOriginale": "Project Hail Mary",
-      "anno": "2026",
-      "uscitaItalia": "2026-03-19",
-      "regia": "Phil Lord",
-      "generi": [
-        "Fantascienza",
-        "Avventura",
-        "Commedia"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 156,
-      "tagline": "Credi nell'impossibile.",
-      "cast": [
-        "Ryan Gosling (Ryland Grace)",
-        "Sandra Hüller (Eva Stratt)",
-        "James Ortiz (Rocky (voice))",
-        "Lionel Boyce (Carl)",
-        "Milana Vayntrub (Olesya Ilyukhina)",
-        "Ken Leung (Yao)"
-      ],
-      "tramaTmdb": "L’insegnante di scienze Ryland Grace si sveglia su un’astronave lontano anni luce da casa senza alcun ricordo di chi sia o di come sia arrivato lì. Con il riaffiorare della sua memoria, torna alla luce lo scopo della sua missione: risolvere l’enigma della misteriosa sostanza che sta causando il collasso del Sole. Dovrà fare affidamento sulle sue conoscenze scientifiche e sulle sue capacità di pensare fuori dagli schemi per salvare dall’estinzione la vita sulla Terra, mentre un'inaspettata amicizia gli farà capire che non è solo in questa impresa.",
-      "motivi": [
-        "un classico"
-      ],
-      "impronta": "L'ultima missione: Project Hail Mary|552|Phil Lord"
-    },
-    {
-      "id": "tmdb-1153576",
-      "tmdbId": 1153576,
-      "imdbId": "tt27419420",
-      "origine": "scoperta",
-      "titolo": "Street Fighter",
-      "titoloOriginale": "Street Fighter",
-      "anno": "2026",
-      "uscitaItalia": "2026-10-15",
-      "regia": "Kitao Sakurai",
-      "generi": [
-        "Azione",
-        "Fantasy"
-      ],
-      "paesi": [
-        "Giappone",
-        "USA"
-      ],
-      "durata": 120,
-      "tagline": null,
-      "cast": [
-        "Andrew Koji (Ryu)",
-        "Noah Centineo (Ken Masters)",
-        "Callina Liang (Chun-Li)",
-        "David Dastmalchian (M. Bison)",
-        "Andrew Schulz (Dan Hibiki)",
-        "Cody Rhodes (Guile)"
-      ],
-      "tramaTmdb": "1993. Un’epoca di sale giochi, monete consumate e leggende nate a colpi di joystick. Ryu (Andrew Koji) e Ken Masters (Noah Centineo), Street Fighters un tempo inseparabili, oggi sono lontani, divisi da scelte e ferite mai rimarginate. Il destino li richiama sul ring quando la misteriosa Chun-Li (Callina Liang) li arruola per il nuovo World Warrior Tournament: un torneo spietato dove i pugni decidono il futuro e la furia riscrive il destino. Ma dietro lo spettacolo della battle royale si muove un’ombra. Una cospirazione letale che costringerà Ryu e Ken non solo a combattere tra loro, ma a guard",
-      "motivi": [
-        "se ne parla adesso"
-      ],
-      "impronta": "Street Fighter|600|Kitao Sakurai"
-    },
-    {
-      "id": "tmdb-1266127",
-      "tmdbId": 1266127,
-      "imdbId": "tt33978029",
-      "origine": "scoperta",
-      "titolo": "Finché morte non ci separi 2",
-      "titoloOriginale": "Ready or Not: Here I Come",
-      "anno": "2026",
-      "uscitaItalia": "2026-04-09",
-      "regia": "Matt Bettinelli-Olpin",
-      "generi": [
-        "Horror",
-        "Commedia"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 108,
-      "tagline": "Lascia o raddoppia.",
-      "cast": [
-        "Samara Weaving (Grace MacCaullay)",
-        "Kathryn Newton (Faith MacCaullay)",
-        "Sarah Michelle Gellar (Ursula Danforth)",
-        "Shawn Hatosy (Titus Danforth)",
-        "Elijah Wood (The Lawyer)",
-        "Nestor Carbonell (Ignacio El Caido)"
-      ],
-      "tramaTmdb": "Poco dopo essere sopravvissuta ad un attacco senza esclusione di colpi da parte della famiglia Le Domas, Grace (Samara Weaving) scopre di aver raggiunto il livello successivo di questo gioco da incubo, questa volta con al suo fianco la sorella Faith (Kathryn Newton) con cui non aveva più rapporti. Grace ha una sola possibilità per sopravvivere, per salvare la vita della sorella e rivendicare il Posto D’Onore del Consiglio che controlla il mondo. Quattro famiglie rivali le stanno dando la caccia per il trono, e chi vincerà governerà su tutto.",
-      "motivi": [
-        "horror: tra i più votati"
-      ],
-      "impronta": "Finché morte non ci separi 2|547|Matt Bettinelli-Olpin"
-    },
-    {
-      "id": "tmdb-936075",
-      "tmdbId": 936075,
-      "imdbId": "tt11378946",
-      "origine": "scoperta",
-      "titolo": "Michael",
-      "titoloOriginale": "Michael",
-      "anno": "2026",
-      "uscitaItalia": "2026-04-23",
-      "regia": "Antoine Fuqua",
-      "generi": [
-        "Musica",
-        "Dramma"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 127,
-      "tagline": "Scopri come nasce un re",
-      "cast": [
-        "Jaafar Jackson (Michael)",
-        "Colman Domingo (Joseph Jackson)",
-        "Nia Long (Katherine Jackson)",
-        "Juliano Valdi (Young Michael)",
-        "KeiLyn Durrel Jones (Bill Bray)",
-        "Miles Teller (John Branca)"
-      ],
-      "tramaTmdb": "La storia di Michael Jackson oltre la musica, il suo viaggio dalla scoperta del suo straordinario talento come protagonista dei Jackson Five all'artista precursore la cui ambizione creativa ha alimentato un'incessante ricerca per diventare il più grande intrattenitore del mondo. Seguendo la sua vita fuori dal palco e alcune delle performance più iconiche degli inizi della sua carriera da solista, il film offre al pubblico un posto in prima fila a Michael Jackson come mai prima d'ora.",
-      "motivi": [
-        "un classico"
-      ],
-      "impronta": "Michael|488|Antoine Fuqua"
-    },
-    {
-      "id": "tmdb-672",
-      "tmdbId": 672,
-      "imdbId": "tt0295297",
-      "origine": "scoperta",
-      "titolo": "Harry Potter e la camera dei segreti",
-      "titoloOriginale": "Harry Potter and the Chamber of Secrets",
-      "anno": "2002",
-      "uscitaItalia": "2002-12-06",
-      "regia": "Chris Columbus",
-      "generi": [
-        "Avventura",
-        "Fantasy"
-      ],
-      "paesi": [
-        "Regno Unito",
-        "USA",
-        "Germania"
-      ],
-      "durata": 161,
-      "tagline": "Qualcosa di oscuro è tornato ad Hogwarts",
-      "cast": [
-        "Daniel Radcliffe (Harry Potter)",
-        "Rupert Grint (Ron Weasley)",
-        "Emma Watson (Hermione Granger)",
-        "Kenneth Branagh (Gilderoy Lockhart)",
-        "Toby Jones (Dobby (voice))",
-        "Robbie Coltrane (Rubeus Hagrid)"
-      ],
-      "tramaTmdb": "Harry Potter sta trascorrendo noiose vacanze estive presso gli zii, oltretutto senza aver ricevuto nemmeno un messaggio dagli amici Ron e Hermione. Colpa di Dobby, elfo domestico che ha intercettato la posta per convincere il ragazzo a lasciare la scuola di magia di Hogwarts dove lo attenderebbe un terribile pericolo. L'arrivo all'accademia coincide in effetti con una serie di strani e paurosi fenomeni: esseri pietrificati, scritte di sangue sui muri e soprattutto l'accenno a una misteriosa \"camera dei segreti\" che conterrebbe qualcosa di malefico. Quando il pericolo comincerà a riguardare i s",
-      "motivi": [
-        "fantasy: tra i più votati"
-      ],
-      "impronta": "Harry Potter e la camera dei segreti|600|Chris Columbus"
-    },
-    {
-      "id": "tmdb-10020",
-      "tmdbId": 10020,
-      "imdbId": "tt0101414",
-      "origine": "scoperta",
-      "titolo": "La bella e la bestia",
-      "titoloOriginale": "Beauty and the Beast",
-      "anno": "1992",
-      "uscitaItalia": "1992-12-02",
-      "regia": "Gary Trousdale",
-      "generi": [
-        "Romance",
-        "Famiglia",
-        "Animazione",
-        "Fantasy"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 84,
-      "tagline": "La più bella storia d'amore mai raccontata.",
-      "cast": [
-        "Paige O'Hara (Belle (voice))",
-        "Robby Benson (Beast (voice))",
-        "Richard White (Gaston (voice))",
-        "Jerry Orbach (Lumiere (voice))",
-        "David Ogden Stiers (Cogsworth (voice))",
-        "Angela Lansbury (Mrs. Potts (voice))"
-      ],
-      "tramaTmdb": "In un villaggio della Francia del '700 vive la radiosa Belle appassionata alla lettura e un po' stanca della vita ripetitiva che le è toccato in sorte di condurre. Un giorno il padre (un anziano inventore un po' eccentrico) chiede asilo in un castello non sapendo che lì vive la Bestia. Costui è un Principe che, in seguito ad un atto di egoismo, è stato trasformato in un animale. L'incantesimo si romperà solo se una fanciulla si innamorerà di lui prima che una rosa, contenuta in una campana di cristallo, perda l'ultimo petalo. Belle, che è oppressa dalla corte di Gaston, il bello e bullo del vi",
-      "motivi": [
-        "fantasy: tra i più votati"
-      ],
-      "impronta": "La bella e la bestia|600|Gary Trousdale"
-    },
-    {
-      "id": "tmdb-872585",
-      "tmdbId": 872585,
-      "imdbId": "tt15398776",
-      "origine": "scoperta",
-      "titolo": "Oppenheimer",
-      "titoloOriginale": "Oppenheimer",
-      "anno": "2023",
-      "uscitaItalia": "2023-08-23",
-      "regia": "Christopher Nolan",
+      "titolo": "Contact",
+      "titoloOriginale": "Contact",
+      "anno": "1997",
+      "uscitaItalia": "1997-11-26",
+      "regia": "Robert Zemeckis",
       "generi": [
         "Dramma",
-        "Storia",
-        "Guerra"
+        "Fantascienza",
+        "Mistero"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 150,
+      "tagline": "Un messaggio dallo spazio profondo. Chi sarà il primo ad andare? Un viaggio al centro dell'universo.",
+      "cast": [
+        "Jodie Foster (Ellie Arroway)",
+        "Matthew McConaughey (Palmer Joss)",
+        "James Woods (Michael Kitz)",
+        "John Hurt (S. R. Hadden)",
+        "Tom Skerritt (David Drumlin)",
+        "William Fichtner (Kent)"
+      ],
+      "tramaTmdb": "Ellie Arroway, cerca nella scienza la risposta a quesiti che da sempre la tormentano. Chi siamo? Perchè siamo qui? C'è qualcun altro nell'universo? Specializzata nella ricerca di segnali inviati da esseri extraterrestri, una mattina riesce a captare un messaggio proveniente dalla lontana stella Vega, contenente il progetto di una macchina spaziale capace di proiettare un passeggero nell'iperspazio. Ellie dovrà battersi per essere la prescelta per questo incredibile viaggio.",
+      "motivi": [
+        "mistero: tra i più votati"
+      ],
+      "impronta": "Contact|478|Robert Zemeckis"
+    },
+    {
+      "id": "tmdb-1423191",
+      "tmdbId": 1423191,
+      "imdbId": "tt35538033",
+      "origine": "scoperta",
+      "titolo": "Resident Evil",
+      "titoloOriginale": "Resident Evil",
+      "anno": "2026",
+      "uscitaItalia": "2026-09-17",
+      "regia": "Zach Cregger",
+      "generi": [
+        "Horror",
+        "Fantascienza",
+        "Avventura"
+      ],
+      "paesi": [
+        "USA",
+        "Germania",
+        "Francia"
+      ],
+      "durata": 94,
+      "tagline": "Una nuova era del male.",
+      "cast": [
+        "Austin Abrams (Bryan)",
+        "Zach Cherry (Carl)",
+        "Kali Reis (Maxine)",
+        "Paul Walter Hauser (Paul)",
+        "Will Merrick (Dave)",
+        "Andrea Miltner (Pedestrian)"
+      ],
+      "tramaTmdb": "Bryan, un corriere medico, si ritrova involontariamente coinvolto in una frenetica sfida contro il tempo per sopravvivere, mentre una notte sconvolgente e orribile sprofonda nel caos intorno a lui.",
+      "motivi": [
+        "se ne parla adesso"
+      ],
+      "impronta": "Resident Evil|197|Zach Cregger"
+    },
+    {
+      "id": "tmdb-345",
+      "tmdbId": 345,
+      "imdbId": "tt0120663",
+      "origine": "scoperta",
+      "titolo": "Eyes Wide Shut",
+      "titoloOriginale": "Eyes Wide Shut",
+      "anno": "1999",
+      "uscitaItalia": "1999-10-01",
+      "regia": "Stanley Kubrick",
+      "generi": [
+        "Dramma",
+        "Thriller",
+        "Mistero"
       ],
       "paesi": [
         "Regno Unito",
         "USA"
       ],
-      "durata": 189,
-      "tagline": "Il mondo cambia per sempre",
+      "durata": 160,
+      "tagline": null,
       "cast": [
-        "Cillian Murphy (J. Robert Oppenheimer)",
-        "Emily Blunt (Kitty Oppenheimer)",
-        "Matt Damon (Leslie Groves)",
-        "Robert Downey Jr. (Lewis Strauss)",
-        "Florence Pugh (Jean Tatlock)",
-        "Josh Hartnett (Ernest Lawrence)"
+        "Tom Cruise (Dr. William Harford)",
+        "Nicole Kidman (Alice Harford)",
+        "Sydney Pollack (Victor Ziegler)",
+        "Marie Richardson (Marion)",
+        "Rade Šerbedžija (Milich)",
+        "Todd Field (Nick Nightingale)"
       ],
-      "tramaTmdb": "La storia del ruolo di J. Robert Oppenheimer, i cui studi condussero alle scoperte legate alla bomba atomica, con il conseguente utilizzo durante le stragi di Hiroshima e Nagasaki durante la Seconda Guerra Mondiale.",
+      "tramaTmdb": "Belli, ricchi e apparentemente felici, William e Alice Hartford sono ad un veglione a casa di amici; lei balla con un uomo che le fa una corte discreta ma serrata, lui flirta con alcune ragazze. Ancora sotto l'effetto della festa, alcuni giorni dopo Alice e William cominciano un pericoloso gioco della verità. Scioccato dalle rivelazioni di Alice, William esce ed inizia una peregrinazione per la città che lo porterà a scoprire nuovi mondi, persone insolite e soprattutto qualcosa di sé... e di Alice.",
       "motivi": [
-        "se ne parla adesso"
+        "mistero: tra i più votati"
       ],
-      "impronta": "Oppenheimer|215|Christopher Nolan"
+      "impronta": "Eyes Wide Shut|503|Stanley Kubrick"
     },
     {
-      "id": "tmdb-46838",
-      "tmdbId": 46838,
-      "imdbId": "tt1465522",
+      "id": "tmdb-1923",
+      "tmdbId": 1923,
+      "imdbId": "tt0105665",
       "origine": "scoperta",
-      "titolo": "Tucker & Dale vs. Evil",
-      "titoloOriginale": "Tucker and Dale vs. Evil",
-      "anno": "2010",
-      "uscitaItalia": "2010-01-22",
-      "regia": "Eli Craig",
+      "titolo": "Twin Peaks: Fuoco cammina con me",
+      "titoloOriginale": "Twin Peaks: Fire Walk with Me",
+      "anno": "1993",
+      "uscitaItalia": "1993-02-05",
+      "regia": "David Lynch",
       "generi": [
-        "Commedia",
+        "Dramma",
+        "Mistero",
         "Horror"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 135,
+      "tagline": null,
+      "cast": [
+        "Sheryl Lee (Laura Palmer)",
+        "Ray Wise (Leland Palmer)",
+        "Mädchen Amick (Shelly Johnson)",
+        "Dana Ashbrook (Bobby Briggs)",
+        "Phoebe Augustine (Ronette Pulaski)",
+        "David Bowie (Phillip Jeffries)"
+      ],
+      "tramaTmdb": "Un agente dell'FBI scompare misteriosamente durante le indagini sulla morte di un'adolescente, Teresa Banks, avvenuto nei dintorni della cittadina di Twin Peaks. L'omicidio sembra essere collegato a quello di Laura Palmer, un'altra ragazza del luogo, invischiata in una serie di torbide vicende di sesso e droga. Il brillante investigatore Dale Cooper tenta di scovare l'assassino attraverso una serie di indizi che gli appaiono in sogno.",
+      "motivi": [
+        "mistero: tra i più votati"
+      ],
+      "impronta": "Twin Peaks: Fuoco cammina con me|438|David Lynch"
+    },
+    {
+      "id": "tmdb-529216",
+      "tmdbId": 529216,
+      "imdbId": "tt6908274",
+      "origine": "scoperta",
+      "titolo": "Durante la tormenta",
+      "titoloOriginale": "Durante la tormenta",
+      "anno": "2018",
+      "uscitaItalia": "2018-11-30",
+      "regia": "Oriol Paulo",
+      "generi": [
+        "Thriller",
+        "Dramma",
+        "Mistero",
+        "Fantasy"
+      ],
+      "paesi": [
+        "Spagna"
+      ],
+      "durata": 129,
+      "tagline": "Per chi fermeresti il ​​tempo?",
+      "cast": [
+        "Adriana Ugarte (Vera Roy)",
+        "Chino Darín (Inspector Leira)",
+        "Javier Gutiérrez (Ángel Prieto)",
+        "Álvaro Morte (David Ortiz)",
+        "Nora Navas (Clara Medina)",
+        "Miquel Fernández (Aitor Medina)"
+      ],
+      "tramaTmdb": "Un'interferenza temporale fa sì che Vera, una donna felicemente sposata con una figlia, salvi la vita di un ragazzo che viveva nella sua casa 25 anni prima. Il gesto però fa sì che lei torni poi in una realtà in cui sua figlia non è ancora nata e suo marito non la conosce nemmeno. Dovrà allora cercare di capire cosa è successo quando ha salvato il giovane, scoprendo a poco a poco che la sua vita non era altro che un miraggio.",
+      "motivi": [
+        "mistero: tra i più votati"
+      ],
+      "impronta": "Durante la tormenta|429|Oriol Paulo"
+    },
+    {
+      "id": "tmdb-475557",
+      "tmdbId": 475557,
+      "imdbId": "tt7286456",
+      "origine": "scoperta",
+      "titolo": "Joker",
+      "titoloOriginale": "Joker",
+      "anno": "2019",
+      "uscitaItalia": "2019-10-03",
+      "regia": "Todd Phillips",
+      "generi": [
+        "Crime",
+        "Thriller",
+        "Dramma"
       ],
       "paesi": [
         "Canada",
         "USA"
       ],
-      "durata": 89,
-      "tagline": null,
+      "durata": 122,
+      "tagline": "Fai un bel sorriso.",
       "cast": [
-        "Tyler Labine (Dale)",
-        "Alan Tudyk (Tucker)",
-        "Katrina Bowden (Allison)",
-        "Jesse Moss (Chad)",
-        "Philip Granger (Sheriff)",
-        "Brandon Jay McLaren (Jason)"
+        "Joaquin Phoenix (Arthur Fleck)",
+        "Robert De Niro (Murray Franklin)",
+        "Zazie Beetz (Sophie Dumond)",
+        "Frances Conroy (Penny Fleck)",
+        "Brett Cullen (Thomas Wayne)",
+        "Shea Whigham (Detective Burke)"
       ],
-      "tramaTmdb": "Tucker e Dale sono due bravi ragazzi, amici per la pelle, che stanno trascorrendo le vacanze nella loro casa di montagna. Mentre sono lì, vengono confusi con due pericolosi montanari, da un gruppi di ragazzi del liceo che stanno campeggiando negli stessi boschi. Quando i due salvano la vita della bella Allison, i suoi amici si convincono che la ragazza sia stata rapita e cercano di salvarla..",
+      "tramaTmdb": "Arthur Fleck vive con l'anziana madre in un palazzone fatiscente e sbarca il lunario facendo pubblicità per la strada travestito da clown, in attesa di avere il giusto materiale per realizzare il desiderio di fare il comico. La sua vita, però, è una tragedia: ignorato, calpestato, bullizzato, preso in giro da da chiunque, ha sviluppato un tic nervoso che lo fa ridere a sproposito incontrollabilmente, rendendolo inquietante e allontanando ulteriormente da lui ogni possibile relazione sociale. Ma un giorno Arthur non ce la fa più e reagisce violentemente, pistola alla mano. Mentre la polizia di ",
       "motivi": [
-        "horror: tra i più votati"
+        "un classico"
       ],
-      "impronta": "Tucker & Dale vs. Evil|395|Eli Craig"
+      "impronta": "Joker|600|Todd Phillips"
     },
     {
-      "id": "tmdb-293670",
-      "tmdbId": 293670,
-      "imdbId": "tt5215952",
+      "id": "tmdb-395834",
+      "tmdbId": 395834,
+      "imdbId": "tt5362988",
       "origine": "scoperta",
-      "titolo": "Goksung - La presenza del diavolo",
-      "titoloOriginale": "곡성",
-      "anno": "2016",
-      "uscitaItalia": "2016-05-12",
-      "regia": "나홍진",
-      "generi": [
-        "Horror",
-        "Mistero"
-      ],
-      "paesi": [
-        "Corea del Sud",
-        "USA"
-      ],
-      "durata": 156,
-      "tagline": null,
-      "cast": [
-        "곽도원 (Jong-goo)",
-        "황정민 (Il-gwang)",
-        "천우희 (Moo-myeong)",
-        "Jun Kunimura (The Stranger)",
-        "Kim Hwan-hee (Hyo-jin)",
-        "허진 (Mother-in-Law)"
-      ],
-      "tramaTmdb": "Uno sconosciuto arriva in un villaggio. Da quel momento, iniziano a susseguirsi strani eventi la cui causa è da ricercare secondo la polizia nell'avvelenamento da funghi selvatici. Varie voci additano invece lo straniero come colpevole. L'agente di polizia Jong-Goo inizia a credere ai pettegolezzi dopo avere conosciuto Moo-Myeong. Quando sua figlia Hyo-Jin presenta gli stessi sintomi delle altre vittime, Jong-Goo chiede l'aiuto di uno sciamano.",
-      "motivi": [
-        "horror: tra i più votati"
-      ],
-      "impronta": "Goksung - La presenza del diavolo|448|나홍진"
-    },
-    {
-      "id": "tmdb-4232",
-      "tmdbId": 4232,
-      "imdbId": "tt0117571",
-      "origine": "scoperta",
-      "titolo": "Scream",
-      "titoloOriginale": "Scream",
-      "anno": "1997",
-      "uscitaItalia": "1997-09-11",
-      "regia": "Wes Craven",
+      "titolo": "I segreti di Wind River",
+      "titoloOriginale": "Wind River",
+      "anno": "2018",
+      "uscitaItalia": "2018-04-05",
+      "regia": "Taylor Sheridan",
       "generi": [
         "Crime",
-        "Horror",
-        "Mistero"
+        "Mistero",
+        "Thriller"
       ],
       "paesi": [
+        "Francia",
+        "Regno Unito",
         "USA"
       ],
       "durata": 111,
-      "tagline": "Ora tutti sono vittime e tutti sono sospettati!",
+      "tagline": "Se ti concentri sugli indizi ti sfuggono le tracce",
       "cast": [
-        "Neve Campbell (Sidney)",
-        "Skeet Ulrich (Billy)",
-        "Rose McGowan (Tatum)",
-        "Matthew Lillard (Stuart)",
-        "David Arquette (Deputy Dewey)",
-        "Courteney Cox (Gale Weathers)"
+        "Jeremy Renner (Cory Lambert)",
+        "Elizabeth Olsen (Jane Banner)",
+        "Gil Birmingham (Martin Hanson)",
+        "Graham Greene (Ben)",
+        "Jon Bernthal (Matt Rayburn)",
+        "Kelsey Asbille (Natalie Hanson)"
       ],
-      "tramaTmdb": "Attenti, ragazzi: un serial killer si aggira in mezzo a voi! Sidney si trova a dover affrontare qualcosa che supera le sue crisi adolescenziali. Sua madre infatti è stata assassinata un anno prima, il padre è sempre assente per lavoro e il suo ragazzo Billy la sta spingendo a fuggire di casa. Ci si mette anche un serial killer che ha iniziato a terrorizzare la città usando la sua passione per i film dell'orrore. Avvalendosi di tutte le sue conoscenze in materia, gioca con le sue vittime e riesce a sviare la polizia.  Il film sta tra lo scherzo e l'esercitazione sulla paura: un gioco di ragazzi",
+      "tramaTmdb": "Cory Lambert, esperto inseguitore e cacciatore, scopre il corpo congelato di una ragazza adolescente. Fa allora squadra con Jane Banner, nuova agente dell'Fbi, per capire cosa sia accaduto alla giovane e chi sia il responsabile di un così macabro crimine. Man mano che l'indagine si approfondisce, la vita dei due investigatori è sempre più a rischio.",
       "motivi": [
-        "horror: tra i più votati"
+        "mistero: tra i più votati"
       ],
-      "impronta": "Scream|600|Wes Craven"
+      "impronta": "I segreti di Wind River|351|Taylor Sheridan"
+    },
+    {
+      "id": "tmdb-1592",
+      "tmdbId": 1592,
+      "imdbId": "tt0117381",
+      "origine": "scoperta",
+      "titolo": "Schegge di paura",
+      "titoloOriginale": "Primal Fear",
+      "anno": "1996",
+      "uscitaItalia": "1996-05-17",
+      "regia": "Gregory Hoblit",
+      "generi": [
+        "Crime",
+        "Dramma",
+        "Thriller"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 125,
+      "tagline": "Presto o tardi un uomo che indossa due facce dimentica qual è quella vera.",
+      "cast": [
+        "Richard Gere (Martin Vail)",
+        "Laura Linney (Janet Venable)",
+        "Edward Norton (Aaron Stampler / Roy)",
+        "John Mahoney (Shaughnessy)",
+        "Alfre Woodard (Shoat)",
+        "Frances McDormand (Molly)"
+      ],
+      "tramaTmdb": "Per l'uccisione dell'arcivescovo di Chicago (79 coltellate) è arrestato un ragazzo (Norton) che fa parte del coro. Indizi schiaccianti. Il più pagato avvocato della città (Gere) ne assume gratis la difesa.",
+      "motivi": [
+        "crime: tra i più votati"
+      ],
+      "impronta": "Schegge di paura|205|Gregory Hoblit"
+    },
+    {
+      "id": "tmdb-1339713",
+      "tmdbId": 1339713,
+      "imdbId": "tt37287335",
+      "origine": "scoperta",
+      "titolo": "Obsession",
+      "titoloOriginale": "Obsession",
+      "anno": "2026",
+      "uscitaItalia": "2026-05-14",
+      "regia": "Curry Barker",
+      "generi": [
+        "Horror",
+        "Thriller"
+      ],
+      "paesi": [
+        "USA",
+        "Regno Unito"
+      ],
+      "durata": 110,
+      "tagline": "Attenzione a ciò che desideri...",
+      "cast": [
+        "Michael Johnston (Bear)",
+        "Inde Navarrette (Nikki)",
+        "Cooper Tomlinson (Ian)",
+        "Megan Lawless (Sarah)",
+        "Andy Richter (Carter)",
+        "Haley Fitzgerald (Viola)"
+      ],
+      "tramaTmdb": "Dopo aver spezzato il misterioso bastoncino del desiderio per conquistare il cuore della ragazza che ama un romantico senza speranza ottiene esattamente ciò che ha chiesto ma presto scopre che alcuni desideri hanno un prezzo sinistro e pericoloso.",
+      "motivi": [
+        "se ne parla adesso"
+      ],
+      "impronta": "Obsession|247|Curry Barker"
+    },
+    {
+      "id": "tmdb-522627",
+      "tmdbId": 522627,
+      "imdbId": "tt8367814",
+      "origine": "scoperta",
+      "titolo": "The Gentlemen",
+      "titoloOriginale": "The Gentlemen",
+      "anno": "2020",
+      "uscitaItalia": "2020-05-07",
+      "regia": "Guy Ritchie",
+      "generi": [
+        "Commedia",
+        "Crime"
+      ],
+      "paesi": [
+        "Regno Unito",
+        "USA"
+      ],
+      "durata": 113,
+      "tagline": "Criminale con classe.",
+      "cast": [
+        "Matthew McConaughey (Michael Pearson)",
+        "Charlie Hunnam (Ray)",
+        "Michelle Dockery (Rosalind Pearson)",
+        "Jeremy Strong (Matthew)",
+        "Lyne Renee (Jackie)",
+        "Colin Farrell (Coach)"
+      ],
+      "tramaTmdb": "Mickey Pearson, un espatriato statunitense, ha costruito il suo impero criminale, basato sulla marijuana e altamente redditizio, a Londra, nella capitale inglese. Quando viene fuori la notizia che sta cercando di tirarsi fuori per sempre dall'attività, si innescano complotti, piani machiavellici, atti di corruzione e ricatti, nel tentativo di prendere il suo posto.",
+      "motivi": [
+        "crime: tra i più votati"
+      ],
+      "impronta": "The Gentlemen|367|Guy Ritchie"
     }
   ]
 }
