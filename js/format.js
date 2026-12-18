@@ -90,6 +90,33 @@ const F = (() => {
 
   /* Una locandina locale (riedizioni, eventi) batte sempre quella di TMDB:
      è quella che il pubblico vede davvero affissa. */
+  /* La media dei voti: Rotten Tomatoes, Metacritic, IMDb e TMDB
+     portati sulla stessa scala da 0 a 100, contando solo quelli che
+     il film ha davvero. TMDB conta solo con abbastanza votanti. */
+  function mediaVoti(m) {
+    const voti = [m.rtScore, m.metascore, m.imdbRating != null ? m.imdbRating * 10 : null,
+      m.tmdbRating && (m.tmdbVotes || 0) >= 50 ? m.tmdbRating * 10 : null]
+      .filter(v => typeof v === 'number' && Number.isFinite(v) && v > 0);
+    return voti.length ? voti.reduce((s, v) => s + v, 0) / voti.length : null;
+  }
+  /* Trama breve per le card: la prima frase, o un taglio pulito. */
+  function tramaBreve(testo, max = 170) {
+    const t = String(testo || '').replace(/\s+/g, ' ').trim();
+    if (t.length <= max) return t;
+    const frase = t.search(/[.!?](\s|$)/);
+    if (frase > 40 && frase < max) return t.slice(0, frase + 1);
+    return t.slice(0, max - 1).replace(/\s+\S*$/, '') + '…';
+  }
+  /* Il trailer: quello di TMDB se c'è, altrimenti una ricerca su YouTube. */
+  const trailerUrl = m => m.trailer || 'https://www.youtube.com/results?search_query='
+    + encodeURIComponent(`${m.title || ''} ${(m.release || '').slice(0, 4)} trailer ita`.trim());
+  /* Generi e trama breve, il contenuto standard delle card di Scopri e Per te. */
+  const genereTrama = m => {
+    const generi = (m.genres || []).slice(0, 3).join(' · ');
+    const trama = tramaBreve(m.plot || m.trama);
+    return (generi ? `<p class="st-generi">${esc(generi)}</p>` : '') + (trama ? `<p class="st-trama">${esc(trama)}</p>` : '');
+  };
+  const linkTrailer = m => `<a class="btn btn-ghost st-trailer" target="_blank" rel="noopener" href="${esc(trailerUrl(m))}" aria-label="Trailer di ${esc(m.title || '')}">▶</a>`;
   const poster   = (m, size = 'w500')    => m.posterLocale || img(m.poster, size);
   const backdrop = (m, size = 'w1280')   => img(m.backdrop, size);
   const profilo  = (path, size = 'w185') => img(path, size);
@@ -161,6 +188,6 @@ const F = (() => {
   const stellePercento = n => [0, 20, 40, 65, 82, 95][n] ?? 0;
 
   return { STELLE, stelleTesto, stelleGradimento, stellePercento, distanza, MESI, dataLunga, dataBreve, meseAnno, giorniA, attesa, countdown,
-           durata, soldi, poster, backdrop, profilo, iniziali, conArticolo, prevendita,
+           durata, soldi, poster, mediaVoti, tramaBreve, trailerUrl, genereTrama, linkTrailer, backdrop, profilo, iniziali, conArticolo, prevendita,
            esc, raggruppa, conteggio };
 })();

@@ -41,6 +41,7 @@ function avviaCineteca() {
       title:    (a, b) => a.title.localeCompare(b.title, 'it'),
       rating:   (a, b) => (b.tmdbRating || 0) - (a.tmdbRating || 0),
       rt:       (a, b) => (b.rtScore ?? -1) - (a.rtScore ?? -1),
+      voti:     (a, b) => (F.mediaVoti(b) ?? -1) - (F.mediaVoti(a) ?? -1),
       myRating: (a, b) => (b.user.myRating || 0) - (a.user.myRating || 0),
       pronto:   (a, b) => (b.user.pronto === true) - (a.user.pronto === true)
                        || (a.releaseDate?.getTime() ?? Infinity) - (b.releaseDate?.getTime() ?? Infinity),
@@ -59,6 +60,9 @@ function avviaCineteca() {
         }
         if (!a.release || !b.release) return Number(!!b.release) - Number(!!a.release);
       }
+      // Senza voti si finisce in fondo, in qualunque verso.
+      if (filtro.sort === 'voti' && (F.mediaVoti(a) == null) !== (F.mediaVoti(b) == null))
+        return Number(F.mediaVoti(a) == null) - Number(F.mediaVoti(b) == null);
       return criterio(a, b) * filtro.verso || ordini.added(a, b);
     });
     return films;
@@ -333,8 +337,10 @@ function avviaCineteca() {
     const cercando = filtro.q.trim().length > 0;
     const scopri = !cercando && filtro.status === 'scopri';
     Uscite.mostra(scopri || cercando, filtro.q.trim());
+    CercaTmdb.mostra(cercando ? filtro.q : '');
     Streaming.mostra(scopri);
     Swipe.invito(!cercando && filtro.status === 'casa');
+    Coppia.invito(!cercando && filtro.status === 'casa');
     $('#lista-titolo').textContent = cercando ? 'Risultati' : { cinema: 'Al cinema', scopri: 'Scopri', casa: 'Sul divano' }[filtro.status];
     $('#view-library').dataset.lista = cercando ? 'ricerca' : filtro.status;
     grid.hidden = scopri;
@@ -373,6 +379,7 @@ function avviaCineteca() {
     const aggiorna = filtro.q || selezione || servizio || status !== filtro.status;
     ordiniLista[filtro.status] = {sort:filtro.sort, verso:filtro.verso};
     Object.assign(filtro, ordiniLista[status] || ordiniLista.cinema);
+    if (![...$('#sort').options].some(o => o.value === filtro.sort)) filtro.sort = 'release';
     $('#sort').value = filtro.sort;
     syncVerso();
     servizio = '';
@@ -505,6 +512,7 @@ function avviaCineteca() {
     title:    ['A → Z', 'Z → A'],
     rating:   ['dai voti alti', 'dai voti bassi'],
     rt:       ['dai voti alti', 'dai voti bassi'],
+    voti:     ['dai voti alti', 'dai voti bassi'],
     myRating: ['dai voti alti', 'dai voti bassi'],
     runtime:  ['dai più lunghi', 'dai più corti'],
     added:    ['dalle ultime aggiunte', 'dalle prime aggiunte']
@@ -516,6 +524,7 @@ function avviaCineteca() {
     title:    ['A → Z', 'Z → A'],
     rating:   ['alti', 'bassi'],
     rt:       ['alti', 'bassi'],
+    voti:     ['alti', 'bassi'],
     myRating: ['alti', 'bassi'],
     runtime:  ['lunghi', 'corti'],
     added:    ['ultime', 'prime']

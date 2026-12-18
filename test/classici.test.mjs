@@ -1,0 +1,23 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { temi, tramaBreve, scheda } from '../tools/classici.mjs';
+
+test('temi dalle parole chiave', () => {
+  assert.deepEqual(temi([{ name: 'courtroom' }, { name: 'prison' }]), ['giudiziario', 'carcere']);
+  assert.deepEqual(temi([{ name: 'musical' }, { name: 'parody' }]), ['musical', 'demenziale']);
+  assert.deepEqual(temi([{ name: 'music' }]), []);
+  assert.deepEqual(temi(), []);
+});
+
+test('trama breve', () => {
+  assert.equal(tramaBreve(''), null);
+  assert.equal(tramaBreve('Breve.'), 'Breve.');
+  const lunga = 'Un avvocato di provincia accetta una causa impossibile contro un colosso chimico. ' + 'Poi '.repeat(80);
+  assert.equal(tramaBreve(lunga), 'Un avvocato di provincia accetta una causa impossibile contro un colosso chimico.');
+});
+
+test('la scheda porta trama e temi', () => {
+  const s = scheda({ id: 1, title: 'X', overview: 'Una storia.', keywords: { keywords: [{ name: 'based on true story' }] } }, 1);
+  assert.equal(s.trama, 'Una storia.');
+  assert.deepEqual(s.temi, ['storia vera']);
+});

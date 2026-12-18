@@ -49,7 +49,7 @@ const Streaming = (() => {
         || (b.f.popularity || 0) - (a.f.popularity || 0));
   }
 
-  function card({ f, miei, motivi }) {
+  function card({ f, miei }) {
     const quando = f.stimato ? 'Nel catalogo' : 'Arrivato ' + F.dataBreve(new Date(arrivo(f) + 'T12:00:00'));
     const servizi = (miei.length ? miei : f.servizi).slice(0, 3);
     return `<article class="st-card">
@@ -60,10 +60,11 @@ const Streaming = (() => {
       <small>${F.esc(quando)}${miei.length ? ' · nel tuo piano' : ''}</small>
       <h3>${F.esc(f.title)}${f.release ? ` <span>${f.release.slice(0, 4)}</span>` : ''}</h3>
       ${Swipe.critica(f)}
-      ${motivi[0] ? `<p class="st-motivo">${F.esc(motivi[0][0].toUpperCase() + motivi[0].slice(1))}</p>` : ''}
+      ${F.genereTrama(f)}
       <div class="st-azioni">
         <button class="btn btn-primary" data-st-aggiungi="${f.tmdbId}" data-lista="casa">+ Divano</button>
         <button class="btn btn-ghost" data-st-aggiungi="${f.tmdbId}" data-lista="visto" aria-label="Già visto">✓</button>
+        ${F.linkTrailer(f)}
         <button class="btn btn-ghost" data-st-salta="${f.tmdbId}" aria-label="Non mi interessa">✕</button>
       </div>
     </article>`;

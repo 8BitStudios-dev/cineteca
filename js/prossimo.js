@@ -5,12 +5,13 @@
    nelle tue sale, le novità negli abbonamenti e i recuperi dal
    mazzo dello swipe. Tutti passano dallo stesso profilo di gusto
    (Consiglia.perGusto), così un film in sala e uno su Netflix si
-   confrontano sugli stessi criteri. Al massimo quattro per
-   provenienza, perché la scelta resti varia.
+   confrontano sugli stessi criteri. Al massimo nove per
+   provenienza e venti in tutto,
+   perché la scelta resti varia.
    ══════════════════════════════════════════════════════════ */
 
 const Prossimo = (() => {
-  const QUANTI = 10, PER_FONTE = 4;
+  const QUANTI = 20, PER_FONTE = 9;
   let fonti = null;           // { sala, streaming, recuperi } dopo il caricamento
   let inCorso = null;
 
@@ -75,7 +76,7 @@ const Prossimo = (() => {
   }
 
   function card(x) {
-    const { f, fonte, motivi } = x;
+    const { f, fonte } = x;
     const lista = fonte === 'sala' ? 'cinema' : 'casa';
     const anno = (f.release || '').slice(0, 4);
     return `<article class="st-card">
@@ -86,10 +87,11 @@ const Prossimo = (() => {
       <small>${F.esc(etichetta(x))}</small>
       <h3>${F.esc(f.title)}${anno ? ` <span>${anno}</span>` : ''}</h3>
       ${Swipe.critica(f)}
-      ${motivi.length ? `<p class="st-motivo">${F.esc(motivi.slice(0, 2).join(', ').replace(/^./, c => c.toUpperCase()))}</p>` : ''}
+      ${F.genereTrama(f)}
       <div class="st-azioni">
         <button class="btn btn-primary" data-px-aggiungi="${f.tmdbId}" data-lista="${lista}">+ ${lista === 'cinema' ? 'Al cinema' : 'Divano'}</button>
         <button class="btn btn-ghost" data-px-aggiungi="${f.tmdbId}" data-lista="visto" aria-label="Già visto">✓</button>
+        ${F.linkTrailer(f)}
         <button class="btn btn-ghost" data-px-salta="${f.tmdbId}" aria-label="Non mi interessa">✕</button>
       </div>
     </article>`;
