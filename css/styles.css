@@ -1909,3 +1909,5 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
 .st-card .st-azioni { flex-wrap:wrap; }
 .st-card .st-azioni .btn-primary { flex:1 0 100%; white-space:nowrap; }
 .st-card .st-azioni .btn-ghost { flex:1; justify-content:center; min-width:0; padding:6px 0; }
+.cp-domanda .nota { margin:-4px 0 6px; }
+.cp-piede .btn-primary[disabled] { opacity:.45; }
