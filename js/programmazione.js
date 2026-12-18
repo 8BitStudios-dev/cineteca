@@ -4,6 +4,13 @@ const Programmazione = (() => {
     'notorious-gloria', 'citylife-anteo', 'ducale', 'ariosto', 'mexico',
     'anteo-palazzo', 'notorious-merlata', 'the-space-rozzano', 'uci-bicocca', 'notorious-sesto'
   ];
+  // Nomi brevi, nello stesso ordine di vicinanza a De Angeli.
+  const nomi = {
+    'notorious-gloria': 'Gloria', 'citylife-anteo': 'Anteo CityLife', 'ducale': 'Ducale',
+    'ariosto': 'Ariosto', 'mexico': 'Mexico', 'anteo-palazzo': 'Anteo Palazzo',
+    'notorious-merlata': 'Notorious Merlata', 'the-space-rozzano': 'The Space Rozzano',
+    'uci-bicocca': 'UCI Bicocca', 'notorious-sesto': 'Notorious Sesto'
+  };
   const calendario = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Rome' });
   const oggi = (adesso = new Date()) => calendario.format(adesso);
 
@@ -17,6 +24,7 @@ const Programmazione = (() => {
 
   function indicizza(dati, preferite = sale) {
     const finoAl = new Map();
+    const dove = new Map();
     for (const id of sale) {
       if (!preferite.includes(id)) continue;
       const film = dati?.sale?.[id];
@@ -24,13 +32,19 @@ const Programmazione = (() => {
       for (const voce of film) {
         if (typeof voce?.titolo !== 'string' || !dataValida(voce.finoAl)) continue;
         const titolo = chiave(voce.titolo);
-        if (titolo && voce.finoAl > (finoAl.get(titolo) || '')) finoAl.set(titolo, voce.finoAl);
+        if (!titolo) continue;
+        if (voce.finoAl > (finoAl.get(titolo) || '')) finoAl.set(titolo, voce.finoAl);
+        const elenco = dove.get(titolo) || [];
+        const gia = elenco.find(x => x.id === id);
+        if (gia) gia.finoAl = gia.finoAl > voce.finoAl ? gia.finoAl : voce.finoAl;
+        else elenco.push({ id, finoAl: voce.finoAl });
+        dove.set(titolo, elenco);
       }
     }
     // Il raccoglitore pubblica un cartellone giornaliero solo dopo aver
     // verificato le sale leggibili. La mezzanotte non è una verifica.
     const verifica = [...finoAl.values()].sort().at(-1);
-    return { finoAl, verifica };
+    return { finoAl, dove, verifica };
   }
 
   function stato(film, indice, giorno = oggi()) {
@@ -43,6 +57,19 @@ const Programmazione = (() => {
       if (inCartellone || (dataValida(film.release) && film.release > verifica)) return 'in-verifica';
     }
     return null;
+  }
+
+  /* Le sale dove il film è in cartellone oggi. Se il cartellone di oggi
+     non è ancora arrivato, quelle dell'ultima verifica. */
+  function saleDi(film, indice, giorno = oggi()) {
+    const { dove, verifica } = indice;
+    if (!dove) return [];
+    const soglia = verifica && verifica < giorno ? verifica : giorno;
+    const trovate = new Set();
+    for (const t of [film.title, film.originalTitle]) {
+      for (const x of dove.get(chiave(t)) || []) if (x.finoAl >= soglia) trovate.add(x.id);
+    }
+    return sale.filter(id => trovate.has(id)).map(id => nomi[id]);
   }
 
   function storia(dati, preferite = sale) {
@@ -77,5 +104,5 @@ const Programmazione = (() => {
     return null;
   }
 
-  return { sale, oggi, indicizza, stato, storia, avviso };
+  return { sale, nomi, oggi, indicizza, stato, saleDi, storia, avviso };
 })();
