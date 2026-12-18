@@ -26,7 +26,8 @@ const API = 'https://api.themoviedb.org/3';
 // Nome TMDB → nome mostrato dall'app (lo stesso usato in Divano e nel profilo).
 export const SERVIZI = {
   'Netflix': 'Netflix', 'Amazon Prime Video': 'Prime Video', 'Disney Plus': 'Disney+',
-  'Apple TV Plus': 'Apple TV', 'Apple TV+': 'Apple TV', 'Now TV': 'NOW', 'NOW': 'NOW',
+  // TMDB ha rinominato Apple TV+ in Apple TV: si accettano tutti i nomi.
+  'Apple TV Plus': 'Apple TV', 'Apple TV+': 'Apple TV', 'Apple TV': 'Apple TV', 'Now TV': 'NOW', 'NOW': 'NOW',
   'Sky Go': 'Sky Go', 'HBO Max': 'HBO Max', 'Max': 'HBO Max', 'Paramount Plus': 'Paramount+',
   'Paramount+': 'Paramount+', 'Timvision': 'Timvision', 'TimVision': 'Timvision'
 };

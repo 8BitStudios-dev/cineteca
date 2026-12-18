@@ -89,13 +89,11 @@ export function scheda(d, rango) {
     originalTitle: d.original_title,
     release: d.release_date || null,
     poster: d.poster_path || null,
-    backdrop: d.backdrop_path || null,
     runtime: d.runtime || null,
     director: regia[0] || null,
     genres: (d.genres || []).map(g => g.name),
     countries: (d.production_countries || []).map(c => PAESI[c.name] || c.name),
     castDetail: (d.credits?.cast || []).slice(0, 6).map(c => ({ name: c.name })),
-    plot: d.overview || null,
     tmdbRating: d.vote_average || null,
     tmdbVotes: d.vote_count || null
   };
@@ -154,8 +152,8 @@ async function main() {
     console.log(`OMDb: ${chiamate} schede aggiornate, ${Math.max(0, daFare.length - chiamate)} in coda`);
   } else console.warn('· OMDB_KEY assente: voti della critica non aggiornati');
 
-  // Il campo "voti" di versioni precedenti è confluito nella scheda.
-  for (const f of film) delete f.voti;
+  // Trama e sfondo non servono allo swipe e triplicavano il peso del file.
+  for (const f of film) { delete f.voti; delete f.plot; delete f.backdrop; }
   await writeFile(FILE, JSON.stringify({ aggiornato: new Date().toISOString(), film }) + '\n');
   console.log(`✅ data/classici.json · ${film.length} film · RT ${film.filter(f => f.rtScore != null).length}`);
 }
