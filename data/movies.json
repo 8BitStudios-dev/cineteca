@@ -66,8 +66,8 @@
           "poster": "/lZPvLUMYEPLTE2df1VW5FHTYC8N.jpg",
           "tipo": "simile",
           "anno": 2020,
-          "voto": 7.184,
-          "votanti": 2176
+          "voto": 7.185,
+          "votanti": 2177
         },
         {
           "tmdbId": 933131,
@@ -243,8 +243,8 @@
           "poster": "/ohisXa9ArEoV05ajLfX2T5D6NNF.jpg",
           "tipo": "simile",
           "anno": 2024,
-          "voto": 6.385,
-          "votanti": 282
+          "voto": 6.383,
+          "votanti": 283
         },
         {
           "tmdbId": 1232933,
@@ -397,8 +397,8 @@
       "releaseUS": "2026-08-14",
       "poster": "/3sBzqJcVjl4VKb9ULS569IIiUwu.jpg",
       "backdrop": "/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
-      "tmdbRating": 6.944,
-      "tmdbVotes": 2785,
+      "tmdbRating": 6.943,
+      "tmdbVotes": 2786,
       "popularity": 31.0231,
       "budget": 80000000,
       "revenue": 120363694,
@@ -464,8 +464,8 @@
           "poster": "/oEmubwIZivvNUpfVwTf6lHtpWNf.jpg",
           "tipo": "simile",
           "anno": 2026,
-          "voto": 6.335,
-          "votanti": 1703
+          "voto": 6.3,
+          "votanti": 1704
         },
         {
           "tmdbId": 10514,
@@ -624,17 +624,8 @@
           "poster": "/rvhorhAsUygOTVcsRmOlNf8O9QG.jpg",
           "tipo": "simile",
           "anno": 2020,
-          "voto": 7.104,
-          "votanti": 5700
-        },
-        {
-          "tmdbId": 10176,
-          "titolo": "La terra silenziosa",
-          "poster": "/1hIn5EuPhSRHhLef1PtiO9NUD3K.jpg",
-          "tipo": "simile",
-          "anno": 1985,
-          "voto": 6.7,
-          "votanti": 681
+          "voto": 7.103,
+          "votanti": 5701
         },
         {
           "tmdbId": 72190,
@@ -653,6 +644,15 @@
           "anno": 2015,
           "voto": 6.726,
           "votanti": 11431
+        },
+        {
+          "tmdbId": 63,
+          "titolo": "L'esercito delle 12 scimmie",
+          "poster": "/9WfkdEGHO8K0AF8ahbc34zMzM4e.jpg",
+          "tipo": "simile",
+          "anno": 1995,
+          "voto": 7.617,
+          "votanti": 9665
         }
       ],
       "castDetail": [
@@ -748,8 +748,8 @@
       "releaseUS": "2026-10-09",
       "poster": "/ir1esRZZk49yKaLAVQd2FgvLxLf.jpg",
       "backdrop": "/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg",
-      "tmdbRating": 6.588,
-      "tmdbVotes": 806,
+      "tmdbRating": 6.587,
+      "tmdbVotes": 808,
       "popularity": 32.5491,
       "budget": 18000000,
       "revenue": 123247123,
@@ -788,7 +788,7 @@
           "poster": "/AgwlVIZ5lzpXCErJFHtbh8SHE68.jpg",
           "tipo": "simile",
           "anno": 2025,
-          "voto": 7.313,
+          "voto": 7.3,
           "votanti": 2152
         },
         {
@@ -1100,7 +1100,7 @@
       "poster": "/D8rnntI88rgzWKDK2yuxm25HTQ.jpg",
       "backdrop": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
       "tmdbRating": 7.52,
-      "tmdbVotes": 2982,
+      "tmdbVotes": 2988,
       "popularity": 67.9587,
       "budget": 75000000,
       "revenue": 422730681,
@@ -1121,7 +1121,7 @@
           "poster": "/2K7i0giaTxMu8D8h6QtD6F2AxQT.jpg",
           "tipo": "simile",
           "anno": 2002,
-          "voto": 7.2,
+          "voto": 7.241,
           "votanti": 9206
         },
         {
@@ -1130,7 +1130,7 @@
           "poster": "/uaNxsWuNFDjfqrR37Cm0JGkM22o.jpg",
           "tipo": "simile",
           "anno": 2015,
-          "voto": 6.726,
+          "voto": 6.7,
           "votanti": 11431
         },
         {
@@ -1143,15 +1143,6 @@
           "votanti": 7418
         },
         {
-          "tmdbId": 106845,
-          "titolo": "Re-Kill",
-          "poster": "/iPunx6eRmwxCDuDGB0N0o1jqADP.jpg",
-          "tipo": "simile",
-          "anno": 2015,
-          "voto": 5.933,
-          "votanti": 181
-        },
-        {
           "tmdbId": 9599,
           "titolo": "Blob - Il fluido che uccide",
           "poster": "/9KiRie0Nqw1C3y9tj0Nqij6K0dz.jpg",
@@ -1159,6 +1150,15 @@
           "anno": 1988,
           "voto": 6.874,
           "votanti": 1170
+        },
+        {
+          "tmdbId": 106845,
+          "titolo": "Re-Kill",
+          "poster": "/iPunx6eRmwxCDuDGB0N0o1jqADP.jpg",
+          "tipo": "simile",
+          "anno": 2015,
+          "voto": 5.933,
+          "votanti": 181
         },
         {
           "tmdbId": 338676,
@@ -1331,8 +1331,8 @@
           "poster": "/ir1esRZZk49yKaLAVQd2FgvLxLf.jpg",
           "tipo": "simile",
           "anno": 2026,
-          "voto": 6.588,
-          "votanti": 806
+          "voto": 6.587,
+          "votanti": 808
         },
         {
           "tmdbId": 406563,
@@ -1484,7 +1484,7 @@
           "tipo": "simile",
           "anno": 2024,
           "voto": 7.533,
-          "votanti": 7270
+          "votanti": 7271
         },
         {
           "tmdbId": 16866,
@@ -1501,7 +1501,7 @@
           "poster": "/rz0mY56JHqDHYLkaFV9m5bk4gwZ.jpg",
           "tipo": "simile",
           "anno": 2022,
-          "voto": 6.8,
+          "voto": 6.838,
           "votanti": 4055
         },
         {
@@ -1575,7 +1575,7 @@
         {
           "name": "Young Dylan",
           "character": "Bryce (voice)",
-          "profile": "/1fA7kz4BuFiRDGM9rrPj9Hvc7pK.jpg"
+          "profile": "/w2BSY2dcXbq3lUCqBOsZZMGoR8U.jpg"
         },
         {
           "name": "Jake T. Getman",
@@ -1649,7 +1649,7 @@
       "poster": "/mVkg1k4Iun40ZFiBQPFAxJHRZBu.jpg",
       "backdrop": "/xg27NrXi7VXCGUr7MG75UqLl6Vg.jpg",
       "tmdbRating": 7.533,
-      "tmdbVotes": 7270,
+      "tmdbVotes": 7271,
       "popularity": 25.5403,
       "budget": 200000000,
       "revenue": 1698863816,
@@ -1670,7 +1670,7 @@
           "poster": "/kFxz2c6cmINliKSLoUm4r6m0B2B.jpg",
           "tipo": "simile",
           "anno": 2025,
-          "voto": 6.9,
+          "voto": 6.911,
           "votanti": 1221
         },
         {
@@ -1688,8 +1688,8 @@
           "poster": "/v8xkTiSL2q680uCFuhc50mSea7q.jpg",
           "tipo": "simile",
           "anno": 2022,
-          "voto": 8.218,
-          "votanti": 9483
+          "voto": 8.217,
+          "votanti": 9484
         },
         {
           "tmdbId": 404368,
@@ -1697,7 +1697,7 @@
           "poster": "/sXg8zDP7nBlsZcUfJgvm5eKQd7F.jpg",
           "tipo": "simile",
           "anno": 2018,
-          "voto": 7.1,
+          "voto": 7.14,
           "votanti": 8454
         },
         {
@@ -2205,8 +2205,8 @@
       "releaseUS": "2026-09-09",
       "poster": "/fbFxZSSw2kQoAkyXosVoOyBX0Z4.jpg",
       "backdrop": "/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
-      "tmdbRating": 7.1,
-      "tmdbVotes": 1060,
+      "tmdbRating": 7.099,
+      "tmdbVotes": 1061,
       "popularity": 46.3229,
       "budget": 46000000,
       "revenue": 54191664,
@@ -2219,7 +2219,7 @@
           "tipo": "simile",
           "anno": 2024,
           "voto": 6.655,
-          "votanti": 4752
+          "votanti": 4753
         },
         {
           "tmdbId": 1051896,
@@ -2246,7 +2246,7 @@
           "tipo": "simile",
           "anno": 2022,
           "voto": 7.637,
-          "votanti": 8202
+          "votanti": 8203
         },
         {
           "tmdbId": 1738,
@@ -2392,8 +2392,8 @@
       "releaseUS": "2025-10-17",
       "poster": "/73Lhoexx9xTjTBVsb5UUqqOzmH3.jpg",
       "backdrop": "/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
-      "tmdbRating": 7.6,
-      "tmdbVotes": 4203,
+      "tmdbRating": 7.587,
+      "tmdbVotes": 4204,
       "popularity": 18.416,
       "budget": 120000000,
       "revenue": 480678,
@@ -2423,8 +2423,8 @@
           "poster": "/yqQpiA2p5hgPaMW4dt44jZnNDGf.jpg",
           "tipo": "simile",
           "anno": 2013,
-          "voto": 6.287,
-          "votanti": 1028
+          "voto": 6.286,
+          "votanti": 1029
         },
         {
           "tmdbId": 203912,
@@ -2577,7 +2577,7 @@
       "releaseUS": "2025-08-08",
       "poster": "/xoeSn325CFQLt1WC9jSBBTsvPWR.jpg",
       "backdrop": "/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg",
-      "tmdbRating": 7.245,
+      "tmdbRating": 7.2,
       "tmdbVotes": 4488,
       "popularity": 19.5,
       "budget": 38000000,
@@ -2764,8 +2764,8 @@
       "releaseUS": "2026-05-29",
       "poster": "/MIINS3Q31PEYGM7d3mwJE5mV4L.jpg",
       "backdrop": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
-      "tmdbRating": 7,
-      "tmdbVotes": 4342,
+      "tmdbRating": 6.975,
+      "tmdbVotes": 4343,
       "popularity": 28.5997,
       "budget": 10000000,
       "revenue": 400383733,
@@ -2805,7 +2805,7 @@
           "tipo": "simile",
           "anno": 2022,
           "voto": 6.888,
-          "votanti": 3802
+          "votanti": 3803
         },
         {
           "tmdbId": 1422011,
@@ -2817,6 +2817,15 @@
           "votanti": 149
         },
         {
+          "tmdbId": 23827,
+          "titolo": "Paranormal Activity",
+          "poster": "/joyPBoGGy7BUTdm8684vTPTCIJa.jpg",
+          "tipo": "simile",
+          "anno": 2009,
+          "voto": 6.061,
+          "votanti": 5708
+        },
+        {
           "tmdbId": 1330443,
           "titolo": "Strange Harvest",
           "poster": "/fYe0FNJNy0EIb8q4JUMLbbSmCth.jpg",
@@ -2824,15 +2833,6 @@
           "anno": 2025,
           "voto": 6.536,
           "votanti": 112
-        },
-        {
-          "tmdbId": 23827,
-          "titolo": "Paranormal Activity",
-          "poster": "/joyPBoGGy7BUTdm8684vTPTCIJa.jpg",
-          "tipo": "simile",
-          "anno": 2009,
-          "voto": 6.06,
-          "votanti": 5707
         },
         {
           "tmdbId": 345911,
@@ -3140,8 +3140,8 @@
       "releaseUS": "2026-06-19",
       "poster": "/i7eQGriXCmNpScSVzepNHn9nMPM.jpg",
       "backdrop": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
-      "tmdbRating": 8.2,
-      "tmdbVotes": 3028,
+      "tmdbRating": 8.205,
+      "tmdbVotes": 3030,
       "popularity": 31.8681,
       "budget": 250000000,
       "revenue": 1148032461,
@@ -3163,7 +3163,7 @@
           "tipo": "simile",
           "anno": 1995,
           "voto": 7.991,
-          "votanti": 21002
+          "votanti": 21003
         },
         {
           "tmdbId": 499088,
@@ -3199,7 +3199,7 @@
           "tipo": "simile",
           "anno": 1999,
           "voto": 7.626,
-          "votanti": 15712
+          "votanti": 15714
         },
         {
           "tmdbId": 1226863,
@@ -3327,7 +3327,7 @@
       "releaseUS": "2025-06-20",
       "poster": "/brgcJ6O5gC4k5kRuAClb72v0Fjk.jpg",
       "backdrop": "/2rIPm9RsSwlr3Zpf9uYY266pH1Q.jpg",
-      "tmdbRating": 6.594,
+      "tmdbRating": 6.6,
       "tmdbVotes": 3247,
       "popularity": 13.7955,
       "budget": 60000000,
@@ -3557,7 +3557,7 @@
           "tipo": "simile",
           "anno": 2013,
           "voto": 6.293,
-          "votanti": 2561
+          "votanti": 2562
         },
         {
           "tmdbId": 30618,
@@ -3702,8 +3702,8 @@
       "releaseUS": "2026-10-16",
       "poster": "/uKMRx1OQfzwTKtn8Wm4uIizxBzG.jpg",
       "backdrop": "/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
-      "tmdbRating": 6.543,
-      "tmdbVotes": 707,
+      "tmdbRating": 6.542,
+      "tmdbVotes": 709,
       "popularity": 51.4988,
       "budget": 82000000,
       "revenue": 102586573,
@@ -3742,7 +3742,7 @@
           "poster": "/yz7XPCgIdOOGYZG0M9BigwXg3sh.jpg",
           "tipo": "simile",
           "anno": 2016,
-          "voto": 6.155,
+          "voto": 6.2,
           "votanti": 771
         },
         {
@@ -3751,7 +3751,7 @@
           "poster": "/dKCpOcAFtuPjnzDXwjLfxEYLsKT.jpg",
           "tipo": "simile",
           "anno": 2017,
-          "voto": 6.1,
+          "voto": 6.061,
           "votanti": 14207
         },
         {
@@ -3769,7 +3769,7 @@
           "poster": "/zkTYffo4PeN759mJchu2JpXY97I.jpg",
           "tipo": "simile",
           "anno": 2018,
-          "voto": 7.6,
+          "voto": 7.581,
           "votanti": 17768
         },
         {
@@ -3902,7 +3902,7 @@
           "tipo": "simile",
           "anno": 2022,
           "voto": 6.673,
-          "votanti": 4162
+          "votanti": 4163
         },
         {
           "tmdbId": 934433,
@@ -3910,8 +3910,8 @@
           "poster": "/iz0rgk4HReWQvSdRkYdchmrHmm5.jpg",
           "tipo": "simile",
           "anno": 2023,
-          "voto": 6.903,
-          "votanti": 3470
+          "voto": 6.902,
+          "votanti": 3471
         },
         {
           "tmdbId": 41446,
@@ -3920,7 +3920,7 @@
           "tipo": "simile",
           "anno": 2011,
           "voto": 6.482,
-          "votanti": 4428
+          "votanti": 4430
         },
         {
           "tmdbId": 4233,
@@ -3929,7 +3929,7 @@
           "tipo": "simile",
           "anno": 1997,
           "voto": 6.514,
-          "votanti": 5061
+          "votanti": 5062
         },
         {
           "tmdbId": 4234,
@@ -3938,7 +3938,7 @@
           "tipo": "simile",
           "anno": 2000,
           "voto": 6.006,
-          "votanti": 4308
+          "votanti": 4309
         },
         {
           "tmdbId": 37936,
@@ -3956,7 +3956,7 @@
           "tipo": "simile",
           "anno": 1996,
           "voto": 7.441,
-          "votanti": 8501
+          "votanti": 8502
         },
         {
           "tmdbId": 381034,
@@ -4074,8 +4074,8 @@
       "releaseUS": "2026-12-18",
       "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
       "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "tmdbRating": 7.244,
-      "tmdbVotes": 221,
+      "tmdbRating": 7.2,
+      "tmdbVotes": 240,
       "popularity": 384.7677,
       "budget": 200000000,
       "revenue": null,
@@ -4088,7 +4088,7 @@
           "tipo": "simile",
           "anno": 2024,
           "voto": 8.143,
-          "votanti": 9321
+          "votanti": 9331
         },
         {
           "tmdbId": 188927,
@@ -4097,7 +4097,7 @@
           "tipo": "simile",
           "anno": 2016,
           "voto": 6.79,
-          "votanti": 7437
+          "votanti": 7438
         },
         {
           "tmdbId": 934632,
@@ -4124,7 +4124,7 @@
           "tipo": "simile",
           "anno": 2019,
           "voto": 6.229,
-          "votanti": 11458
+          "votanti": 11459
         },
         {
           "tmdbId": 438631,
@@ -4133,7 +4133,7 @@
           "tipo": "simile",
           "anno": 2021,
           "voto": 7.788,
-          "votanti": 16316
+          "votanti": 16323
         },
         {
           "tmdbId": 330459,
@@ -4158,7 +4158,7 @@
         {
           "name": "Timothée Chalamet",
           "character": "Paul Atreides",
-          "profile": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+          "profile": "/qCAkCMPFFi54o2wJLR4VSFebsuI.jpg"
         },
         {
           "name": "Zendaya",
@@ -4260,7 +4260,7 @@
       "releaseUS": "2026-01-30",
       "poster": "/2edNFsucd6n8EMOi7dvVhDw0g4A.jpg",
       "backdrop": "/bpp58yHuQmpt6xwggI63mVRw7po.jpg",
-      "tmdbRating": 6.987,
+      "tmdbRating": 7,
       "tmdbVotes": 2612,
       "popularity": 13.04,
       "budget": 40000000,
@@ -4273,8 +4273,8 @@
           "poster": "/nPloh09MwNVXm6k0sXuTZrPcmye.jpg",
           "tipo": "simile",
           "anno": 2020,
-          "voto": 6.66,
-          "votanti": 3957
+          "voto": 6.661,
+          "votanti": 3958
         },
         {
           "tmdbId": 1127384,
@@ -4291,8 +4291,8 @@
           "poster": "/ohisXa9ArEoV05ajLfX2T5D6NNF.jpg",
           "tipo": "simile",
           "anno": 2024,
-          "voto": 6.385,
-          "votanti": 282
+          "voto": 6.383,
+          "votanti": 283
         },
         {
           "tmdbId": 1292695,
@@ -4300,7 +4300,7 @@
           "poster": "/jCe5etBmMuTf2TXgYvv0EDUj4BZ.jpg",
           "tipo": "simile",
           "anno": 2026,
-          "voto": 6.861,
+          "voto": 6.9,
           "votanti": 1286
         },
         {
@@ -4327,8 +4327,8 @@
           "poster": "/nhtC3xgsZMkotrPMzOHotUyHw6l.jpg",
           "tipo": "simile",
           "anno": 2025,
-          "voto": 7.3,
-          "votanti": 2744
+          "voto": 7.301,
+          "votanti": 2745
         },
         {
           "tmdbId": 53459,
@@ -4453,24 +4453,6 @@
       "tagline": "Felicità su misura per te!",
       "scoperte": [
         {
-          "tmdbId": 1214469,
-          "titolo": "Ghostlight",
-          "poster": "/aqSuuJdNYmx1Gsd0J8lqfzMADfE.jpg",
-          "tipo": "simile",
-          "anno": 2024,
-          "voto": 7.144,
-          "votanti": 125
-        },
-        {
-          "tmdbId": 595900,
-          "titolo": "Family Romance, LLC",
-          "poster": "/igtALo7638WulIIdBSQetdjFGWN.jpg",
-          "tipo": "simile",
-          "anno": 2019,
-          "voto": 6.2,
-          "votanti": 78
-        },
-        {
           "tmdbId": 652962,
           "titolo": "Fratellastri in viaggio",
           "poster": "/nBNujMRjsOx20XrvccMJHXUER8n.jpg",
@@ -4485,17 +4467,17 @@
           "poster": "/gIA9GE5ewJwxqJgAy8Sr6CcbHbn.jpg",
           "tipo": "simile",
           "anno": 2017,
-          "voto": 7.094,
-          "votanti": 3940
+          "voto": 7.093,
+          "votanti": 3941
         },
         {
-          "tmdbId": 9583,
-          "titolo": "I sublimi segreti delle Ya-Ya Sisters",
-          "poster": "/zZvA8oFTaxQvgLNfO5XEMRCrE6W.jpg",
+          "tmdbId": 595900,
+          "titolo": "Family Romance, LLC",
+          "poster": "/igtALo7638WulIIdBSQetdjFGWN.jpg",
           "tipo": "simile",
-          "anno": 2002,
-          "voto": 6.056,
-          "votanti": 269
+          "anno": 2019,
+          "voto": 6.2,
+          "votanti": 78
         },
         {
           "tmdbId": 10098,
@@ -4507,15 +4489,6 @@
           "votanti": 2517
         },
         {
-          "tmdbId": 50531,
-          "titolo": "Chiedimi se sono felice",
-          "poster": "/7DtDnWwmZAI3dYUKNPsRy24SxV3.jpg",
-          "tipo": "simile",
-          "anno": 2000,
-          "voto": 7.646,
-          "votanti": 1761
-        },
-        {
           "tmdbId": 422,
           "titolo": "8½",
           "poster": "/ja0uRnwFwnVFJlNMYL10orpjWtq.jpg",
@@ -4523,6 +4496,33 @@
           "anno": 1963,
           "voto": 8.073,
           "votanti": 2652
+        },
+        {
+          "tmdbId": 1013154,
+          "titolo": "Scomode verità",
+          "poster": "/ney2nrB5nqrnwcXLJEsuFQW2ewW.jpg",
+          "tipo": "simile",
+          "anno": 2024,
+          "voto": 6.5,
+          "votanti": 182
+        },
+        {
+          "tmdbId": 3877,
+          "titolo": "Noi due sconosciuti",
+          "poster": "/tTMj7mshcRhjekIzPMmkP8lw0f5.jpg",
+          "tipo": "simile",
+          "anno": 2007,
+          "voto": 6.624,
+          "votanti": 412
+        },
+        {
+          "tmdbId": 12548,
+          "titolo": "I vitelloni",
+          "poster": "/kl2KAv0WGJjRAZeiMLHqNtsG9AC.jpg",
+          "tipo": "simile",
+          "anno": 1953,
+          "voto": 7.646,
+          "votanti": 766
         }
       ],
       "castDetail": [
@@ -4630,7 +4630,7 @@
       "poster": "/9Mnn4EjYs3vaQNW7ja717fLAntX.jpg",
       "backdrop": "/o0jkkpcN81QqSl8DMLScBCXyUH9.jpg",
       "tmdbRating": 7.517,
-      "tmdbVotes": 2041,
+      "tmdbVotes": 2042,
       "popularity": 15.6856,
       "budget": 20000000,
       "revenue": 71491178,
@@ -4669,7 +4669,7 @@
           "poster": "/AgwlVIZ5lzpXCErJFHtbh8SHE68.jpg",
           "tipo": "simile",
           "anno": 2025,
-          "voto": 7.313,
+          "voto": 7.3,
           "votanti": 2152
         },
         {
@@ -4831,8 +4831,8 @@
           "poster": "/hjVIpMS8gOEaLB87kpgEOqdDCrk.jpg",
           "tipo": "simile",
           "anno": 2022,
-          "voto": 7.029,
-          "votanti": 340
+          "voto": 7.038,
+          "votanti": 341
         },
         {
           "tmdbId": 567811,
@@ -4967,7 +4967,7 @@
       "title": "Super Mario Galaxy - Il film",
       "originalTitle": null,
       "release": "2026-04-01",
-      "director": "Michael Jelenic",
+      "director": "Aaron Horvath",
       "genres": [
         "Famiglia",
         "Commedia",
@@ -5021,7 +5021,7 @@
           "tipo": "simile",
           "anno": 2024,
           "voto": 7.973,
-          "votanti": 1892
+          "votanti": 1893
         },
         {
           "tmdbId": 177572,
@@ -5030,7 +5030,7 @@
           "tipo": "simile",
           "anno": 2014,
           "voto": 7.724,
-          "votanti": 17235
+          "votanti": 17236
         },
         {
           "tmdbId": 295693,
@@ -5065,8 +5065,8 @@
           "poster": "/kFxz2c6cmINliKSLoUm4r6m0B2B.jpg",
           "tipo": "simile",
           "anno": 2025,
-          "voto": 6.9,
-          "votanti": 1221
+          "voto": 6.91,
+          "votanti": 1222
         },
         {
           "tmdbId": 1084244,
@@ -5074,8 +5074,8 @@
           "poster": "/i7eQGriXCmNpScSVzepNHn9nMPM.jpg",
           "tipo": "simile",
           "anno": 2026,
-          "voto": 8.2,
-          "votanti": 3028
+          "voto": 8.205,
+          "votanti": 3030
         },
         {
           "tmdbId": 57800,
@@ -5083,8 +5083,8 @@
           "poster": "/mN4DCjlHaxRjq1se1t5nK0gxTs9.jpg",
           "tipo": "simile",
           "anno": 2012,
-          "voto": 6.397,
-          "votanti": 8441
+          "voto": 6.398,
+          "votanti": 8444
         }
       ],
       "castDetail": [
@@ -5192,7 +5192,7 @@
       "releaseUS": "2025-12-05",
       "poster": "/8DPTPGLR86L52LkDWEDR9sYOXdb.jpg",
       "backdrop": "/laWV5ohHOxYnCkvrJcZf6IDOIDO.jpg",
-      "tmdbRating": 6.539,
+      "tmdbRating": 6.5,
       "tmdbVotes": 1292,
       "popularity": 11.2153,
       "budget": 36000000,
@@ -5410,7 +5410,7 @@
           "tipo": "simile",
           "anno": 1993,
           "voto": 7.979,
-          "votanti": 18794
+          "votanti": 18796
         },
         {
           "tmdbId": 135397,
@@ -5462,7 +5462,7 @@
         {
           "name": "Scarlett Johansson",
           "character": "Zora Bennett",
-          "profile": "/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg"
+          "profile": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
         },
         {
           "name": "Mahershala Ali",
@@ -5566,7 +5566,7 @@
       "poster": "/zhNy3atrXo4DOwmbWbWJx1qy9Wh.jpg",
       "backdrop": "/gIClklFGYBe0uiOoiP2vtocJbss.jpg",
       "tmdbRating": 7.05,
-      "tmdbVotes": 1879,
+      "tmdbVotes": 1880,
       "popularity": 10.2062,
       "budget": 60000000,
       "revenue": 54708061,
@@ -5578,8 +5578,8 @@
           "poster": "/cPjreWNgAdhGFN8rfNb6KIzpmjj.jpg",
           "tipo": "simile",
           "anno": 2011,
-          "voto": 7.312,
-          "votanti": 9689
+          "voto": 7.3,
+          "votanti": 9690
         },
         {
           "tmdbId": 10559,
@@ -5606,7 +5606,7 @@
           "tipo": "simile",
           "anno": 2008,
           "voto": 6.525,
-          "votanti": 3336
+          "votanti": 3337
         },
         {
           "tmdbId": 180,
@@ -5614,8 +5614,8 @@
           "poster": "/8EUnGlnPlleaNHt5dLGPK5GubQT.jpg",
           "tipo": "simile",
           "anno": 2002,
-          "voto": 7.4,
-          "votanti": 10254
+          "voto": 7.363,
+          "votanti": 10255
         },
         {
           "tmdbId": 1090,
@@ -5624,7 +5624,7 @@
           "tipo": "simile",
           "anno": 1999,
           "voto": 7.088,
-          "votanti": 1686
+          "votanti": 1687
         },
         {
           "tmdbId": 458005,
@@ -5632,8 +5632,8 @@
           "poster": "/hagf4LA3FRD2o1wI3LhNzl0t5vo.jpg",
           "tipo": "simile",
           "anno": 2018,
-          "voto": 5.861,
-          "votanti": 465
+          "voto": 5.862,
+          "votanti": 466
         },
         {
           "tmdbId": 1275779,
@@ -5641,8 +5641,8 @@
           "poster": "/2HfLCkrCc7mnT15lp8tfZag1a9L.jpg",
           "tipo": "simile",
           "anno": 2026,
-          "voto": 7.4,
-          "votanti": 4217
+          "voto": 7.382,
+          "votanti": 4221
         }
       ],
       "castDetail": [
@@ -5749,8 +5749,8 @@
       "releaseUS": "2026-10-16",
       "poster": "/ueFKNQKknBRb8tIl8V28FBI6U7V.jpg",
       "backdrop": "/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
-      "tmdbRating": 7.202,
-      "tmdbVotes": 522,
+      "tmdbRating": 7.207,
+      "tmdbVotes": 524,
       "popularity": 34.9819,
       "budget": 60000000,
       "revenue": 39251917,
@@ -5947,7 +5947,7 @@
           "tipo": "simile",
           "anno": 2000,
           "voto": 6.386,
-          "votanti": 8452
+          "votanti": 8453
         },
         {
           "tmdbId": 4248,
@@ -6118,8 +6118,8 @@
       "releaseUS": "2026-06-12",
       "poster": "/2HfLCkrCc7mnT15lp8tfZag1a9L.jpg",
       "backdrop": "/1e0KDRYKRPHiVNj8yQKYuU2jVyQ.jpg",
-      "tmdbRating": 7.4,
-      "tmdbVotes": 4217,
+      "tmdbRating": 7.382,
+      "tmdbVotes": 4221,
       "popularity": 28.5717,
       "budget": 115000000,
       "revenue": 244633645,
@@ -6131,7 +6131,7 @@
           "poster": "/reQUXXUd0WeoIJiSvYjlGLRGpXR.jpg",
           "tipo": "simile",
           "anno": 2005,
-          "voto": 6.6,
+          "voto": 6.583,
           "votanti": 9829
         },
         {
@@ -6149,8 +6149,8 @@
           "poster": "/dkD7mG3OISe0XYhEDoVjq1gLmsv.jpg",
           "tipo": "simile",
           "anno": 1975,
-          "voto": 7.26,
-          "votanti": 1466
+          "voto": 7.259,
+          "votanti": 1467
         },
         {
           "tmdbId": 15613,
@@ -6168,7 +6168,7 @@
           "tipo": "simile",
           "anno": 2026,
           "voto": 7.05,
-          "votanti": 1879
+          "votanti": 1880
         },
         {
           "tmdbId": 22824,
@@ -6303,8 +6303,8 @@
       "releaseUS": "2026-10-09",
       "poster": "/NXcOzUQ6McShl4aS53CTqhCtiW.jpg",
       "backdrop": "/ycqTwRV7jUxjMospXxKTVS74nft.jpg",
-      "tmdbRating": 6.716,
-      "tmdbVotes": 313,
+      "tmdbRating": 6.717,
+      "tmdbVotes": 314,
       "popularity": 17.589,
       "budget": 30000000,
       "revenue": 18308145,
@@ -6329,6 +6329,15 @@
           "votanti": 2235
         },
         {
+          "tmdbId": 1088166,
+          "titolo": "Relay: Informazioni pericolose",
+          "poster": "/4gkRKQC5oTUHsPFS4i1fJBsC6ae.jpg",
+          "tipo": "simile",
+          "anno": 2025,
+          "voto": 7.032,
+          "votanti": 601
+        },
+        {
           "tmdbId": 46948,
           "titolo": "Power - Potere",
           "poster": "/6sj8HFCODqHah4DTCWs8uPp4IyL.jpg",
@@ -6344,16 +6353,7 @@
           "tipo": "simile",
           "anno": 2007,
           "voto": 6.8,
-          "votanti": 2148
-        },
-        {
-          "tmdbId": 162903,
-          "titolo": "Il quinto potere",
-          "poster": "/atb5Fag4bF0WMW3oGbi00Vo6Q6B.jpg",
-          "tipo": "simile",
-          "anno": 2013,
-          "voto": 6,
-          "votanti": 1159
+          "votanti": 2149
         },
         {
           "tmdbId": 522212,
@@ -6488,8 +6488,8 @@
       "releaseUS": "2026-10-02",
       "poster": "/cLMNbCkgzn1qlmox7FyQBgXwL4D.jpg",
       "backdrop": "/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
-      "tmdbRating": 6.945,
-      "tmdbVotes": 878,
+      "tmdbRating": 6.941,
+      "tmdbVotes": 880,
       "popularity": 27.4934,
       "budget": 40000000,
       "revenue": 181658932,
@@ -6510,8 +6510,8 @@
           "poster": "/yuHljnboDlqUREqE25bcuKNOZrM.jpg",
           "tipo": "simile",
           "anno": 2016,
-          "voto": 6.376,
-          "votanti": 503
+          "voto": 6.375,
+          "votanti": 504
         },
         {
           "tmdbId": 31652,
@@ -6521,15 +6521,6 @@
           "anno": 1985,
           "voto": 6.2,
           "votanti": 123
-        },
-        {
-          "tmdbId": 42676,
-          "titolo": "Giornata nera per l'ariete",
-          "poster": "/t6POj26gdiTohTuGSenF4ULUtS.jpg",
-          "tipo": "simile",
-          "anno": 1971,
-          "voto": 6.556,
-          "votanti": 81
         },
         {
           "tmdbId": 44026,
@@ -6550,6 +6541,15 @@
           "votanti": 547
         },
         {
+          "tmdbId": 42676,
+          "titolo": "Giornata nera per l'ariete",
+          "poster": "/t6POj26gdiTohTuGSenF4ULUtS.jpg",
+          "tipo": "simile",
+          "anno": 1971,
+          "voto": 6.556,
+          "votanti": 81
+        },
+        {
           "tmdbId": 1043565,
           "titolo": "Mindcage - Mente criminale",
           "poster": "/bZWlihGHWYSqXTL0qEvrQnkFgEC.jpg",
@@ -6565,7 +6565,7 @@
           "tipo": "simile",
           "anno": 2007,
           "voto": 6.095,
-          "votanti": 1006
+          "votanti": 1007
         }
       ],
       "castDetail": [
@@ -6694,7 +6694,7 @@
           "poster": "/49uIBJqG4ugL7KC2yBhz0nCLeHG.jpg",
           "tipo": "simile",
           "anno": 1973,
-          "voto": 7.7,
+          "voto": 7.749,
           "votanti": 9135
         },
         {
@@ -6712,8 +6712,8 @@
           "poster": "/5xgxxmLivJXL8aF0HdZfpx8aAIo.jpg",
           "tipo": "simile",
           "anno": 2026,
-          "voto": 6.621,
-          "votanti": 290
+          "voto": 6.632,
+          "votanti": 291
         },
         {
           "tmdbId": 532408,
@@ -6721,8 +6721,8 @@
           "poster": "/8wsCjIUXuciEfQegPS0esAuFveE.jpg",
           "tipo": "simile",
           "anno": 2023,
-          "voto": 6.4,
-          "votanti": 1243
+          "voto": 6.369,
+          "votanti": 1244
         },
         {
           "tmdbId": 40364,
@@ -6740,7 +6740,7 @@
           "tipo": "simile",
           "anno": 2021,
           "voto": 7.314,
-          "votanti": 6855
+          "votanti": 6856
         },
         {
           "tmdbId": 18196,
@@ -6756,7 +6756,7 @@
         {
           "name": "Scarlett Johansson",
           "character": "Det. Julie Miller",
-          "profile": "/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg"
+          "profile": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
         },
         {
           "name": "Sasha Calle",
@@ -6859,7 +6859,7 @@
       "releaseUS": "2026-11-20",
       "poster": "/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg",
       "backdrop": "/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
-      "tmdbRating": 7.579,
+      "tmdbRating": 7.578,
       "tmdbVotes": 764,
       "popularity": 143.6439,
       "budget": 150000000,
@@ -6908,8 +6908,8 @@
           "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
           "tipo": "simile",
           "anno": 2026,
-          "voto": 6.759,
-          "votanti": 407
+          "voto": 6.743,
+          "votanti": 473
         },
         {
           "tmdbId": 262504,
@@ -7045,7 +7045,7 @@
       "poster": "/6rvfeLdpAz5KsvHi7RtFSQCdk2q.jpg",
       "backdrop": "/dRoFlUbH1l51ACmx5oPCI3jfvZq.jpg",
       "tmdbRating": 6.989,
-      "tmdbVotes": 2657,
+      "tmdbVotes": 2659,
       "popularity": 14.9322,
       "budget": 100000000,
       "revenue": 691379651,
@@ -7058,7 +7058,7 @@
           "tipo": "simile",
           "anno": 2006,
           "voto": 7.429,
-          "votanti": 14556
+          "votanti": 14557
         },
         {
           "tmdbId": 1299046,
@@ -7076,7 +7076,7 @@
           "tipo": "simile",
           "anno": 2021,
           "voto": 7.954,
-          "votanti": 10522
+          "votanti": 10523
         },
         {
           "tmdbId": 19662,
@@ -7088,22 +7088,22 @@
           "votanti": 53
         },
         {
-          "tmdbId": 36334,
-          "titolo": "L'ultima minaccia",
-          "poster": "/5kwXZxRD3uTTrwgNortuzyLVLEh.jpg",
+          "tmdbId": 483411,
+          "titolo": "Ladies in Black",
+          "poster": "/sIC0Y0dGLnxbdCksftZ38FZ2c61.jpg",
           "tipo": "simile",
-          "anno": 1952,
-          "voto": 6.929,
-          "votanti": 84
+          "anno": 2018,
+          "voto": 6.711,
+          "votanti": 213
         },
         {
-          "tmdbId": 20003,
-          "titolo": "Amaro destino",
-          "poster": "/4uYR8KBmNXW8XitLkklwP9D1fUA.jpg",
+          "tmdbId": 19119,
+          "titolo": "I trafficanti della notte",
+          "poster": "/7PpZmP3nB8FlZLgsU1718xCgG2g.jpg",
           "tipo": "simile",
-          "anno": 1949,
-          "voto": 7.011,
-          "votanti": 93
+          "anno": 1950,
+          "voto": 7.492,
+          "votanti": 305
         },
         {
           "tmdbId": 16727,
@@ -7115,13 +7115,13 @@
           "votanti": 200
         },
         {
-          "tmdbId": 77140,
-          "titolo": "I complessi",
-          "poster": "/kJckExP1C3QooztXnHAPUdEqWXx.jpg",
+          "tmdbId": 1508701,
+          "titolo": "...che Dio perdona a tutti",
+          "poster": "/tj7kgHJsIQIu9Ly4tsLLBER76BX.jpg",
           "tipo": "simile",
-          "anno": 1965,
-          "voto": 6.952,
-          "votanti": 114
+          "anno": 2026,
+          "voto": 6.25,
+          "votanti": 64
         }
       ],
       "castDetail": [
@@ -7231,7 +7231,7 @@
       "poster": "/yWXRXvEOKgVGCJojLqWrR8pOVva.jpg",
       "backdrop": "/2KArIXEUQbLuCYPnvPfQAZqnHpg.jpg",
       "tmdbRating": 6.596,
-      "tmdbVotes": 1497,
+      "tmdbVotes": 1498,
       "popularity": 12.1233,
       "budget": 80000000,
       "revenue": 241601072,
@@ -7424,12 +7424,12 @@
       "scoperte": [
         {
           "tmdbId": 1458099,
-          "titolo": "The Only Living Pickpocket in New York",
+          "titolo": "L’unico borseggiatore rimasto a New York",
           "poster": "/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
           "tipo": "simile",
           "anno": 2026,
-          "voto": 7.305,
-          "votanti": 64
+          "voto": 7.239,
+          "votanti": 67
         },
         {
           "tmdbId": 549509,
@@ -7455,8 +7455,8 @@
           "poster": "/eX85odLydC12I99Mgi50EZppv1T.jpg",
           "tipo": "simile",
           "anno": 2019,
-          "voto": 7.172,
-          "votanti": 5804
+          "voto": 7.171,
+          "votanti": 5806
         },
         {
           "tmdbId": 396371,
@@ -7465,7 +7465,7 @@
           "tipo": "simile",
           "anno": 2017,
           "voto": 7.152,
-          "votanti": 4242
+          "votanti": 4243
         },
         {
           "tmdbId": 84338,
@@ -7499,7 +7499,7 @@
         {
           "name": "Timothée Chalamet",
           "character": "Marty Mauser",
-          "profile": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+          "profile": "/qCAkCMPFFi54o2wJLR4VSFebsuI.jpg"
         },
         {
           "name": "Gwyneth Paltrow",
@@ -7601,7 +7601,7 @@
       "releaseUS": "2026-04-03",
       "poster": "/3zdr031LjTG71QyeC7mWdyU19bE.jpg",
       "backdrop": "/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
-      "tmdbRating": 6.9,
+      "tmdbRating": 6.916,
       "tmdbVotes": 2231,
       "popularity": 17.5787,
       "budget": 28000000,
@@ -7632,8 +7632,8 @@
           "poster": "/p9kaEC6mE6oNFhZjkbA1ALuvv2q.jpg",
           "tipo": "simile",
           "anno": 2026,
-          "voto": 7.185,
-          "votanti": 1145
+          "voto": 7.186,
+          "votanti": 1146
         },
         {
           "tmdbId": 242090,
@@ -7847,8 +7847,8 @@
           "poster": "/fifMdhXxSNUBQYZ2yCHSj60FUhZ.jpg",
           "tipo": "simile",
           "anno": 2009,
-          "voto": 6.784,
-          "votanti": 9259
+          "voto": 6.8,
+          "votanti": 9260
         },
         {
           "tmdbId": 422803,
@@ -8162,7 +8162,7 @@
       "poster": "/kwprCwsIV4LvAqJC1dmiTAdZDJ1.jpg",
       "backdrop": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
       "tmdbRating": 8.143,
-      "tmdbVotes": 7027,
+      "tmdbVotes": 7030,
       "popularity": 52.3654,
       "budget": 750000,
       "revenue": null,
@@ -8174,8 +8174,8 @@
           "poster": "/5mjrUAIRvu1feJYCICkBafMmOGc.jpg",
           "tipo": "simile",
           "anno": 2024,
-          "voto": 6.09,
-          "votanti": 727
+          "voto": 6.095,
+          "votanti": 728
         },
         {
           "tmdbId": 930600,
@@ -8362,7 +8362,7 @@
           "tipo": "simile",
           "anno": 1993,
           "voto": 7.979,
-          "votanti": 18794
+          "votanti": 18796
         },
         {
           "tmdbId": 351286,
@@ -8379,8 +8379,8 @@
           "poster": "/yO75s9Fx2yv4GNIOsjYCHI5wBr2.jpg",
           "tipo": "simile",
           "anno": 1997,
-          "voto": 6.569,
-          "votanti": 9706
+          "voto": 6.568,
+          "votanti": 9707
         },
         {
           "tmdbId": 507086,
@@ -8535,8 +8535,8 @@
       "releaseUS": "2026-07-17",
       "poster": "/qQhInj9fw3S2bMbiEujVldthgKe.jpg",
       "backdrop": "/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
-      "tmdbRating": 8,
-      "tmdbVotes": 6119,
+      "tmdbRating": 8.045,
+      "tmdbVotes": 6122,
       "popularity": 137.5197,
       "budget": 250000000,
       "revenue": 1806999435,
@@ -8721,8 +8721,8 @@
       "releaseUS": "2026-09-25",
       "poster": "/sqArsDFYFryd5iKuoxLvr4y5NZv.jpg",
       "backdrop": "/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
-      "tmdbRating": 6.676,
-      "tmdbVotes": 598,
+      "tmdbRating": 6.675,
+      "tmdbVotes": 599,
       "popularity": 21.5738,
       "budget": 14500000,
       "revenue": 65399592,
@@ -8761,8 +8761,8 @@
           "poster": "/e2dtIRSnCn192o6NwiJuEvs3EwP.jpg",
           "tipo": "simile",
           "anno": 2026,
-          "voto": 7.2,
-          "votanti": 66
+          "voto": 7.112,
+          "votanti": 67
         },
         {
           "tmdbId": 54523,
@@ -8797,8 +8797,8 @@
           "poster": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
           "tipo": "simile",
           "anno": 2026,
-          "voto": 7.051,
-          "votanti": 136
+          "voto": 7,
+          "votanti": 137
         }
       ],
       "castDetail": [
@@ -8907,8 +8907,8 @@
       "releaseUS": "2026-11-06",
       "poster": "/qRq5Oa4hsfjVqTtEgBKi1efTQuv.jpg",
       "backdrop": "/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
-      "tmdbRating": 7.6,
-      "tmdbVotes": 371,
+      "tmdbRating": 7.636,
+      "tmdbVotes": 372,
       "popularity": 42.5337,
       "budget": 15000000,
       "revenue": 125400000,
@@ -8947,8 +8947,8 @@
           "poster": "/p65Q9PVUp8ylRR88CcrIJEe526T.jpg",
           "tipo": "simile",
           "anno": 2016,
-          "voto": 7.3,
-          "votanti": 1757
+          "voto": 7.263,
+          "votanti": 1758
         },
         {
           "tmdbId": 18289,
@@ -9093,8 +9093,8 @@
       "releaseUS": "2026-10-23",
       "poster": "/t6snh7pOxNjqs5rwP28TZmTQ0Ul.jpg",
       "backdrop": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-      "tmdbRating": 7.731,
-      "tmdbVotes": 1134,
+      "tmdbRating": 7.7,
+      "tmdbVotes": 1141,
       "popularity": 143.6291,
       "budget": 44000000,
       "revenue": 138055308,
@@ -9115,8 +9115,8 @@
           "poster": "/orzgtkWWEHlSMcFm1p74ZvGqdz0.jpg",
           "tipo": "simile",
           "anno": 1991,
-          "voto": 8.2,
-          "votanti": 15375
+          "voto": 8.181,
+          "votanti": 15377
         },
         {
           "tmdbId": 533642,
@@ -9160,8 +9160,8 @@
           "poster": "/AbH00wyIzvwHkiBVyRXKN4Phytl.jpg",
           "tipo": "simile",
           "anno": 2025,
-          "voto": 7,
-          "votanti": 2881
+          "voto": 6.988,
+          "votanti": 2883
         },
         {
           "tmdbId": 218,
@@ -9170,7 +9170,7 @@
           "tipo": "simile",
           "anno": 1984,
           "voto": 7.702,
-          "votanti": 15595
+          "votanti": 15596
         }
       ],
       "castDetail": [
@@ -9274,8 +9274,8 @@
       "releaseFonte": "manuale",
       "releaseGlobale": "2025-08-03",
       "releaseUS": "2026-04-10",
-      "tmdbRating": 7,
-      "tmdbVotes": 1009,
+      "tmdbRating": 6.986,
+      "tmdbVotes": 1012,
       "popularity": 12.1818,
       "budget": 1400000,
       "revenue": 43892680,
@@ -9287,17 +9287,8 @@
           "poster": "/3sBzqJcVjl4VKb9ULS569IIiUwu.jpg",
           "tipo": "simile",
           "anno": 2026,
-          "voto": 6.944,
-          "votanti": 2785
-        },
-        {
-          "tmdbId": 521531,
-          "titolo": "Followed",
-          "poster": "/3B2twt8I02cLAPHG6dkDpTFbgz5.jpg",
-          "tipo": "simile",
-          "anno": 2020,
-          "voto": 5.814,
-          "votanti": 105
+          "voto": 6.943,
+          "votanti": 2786
         },
         {
           "tmdbId": 37686,
@@ -9306,7 +9297,7 @@
           "tipo": "simile",
           "anno": 2011,
           "voto": 6.783,
-          "votanti": 7464
+          "votanti": 7465
         },
         {
           "tmdbId": 1219556,
@@ -9318,6 +9309,15 @@
           "votanti": 112
         },
         {
+          "tmdbId": 758724,
+          "titolo": "The Cellar",
+          "poster": "/aYFKzBtFKubDNJccRdL942SwoQa.jpg",
+          "tipo": "simile",
+          "anno": 2022,
+          "voto": 6.4,
+          "votanti": 537
+        },
+        {
           "tmdbId": 32250,
           "titolo": "Ju-on",
           "poster": "/4nUFl3f2OwwDMWtdSr49Q0xiafO.jpg",
@@ -9325,15 +9325,6 @@
           "anno": 2000,
           "voto": 6.807,
           "votanti": 336
-        },
-        {
-          "tmdbId": 758724,
-          "titolo": "The Cellar",
-          "poster": "/aYFKzBtFKubDNJccRdL942SwoQa.jpg",
-          "tipo": "simile",
-          "anno": 2022,
-          "voto": 6.405,
-          "votanti": 537
         },
         {
           "tmdbId": 14217,
@@ -9350,8 +9341,17 @@
           "poster": "/jUbxPjUpRFh7wQ64wUIwV63rTAY.jpg",
           "tipo": "simile",
           "anno": 2014,
-          "voto": 7.187,
+          "voto": 7.2,
           "votanti": 18775
+        },
+        {
+          "tmdbId": 2671,
+          "titolo": "Ring",
+          "poster": "/9sOu4fjcVSvFJbPSdMmRl5hCneO.jpg",
+          "tipo": "simile",
+          "anno": 1998,
+          "voto": 7.1,
+          "votanti": 1825
         }
       ],
       "castDetail": [
@@ -9464,8 +9464,8 @@
           "poster": "/mPsaQiQkRBB2W8LK0qeEluQKS9b.jpg",
           "tipo": "simile",
           "anno": 2017,
-          "voto": 5.8,
-          "votanti": 413
+          "voto": 5.821,
+          "votanti": 414
         },
         {
           "tmdbId": 1192174,
@@ -9527,8 +9527,8 @@
           "poster": "/x496Ip0weJYfsEX23eNyzG4MjXV.jpg",
           "tipo": "simile",
           "anno": 2015,
-          "voto": 7.349,
-          "votanti": 801
+          "voto": 7.342,
+          "votanti": 802
         }
       ],
       "castDetail": [
@@ -9602,7 +9602,8 @@
       "release": "2027-01-01",
       "director": "Robert Eggers",
       "genres": [
-        "Horror"
+        "Horror",
+        "Fantasy"
       ],
       "countries": [
         "Gran Bretagna",
@@ -9636,8 +9637,8 @@
       "releaseUS": "2026-12-25",
       "poster": "/u7qY5rIgQ3tsrD2MLksgbiqs4Ym.jpg",
       "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-      "tmdbRating": null,
-      "tmdbVotes": null,
+      "tmdbRating": 6,
+      "tmdbVotes": 1,
       "popularity": 22.9242,
       "budget": 25000000,
       "revenue": null,
@@ -9703,8 +9704,8 @@
           "poster": "/8wsCjIUXuciEfQegPS0esAuFveE.jpg",
           "tipo": "simile",
           "anno": 2023,
-          "voto": 6.366,
-          "votanti": 1243
+          "voto": 6.369,
+          "votanti": 1244
         },
         {
           "tmdbId": 2662,
@@ -9834,8 +9835,8 @@
           "poster": "/5mjrUAIRvu1feJYCICkBafMmOGc.jpg",
           "tipo": "simile",
           "anno": 2024,
-          "voto": 6.09,
-          "votanti": 727
+          "voto": 6.095,
+          "votanti": 728
         },
         {
           "tmdbId": 8922,
@@ -9844,7 +9845,7 @@
           "tipo": "simile",
           "anno": 2001,
           "voto": 6.509,
-          "votanti": 3530
+          "votanti": 3531
         },
         {
           "tmdbId": 614479,
@@ -9880,7 +9881,7 @@
           "tipo": "simile",
           "anno": 2013,
           "voto": 6.71,
-          "votanti": 4905
+          "votanti": 4906
         },
         {
           "tmdbId": 345911,
@@ -10217,8 +10218,8 @@
           "poster": "/qufo7G0OTQs1hMtO7B5axnCdm4E.jpg",
           "tipo": "simile",
           "anno": 2002,
-          "voto": 6.054,
-          "votanti": 80
+          "voto": 6.065,
+          "votanti": 81
         },
         {
           "tmdbId": 43960,
@@ -10244,8 +10245,8 @@
           "poster": "/hjVIpMS8gOEaLB87kpgEOqdDCrk.jpg",
           "tipo": "simile",
           "anno": 2022,
-          "voto": 7.029,
-          "votanti": 340
+          "voto": 7.038,
+          "votanti": 341
         },
         {
           "tmdbId": 592689,
@@ -10384,7 +10385,7 @@
       "releaseUS": "2026-08-07",
       "poster": "/bnZUCOLv2Br3VOxnDMo5qPOncJF.jpg",
       "backdrop": "/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
-      "tmdbRating": 5.212,
+      "tmdbRating": 5.2,
       "tmdbVotes": 392,
       "popularity": 10.6447,
       "budget": 5500000,
@@ -10397,7 +10398,7 @@
           "poster": "/f4wfJapmjeT9QrtiJLd8ve284CA.jpg",
           "tipo": "simile",
           "anno": 2020,
-          "voto": 6.293,
+          "voto": 6.3,
           "votanti": 802
         },
         {
@@ -10408,6 +10409,24 @@
           "anno": 2024,
           "voto": 6.893,
           "votanti": 1151
+        },
+        {
+          "tmdbId": 1160003,
+          "titolo": "Night of the Hunted: La caccia",
+          "poster": "/2bjA42z4yZPMG6QuCEaazxUTwvr.jpg",
+          "tipo": "simile",
+          "anno": 2023,
+          "voto": 6.133,
+          "votanti": 218
+        },
+        {
+          "tmdbId": 30924,
+          "titolo": "Motel Hell",
+          "poster": "/sb63i9ZDqin0Mh37B5sLiZSQY6A.jpg",
+          "tipo": "simile",
+          "anno": 1980,
+          "voto": 5.82,
+          "votanti": 292
         },
         {
           "tmdbId": 608654,
@@ -10444,24 +10463,6 @@
           "anno": 2025,
           "voto": 5.877,
           "votanti": 302
-        },
-        {
-          "tmdbId": 39875,
-          "titolo": "Popcorn",
-          "poster": "/s5mxGKG58OgUZWHJAFCeO6VN82X.jpg",
-          "tipo": "simile",
-          "anno": 1991,
-          "voto": 5.8,
-          "votanti": 175
-        },
-        {
-          "tmdbId": 814800,
-          "titolo": "Goodnight Mommy",
-          "poster": "/oHhD5jD4S5ElPNNFCDKXJAzMZ5h.jpg",
-          "tipo": "simile",
-          "anno": 2022,
-          "voto": 6.288,
-          "votanti": 607
         }
       ],
       "castDetail": [
@@ -10535,10 +10536,8 @@
       "release": "2027-01-20",
       "director": "Luca Guadagnino",
       "genres": [
-        "Storia",
         "Dramma",
-        "Commedia",
-        "Thriller"
+        "Commedia"
       ],
       "countries": [
         "Italia",
@@ -10546,7 +10545,7 @@
         "United States"
       ],
       "runtime": 140,
-      "trailer": null,
+      "trailer": "https://www.youtube.com/watch?v=oLfGTUnwSCk",
       "cast": [
         "Andrew Garfield",
         "Jura Borisov",
@@ -10586,8 +10585,8 @@
           "poster": "/qRFWr87YE1ENrmW8iEoHfcNjaPz.jpg",
           "tipo": "simile",
           "anno": 2015,
-          "voto": 7.6,
-          "votanti": 14947
+          "voto": 7.57,
+          "votanti": 14949
         },
         {
           "tmdbId": 620725,
@@ -10605,7 +10604,7 @@
           "tipo": "simile",
           "anno": 2020,
           "voto": 6.391,
-          "votanti": 909
+          "votanti": 910
         },
         {
           "tmdbId": 83542,
@@ -10613,7 +10612,7 @@
           "poster": "/q8aZDqvsy8QPVHhqc97RNneBl6r.jpg",
           "tipo": "simile",
           "anno": 2012,
-          "voto": 6.9,
+          "voto": 6.903,
           "votanti": 7852
         },
         {
@@ -10623,7 +10622,7 @@
           "tipo": "simile",
           "anno": 2017,
           "voto": 7.617,
-          "votanti": 16257
+          "votanti": 16259
         },
         {
           "tmdbId": 27834,
@@ -10759,8 +10758,8 @@
       "releaseUS": "2026-10-16",
       "poster": "/bwZCHb0qCFP2QT3QylGixpsNo8D.jpg",
       "backdrop": "/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
-      "tmdbRating": 7.1,
-      "tmdbVotes": 225,
+      "tmdbRating": 7.144,
+      "tmdbVotes": 226,
       "popularity": 16.1512,
       "budget": 25000000,
       "revenue": 45637909,
@@ -10969,6 +10968,15 @@
           "votanti": 522
         },
         {
+          "tmdbId": 419522,
+          "titolo": "Beata ignoranza",
+          "poster": "/2Jgy8eXQOPhi2Mhah0up56izZLa.jpg",
+          "tipo": "simile",
+          "anno": 2017,
+          "voto": 5.843,
+          "votanti": 462
+        },
+        {
           "tmdbId": 345922,
           "titolo": "Botte da prof",
           "poster": "/8TVXZAXuK0lMHS8yHgJnqjYVWiU.jpg",
@@ -10978,15 +10986,6 @@
           "votanti": 1365
         },
         {
-          "tmdbId": 128341,
-          "titolo": "Ci hai rotto papà",
-          "poster": "/ouTV4zQAXRDY32W1SZkEQOwMlSn.jpg",
-          "tipo": "simile",
-          "anno": 1993,
-          "voto": 6.1,
-          "votanti": 104
-        },
-        {
           "tmdbId": 1398050,
           "titolo": "Driver's Ed - Guida contromano",
           "poster": "/hHbzSzjJnmcq02l2razSScBEVBf.jpg",
@@ -10994,15 +10993,6 @@
           "anno": 2026,
           "voto": 6.838,
           "votanti": 111
-        },
-        {
-          "tmdbId": 419522,
-          "titolo": "Beata ignoranza",
-          "poster": "/2Jgy8eXQOPhi2Mhah0up56izZLa.jpg",
-          "tipo": "simile",
-          "anno": 2017,
-          "voto": 5.843,
-          "votanti": 462
         },
         {
           "tmdbId": 91739,
@@ -11021,6 +11011,15 @@
           "anno": 1966,
           "voto": 6.7,
           "votanti": 79
+        },
+        {
+          "tmdbId": 521844,
+          "titolo": "The Wedding Year",
+          "poster": "/pUeMpXt2iJIevr8qWq81tpacL2R.jpg",
+          "tipo": "simile",
+          "anno": 2019,
+          "voto": 5.9,
+          "votanti": 129
         }
       ],
       "castDetail": [
@@ -11145,7 +11144,7 @@
           "poster": "/3fGzutE3PXuJO310ZCtp2NdWDtw.jpg",
           "tipo": "simile",
           "anno": 2024,
-          "voto": 6.531,
+          "voto": 6.5,
           "votanti": 354
         },
         {
@@ -11199,7 +11198,7 @@
           "poster": "/9Tc4A7AsmZJLyaRzZjyFY9QgxI1.jpg",
           "tipo": "simile",
           "anno": 2025,
-          "voto": 6.689,
+          "voto": 6.7,
           "votanti": 106
         },
         {
@@ -11208,8 +11207,8 @@
           "poster": "/3nW9JrElOakBNHHMgbxnqBNsWfn.jpg",
           "tipo": "simile",
           "anno": 2008,
-          "voto": 6.959,
-          "votanti": 1655
+          "voto": 6.96,
+          "votanti": 1656
         }
       ],
       "castDetail": [
@@ -11331,8 +11330,8 @@
           "poster": "/eO2mOZRrSPmI3rr3PmlEBVykY0n.jpg",
           "tipo": "simile",
           "anno": 2022,
-          "voto": 6.824,
-          "votanti": 859
+          "voto": 6.821,
+          "votanti": 860
         },
         {
           "tmdbId": 12444,
@@ -11358,7 +11357,7 @@
           "poster": "/qMKeEtsbOHTV4jYFG4dBgrePG3Z.jpg",
           "tipo": "simile",
           "anno": 2009,
-          "voto": 7.7,
+          "voto": 7.681,
           "votanti": 21610
         },
         {
@@ -11385,7 +11384,7 @@
           "poster": "/iq2j02KYasxNzs0fFIynTzPc6Fk.jpg",
           "tipo": "simile",
           "anno": 2005,
-          "voto": 7.146,
+          "voto": 7.1,
           "votanti": 12028
         },
         {
@@ -11496,8 +11495,8 @@
       "releaseUS": null,
       "poster": "/yfnAxbirYCIm1qP9ZT9LjYIj6DQ.jpg",
       "backdrop": "/uIztlFaiWBy0tOLPPmJtFeINliV.jpg",
-      "tmdbRating": 7.483,
-      "tmdbVotes": 58,
+      "tmdbRating": 7.492,
+      "tmdbVotes": 59,
       "popularity": 1.8252,
       "budget": null,
       "revenue": null,
@@ -11717,8 +11716,8 @@
           "poster": "/rrKe8bC6UKFKvfZHvbwA9Bq5hkR.jpg",
           "tipo": "simile",
           "anno": 2025,
-          "voto": 7.63,
-          "votanti": 54
+          "voto": 7.625,
+          "votanti": 56
         }
       ],
       "castDetail": [
@@ -11796,16 +11795,7 @@
           "tipo": "simile",
           "anno": 1996,
           "voto": 6.924,
-          "votanti": 11015
-        },
-        {
-          "tmdbId": 848326,
-          "titolo": "Rebel Moon - Parte 1: Figlia del fuoco",
-          "poster": "/iPaU3xGg3bEck3LJora4T64XTVN.jpg",
-          "tipo": "simile",
-          "anno": 2023,
-          "voto": 6.202,
-          "votanti": 2798
+          "votanti": 11018
         },
         {
           "tmdbId": 330459,
@@ -11841,7 +11831,7 @@
           "tipo": "simile",
           "anno": 2019,
           "voto": 6.229,
-          "votanti": 11458
+          "votanti": 11459
         },
         {
           "tmdbId": 399579,
@@ -11849,8 +11839,17 @@
           "poster": "/98FJV1G1YEYTJ3nkJkBMPgPsMHc.jpg",
           "tipo": "simile",
           "anno": 2019,
-          "voto": 7.278,
+          "voto": 7.3,
           "votanti": 10639
+        },
+        {
+          "tmdbId": 339964,
+          "titolo": "Valerian e la città dei mille pianeti",
+          "poster": "/o6Ahw1VwfPVxsLtYKjw81gQ5rRa.jpg",
+          "tipo": "simile",
+          "anno": 2017,
+          "voto": 6.652,
+          "votanti": 8398
         }
       ],
       "castDetail": [
@@ -11960,7 +11959,7 @@
       "poster": "/aHWy5ipM0qGSgyi9R3PAxIYne13.jpg",
       "backdrop": "/fwrqW8Lp5VQuppFrODd4iJ8LySE.jpg",
       "tmdbRating": 6.846,
-      "tmdbVotes": 7393,
+      "tmdbVotes": 7394,
       "popularity": 12.3727,
       "budget": 120000000,
       "revenue": 407141258,
@@ -12009,7 +12008,7 @@
           "tipo": "simile",
           "anno": 2010,
           "voto": 6.319,
-          "votanti": 7488
+          "votanti": 7489
         },
         {
           "tmdbId": 217,
@@ -12030,13 +12029,13 @@
           "votanti": 11371
         },
         {
-          "tmdbId": 844636,
-          "titolo": "Jungle Run",
-          "poster": "/n6jf8Un9VX3Sw8ZhQUFuFSG0nij.jpg",
+          "tmdbId": 297802,
+          "titolo": "Aquaman",
+          "poster": "/ceYbmybt6ucJhM4lq6D998bMToc.jpg",
           "tipo": "simile",
-          "anno": 2021,
-          "voto": 5.9,
-          "votanti": 105
+          "anno": 2018,
+          "voto": 6.857,
+          "votanti": 15465
         }
       ],
       "castDetail": [
@@ -12144,8 +12143,8 @@
       "releaseUS": "2023-06-30",
       "poster": "/cavpmNgWlOIRENlEscbg1bJ2mX2.jpg",
       "backdrop": "/57JocxmicOoAMhkUSmdKBlpZWMT.jpg",
-      "tmdbRating": 6.484,
-      "tmdbVotes": 4562,
+      "tmdbRating": 6.485,
+      "tmdbVotes": 4563,
       "popularity": 14.0829,
       "budget": 294700000,
       "revenue": 383963057,
@@ -12158,7 +12157,7 @@
           "tipo": "simile",
           "anno": 1989,
           "voto": 7.86,
-          "votanti": 11667
+          "votanti": 11668
         },
         {
           "tmdbId": 217,
@@ -12166,8 +12165,8 @@
           "poster": "/qkQf6FVvtRKKk1JQAWTJZDPiy5r.jpg",
           "tipo": "simile",
           "anno": 2008,
-          "voto": 6.03,
-          "votanti": 9472
+          "voto": 6.031,
+          "votanti": 9474
         },
         {
           "tmdbId": 166426,
@@ -12175,8 +12174,8 @@
           "poster": "/vvglsPQgyGogyTu2e59dJYGlJNE.jpg",
           "tipo": "simile",
           "anno": 2017,
-          "voto": 6.665,
-          "votanti": 13328
+          "voto": 6.666,
+          "votanti": 13330
         },
         {
           "tmdbId": 58,
@@ -12185,7 +12184,7 @@
           "tipo": "simile",
           "anno": 2006,
           "voto": 7.394,
-          "votanti": 17995
+          "votanti": 17997
         },
         {
           "tmdbId": 10159,
@@ -12202,8 +12201,8 @@
           "poster": "/8NYXMJ4G5fWQyv2UM2SKzfBx3Rn.jpg",
           "tipo": "simile",
           "anno": 2010,
-          "voto": 6.319,
-          "votanti": 7488
+          "voto": 6.3,
+          "votanti": 7490
         },
         {
           "tmdbId": 575264,
@@ -12212,7 +12211,7 @@
           "tipo": "simile",
           "anno": 2023,
           "voto": 7.497,
-          "votanti": 5614
+          "votanti": 5615
         },
         {
           "tmdbId": 1016414,
@@ -12332,7 +12331,7 @@
       "poster": "/4XJQG11Ytl8mKfgbl2jkoY5ZuFX.jpg",
       "backdrop": "/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg",
       "tmdbRating": 7.617,
-      "tmdbVotes": 16257,
+      "tmdbVotes": 16258,
       "popularity": 39.0552,
       "budget": 150000000,
       "revenue": 259239658,
@@ -12345,7 +12344,7 @@
           "tipo": "simile",
           "anno": 1982,
           "voto": 7.935,
-          "votanti": 15843
+          "votanti": 15845
         },
         {
           "tmdbId": 500664,
@@ -12364,15 +12363,6 @@
           "anno": 2004,
           "voto": 6.569,
           "votanti": 4783
-        },
-        {
-          "tmdbId": 733317,
-          "titolo": "Killerobots",
-          "poster": "/mZGXpmubSRHi0FTkSm99r4dMeFC.jpg",
-          "tipo": "simile",
-          "anno": 2020,
-          "voto": 6.386,
-          "votanti": 473
         },
         {
           "tmdbId": 198184,
@@ -12409,6 +12399,15 @@
           "anno": 2001,
           "voto": 6.122,
           "votanti": 509
+        },
+        {
+          "tmdbId": 218,
+          "titolo": "Terminator",
+          "poster": "/3oi7iQwFwSALSsZRtAOnRX4WUPp.jpg",
+          "tipo": "simile",
+          "anno": 1984,
+          "voto": 7.7,
+          "votanti": 15596
         }
       ],
       "castDetail": [
@@ -12585,8 +12584,8 @@
           "poster": "/v8xkTiSL2q680uCFuhc50mSea7q.jpg",
           "tipo": "simile",
           "anno": 2022,
-          "voto": 8.218,
-          "votanti": 9483
+          "voto": 8.217,
+          "votanti": 9484
         },
         {
           "tmdbId": 10830,
@@ -12744,8 +12743,8 @@
           "poster": "/y6JuwymU5jzxKx4oLTrlpFZg0vj.jpg",
           "tipo": "simile",
           "anno": 1993,
-          "voto": 7.979,
-          "votanti": 18794
+          "voto": 8,
+          "votanti": 18796
         },
         {
           "tmdbId": 68726,
@@ -12762,8 +12761,8 @@
           "poster": "/rqXB6fgPqUPInS2H88q1eRWmCq6.jpg",
           "tipo": "simile",
           "anno": 2014,
-          "voto": 7.542,
-          "votanti": 17038
+          "voto": 7.541,
+          "votanti": 17039
         },
         {
           "tmdbId": 1685,
@@ -12911,7 +12910,7 @@
           "poster": "/iJBLPfZkYF5tphFeEULjOMCgwlR.jpg",
           "tipo": "simile",
           "anno": 2020,
-          "voto": 7.409,
+          "voto": 7.4,
           "votanti": 3604
         },
         {
@@ -12966,7 +12965,7 @@
           "tipo": "simile",
           "anno": 2012,
           "voto": 5.949,
-          "votanti": 6322
+          "votanti": 6323
         }
       ],
       "castDetail": [
@@ -12978,7 +12977,7 @@
         {
           "name": "Miles Teller",
           "character": "Lt. Bradley 'Rooster' Bradshaw",
-          "profile": "/kDf3sW3USjEBDQ3Ua7lbwOfwty6.jpg"
+          "profile": "/aNXCuzvek1uLhI7TzCFNQ4E1MYJ.jpg"
         },
         {
           "name": "Jennifer Connelly",
@@ -13098,7 +13097,7 @@
           "tipo": "simile",
           "anno": 1950,
           "voto": 7.058,
-          "votanti": 7407
+          "votanti": 7408
         },
         {
           "tmdbId": 16176,
@@ -13117,15 +13116,6 @@
           "anno": 2011,
           "voto": 6.302,
           "votanti": 2920
-        },
-        {
-          "tmdbId": 18283,
-          "titolo": "Brigadoon",
-          "poster": "/wn7JU7ZZdhp4Mt8UMedOaxHaw6x.jpg",
-          "tipo": "simile",
-          "anno": 1954,
-          "voto": 6.533,
-          "votanti": 184
         },
         {
           "tmdbId": 16119,
@@ -13151,8 +13141,17 @@
           "poster": "/w1cvOa9LyoTXelDZrnezxlUazmY.jpg",
           "tipo": "simile",
           "anno": 2002,
-          "voto": 6.128,
-          "votanti": 1582
+          "voto": 6.13,
+          "votanti": 1583
+        },
+        {
+          "tmdbId": 28032,
+          "titolo": "Thumbelina - Pollicina",
+          "poster": "/oIA5WYanHccY1feyQ7fMBJJrpfX.jpg",
+          "tipo": "simile",
+          "anno": 1994,
+          "voto": 6.5,
+          "votanti": 560
         }
       ],
       "castDetail": [
@@ -13274,8 +13273,8 @@
           "poster": "/qIhsgno1mjbzUbs4H6DaRjhskAR.jpg",
           "tipo": "simile",
           "anno": 2008,
-          "voto": 8.5,
-          "votanti": 37705
+          "voto": 8.542,
+          "votanti": 37708
         },
         {
           "tmdbId": 49026,
@@ -13284,7 +13283,7 @@
           "tipo": "simile",
           "anno": 2012,
           "voto": 7.802,
-          "votanti": 25522
+          "votanti": 25523
         },
         {
           "tmdbId": 40662,
@@ -13446,7 +13445,7 @@
       "releaseUS": "2021-10-22",
       "poster": "/zolKD2yscZd86GviNa6pBPc6N9o.jpg",
       "backdrop": "/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
-      "tmdbRating": 7.788,
+      "tmdbRating": 7.8,
       "tmdbVotes": 16316,
       "popularity": 96.2404,
       "budget": 165000000,
@@ -13460,7 +13459,7 @@
           "tipo": "simile",
           "anno": 2024,
           "voto": 8.143,
-          "votanti": 9321
+          "votanti": 9327
         },
         {
           "tmdbId": 1170608,
@@ -13468,8 +13467,8 @@
           "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
           "tipo": "simile",
           "anno": 2026,
-          "voto": 7.244,
-          "votanti": 221
+          "voto": 7.255,
+          "votanti": 243
         },
         {
           "tmdbId": 695721,
@@ -13514,7 +13513,7 @@
           "tipo": "simile",
           "anno": 1999,
           "voto": 8.268,
-          "votanti": 29547
+          "votanti": 29549
         },
         {
           "tmdbId": 72710,
@@ -13530,7 +13529,7 @@
         {
           "name": "Timothée Chalamet",
           "character": "Paul Atreides",
-          "profile": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+          "profile": "/qCAkCMPFFi54o2wJLR4VSFebsuI.jpg"
         },
         {
           "name": "Rebecca Ferguson",
@@ -13659,15 +13658,6 @@
           "votanti": 8724
         },
         {
-          "tmdbId": 266647,
-          "titolo": "Pan - Viaggio sull'isola che non c'è",
-          "poster": "/4ahEs32uc60mmMdHRZmmU9eLqRN.jpg",
-          "tipo": "simile",
-          "anno": 2015,
-          "voto": 5.956,
-          "votanti": 2919
-        },
-        {
           "tmdbId": 16119,
           "titolo": "Cenerentola - Il gioco del destino",
           "poster": "/8azmfhno0TLzOpX81n03b3xrDYw.jpg",
@@ -13711,6 +13701,15 @@
           "anno": 2026,
           "voto": 7.455,
           "votanti": 211
+        },
+        {
+          "tmdbId": 321612,
+          "titolo": "La bella e la bestia",
+          "poster": "/ysEgMEWgdJYRRgYFBJOWZM2Rbug.jpg",
+          "tipo": "simile",
+          "anno": 2017,
+          "voto": 6.977,
+          "votanti": 16392
         }
       ],
       "castDetail": [
@@ -13819,7 +13818,7 @@
       "releaseUS": "2023-10-20",
       "poster": "/l7CXClIApqEWrUaaSNFBMvFtKQ2.jpg",
       "backdrop": "/jwjCWMPWSQ7h3sqG4mqI7pMEZu0.jpg",
-      "tmdbRating": 7.4,
+      "tmdbRating": 7.396,
       "tmdbVotes": 4567,
       "popularity": 15.2287,
       "budget": 200000000,
@@ -14007,7 +14006,7 @@
       "poster": "/y1AthYH1r2j4N4cYn2HdrEGgrnJ.jpg",
       "backdrop": "/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
       "tmdbRating": 8.11,
-      "tmdbVotes": 28922,
+      "tmdbVotes": 28925,
       "popularity": 27.8397,
       "budget": 55000000,
       "revenue": 1078958629,
@@ -14033,12 +14032,12 @@
         },
         {
           "tmdbId": 1458099,
-          "titolo": "The Only Living Pickpocket in New York",
+          "titolo": "L’unico borseggiatore rimasto a New York",
           "poster": "/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
           "tipo": "simile",
           "anno": 2026,
-          "voto": 7.3,
-          "votanti": 65
+          "voto": 7.2,
+          "votanti": 66
         },
         {
           "tmdbId": 1020662,
@@ -14236,7 +14235,7 @@
           "tipo": "simile",
           "anno": 2009,
           "voto": 6.784,
-          "votanti": 9259
+          "votanti": 9260
         },
         {
           "tmdbId": 15512,
@@ -14262,8 +14261,8 @@
           "poster": "/mN4DCjlHaxRjq1se1t5nK0gxTs9.jpg",
           "tipo": "simile",
           "anno": 2012,
-          "voto": 6.397,
-          "votanti": 8441
+          "voto": 6.398,
+          "votanti": 8442
         },
         {
           "tmdbId": 585083,
@@ -14381,8 +14380,8 @@
       "releaseUS": "2022-06-10",
       "poster": "/1apKwfmbMA7hdCWmyGd12brQ7i2.jpg",
       "backdrop": "/9hk5iiycq7ukRAAXQiJT9HZX3SX.jpg",
-      "tmdbRating": 6.566,
-      "tmdbVotes": 7484,
+      "tmdbRating": 6.567,
+      "tmdbVotes": 7485,
       "popularity": 14.7369,
       "budget": 658800000,
       "revenue": 1004004592,
@@ -14443,13 +14442,13 @@
           "votanti": 76
         },
         {
-          "tmdbId": 330,
-          "titolo": "Il mondo perduto - Jurassic Park",
-          "poster": "/yO75s9Fx2yv4GNIOsjYCHI5wBr2.jpg",
+          "tmdbId": 1685,
+          "titolo": "L'altra faccia del pianeta delle scimmie",
+          "poster": "/v2ROPtIfh0usx9O0wjHLglRBthM.jpg",
           "tipo": "simile",
-          "anno": 1997,
-          "voto": 6.569,
-          "votanti": 9706
+          "anno": 1970,
+          "voto": 6.141,
+          "votanti": 1564
         },
         {
           "tmdbId": 9341,
@@ -14581,7 +14580,7 @@
           "tipo": "simile",
           "anno": 2000,
           "voto": 8.235,
-          "votanti": 22097
+          "votanti": 22098
         },
         {
           "tmdbId": 9610,
@@ -14638,13 +14637,13 @@
           "votanti": 4529
         },
         {
-          "tmdbId": 12775,
-          "titolo": "L'amore e il sangue",
-          "poster": "/ovJWVHI6ZCQwIa3KjZ2USifqIML.jpg",
+          "tmdbId": 388191,
+          "titolo": "Mythica: The Iron Crown",
+          "poster": "/8y3G8g7E7SXZ74XDt6gaxyfELse.jpg",
           "tipo": "simile",
-          "anno": 1985,
-          "voto": 6.564,
-          "votanti": 469
+          "anno": 2016,
+          "voto": 5.971,
+          "votanti": 86
         }
       ],
       "castDetail": [
@@ -14696,7 +14695,7 @@
         {
           "name": "Matt Lucas",
           "character": "Master of Ceremonies",
-          "profile": "/2OhGLJqiknaWlbTkG2KDwT935km.jpg"
+          "profile": "/cllD0mm10f0iuajd5o8GcUdpwYT.jpg"
         },
         {
           "name": "Alexander Karim",
@@ -14716,7 +14715,7 @@
       "title": "Final Destination - Bloodlines",
       "originalTitle": null,
       "release": "2025-05-15",
-      "director": "Adam Stein",
+      "director": "Zach Lipovsky",
       "genres": [
         "Horror",
         "Mistero"
@@ -15500,7 +15499,7 @@
       "poster": "/4PBGbvbZKYBuTv5segH7i96sl9X.jpg",
       "backdrop": "/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
       "tmdbRating": 7.9,
-      "tmdbVotes": 30850,
+      "tmdbVotes": 30851,
       "popularity": 48.486,
       "budget": 125000000,
       "revenue": 1029374615,
@@ -15732,15 +15731,6 @@
           "votanti": 4150
         },
         {
-          "tmdbId": 5481,
-          "titolo": "Schock",
-          "poster": "/weTW7m7ozzRaor4HCRiX2OUSa3I.jpg",
-          "tipo": "simile",
-          "anno": 1977,
-          "voto": 6.367,
-          "votanti": 147
-        },
-        {
           "tmdbId": 1232546,
           "titolo": "Until Dawn - Fino all'alba",
           "poster": "/wowvIYUQIy1jV87PnUsZu8XItCl.jpg",
@@ -15759,13 +15749,22 @@
           "votanti": 2238
         },
         {
-          "tmdbId": 24920,
-          "titolo": "Paura nella città dei morti viventi",
-          "poster": "/pfGHG1XatWm80fcy9aTFlc4NKXl.jpg",
+          "tmdbId": 91586,
+          "titolo": "Oltre i confini del male: Insidious 2",
+          "poster": "/mOYrwxKqyoL9o90zYpQbkfdHeZV.jpg",
           "tipo": "simile",
-          "anno": 1980,
-          "voto": 6.457,
-          "votanti": 480
+          "anno": 2013,
+          "voto": 6.71,
+          "votanti": 4905
+        },
+        {
+          "tmdbId": 5481,
+          "titolo": "Schock",
+          "poster": "/weTW7m7ozzRaor4HCRiX2OUSa3I.jpg",
+          "tipo": "simile",
+          "anno": 1977,
+          "voto": 6.367,
+          "votanti": 147
         }
       ],
       "castDetail": [
@@ -15875,7 +15874,7 @@
       "poster": "/gPC1X3mwqwX50Ye3qwwPt7iW3Ma.jpg",
       "backdrop": "/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
       "tmdbRating": 8.6,
-      "tmdbVotes": 9322,
+      "tmdbVotes": 9325,
       "popularity": 65.2547,
       "budget": 200000000,
       "revenue": 684639091,
@@ -15891,6 +15890,15 @@
           "votanti": 89
         },
         {
+          "tmdbId": 696806,
+          "titolo": "The Adam Project",
+          "poster": "/xBg84sOXWi1Au13PSNibwvFioda.jpg",
+          "tipo": "simile",
+          "anno": 2022,
+          "voto": 6.973,
+          "votanti": 5346
+        },
+        {
           "tmdbId": 7453,
           "titolo": "Guida galattica per autostoppisti",
           "poster": "/4JpS1ClZ0JDbx4JolpzWssx9RuT.jpg",
@@ -15900,22 +15908,13 @@
           "votanti": 4495
         },
         {
-          "tmdbId": 696806,
-          "titolo": "The Adam Project",
-          "poster": "/xBg84sOXWi1Au13PSNibwvFioda.jpg",
-          "tipo": "simile",
-          "anno": 2022,
-          "voto": 6.972,
-          "votanti": 5344
-        },
-        {
           "tmdbId": 118340,
           "titolo": "Guardiani della Galassia",
           "poster": "/km1QPJeX93KCp6fqAcBf4Urijtc.jpg",
           "tipo": "simile",
           "anno": 2014,
           "voto": 7.906,
-          "votanti": 30861
+          "votanti": 30862
         },
         {
           "tmdbId": 188927,
@@ -15924,7 +15923,16 @@
           "tipo": "simile",
           "anno": 2016,
           "voto": 6.79,
-          "votanti": 7437
+          "votanti": 7438
+        },
+        {
+          "tmdbId": 9872,
+          "titolo": "Explorers",
+          "poster": "/sMLy42EtJfhWpaA840Ha7COTHV.jpg",
+          "tipo": "simile",
+          "anno": 1985,
+          "voto": 6.285,
+          "votanti": 546
         },
         {
           "tmdbId": 1410,
@@ -15942,16 +15950,7 @@
           "tipo": "simile",
           "anno": 2019,
           "voto": 6.229,
-          "votanti": 11458
-        },
-        {
-          "tmdbId": 74,
-          "titolo": "La guerra dei mondi",
-          "poster": "/reQUXXUd0WeoIJiSvYjlGLRGpXR.jpg",
-          "tipo": "simile",
-          "anno": 2005,
-          "voto": 6.583,
-          "votanti": 9829
+          "votanti": 11459
         }
       ],
       "castDetail": [
@@ -16059,8 +16058,8 @@
       "releaseUS": "2024-03-01",
       "poster": "/nhdQxDCI64rMgypYZpsF7UvbdJA.jpg",
       "backdrop": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-      "tmdbRating": 8.1,
-      "tmdbVotes": 9320,
+      "tmdbRating": 8.142,
+      "tmdbVotes": 9326,
       "popularity": 110.4926,
       "budget": 190000000,
       "revenue": 714844358,
@@ -16072,8 +16071,8 @@
           "poster": "/zolKD2yscZd86GviNa6pBPc6N9o.jpg",
           "tipo": "simile",
           "anno": 2021,
-          "voto": 7.8,
-          "votanti": 16316
+          "voto": 7.788,
+          "votanti": 16320
         },
         {
           "tmdbId": 1170608,
@@ -16081,8 +16080,8 @@
           "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
           "tipo": "simile",
           "anno": 2026,
-          "voto": 7.249,
-          "votanti": 225
+          "voto": 7.244,
+          "votanti": 242
         },
         {
           "tmdbId": 412656,
@@ -16109,7 +16108,7 @@
           "tipo": "simile",
           "anno": 2016,
           "voto": 6.79,
-          "votanti": 7437
+          "votanti": 7438
         },
         {
           "tmdbId": 1895,
@@ -16118,7 +16117,7 @@
           "tipo": "simile",
           "anno": 2005,
           "voto": 7.479,
-          "votanti": 15659
+          "votanti": 15660
         },
         {
           "tmdbId": 604,
@@ -16136,14 +16135,14 @@
           "tipo": "simile",
           "anno": 2014,
           "voto": 7.542,
-          "votanti": 17038
+          "votanti": 17040
         }
       ],
       "castDetail": [
         {
           "name": "Timothée Chalamet",
           "character": "Paul Atreides",
-          "profile": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+          "profile": "/qCAkCMPFFi54o2wJLR4VSFebsuI.jpg"
         },
         {
           "name": "Zendaya",
@@ -16284,8 +16283,8 @@
           "poster": "/j0w3WQUfnX8HkVrWZlkYRca0BZD.jpg",
           "tipo": "simile",
           "anno": 2003,
-          "voto": 5.851,
-          "votanti": 2330
+          "voto": 5.853,
+          "votanti": 2331
         },
         {
           "tmdbId": 985939,
@@ -16321,7 +16320,7 @@
           "tipo": "simile",
           "anno": 2026,
           "voto": 7.916,
-          "votanti": 1555
+          "votanti": 1559
         }
       ],
       "castDetail": [
@@ -16443,8 +16442,8 @@
           "poster": "/kvivMhuEuzXuaj0UMjAAmrXVvWn.jpg",
           "tipo": "simile",
           "anno": 2025,
-          "voto": 7.629,
-          "votanti": 4842
+          "voto": 7.63,
+          "votanti": 4843
         },
         {
           "tmdbId": 283995,
@@ -16453,7 +16452,7 @@
           "tipo": "simile",
           "anno": 2017,
           "voto": 7.606,
-          "votanti": 23936
+          "votanti": 23938
         },
         {
           "tmdbId": 840464,
@@ -16461,8 +16460,8 @@
           "poster": "/oEmubwIZivvNUpfVwTf6lHtpWNf.jpg",
           "tipo": "simile",
           "anno": 2026,
-          "voto": 6.337,
-          "votanti": 1702
+          "voto": 6.3,
+          "votanti": 1704
         },
         {
           "tmdbId": 8247,
@@ -16471,7 +16470,7 @@
           "tipo": "simile",
           "anno": 2008,
           "voto": 6.182,
-          "votanti": 6602
+          "votanti": 6604
         },
         {
           "tmdbId": 299534,
@@ -16480,7 +16479,7 @@
           "tipo": "simile",
           "anno": 2019,
           "voto": 8.245,
-          "votanti": 29750
+          "votanti": 29757
         },
         {
           "tmdbId": 385128,
@@ -16488,8 +16487,8 @@
           "poster": "/o17wrpF3m9w2blQjglcFd5japvV.jpg",
           "tipo": "simile",
           "anno": 2021,
-          "voto": 6.955,
-          "votanti": 8028
+          "voto": 7,
+          "votanti": 8029
         },
         {
           "tmdbId": 188927,
@@ -16498,7 +16497,7 @@
           "tipo": "simile",
           "anno": 2016,
           "voto": 6.79,
-          "votanti": 7437
+          "votanti": 7439
         },
         {
           "tmdbId": 54138,
@@ -16507,7 +16506,7 @@
           "tipo": "simile",
           "anno": 2013,
           "voto": 7.321,
-          "votanti": 10082
+          "votanti": 10083
         }
       ],
       "castDetail": [
@@ -16801,8 +16800,8 @@
       "releaseUS": "2023-12-15",
       "poster": "/7y2M1w0nWW0Z5Ph1XzED07OYUsa.jpg",
       "backdrop": "/uIk2g2bRkNwNywKZIhC5oIU94Kh.jpg",
-      "tmdbRating": 7.029,
-      "tmdbVotes": 4702,
+      "tmdbRating": 7.028,
+      "tmdbVotes": 4703,
       "popularity": 15.2418,
       "budget": 125000000,
       "revenue": 634502312,
@@ -16815,7 +16814,7 @@
           "tipo": "simile",
           "anno": 1971,
           "voto": 7.484,
-          "votanti": 4196
+          "votanti": 4197
         },
         {
           "tmdbId": 455411,
@@ -16833,7 +16832,7 @@
           "tipo": "simile",
           "anno": 2005,
           "voto": 7.036,
-          "votanti": 16706
+          "votanti": 16707
         },
         {
           "tmdbId": 78080,
@@ -16885,7 +16884,7 @@
         {
           "name": "Timothée Chalamet",
           "character": "Willy Wonka",
-          "profile": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+          "profile": "/qCAkCMPFFi54o2wJLR4VSFebsuI.jpg"
         },
         {
           "name": "Calah Lane",
@@ -16930,7 +16929,7 @@
         {
           "name": "Matt Lucas",
           "character": "Prodnose",
-          "profile": "/2OhGLJqiknaWlbTkG2KDwT935km.jpg"
+          "profile": "/cllD0mm10f0iuajd5o8GcUdpwYT.jpg"
         },
         {
           "name": "Mathew Baynton",
@@ -17019,7 +17018,7 @@
           "poster": "/yWXRXvEOKgVGCJojLqWrR8pOVva.jpg",
           "tipo": "simile",
           "anno": 2026,
-          "voto": 6.596,
+          "voto": 6.6,
           "votanti": 1497
         },
         {
@@ -17077,7 +17076,7 @@
         {
           "name": "Timothée Chalamet",
           "character": "Lee",
-          "profile": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+          "profile": "/qCAkCMPFFi54o2wJLR4VSFebsuI.jpg"
         },
         {
           "name": "Mark Rylance",
@@ -17174,8 +17173,8 @@
       "releaseUS": "2026-10-23",
       "poster": "/kfczsvfehVNDwzWiPuKAuQclzl7.jpg",
       "backdrop": "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
-      "tmdbRating": 8.3,
-      "tmdbVotes": 512,
+      "tmdbRating": 8.257,
+      "tmdbVotes": 519,
       "popularity": 80.275,
       "budget": 100000000,
       "revenue": 82825264,
@@ -17245,13 +17244,13 @@
           "votanti": 3081
         },
         {
-          "tmdbId": 1140521,
-          "titolo": "L'albero di molto lontano",
-          "poster": "/q8rVIdLn2PUIEoot8JOnmK65EGr.jpg",
+          "tmdbId": 739547,
+          "titolo": "Thelma l'unicorno",
+          "poster": "/qTP2RNsi8azoaAEmo3uTE0S4EWS.jpg",
           "tipo": "simile",
-          "anno": 2026,
-          "voto": 7,
-          "votanti": 140
+          "anno": 2024,
+          "voto": 6.823,
+          "votanti": 206
         }
       ],
       "castDetail": [
@@ -17418,8 +17417,8 @@
           "poster": "/2eNeMwCncDvcJZ4AqKndWX71wDc.jpg",
           "tipo": "simile",
           "anno": 2005,
-          "voto": 7.7,
-          "votanti": 23724
+          "voto": 7.735,
+          "votanti": 23725
         },
         {
           "tmdbId": 414906,
@@ -17427,8 +17426,8 @@
           "poster": "/kfrNjwHRw0ORsPx8Scr3JJQuy1I.jpg",
           "tipo": "simile",
           "anno": 2022,
-          "voto": 7.7,
-          "votanti": 13103
+          "voto": 7.677,
+          "votanti": 13104
         },
         {
           "tmdbId": 13851,
@@ -17474,7 +17473,7 @@
         {
           "name": "Scarlett Johansson",
           "character": "Gilda Dent",
-          "profile": "/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg"
+          "profile": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
         },
         {
           "name": "Sebastian Stan",
@@ -17752,8 +17751,8 @@
           "poster": "/xPou5Akx1FdBn20Z2prQaQKEgbU.jpg",
           "tipo": "simile",
           "anno": 2019,
-          "voto": 8.2,
-          "votanti": 29750
+          "voto": 8.245,
+          "votanti": 29752
         },
         {
           "tmdbId": 76600,
@@ -17780,7 +17779,7 @@
           "tipo": "simile",
           "anno": 2016,
           "voto": 6.79,
-          "votanti": 7437
+          "votanti": 7438
         },
         {
           "tmdbId": 330459,
@@ -17788,7 +17787,7 @@
           "poster": "/mAFxtF1STaqs4Qu2OkH7rEhCrQB.jpg",
           "tipo": "simile",
           "anno": 2016,
-          "voto": 7.511,
+          "voto": 7.5,
           "votanti": 17121
         },
         {
@@ -17917,8 +17916,8 @@
       "releaseUS": "2026-01-09",
       "poster": "/oEmubwIZivvNUpfVwTf6lHtpWNf.jpg",
       "backdrop": "/cLFbDVfhllIMybpo2fkGNzehiQG.jpg",
-      "tmdbRating": 6.337,
-      "tmdbVotes": 1702,
+      "tmdbRating": 6.3,
+      "tmdbVotes": 1704,
       "popularity": 9.8299,
       "budget": 90000000,
       "revenue": 44856736,
@@ -17930,7 +17929,7 @@
           "poster": "/reQUXXUd0WeoIJiSvYjlGLRGpXR.jpg",
           "tipo": "simile",
           "anno": 2005,
-          "voto": 6.583,
+          "voto": 6.6,
           "votanti": 9829
         },
         {
@@ -17940,16 +17939,7 @@
           "tipo": "simile",
           "anno": 2022,
           "voto": 7.575,
-          "votanti": 15053
-        },
-        {
-          "tmdbId": 450487,
-          "titolo": "Fast Color",
-          "poster": "/uU5bbHX6kVr05EUfdGTXNUyoZ4M.jpg",
-          "tipo": "simile",
-          "anno": 2019,
-          "voto": 5.961,
-          "votanti": 243
+          "votanti": 15054
         },
         {
           "tmdbId": 1101383,
@@ -17959,6 +17949,15 @@
           "anno": 2026,
           "voto": 6.944,
           "votanti": 2785
+        },
+        {
+          "tmdbId": 450487,
+          "titolo": "Fast Color",
+          "poster": "/uU5bbHX6kVr05EUfdGTXNUyoZ4M.jpg",
+          "tipo": "simile",
+          "anno": 2019,
+          "voto": 5.961,
+          "votanti": 243
         },
         {
           "tmdbId": 14161,
@@ -18103,7 +18102,7 @@
       "releaseUS": "2025-12-05",
       "poster": "/ro2a5k5dx8RWXGY0TmhqxTAffaI.jpg",
       "backdrop": "/yt9m5CiU2MZkQoNl1kqLPODNR4t.jpg",
-      "tmdbRating": 7.736,
+      "tmdbRating": 7.7,
       "tmdbVotes": 1829,
       "popularity": 11.485,
       "budget": 35000000,
@@ -18125,8 +18124,8 @@
           "poster": "/doAzav9kfdtsoSdw1MDFvjKq3J4.jpg",
           "tipo": "simile",
           "anno": 2017,
-          "voto": 7.519,
-          "votanti": 2324
+          "voto": 7.52,
+          "votanti": 2325
         },
         {
           "tmdbId": 10549,
@@ -18147,15 +18146,6 @@
           "votanti": 188
         },
         {
-          "tmdbId": 25147,
-          "titolo": "Jude",
-          "poster": "/gr3c67MSiia3Kc71M8a67BgWcEu.jpg",
-          "tipo": "simile",
-          "anno": 1996,
-          "voto": 6.281,
-          "votanti": 160
-        },
-        {
           "tmdbId": 9062,
           "titolo": "Love Story",
           "poster": "/yCjADq9fwbdPnxMo0DKNeRGZ4YC.jpg",
@@ -18174,13 +18164,22 @@
           "votanti": 5678
         },
         {
-          "tmdbId": 10229,
-          "titolo": "I passi dell'amore",
-          "poster": "/iEFnUHB5JPpOGPVXy9LVfZEevLP.jpg",
+          "tmdbId": 3877,
+          "titolo": "Noi due sconosciuti",
+          "poster": "/tTMj7mshcRhjekIzPMmkP8lw0f5.jpg",
           "tipo": "simile",
-          "anno": 2002,
-          "voto": 7.745,
-          "votanti": 4392
+          "anno": 2007,
+          "voto": 6.624,
+          "votanti": 412
+        },
+        {
+          "tmdbId": 3059,
+          "titolo": "Intolerance",
+          "poster": "/lJCabs4TMOsKfnl0BmA5Hf16Ezb.jpg",
+          "tipo": "simile",
+          "anno": 1916,
+          "voto": 7.103,
+          "votanti": 400
         }
       ],
       "castDetail": [
@@ -18289,7 +18288,7 @@
       "releaseUS": "2026-10-23",
       "poster": "/9pbXmKk4EgTkQKBdiCgiEdhI6eG.jpg",
       "backdrop": "/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
-      "tmdbRating": 6.336,
+      "tmdbRating": 6.3,
       "tmdbVotes": 113,
       "popularity": 34.6435,
       "budget": 20000000,
@@ -18303,7 +18302,7 @@
           "tipo": "simile",
           "anno": 2001,
           "voto": 7.078,
-          "votanti": 7069
+          "votanti": 7071
         },
         {
           "tmdbId": 1090,
@@ -18311,7 +18310,7 @@
           "poster": "/pP4X2KlWBkkW8Pzqsphxi9nxa7L.jpg",
           "tipo": "simile",
           "anno": 1999,
-          "voto": 7.088,
+          "voto": 7.1,
           "votanti": 1686
         },
         {
@@ -18321,7 +18320,7 @@
           "tipo": "simile",
           "anno": 2014,
           "voto": 8.495,
-          "votanti": 42306
+          "votanti": 42311
         },
         {
           "tmdbId": 17431,
@@ -18348,16 +18347,7 @@
           "tipo": "simile",
           "anno": 2023,
           "voto": 7.01,
-          "votanti": 4364
-        },
-        {
-          "tmdbId": 505948,
-          "titolo": "I Am Mother",
-          "poster": "/f4xTDduz5rtTXhEXHudIeDoq2N2.jpg",
-          "tipo": "simile",
-          "anno": 2019,
-          "voto": 6.717,
-          "votanti": 3025
+          "votanti": 4365
         },
         {
           "tmdbId": 262543,
@@ -18367,6 +18357,15 @@
           "anno": 2014,
           "voto": 5.917,
           "votanti": 1917
+        },
+        {
+          "tmdbId": 505948,
+          "titolo": "I Am Mother",
+          "poster": "/f4xTDduz5rtTXhEXHudIeDoq2N2.jpg",
+          "tipo": "simile",
+          "anno": 2019,
+          "voto": 6.717,
+          "votanti": 3025
         }
       ],
       "castDetail": [
@@ -18477,21 +18476,12 @@
       "poster": "/fRtaxfyynWMJI6DhejyA6JOzVTB.jpg",
       "backdrop": "/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
       "tmdbRating": 8.024,
-      "tmdbVotes": 13173,
+      "tmdbVotes": 13177,
       "popularity": 68.3016,
       "budget": 100000000,
       "revenue": 952000000,
       "tagline": "Il mondo cambia per sempre",
       "scoperte": [
-        {
-          "tmdbId": 24559,
-          "titolo": "Mattatoio 5",
-          "poster": "/jbSd4jeMS9NIS0vT3MqvXsNzlce.jpg",
-          "tipo": "simile",
-          "anno": 1972,
-          "voto": 6.505,
-          "votanti": 275
-        },
         {
           "tmdbId": 16850,
           "titolo": "Gli eroi di Telemark",
@@ -18502,13 +18492,22 @@
           "votanti": 189
         },
         {
+          "tmdbId": 24559,
+          "titolo": "Mattatoio 5",
+          "poster": "/jbSd4jeMS9NIS0vT3MqvXsNzlce.jpg",
+          "tipo": "simile",
+          "anno": 1972,
+          "voto": 6.505,
+          "votanti": 275
+        },
+        {
           "tmdbId": 1214931,
           "titolo": "Norimberga",
           "poster": "/ucZHG8KD2A9Czl1aZz1f4bIvbLR.jpg",
           "tipo": "simile",
           "anno": 2025,
-          "voto": 7.568,
-          "votanti": 1636
+          "voto": 7.569,
+          "votanti": 1637
         },
         {
           "tmdbId": 13813,
@@ -18520,15 +18519,6 @@
           "votanti": 2020
         },
         {
-          "tmdbId": 13922,
-          "titolo": "The Great Raid - Un pugno di eroi",
-          "poster": "/58GOu2cD3Ii6rfjZm0yGvzi5weA.jpg",
-          "tipo": "simile",
-          "anno": 2005,
-          "voto": 6.552,
-          "votanti": 410
-        },
-        {
           "tmdbId": 10733,
           "titolo": "Alamo - Gli ultimi eroi",
           "poster": "/qsIvzD4tMbg04ZcFWytLQYnpdYq.jpg",
@@ -18536,6 +18526,15 @@
           "anno": 2004,
           "voto": 5.8,
           "votanti": 393
+        },
+        {
+          "tmdbId": 13922,
+          "titolo": "The Great Raid - Un pugno di eroi",
+          "poster": "/58GOu2cD3Ii6rfjZm0yGvzi5weA.jpg",
+          "tipo": "simile",
+          "anno": 2005,
+          "voto": 6.552,
+          "votanti": 410
         },
         {
           "tmdbId": 15497,
@@ -18675,8 +18674,8 @@
           "poster": "/y1AthYH1r2j4N4cYn2HdrEGgrnJ.jpg",
           "tipo": "simile",
           "anno": 2019,
-          "voto": 8.1,
-          "votanti": 28922
+          "voto": 8.11,
+          "votanti": 28924
         },
         {
           "tmdbId": 189,
@@ -18847,7 +18846,7 @@
       "releaseUS": "2025-06-27",
       "poster": "/tGMs4Ji6CH33GIx5aHAXc0uhu3F.jpg",
       "backdrop": "/lkDYN0whyE82mcM20rwtwjbniKF.jpg",
-      "tmdbRating": 7.831,
+      "tmdbRating": 7.8,
       "tmdbVotes": 5187,
       "popularity": 28.4731,
       "budget": 300000000,
@@ -18879,7 +18878,7 @@
           "tipo": "simile",
           "anno": 2021,
           "voto": 6.955,
-          "votanti": 8028
+          "votanti": 8029
         },
         {
           "tmdbId": 136797,
@@ -18897,7 +18896,7 @@
           "tipo": "simile",
           "anno": 2013,
           "voto": 6.811,
-          "votanti": 11560
+          "votanti": 11561
         },
         {
           "tmdbId": 141052,
@@ -18923,8 +18922,8 @@
           "poster": "/dsLFm6NtJJ8E2m9HAGXcxzHOmGg.jpg",
           "tipo": "simile",
           "anno": 2025,
-          "voto": 7.3,
-          "votanti": 5920
+          "voto": 7.307,
+          "votanti": 5921
         }
       ],
       "castDetail": [
@@ -19032,8 +19031,8 @@
       "releaseUS": "2026-04-24",
       "poster": "/xUjMqG7GH6md8qX5e3MyLAzAYSZ.jpg",
       "backdrop": "/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
-      "tmdbRating": 8.528,
-      "tmdbVotes": 4912,
+      "tmdbRating": 8.527,
+      "tmdbVotes": 4913,
       "popularity": 28.7999,
       "budget": 250000000,
       "revenue": 1028703388,
@@ -19249,7 +19248,7 @@
           "poster": "/nmNi5uMO5earkzK9OL0nsWMQOr7.jpg",
           "tipo": "simile",
           "anno": 2025,
-          "voto": 6.229,
+          "voto": 6.2,
           "votanti": 1568
         },
         {
@@ -19590,8 +19589,8 @@
       "releaseUS": "2026-07-31",
       "poster": "/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
       "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-      "tmdbRating": 8.414,
-      "tmdbVotes": 7663,
+      "tmdbRating": 8.4,
+      "tmdbVotes": 7667,
       "popularity": 227.732,
       "budget": 225000000,
       "revenue": 2533083000,
@@ -19604,7 +19603,7 @@
           "tipo": "simile",
           "anno": 2021,
           "voto": 7.942,
-          "votanti": 23801
+          "votanti": 23802
         },
         {
           "tmdbId": 102382,
@@ -19622,7 +19621,7 @@
           "tipo": "simile",
           "anno": 2023,
           "voto": 6.186,
-          "votanti": 6380
+          "votanti": 6381
         },
         {
           "tmdbId": 271110,
@@ -19666,8 +19665,8 @@
           "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
           "tipo": "simile",
           "anno": 2026,
-          "voto": 6.8,
-          "votanti": 416
+          "voto": 6.785,
+          "votanti": 444
         }
       ],
       "castDetail": [
@@ -19800,7 +19799,7 @@
           "tipo": "simile",
           "anno": 2024,
           "voto": 7.533,
-          "votanti": 7270
+          "votanti": 7271
         },
         {
           "tmdbId": 438788,
@@ -19921,5 +19920,5 @@
       ]
     }
   ],
-  "enrichedAt": "2026-12-18T10:59:31.608Z"
+  "enrichedAt": "2026-12-18T21:00:28.979Z"
 }

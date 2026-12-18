@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-18T15:56:12.626Z",
+  "preparato": "2026-12-18T21:04:08.392Z",
   "film": [
     {
       "id": "tmdb-806704",
@@ -73,10 +73,8 @@
       "uscitaItalia": "2027-01-20",
       "regia": "Luca Guadagnino",
       "generi": [
-        "Storia",
         "Dramma",
-        "Commedia",
-        "Thriller"
+        "Commedia"
       ],
       "paesi": [
         "Italia",
@@ -108,7 +106,8 @@
       "uscitaItalia": "2027-01-01",
       "regia": "Robert Eggers",
       "generi": [
-        "Horror"
+        "Horror",
+        "Fantasy"
       ],
       "paesi": [
         "Gran Bretagna",
