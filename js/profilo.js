@@ -15,9 +15,15 @@ const Profilo = (() => {
     'HBO Max Amazon Channel', 'Paramount+ Amazon Channel', 'iWonder Full Amazon channel'
   ];
   const sale = [
-    ['uci-bicocca', 'UCI Cinemas', 'Bicocca'],
-    ['the-space-vimercate', 'The Space Cinema', 'Vimercate'],
+    ['notorious-gloria', 'Notorious Cinemas Gloria', 'Corso Vercelli'],
+    ['citylife-anteo', 'Anteo', 'CityLife'],
+    ['ducale', 'Ducale Multisala', 'Piazza Napoli'],
+    ['ariosto', 'Ariosto spazioCinema', 'Conciliazione'],
+    ['mexico', 'Cinema Mexico', 'Porta Genova'],
+    ['anteo-palazzo', 'Anteo Palazzo del Cinema', 'Porta Nuova'],
     ['notorious-merlata', 'Notorious Cinemas', 'Merlata'],
+    ['the-space-rozzano', 'The Space Cinema', 'Rozzano'],
+    ['uci-bicocca', 'UCI Cinemas', 'Bicocca'],
     ['notorious-sesto', 'Notorious Cinemas', 'Sesto San Giovanni']
   ];
 

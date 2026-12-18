@@ -1,9 +1,12 @@
 # Cineteca
 
+Versione personale basata su [Cineteca di mike3am-dev](https://github.com/mike3am-dev/cineteca), usata con il permesso dell'autore. Le differenze principali sono le sale seguite (zona De Angeli, Milano) e un progetto Supabase dedicato.
+
 PWA statica in JavaScript con profili privati su invito. Il sito, il codice e il catalogo comune sono pubblici. La schermata iniziale richiede un link personale via email, da aprire nello stesso browser. Supabase verifica l’identità e l’ammissione prima di caricare la libreria.
 
 ## Accesso e dati
 
+- **Prima installazione**: lo schema è in [supabase/nuova-installazione.sql](supabase/nuova-installazione.sql), già applicato al progetto dedicato. Per gli inviti e la revoca vale [supabase/README.md](supabase/README.md).
 - [Migrazione e amministrazione](supabase/README.md). Preparare il database prima della pubblicazione. Conservare una copia privata dei dati precedenti. Il passaggio non cancella vecchie revisioni Git o copie già scaricate.
 - Il titolare recupera la libreria precedente e può unire la copia locale. Il secondo profilo parte vuoto. Le scelte personali si fanno nell’app. Per modificare il profilo, esportare i dati o uscire aprire Per te.
 - L’avvio richiede rete. In una sessione aperta si può continuare offline. Il browser conserva una copia per account anche dopo l’uscita. Su dispositivi condivisi usare profili browser separati. Le applicazioni sulla stessa origine web condividono l’accesso alla memoria del browser.
@@ -23,11 +26,13 @@ i titoli assenti già usciti e non visti compaiono in Sul divano. La scelta
 originale resta intatta e torna ad avere effetto in caso di riprogrammazione.
 Visto resta manuale. Vedi [funzioni e automazioni](CINETECA.md).
 
-Il workflow Cartelloni delle sale esegue `python3 tools/programmazione.py` cinque volte al giorno. MYmovies pubblica gli orari di oggi per ciascuna sala. Un errore di lettura interrompe la pubblicazione e conserva il file precedente.
+Il workflow Cartelloni delle sale esegue `python3 tools/programmazione.py` cinque volte al giorno. MYmovies pubblica gli orari di oggi per ciascuna sala. Se una sala non si legge conserva il suo ultimo cartellone; la pubblicazione si ferma solo se falliscono tutte.
 
 La PWA legge `data/programmazione.json`. Il file accetta un elenco per ciascuna
-sala: `uci-bicocca`, `the-space-vimercate`, `notorious-merlata` e
-`notorious-sesto`. Ogni voce contiene il `titolo` in cartellone e `finoAl`, la
+sala: `notorious-gloria`, `citylife-anteo`, `ducale`, `ariosto`, `mexico`,
+`anteo-palazzo`, `notorious-merlata`, `the-space-rozzano`, `uci-bicocca` e
+`notorious-sesto`. L'elenco si modifica in `tools/programmazione.py`,
+`js/programmazione.js` e `js/profilo.js`. Ogni voce contiene il `titolo` in cartellone e `finoAl`, la
 data ISO dell'ultima proiezione pubblicata. Per esempio:
 
 ```json

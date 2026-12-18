@@ -262,7 +262,7 @@
     await importa();
     if (!attivo) return;
     if (!Store.profilo()) {
-      const iniziale = ruolo === 'titolare' ? {sale:['uci-bicocca','the-space-vimercate','notorious-merlata','notorious-sesto']} : {};
+      const iniziale = ruolo === 'titolare' ? {sale:Programmazione.sale.slice()} : {};
       const p = await new Promise(resolve => Profilo.apri(iniziale,resolve,() => resolve(null)));
       if (!attivo) return;
       if (!p) return esci();

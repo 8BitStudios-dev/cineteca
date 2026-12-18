@@ -1,7 +1,8 @@
 /* La programmazione è pubblica. La lista scelta e lo stato Visto restano personali. */
 const Programmazione = (() => {
   const sale = [
-    'uci-bicocca', 'the-space-vimercate', 'notorious-merlata', 'notorious-sesto'
+    'notorious-gloria', 'citylife-anteo', 'ducale', 'ariosto', 'mexico',
+    'anteo-palazzo', 'notorious-merlata', 'the-space-rozzano', 'uci-bicocca', 'notorious-sesto'
   ];
   const calendario = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Rome' });
   const oggi = (adesso = new Date()) => calendario.format(adesso);
@@ -27,7 +28,7 @@ const Programmazione = (() => {
       }
     }
     // Il raccoglitore pubblica un cartellone giornaliero solo dopo aver
-    // verificato tutte e quattro le sale. La mezzanotte non è una verifica.
+    // verificato le sale leggibili. La mezzanotte non è una verifica.
     const verifica = [...finoAl.values()].sort().at(-1);
     return { finoAl, verifica };
   }
@@ -76,5 +77,5 @@ const Programmazione = (() => {
     return null;
   }
 
-  return { oggi, indicizza, stato, storia, avviso };
+  return { sale, oggi, indicizza, stato, storia, avviso };
 })();

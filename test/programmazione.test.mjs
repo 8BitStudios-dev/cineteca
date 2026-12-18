@@ -40,7 +40,7 @@ test('Cinema dipende dalle sale monitorate e dalle date future, anche oltre i 70
   const { Programmazione } = browser();
   const indice = Programmazione.indicizza({ sale: {
     'uci-bicocca': [{ titolo: 'Città di notte', finoAl: '2026-12-09' }],
-    'the-space-vimercate': [{ titolo: 'The Sequel', finoAl: '2026-12-11' }],
+    'the-space-rozzano': [{ titolo: 'The Sequel', finoAl: '2026-12-11' }],
     'notorious-merlata': [{ titolo: 'Evento', finoAl: '2026-12-08' }],
     'notorious-sesto': [{ titolo: 'Ritorno', finoAl: '2026-12-09' }],
     altrove: [{ titolo: 'Altrove', finoAl: '2026-12-10' }]

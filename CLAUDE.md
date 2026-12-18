@@ -1,6 +1,6 @@
 # Cineteca · guida per Claude Code
 
-Repository `mike3am-dev/cineteca` • ramo di pubblicazione `main` • [sito ufficiale](https://mike3am-dev.github.io/cineteca/)
+Versione personale basata su [mike3am-dev/cineteca](https://github.com/mike3am-dev/cineteca), con il permesso dell'autore • ramo di pubblicazione `main` • sito su GitHub Pages del proprio account
 
 ## Incarico ricorrente
 

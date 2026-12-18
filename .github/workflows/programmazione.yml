@@ -28,7 +28,7 @@ jobs:
           git add data/programmazione.json index.html sw.js
           git config user.name "Cineteca bot"
           git config user.email "actions@github.com"
-          git commit -m "Aggiorna la programmazione delle quattro sale"
+          git commit -m "Aggiorna la programmazione delle sale"
           git push
           if [ "$GITHUB_REF_NAME" = "main" ]; then
             gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent

@@ -1,5 +1,265 @@
 {
   "sale": {
+    "notorious-gloria": [
+      {
+        "titolo": "Hunger Games - L'alba sulla mietitura",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Nella gioia e nel dolore",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Scrooge e gli Spiriti del Natale",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Se domani non torno",
+        "finoAl": "2026-12-18"
+      }
+    ],
+    "citylife-anteo": [
+      {
+        "titolo": "Avengers - Doomsday",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Dune - Parte Tre",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Hexe - Il regno delle streghe",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Hunger Games - L'alba sulla mietitura",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Il canto della foresta",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Il corsetto",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "L'essere amato",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "La notte delle fragole",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Mary Anning - Cacciatrice di Fossili",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Nella gioia e nel dolore",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Scrooge e gli Spiriti del Natale",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Succederà questa notte",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Wild Horse Nine",
+        "finoAl": "2026-12-18"
+      }
+    ],
+    "ducale": [
+      {
+        "titolo": "Avengers - Doomsday",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Dune - Parte Tre",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Fjord",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Il Re dei Re - La più grande storia mai raccontata",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Nella gioia e nel dolore",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Succederà questa notte",
+        "finoAl": "2026-12-18"
+      }
+    ],
+    "ariosto": [
+      {
+        "titolo": "Fjord",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Il fuoco che ti porti dentro",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Nella gioia e nel dolore",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Succederà questa notte",
+        "finoAl": "2026-12-18"
+      }
+    ],
+    "mexico": [
+      {
+        "titolo": "I Swear - È più forte di me",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Nella gioia e nel dolore",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Succederà questa notte",
+        "finoAl": "2026-12-18"
+      }
+    ],
+    "anteo-palazzo": [
+      {
+        "titolo": "Club Kid",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Dune - Parte Tre",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Fjord",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "I Swear - È più forte di me",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Il caso Marie-Claire",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Il corsetto",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Il fuoco che ti porti dentro",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "L'essere amato",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "La Gradiva",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Nella gioia e nel dolore",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Succederà questa notte",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Un Talento per il Crimine",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Wild Horse Nine",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "È andata così",
+        "finoAl": "2026-12-18"
+      }
+    ],
+    "notorious-merlata": [
+      {
+        "titolo": "Avengers - Doomsday",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Dune - Parte Tre",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Exit 8",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Hexe - Il regno delle streghe",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Hunger Games - L'alba sulla mietitura",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "I Swear - È più forte di me",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Nella gioia e nel dolore",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Se domani non torno",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Succederà questa notte",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Un Talento per il Crimine",
+        "finoAl": "2026-12-18"
+      }
+    ],
+    "the-space-rozzano": [
+      {
+        "titolo": "Avengers - Doomsday",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Dune - Parte Tre",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Exit 8",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Hexe - Il regno delle streghe",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "La notte delle fragole",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Nella gioia e nel dolore",
+        "finoAl": "2026-12-18"
+      },
+      {
+        "titolo": "Succederà questa notte",
+        "finoAl": "2026-12-18"
+      }
+    ],
     "uci-bicocca": [
       {
         "titolo": "Avengers - Doomsday",
@@ -51,94 +311,6 @@
       },
       {
         "titolo": "Ti presento i Fotter",
-        "finoAl": "2026-12-18"
-      },
-      {
-        "titolo": "Un Talento per il Crimine",
-        "finoAl": "2026-12-18"
-      }
-    ],
-    "the-space-vimercate": [
-      {
-        "titolo": "Avengers - Doomsday",
-        "finoAl": "2026-12-18"
-      },
-      {
-        "titolo": "Dune - Parte Tre",
-        "finoAl": "2026-12-18"
-      },
-      {
-        "titolo": "Hexe - Il regno delle streghe",
-        "finoAl": "2026-12-18"
-      },
-      {
-        "titolo": "Hunger Games - L'alba sulla mietitura",
-        "finoAl": "2026-12-18"
-      },
-      {
-        "titolo": "Il corsetto",
-        "finoAl": "2026-12-18"
-      },
-      {
-        "titolo": "La notte delle fragole",
-        "finoAl": "2026-12-18"
-      },
-      {
-        "titolo": "Nella gioia e nel dolore",
-        "finoAl": "2026-12-18"
-      },
-      {
-        "titolo": "Scrooge e gli Spiriti del Natale",
-        "finoAl": "2026-12-18"
-      },
-      {
-        "titolo": "Se domani non torno",
-        "finoAl": "2026-12-18"
-      },
-      {
-        "titolo": "Succederà questa notte",
-        "finoAl": "2026-12-18"
-      },
-      {
-        "titolo": "Ti presento i Fotter",
-        "finoAl": "2026-12-18"
-      }
-    ],
-    "notorious-merlata": [
-      {
-        "titolo": "Avengers - Doomsday",
-        "finoAl": "2026-12-18"
-      },
-      {
-        "titolo": "Dune - Parte Tre",
-        "finoAl": "2026-12-18"
-      },
-      {
-        "titolo": "Exit 8",
-        "finoAl": "2026-12-18"
-      },
-      {
-        "titolo": "Hexe - Il regno delle streghe",
-        "finoAl": "2026-12-18"
-      },
-      {
-        "titolo": "Hunger Games - L'alba sulla mietitura",
-        "finoAl": "2026-12-18"
-      },
-      {
-        "titolo": "I Swear - È più forte di me",
-        "finoAl": "2026-12-18"
-      },
-      {
-        "titolo": "Nella gioia e nel dolore",
-        "finoAl": "2026-12-18"
-      },
-      {
-        "titolo": "Se domani non torno",
-        "finoAl": "2026-12-18"
-      },
-      {
-        "titolo": "Succederà questa notte",
         "finoAl": "2026-12-18"
       },
       {
@@ -202,204 +374,84 @@
     ]
   },
   "storicoSale": {
-    "2026-12-15": {
-      "uci-bicocca": [
-        "Behemoth! Una vita. Da ricomporre.",
-        "Buddy",
-        "Exit 8",
-        "Hexe - Il regno delle streghe",
-        "Hunger Games - L'alba sulla mietitura",
-        "I Swear - È più forte di me",
-        "Il Re dei Re - La più grande storia mai raccontata",
-        "Il corsetto",
-        "Il mio nemico immaginario",
-        "L'ultimo Tiziano",
-        "La notte delle fragole",
-        "Luxury Frames",
-        "Puella Magi Madoka Magica the Movie - Il Risveglio di Walpurgisnacht",
-        "Rocky",
-        "Scrooge e gli Spiriti del Natale",
-        "Se domani non torno",
-        "Shrek",
-        "Spider-Man - Brand New Day",
-        "Succederà questa notte",
-        "Ti presento i Fotter",
-        "Un tranquillo funerale di famiglia",
-        "Un'altra notte violenta e silenziosa",
-        "You Can See Everything"
-      ],
-      "the-space-vimercate": [
-        "Behemoth! Una vita. Da ricomporre.",
-        "Buddy",
-        "Exit 8",
-        "Hexe - Il regno delle streghe",
-        "Hunger Games - L'alba sulla mietitura",
-        "I Swear - È più forte di me",
-        "Il Gatto col Cappello",
-        "Il Re dei Re - La più grande storia mai raccontata",
-        "Il corsetto",
-        "Il grande Giaffa",
-        "Il mio nemico immaginario",
-        "L'ultimo Tiziano",
-        "La notte delle fragole",
-        "Novembre 1963 - L'assassinio di J. F. Kennedy",
-        "Puella Magi Madoka Magica the Movie - Il Risveglio di Walpurgisnacht",
-        "Scrooge e gli Spiriti del Natale",
-        "Se domani non torno",
-        "Spider-Man - Brand New Day",
-        "Succederà questa notte",
-        "Ti presento i Fotter",
-        "You Can See Everything"
-      ],
-      "notorious-merlata": [
-        "Behemoth! Una vita. Da ricomporre.",
-        "Buddy",
-        "Hexe - Il regno delle streghe",
-        "Hunger Games - L'alba sulla mietitura",
-        "I Swear - È più forte di me",
-        "Il Re dei Re - La più grande storia mai raccontata",
-        "Il mio nemico immaginario",
-        "La notte delle fragole",
-        "Novembre 1963 - L'assassinio di J. F. Kennedy",
-        "Puella Magi Madoka Magica the Movie - Il Risveglio di Walpurgisnacht",
-        "Rocky",
-        "Scrooge e gli Spiriti del Natale",
-        "Se domani non torno",
-        "Shrek",
-        "Succederà questa notte",
-        "Ti presento i Fotter",
-        "Un'altra notte violenta e silenziosa"
-      ],
-      "notorious-sesto": [
-        "Buddy",
-        "Exit 8",
-        "Hexe - Il regno delle streghe",
-        "Hunger Games - L'alba sulla mietitura",
-        "I Swear - È più forte di me",
-        "Il Re dei Re - La più grande storia mai raccontata",
-        "Il mio nemico immaginario",
-        "La notte delle fragole",
-        "Novembre 1963 - L'assassinio di J. F. Kennedy",
-        "Odissea",
-        "Puella Magi Madoka Magica the Movie - Il Risveglio di Walpurgisnacht",
-        "Rocky",
-        "Scrooge e gli Spiriti del Natale",
-        "Se domani non torno",
-        "Shrek",
-        "Succederà questa notte",
-        "Ti presento i Fotter",
-        "Un'altra notte violenta e silenziosa"
-      ]
-    },
-    "2026-12-16": {
-      "uci-bicocca": [
-        "Avengers - Doomsday",
-        "Dune - Parte Tre",
-        "Exit 8",
-        "Hunger Games - L'alba sulla mietitura",
-        "I Swear - È più forte di me",
-        "Il corsetto",
-        "Il mio nemico immaginario",
-        "L'ultimo Tiziano",
-        "Puella Magi Madoka Magica the Movie - Il Risveglio di Walpurgisnacht",
-        "Scrooge e gli Spiriti del Natale",
-        "Shrek",
-        "Succederà questa notte"
-      ],
-      "the-space-vimercate": [
-        "Avengers - Doomsday",
-        "Buddy",
-        "Dune - Parte Tre",
-        "Hexe - Il regno delle streghe",
-        "Hunger Games - L'alba sulla mietitura",
-        "Il grande Giaffa",
-        "Il mio nemico immaginario",
-        "La notte delle fragole",
-        "Puella Magi Madoka Magica the Movie - Il Risveglio di Walpurgisnacht",
-        "Scrooge e gli Spiriti del Natale",
-        "Succederà questa notte"
-      ],
-      "notorious-merlata": [
-        "Avengers - Doomsday",
-        "Dune - Parte Tre",
-        "I Swear - È più forte di me",
-        "Il mio nemico immaginario",
-        "La notte delle fragole",
-        "Scrooge e gli Spiriti del Natale",
-        "Se domani non torno",
-        "Succederà questa notte"
-      ],
-      "notorious-sesto": [
-        "Avengers - Doomsday",
-        "Dune - Parte Tre",
-        "Hexe - Il regno delle streghe",
-        "I Swear - È più forte di me",
-        "Il Re dei Re - La più grande storia mai raccontata",
-        "Il mio nemico immaginario",
-        "La notte delle fragole",
-        "Puella Magi Madoka Magica the Movie - Il Risveglio di Walpurgisnacht",
-        "Se domani non torno",
-        "Succederà questa notte",
-        "Ti presento i Fotter"
-      ]
-    },
-    "2026-12-17": {
-      "uci-bicocca": [
-        "Avengers - Doomsday",
-        "Dune - Parte Tre",
-        "Exit 8",
-        "Hexe - Il regno delle streghe",
-        "Hunger Games - L'alba sulla mietitura",
-        "I Swear - È più forte di me",
-        "Il Re dei Re - La più grande storia mai raccontata",
-        "La notte delle fragole",
-        "Nella gioia e nel dolore",
-        "Puella Magi Madoka Magica the Movie - Il Risveglio di Walpurgisnacht",
-        "Scrooge e gli Spiriti del Natale",
-        "Succederà questa notte",
-        "Ti presento i Fotter",
-        "Un Talento per il Crimine"
-      ],
-      "the-space-vimercate": [
-        "Avengers - Doomsday",
-        "Dune - Parte Tre",
-        "Hexe - Il regno delle streghe",
-        "Hunger Games - L'alba sulla mietitura",
-        "La notte delle fragole",
-        "Nella gioia e nel dolore",
-        "Scrooge e gli Spiriti del Natale",
-        "Succederà questa notte",
-        "Ti presento i Fotter"
-      ],
-      "notorious-merlata": [
-        "Avengers - Doomsday",
-        "Dune - Parte Tre",
-        "Exit 8",
-        "Hexe - Il regno delle streghe",
-        "Hunger Games - L'alba sulla mietitura",
-        "I Swear - È più forte di me",
-        "Nella gioia e nel dolore",
-        "Se domani non torno",
-        "Succederà questa notte",
-        "Ti presento i Fotter",
-        "Un Talento per il Crimine"
-      ],
-      "notorious-sesto": [
-        "Avengers - Doomsday",
-        "Dune - Parte Tre",
-        "Exit 8",
-        "Hexe - Il regno delle streghe",
-        "Hunger Games - L'alba sulla mietitura",
-        "La notte delle fragole",
-        "Nella gioia e nel dolore",
-        "Scrooge e gli Spiriti del Natale",
-        "Se domani non torno",
-        "Succederà questa notte",
-        "Ti presento i Fotter",
-        "Un Talento per il Crimine"
-      ]
-    },
     "2026-12-18": {
+      "notorious-gloria": [
+        "Hunger Games - L'alba sulla mietitura",
+        "Nella gioia e nel dolore",
+        "Scrooge e gli Spiriti del Natale",
+        "Se domani non torno"
+      ],
+      "citylife-anteo": [
+        "Avengers - Doomsday",
+        "Dune - Parte Tre",
+        "Hexe - Il regno delle streghe",
+        "Hunger Games - L'alba sulla mietitura",
+        "Il canto della foresta",
+        "Il corsetto",
+        "L'essere amato",
+        "La notte delle fragole",
+        "Mary Anning - Cacciatrice di Fossili",
+        "Nella gioia e nel dolore",
+        "Scrooge e gli Spiriti del Natale",
+        "Succederà questa notte",
+        "Wild Horse Nine"
+      ],
+      "ducale": [
+        "Avengers - Doomsday",
+        "Dune - Parte Tre",
+        "Fjord",
+        "Il Re dei Re - La più grande storia mai raccontata",
+        "Nella gioia e nel dolore",
+        "Succederà questa notte"
+      ],
+      "ariosto": [
+        "Fjord",
+        "Il fuoco che ti porti dentro",
+        "Nella gioia e nel dolore",
+        "Succederà questa notte"
+      ],
+      "mexico": [
+        "I Swear - È più forte di me",
+        "Nella gioia e nel dolore",
+        "Succederà questa notte"
+      ],
+      "anteo-palazzo": [
+        "Club Kid",
+        "Dune - Parte Tre",
+        "Fjord",
+        "I Swear - È più forte di me",
+        "Il caso Marie-Claire",
+        "Il corsetto",
+        "Il fuoco che ti porti dentro",
+        "L'essere amato",
+        "La Gradiva",
+        "Nella gioia e nel dolore",
+        "Succederà questa notte",
+        "Un Talento per il Crimine",
+        "Wild Horse Nine",
+        "È andata così"
+      ],
+      "notorious-merlata": [
+        "Avengers - Doomsday",
+        "Dune - Parte Tre",
+        "Exit 8",
+        "Hexe - Il regno delle streghe",
+        "Hunger Games - L'alba sulla mietitura",
+        "I Swear - È più forte di me",
+        "Nella gioia e nel dolore",
+        "Se domani non torno",
+        "Succederà questa notte",
+        "Un Talento per il Crimine"
+      ],
+      "the-space-rozzano": [
+        "Avengers - Doomsday",
+        "Dune - Parte Tre",
+        "Exit 8",
+        "Hexe - Il regno delle streghe",
+        "La notte delle fragole",
+        "Nella gioia e nel dolore",
+        "Succederà questa notte"
+      ],
       "uci-bicocca": [
         "Avengers - Doomsday",
         "Dune - Parte Tre",
@@ -414,31 +466,6 @@
         "Scrooge e gli Spiriti del Natale",
         "Succederà questa notte",
         "Ti presento i Fotter",
-        "Un Talento per il Crimine"
-      ],
-      "the-space-vimercate": [
-        "Avengers - Doomsday",
-        "Dune - Parte Tre",
-        "Hexe - Il regno delle streghe",
-        "Hunger Games - L'alba sulla mietitura",
-        "Il corsetto",
-        "La notte delle fragole",
-        "Nella gioia e nel dolore",
-        "Scrooge e gli Spiriti del Natale",
-        "Se domani non torno",
-        "Succederà questa notte",
-        "Ti presento i Fotter"
-      ],
-      "notorious-merlata": [
-        "Avengers - Doomsday",
-        "Dune - Parte Tre",
-        "Exit 8",
-        "Hexe - Il regno delle streghe",
-        "Hunger Games - L'alba sulla mietitura",
-        "I Swear - È più forte di me",
-        "Nella gioia e nel dolore",
-        "Se domani non torno",
-        "Succederà questa notte",
         "Un Talento per il Crimine"
       ],
       "notorious-sesto": [
@@ -459,262 +486,33 @@
     }
   },
   "storico": {
-    "2026-12-09": {
-      "Behemoth! Una vita. Da ricomporre.": 4,
-      "Buddy": 4,
-      "Club Kid": 4,
-      "Detective Conan - L'angelo ribelle dell'autostrada": 4,
-      "Dune": 4,
-      "Hexe - Il regno delle streghe": 4,
-      "Hunger Games - L'alba sulla mietitura": 4,
-      "I Swear - È più forte di me": 2,
-      "Il Re dei Re - La più grande storia mai raccontata": 4,
-      "Kiki - Consegne a domicilio": 4,
-      "La notte delle fragole": 4,
-      "Novembre 1963 - L'assassinio di J. F. Kennedy": 4,
-      "Rocky": 4,
-      "Scrooge e gli Spiriti del Natale": 4,
-      "Se domani non torno": 4,
-      "Shrek": 4,
-      "Spider-Man - Brand New Day": 4,
-      "Succederà questa notte": 4,
-      "Ti presento i Fotter": 4,
-      "Un'altra notte violenta e silenziosa": 4,
-      "Il Gatto col Cappello": 1,
-      "Lorenzo - L'incredibile avventura di Jovanotti": 1,
-      "Le nuove disavventure di Cliff Booth": 1
-    },
-    "2026-12-10": {
-      "Behemoth! Una vita. Da ricomporre.": 3,
-      "Buddy": 4,
-      "Detective Conan - L'angelo ribelle dell'autostrada": 4,
-      "Dune": 4,
-      "Exit 8": 4,
-      "Hexe - Il regno delle streghe": 3,
-      "Hunger Games - L'alba sulla mietitura": 4,
-      "I Swear - È più forte di me": 4,
-      "Il corsetto": 2,
-      "Il grande Giaffa": 2,
-      "Il mio nemico immaginario": 4,
-      "La notte delle fragole": 4,
-      "Puella Magi Madoka Magica the Movie - Il Risveglio di Walpurgisnacht": 4,
-      "Rocky": 4,
-      "Scrooge e gli Spiriti del Natale": 4,
-      "Se domani non torno": 4,
-      "Shrek": 3,
-      "Spider-Man - Brand New Day": 2,
-      "Succederà questa notte": 3,
-      "Ti presento i Fotter": 3,
-      "Un'altra notte violenta e silenziosa": 3,
-      "Il Re dei Re - La più grande storia mai raccontata": 3,
-      "Il rumore delle cose nuove": 1,
-      "Novembre 1963 - L'assassinio di J. F. Kennedy": 3,
-      "Odissea": 1
-    },
-    "2026-12-11": {
-      "Behemoth! Una vita. Da ricomporre.": 3,
-      "Buddy": 4,
-      "Detective Conan - L'angelo ribelle dell'autostrada": 4,
-      "Dune": 4,
-      "Exit 8": 4,
-      "Hexe - Il regno delle streghe": 4,
-      "Hunger Games - L'alba sulla mietitura": 4,
-      "I Swear - È più forte di me": 4,
-      "Il corsetto": 2,
-      "Il grande Giaffa": 2,
-      "Il mio nemico immaginario": 4,
-      "La notte delle fragole": 4,
-      "Puella Magi Madoka Magica the Movie - Il Risveglio di Walpurgisnacht": 4,
-      "Rocky": 4,
-      "Scrooge e gli Spiriti del Natale": 4,
-      "Se domani non torno": 4,
-      "Shrek": 3,
-      "Spider-Man - Brand New Day": 1,
-      "Succederà questa notte": 4,
-      "Ti presento i Fotter": 4,
-      "Un'altra notte violenta e silenziosa": 4,
-      "Club Kid": 1,
-      "Il Gatto col Cappello": 1,
-      "Il Re dei Re - La più grande storia mai raccontata": 3,
-      "Il rumore delle cose nuove": 1,
-      "Novembre 1963 - L'assassinio di J. F. Kennedy": 3,
-      "Odissea": 1
-    },
-    "2026-12-12": {
-      "Behemoth! Una vita. Da ricomporre.": 3,
-      "Buddy": 4,
-      "Detective Conan - L'angelo ribelle dell'autostrada": 4,
-      "Dune - Parte 2": 4,
-      "Exit 8": 4,
-      "Hexe - Il regno delle streghe": 4,
-      "Hunger Games - L'alba sulla mietitura": 4,
-      "I Swear - È più forte di me": 4,
-      "Il Gruffalò & Gruffalò e la sua Piccolina": 1,
-      "Il Re dei Re - La più grande storia mai raccontata": 4,
-      "Il corsetto": 2,
-      "Il grande Giaffa": 3,
-      "Il mio nemico immaginario": 4,
-      "La notte delle fragole": 4,
-      "Puella Magi Madoka Magica the Movie - Il Risveglio di Walpurgisnacht": 4,
-      "Rocky": 4,
-      "Scrooge e gli Spiriti del Natale": 4,
-      "Se domani non torno": 4,
-      "Shrek": 4,
-      "Spider-Man - Brand New Day": 2,
-      "Succederà questa notte": 4,
-      "Ti presento i Fotter": 4,
-      "Un'altra notte violenta e silenziosa": 4,
-      "Il Gatto col Cappello": 1,
-      "Il rumore delle cose nuove": 1,
-      "Novembre 1963 - L'assassinio di J. F. Kennedy": 3,
-      "Odissea": 1
-    },
-    "2026-12-13": {
-      "Behemoth! Una vita. Da ricomporre.": 3,
-      "Buddy": 4,
-      "Detective Conan - L'angelo ribelle dell'autostrada": 4,
-      "Dune - Parte 2": 4,
-      "Exit 8": 4,
-      "Hexe - Il regno delle streghe": 4,
-      "Hunger Games - L'alba sulla mietitura": 4,
-      "I Swear - È più forte di me": 4,
-      "Il Gruffalò & Gruffalò e la sua Piccolina": 1,
-      "Il Re dei Re - La più grande storia mai raccontata": 4,
-      "Il corsetto": 2,
-      "Il grande Giaffa": 3,
-      "Il mio nemico immaginario": 4,
-      "La notte delle fragole": 4,
-      "Puella Magi Madoka Magica the Movie - Il Risveglio di Walpurgisnacht": 4,
-      "Rocky": 4,
-      "Scrooge e gli Spiriti del Natale": 4,
-      "Se domani non torno": 4,
-      "Shrek": 4,
-      "Spider-Man - Brand New Day": 2,
-      "Succederà questa notte": 4,
-      "Ti presento i Fotter": 4,
-      "Un'altra notte violenta e silenziosa": 4,
-      "You Can See Everything": 2,
-      "Club Kid": 1,
-      "Il Gatto col Cappello": 1,
-      "Il rumore delle cose nuove": 1,
-      "Novembre 1963 - L'assassinio di J. F. Kennedy": 3,
-      "Taddeo l'Esploratore e la Lampada Magica": 1,
-      "Odissea": 1
-    },
-    "2026-12-14": {
-      "Behemoth! Una vita. Da ricomporre.": 3,
-      "Buddy": 4,
-      "Dune - Parte 2": 4,
-      "Exit 8": 4,
-      "Hexe - Il regno delle streghe": 4,
-      "Hunger Games - L'alba sulla mietitura": 4,
-      "I Swear - È più forte di me": 4,
-      "Il Re dei Re - La più grande storia mai raccontata": 4,
-      "Il corsetto": 2,
-      "Il mio nemico immaginario": 4,
-      "It Ends": 1,
-      "La notte delle fragole": 4,
-      "Luxury Frames": 1,
-      "Puella Magi Madoka Magica the Movie - Il Risveglio di Walpurgisnacht": 4,
-      "Rocky": 4,
-      "Scrooge e gli Spiriti del Natale": 4,
-      "Shrek": 3,
-      "Spider-Man - Brand New Day": 1,
-      "Succederà questa notte": 4,
-      "Ti presento i Fotter": 4,
-      "Un'altra notte violenta e silenziosa": 3,
-      "You Can See Everything": 2,
-      "Il grande Giaffa": 1,
-      "Il rumore delle cose nuove": 1,
-      "Novembre 1963 - L'assassinio di J. F. Kennedy": 3,
-      "Se domani non torno": 3,
-      "Odissea": 1,
-      "Wildwood - I segreti del bosco proibito": 1
-    },
-    "2026-12-15": {
-      "Behemoth! Una vita. Da ricomporre.": 3,
-      "Buddy": 4,
-      "Exit 8": 3,
-      "Hexe - Il regno delle streghe": 4,
-      "Hunger Games - L'alba sulla mietitura": 4,
-      "I Swear - È più forte di me": 4,
-      "Il Re dei Re - La più grande storia mai raccontata": 4,
-      "Il corsetto": 2,
-      "Il mio nemico immaginario": 4,
-      "L'ultimo Tiziano": 2,
-      "La notte delle fragole": 4,
-      "Luxury Frames": 1,
-      "Puella Magi Madoka Magica the Movie - Il Risveglio di Walpurgisnacht": 4,
-      "Rocky": 3,
-      "Scrooge e gli Spiriti del Natale": 4,
-      "Se domani non torno": 4,
-      "Shrek": 3,
-      "Spider-Man - Brand New Day": 2,
-      "Succederà questa notte": 4,
-      "Ti presento i Fotter": 4,
-      "Un tranquillo funerale di famiglia": 1,
-      "Un'altra notte violenta e silenziosa": 3,
-      "You Can See Everything": 2,
-      "Il Gatto col Cappello": 1,
-      "Il grande Giaffa": 1,
-      "Novembre 1963 - L'assassinio di J. F. Kennedy": 3,
-      "Odissea": 1
-    },
-    "2026-12-16": {
-      "Avengers - Doomsday": 4,
-      "Dune - Parte Tre": 4,
-      "Exit 8": 1,
-      "Hunger Games - L'alba sulla mietitura": 2,
-      "I Swear - È più forte di me": 3,
-      "Il corsetto": 1,
-      "Il mio nemico immaginario": 4,
-      "L'ultimo Tiziano": 1,
-      "Puella Magi Madoka Magica the Movie - Il Risveglio di Walpurgisnacht": 3,
-      "Scrooge e gli Spiriti del Natale": 3,
-      "Shrek": 1,
-      "Succederà questa notte": 4,
-      "Buddy": 1,
-      "Hexe - Il regno delle streghe": 2,
-      "Il grande Giaffa": 1,
-      "La notte delle fragole": 3,
-      "Se domani non torno": 2,
-      "Il Re dei Re - La più grande storia mai raccontata": 1,
-      "Ti presento i Fotter": 1
-    },
-    "2026-12-17": {
-      "Avengers - Doomsday": 4,
-      "Dune - Parte Tre": 4,
-      "Exit 8": 3,
-      "Hexe - Il regno delle streghe": 4,
-      "Hunger Games - L'alba sulla mietitura": 4,
-      "I Swear - È più forte di me": 2,
-      "Il Re dei Re - La più grande storia mai raccontata": 1,
-      "La notte delle fragole": 3,
-      "Nella gioia e nel dolore": 4,
-      "Puella Magi Madoka Magica the Movie - Il Risveglio di Walpurgisnacht": 1,
-      "Scrooge e gli Spiriti del Natale": 3,
-      "Succederà questa notte": 4,
-      "Ti presento i Fotter": 4,
-      "Un Talento per il Crimine": 3,
-      "Se domani non torno": 2
-    },
     "2026-12-18": {
-      "Avengers - Doomsday": 4,
-      "Dune - Parte Tre": 4,
-      "Exit 8": 3,
-      "Hexe - Il regno delle streghe": 4,
-      "Hunger Games - L'alba sulla mietitura": 4,
-      "I Swear - È più forte di me": 3,
-      "Il Re dei Re - La più grande storia mai raccontata": 1,
-      "La notte delle fragole": 3,
-      "Nella gioia e nel dolore": 4,
+      "Hunger Games - L'alba sulla mietitura": 5,
+      "Nella gioia e nel dolore": 10,
+      "Scrooge e gli Spiriti del Natale": 4,
+      "Se domani non torno": 3,
+      "Avengers - Doomsday": 6,
+      "Dune - Parte Tre": 7,
+      "Hexe - Il regno delle streghe": 5,
+      "Il canto della foresta": 1,
+      "Il corsetto": 2,
+      "L'essere amato": 2,
+      "La notte delle fragole": 4,
+      "Mary Anning - Cacciatrice di Fossili": 1,
+      "Succederà questa notte": 9,
+      "Wild Horse Nine": 2,
+      "Fjord": 3,
+      "Il Re dei Re - La più grande storia mai raccontata": 2,
+      "Il fuoco che ti porti dentro": 2,
+      "I Swear - È più forte di me": 5,
+      "Club Kid": 1,
+      "Il caso Marie-Claire": 1,
+      "La Gradiva": 1,
+      "Un Talento per il Crimine": 4,
+      "È andata così": 1,
+      "Exit 8": 4,
       "Puella Magi Madoka Magica the Movie - Il Risveglio di Walpurgisnacht": 1,
-      "Scrooge e gli Spiriti del Natale": 3,
-      "Succederà questa notte": 4,
-      "Ti presento i Fotter": 3,
-      "Un Talento per il Crimine": 3,
-      "Il corsetto": 1,
-      "Se domani non torno": 3
+      "Ti presento i Fotter": 2
     }
   }
 }
