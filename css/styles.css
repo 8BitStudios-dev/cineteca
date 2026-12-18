@@ -1904,3 +1904,8 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
 .cp-stelle span { width:100%; font-size:13px; color:var(--ink-2); }
 .cp-stelle .btn { min-height:36px; padding:4px 10px; font-size:13px; color:var(--hot, #ffc24d); }
 .cp-stelle .btn:last-child { color:var(--ink-2); }
+
+/* Card strette: il pulsante principale su una riga, le icone sotto in fila. */
+.st-card .st-azioni { flex-wrap:wrap; }
+.st-card .st-azioni .btn-primary { flex:1 0 100%; white-space:nowrap; }
+.st-card .st-azioni .btn-ghost { flex:1; justify-content:center; min-width:0; padding:6px 0; }

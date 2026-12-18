@@ -74,8 +74,27 @@
       return data;
     },
     cerca: testo => window.Tmdb.chiedi({ cerca: testo }).then(d => d.risultati || []),
-    film: id => window.Tmdb.chiedi({ film: id }).then(d => d.film)
+    film: id => window.Tmdb.chiedi({ film: id }).then(d => d.film),
+    trailer: id => window.Tmdb.chiedi({ trailer: id }).then(d => d.trailer || null)
   };
+  /* Un trailer senza link diretto si cerca su TMDB al tocco. La finestra
+     si apre subito, altrimenti Safari la blocca; se TMDB non ne ha uno,
+     resta la ricerca su YouTube del link originale. */
+  const trailerTrovati = new Map();
+  document.addEventListener('click', async e => {
+    const a = e.target.closest('a[data-trailer-id]');
+    if (!a) return;
+    const id = Number(a.dataset.trailerId);
+    e.preventDefault();
+    const finestra = window.open('about:blank', '_blank');
+    let url = trailerTrovati.get(id);
+    if (url === undefined) {
+      url = await window.Tmdb.trailer(id).catch(() => null);
+      trailerTrovati.set(id, url);
+    }
+    const meta = url || a.href;
+    if (finestra) finestra.location.href = meta; else location.href = meta;
+  });
   let uid, ruolo, base, attivo = false, avviato = false, fusione = false;
   let timer, revisione = 0, coda = Promise.resolve(), ultima = '', stato = 'invio';
   const etichette = { collegato:'Sincronizzato', invio:'Sincronizzo', errore:'Errore', offline:'Offline' };

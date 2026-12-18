@@ -74,6 +74,35 @@ const Coppia = (() => {
   const coppia = () => Store.profilo()?.coppia || PIA;
   const nome = () => coppia().nome || 'Pia';
 
+  /* ── i voti di Pia ────────────────────────────────────────
+     Ogni film che vedete insieme può avere anche le sue stelle.
+     Con i voti il questionario impara i suoi gusti reali: generi e
+     temi dei film che ha amato salgono, quelli bocciati scendono, e
+     contano sempre di più man mano che i voti crescono. */
+  const votiPia = () => Store.profilo()?.votiCoppia || {};
+  const votoPia = tmdbId => votiPia()[tmdbId]?.stelle || 0;
+  function votaPia(f, stelle) {
+    const voti = { ...votiPia() };
+    if (stelle) voti[f.tmdbId] = { stelle, titolo: f.title, genres: (f.genres || []).slice(0, 4),
+      temi: [...temi(f)], quando: new Date().toISOString().slice(0, 10) };
+    else delete voti[f.tmdbId];
+    Store.salvaProfilo({ ...Store.profilo(), votiCoppia: voti });
+  }
+  function appreso() {
+    const somma = new Map(), conta = new Map();
+    for (const v of Object.values(votiPia())) {
+      const g = F.stelleGradimento[v.stelle] || 0;
+      for (const k of new Set([...(v.genres || []), ...(v.temi || [])])) {
+        somma.set(k, (somma.get(k) || 0) + g);
+        conta.set(k, (conta.get(k) || 0) + 1);
+      }
+    }
+    // Media per genere o tema, frenata finché i voti sono pochi.
+    const pesi = new Map();
+    for (const [k, s] of somma) { const n = conta.get(k); pesi.set(k, (s / n) * (n / (n + 2))); }
+    return pesi;
+  }
+
   /* ── le domande ───────────────────────────────────────── */
   const DOMANDE = [
     { id: 'serata', testo: 'Che serata è?', risposte: [
@@ -174,6 +203,8 @@ const Coppia = (() => {
     const pesi = { lei: [0.5, 1.6], pari: [1, 1], io: [1.6, 0.5] }[risposte.chi] || [1, 1];
     const lei = coppia() || { ama: [], evita: [] };
     const ama = new Set(lei.ama || []), evita = new Set(lei.evita || []);
+    const imparato = appreso();
+    const giaVotati = votiPia();
     const miei = new Set(Store.profilo()?.servizi || []);
 
     return lista.map((x, i) => {
@@ -191,7 +222,13 @@ const Coppia = (() => {
       const soloCommedia = nonPiace.includes('Commedia') && generi.has('Dramma') ? 0.4 : 1;
       const suo = Math.min(10, piace.length * 3.5) - nonPiace.reduce((s, t) => s + (t === 'Commedia' ? 4 * soloCommedia : 4), 0);
 
-      let punti = tuo * pesi[0] + suo * pesi[1];
+      // Quello che i voti di Pia hanno insegnato, fino a ±6 punti.
+      let dalleStelle = 0;
+      for (const k of new Set([...generi, ...temiFilm])) dalleStelle += imparato.get(k) || 0;
+      const suoTotale = suo + Math.max(-6, Math.min(6, dalleStelle * 3));
+      let punti = tuo * pesi[0] + suoTotale * pesi[1];
+      // Un film che Pia ha già votato l'avete visto insieme: meglio altro.
+      if (giaVotati[f.tmdbId]) punti -= 5;
       for (const [tema, peso] of Object.entries(NO_DI_COPPIA)) if (temiFilm.has(tema)) punti -= peso;
       for (const domanda of ['serata', 'umore', 'fine', 'peso', 'ritmo']) punti += spinta(SPINTE[domanda][risposte[domanda]], generi, temiFilm);
 
@@ -223,7 +260,7 @@ const Coppia = (() => {
   }
 
   /* ── interfaccia ──────────────────────────────────────── */
-  let dialog = null, passo = 0, risposte = {}, proposte = [], mostrate = 0, votando = null;
+  let dialog = null, passo = 0, risposte = {}, proposte = [], mostrate = 0, votando = null, faseVoto = 'mio', mieStelle = 0;
   const QUANTE = 5;
 
   function invito(visibile) {
@@ -263,7 +300,7 @@ const Coppia = (() => {
         <label class="cp-nome">Nome<input type="text" maxlength="30" value="${F.esc(c.nome)}" placeholder="Come si chiama?"></label>
         <h3>Cosa ama</h3><div class="cp-chips">${chip(AMA, c.ama || [], 'ama')}</div>
         <h3>Cosa di solito evita</h3><div class="cp-chips">${chip(EVITA, c.evita || [], 'evita')}</div>
-        <p class="nota">Niente viene escluso: quello che evita pesa meno, quello che ama pesa di più.</p>
+        <p class="nota">Niente viene escluso: quello che evita pesa meno, quello che ama pesa di più.${Object.keys(votiPia()).length ? ` ${F.esc(c.nome || 'Pia')} ha già votato ${Object.keys(votiPia()).length} film: le sue stelle affinano questi gusti.` : ''}</p>
       </div>
       <footer class="cp-piede"><button class="btn btn-primary" data-cp-salva-gusti>Salva</button></footer>`;
   }
@@ -322,9 +359,9 @@ const Coppia = (() => {
             <h3>${F.esc(f.title)}${anno ? ` <span>${anno}</span>` : ''}${f.runtime ? ` <span>· ${F.esc(F.durata(f.runtime))}</span>` : ''}</h3>
             ${F.genereTrama(f)}
             ${x.piace.length ? `<p class="cp-lei">Per ${F.esc(nome())}: ${F.esc(x.piace.slice(0, 2).map(t => (etichetteAma.get(t) || t).toLowerCase()).join(', '))}</p>` : ''}
-            ${votando === f.tmdbId ? `<div class="cp-stelle"><span>Quante stelle?</span>
+            ${votando === f.tmdbId ? `<div class="cp-stelle"><span>${faseVoto === 'mio' ? 'Le tue stelle?' : `E le stelle di ${F.esc(nome())}?`}</span>
               ${[1, 2, 3, 4, 5].map(n => `<button class="btn btn-ghost" data-cp-stelle="${n}" title="${F.esc(F.STELLE?.[n] || n + ' stelle')}">${'★'.repeat(n)}</button>`).join('')}
-              <button class="btn btn-ghost" data-cp-stelle="0">Senza voto</button></div>` : `<div class="st-azioni">
+              <button class="btn btn-ghost" data-cp-stelle="0">${faseVoto === 'mio' ? 'Senza voto' : 'Non l’ha visto'}</button></div>` : `<div class="st-azioni">
               ${presente ? '' : `<button class="btn btn-primary" data-cp-aggiungi="${f.tmdbId}">+ Divano</button>`}
               ${x.fonte !== 'rivedere' ? `<button class="btn btn-ghost" data-cp-visto="${f.tmdbId}">✓ Già visto</button>` : ''}
               ${F.linkTrailer(f)}
@@ -362,20 +399,25 @@ const Coppia = (() => {
     }
     if (b.matches('[data-cp-rifai]')) { passo = 0; risposte = {}; disegna(); return; }
     if (b.matches('[data-cp-altre]')) { mostrate += QUANTE; disegnaRisultati(); dialog.querySelector('.cp-corpo')?.scrollTo(0, 0); return; }
-    if (b.dataset.cpVisto) { votando = Number(b.dataset.cpVisto); disegnaRisultati(); return; }
+    if (b.dataset.cpVisto) { votando = Number(b.dataset.cpVisto); faseVoto = 'mio'; disegnaRisultati(); return; }
+    if (b.dataset.cpStelle !== undefined && votando && faseVoto === 'mio') {
+      mieStelle = Number(b.dataset.cpStelle); faseVoto = 'pia'; disegnaRisultati(); return;
+    }
     if (b.dataset.cpStelle !== undefined && votando) {
       const x = proposte.find(p => p.f.tmdbId === votando);
-      votando = null;
+      const stellePia = Number(b.dataset.cpStelle);
+      votando = null; faseVoto = 'mio';
       if (!x) return disegnaRisultati();
       const nuovo = !Store.haFilm(x.f.tmdbId);
       const { arrivi, servizi, vistoIl, stimato, popularity, rango, votiAl, backdrop, trama, temi: _t, user, ...base } = x.f;
       const id = Store.aggiungi({ ...base, plot: x.f.plot || trama || null, cast: base.cast || (x.f.castDetail || []).map(c => c.name || c) }, 'visto');
-      const stelle = Number(b.dataset.cpStelle);
-      if (stelle) Store.setRating(id, stelle);
+      if (mieStelle) Store.setRating(id, mieStelle);
+      if (stellePia) votaPia(x.f, stellePia);
       // Un film già visto esce dalle proposte: al suo posto arriva il successivo.
       proposte = proposte.filter(p => p !== x);
       Avviso.mostra(`${F.esc(x.f.title)} segnato come visto`, 'Annulla', () => {
         if (nuovo) Store.disfaAggiunta(id); else Store.toggleSeen(id);
+        if (stellePia) votaPia(x.f, 0);
       });
       disegnaRisultati();
       return;
@@ -393,5 +435,5 @@ const Coppia = (() => {
   document.addEventListener('click', e => { if (e.target.closest('[data-coppia]')) apri(); });
   document.addEventListener('visibilitychange', () => { if (document.hidden) fonti = null; });
 
-  return { apri, invito, temi };
+  return { apri, invito, temi, nome, votoPia, votaPia };
 })();
