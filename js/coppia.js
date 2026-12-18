@@ -170,6 +170,7 @@ const Coppia = (() => {
     const lista = candidati();
     const gusto = Consiglia.perGusto(lista.map(x => x.f)) || lista.map(() => ({ punti: 0, positivi: 0 }));
     const scala = Math.max(1, ...gusto.map(g => Math.abs(g.punti)));
+    // "Va bene tutto" non sposta niente: nessuna spinta, nessun limite, e su chi sceglie vale metà e metà.
     const pesi = { lei: [0.5, 1.6], pari: [1, 1], io: [1.6, 0.5] }[risposte.chi] || [1, 1];
     const lei = coppia() || { ama: [], evita: [] };
     const ama = new Set(lei.ama || []), evita = new Set(lei.evita || []);
@@ -278,7 +279,8 @@ const Coppia = (() => {
       <div class="cp-corpo cp-domanda">
         <h2>${F.esc(d.testo)}</h2>
         <div class="cp-risposte">${risposteD.map(([v, l]) =>
-          `<button class="cp-risposta" data-cp-risposta="${v}" aria-pressed="${risposte[d.id] === v}">${F.esc(l)}</button>`).join('')}</div>
+          `<button class="cp-risposta" data-cp-risposta="${v}" aria-pressed="${risposte[d.id] === v}">${F.esc(l)}</button>`).join('')}
+          <button class="cp-risposta cp-tutto" data-cp-risposta="tutto" aria-pressed="${risposte[d.id] === 'tutto'}">Va bene tutto</button></div>
       </div>
       <footer class="cp-piede">
         ${passo > 0 ? '<button class="btn btn-ghost" data-cp-indietro>Indietro</button>' : `<button class="btn btn-ghost" data-cp-gusti>Gusti di ${F.esc(nome())}</button>`}
