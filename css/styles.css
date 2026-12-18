@@ -1900,3 +1900,7 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
 .cp-chip[aria-pressed="true"] { background:var(--accent); border-color:var(--accent); color:var(--on-accent, #0B0D14); font-weight:600; }
 .cp-chip[aria-pressed="true"]::before { content:'✓ '; }
 .cp-risposta.cp-tutto { border-style:dashed; color:var(--ink-2); text-align:center; }
+.cp-stelle { display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin-top:auto; padding-top:6px; }
+.cp-stelle span { width:100%; font-size:13px; color:var(--ink-2); }
+.cp-stelle .btn { min-height:36px; padding:4px 10px; font-size:13px; color:var(--hot, #ffc24d); }
+.cp-stelle .btn:last-child { color:var(--ink-2); }

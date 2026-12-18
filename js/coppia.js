@@ -223,7 +223,7 @@ const Coppia = (() => {
   }
 
   /* ── interfaccia ──────────────────────────────────────── */
-  let dialog = null, passo = 0, risposte = {}, proposte = [], mostrate = 0;
+  let dialog = null, passo = 0, risposte = {}, proposte = [], mostrate = 0, votando = null;
   const QUANTE = 5;
 
   function invito(visibile) {
@@ -322,11 +322,14 @@ const Coppia = (() => {
             <h3>${F.esc(f.title)}${anno ? ` <span>${anno}</span>` : ''}${f.runtime ? ` <span>· ${F.esc(F.durata(f.runtime))}</span>` : ''}</h3>
             ${F.genereTrama(f)}
             ${x.piace.length ? `<p class="cp-lei">Per ${F.esc(nome())}: ${F.esc(x.piace.slice(0, 2).map(t => (etichetteAma.get(t) || t).toLowerCase()).join(', '))}</p>` : ''}
-            <div class="st-azioni">
+            ${votando === f.tmdbId ? `<div class="cp-stelle"><span>Quante stelle?</span>
+              ${[1, 2, 3, 4, 5].map(n => `<button class="btn btn-ghost" data-cp-stelle="${n}" title="${F.esc(F.STELLE?.[n] || n + ' stelle')}">${'★'.repeat(n)}</button>`).join('')}
+              <button class="btn btn-ghost" data-cp-stelle="0">Senza voto</button></div>` : `<div class="st-azioni">
               ${presente ? '' : `<button class="btn btn-primary" data-cp-aggiungi="${f.tmdbId}">+ Divano</button>`}
+              ${x.fonte !== 'rivedere' ? `<button class="btn btn-ghost" data-cp-visto="${f.tmdbId}">✓ Già visto</button>` : ''}
               ${F.linkTrailer(f)}
               ${presente && f.id ? `<button class="btn btn-ghost" data-open="${F.esc(f.id)}" data-cp-chiudi>Scheda</button>` : ''}
-            </div>
+            </div>`}
           </div>
         </article>`;
       }).join('') || '<p class="nota">Non ho trovato abbastanza film. Prova a cambiare qualche risposta.</p>'}</div>
@@ -359,6 +362,24 @@ const Coppia = (() => {
     }
     if (b.matches('[data-cp-rifai]')) { passo = 0; risposte = {}; disegna(); return; }
     if (b.matches('[data-cp-altre]')) { mostrate += QUANTE; disegnaRisultati(); dialog.querySelector('.cp-corpo')?.scrollTo(0, 0); return; }
+    if (b.dataset.cpVisto) { votando = Number(b.dataset.cpVisto); disegnaRisultati(); return; }
+    if (b.dataset.cpStelle !== undefined && votando) {
+      const x = proposte.find(p => p.f.tmdbId === votando);
+      votando = null;
+      if (!x) return disegnaRisultati();
+      const nuovo = !Store.haFilm(x.f.tmdbId);
+      const { arrivi, servizi, vistoIl, stimato, popularity, rango, votiAl, backdrop, trama, temi: _t, user, ...base } = x.f;
+      const id = Store.aggiungi({ ...base, plot: x.f.plot || trama || null, cast: base.cast || (x.f.castDetail || []).map(c => c.name || c) }, 'visto');
+      const stelle = Number(b.dataset.cpStelle);
+      if (stelle) Store.setRating(id, stelle);
+      // Un film già visto esce dalle proposte: al suo posto arriva il successivo.
+      proposte = proposte.filter(p => p !== x);
+      Avviso.mostra(`${F.esc(x.f.title)} segnato come visto`, 'Annulla', () => {
+        if (nuovo) Store.disfaAggiunta(id); else Store.toggleSeen(id);
+      });
+      disegnaRisultati();
+      return;
+    }
     if (b.dataset.cpAggiungi) {
       const x = proposte.find(p => p.f.tmdbId === Number(b.dataset.cpAggiungi));
       if (!x) return;
