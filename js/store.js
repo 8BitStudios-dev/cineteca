@@ -179,7 +179,9 @@ const Store = (() => {
     const lista = !user.seen && listaScelta === 'cinema' && !statoCinema ? 'casa' : listaScelta;
     const avvisoSale = !user.seen && listaScelta === 'cinema' && statoCinema !== 'in-uscita'
       ? Programmazione.avviso(m, storicoSale, oggi) : null;
-    return { ...m, lista, listaScelta, statoCinema, avvisoSale, user, offerte: offerte[m.tmdbId] };
+    const doveSala = statoCinema === 'in-sala' || statoCinema === 'in-verifica'
+      ? Programmazione.saleDi(m, spettacoli, oggi) : [];
+    return { ...m, lista, listaScelta, statoCinema, avvisoSale, doveSala, user, offerte: offerte[m.tmdbId] };
   }
   /* ── i film aggiunti da te ───────────────────────────────
      Dal trailer alla libreria con un tocco: il film non sta nel

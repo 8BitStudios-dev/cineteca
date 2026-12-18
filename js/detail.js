@@ -65,6 +65,7 @@ const Detail = (() => {
                                                 : 'data internazionale, non confermata in Italia', avviso: true },
       (() => { const p = F.prevendita(m); return p && { t: `🎫 ${p.testo}`, prev: true, urgente: p.urgente }; })(),
       { t: m.statoCinema === 'in-sala' ? 'In sala' : m.statoCinema === 'in-verifica' ? 'In attesa degli orari di oggi' : F.attesa(m.releaseDate) },
+      m.doveSala?.length && { t: `📍 ${m.doveSala.join(' · ')}` },
       F.durata(m.runtime) && { t: F.durata(m.runtime) },
       ...m.genres.map(g => ({ t: g })),
       m.countries.length && { t: m.countries.join(' · ') },
