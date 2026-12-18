@@ -1926,3 +1926,4 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
 .dove-sala a, .fact-sale a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
 .dove-sala a:hover, .fact-sale a:hover { color: var(--accent); }
 .fact-sale { flex-basis: 100%; line-height: 1.6; }
+.dove-sala a.vicina, .fact-sale a.vicina { font-weight: 700; color: var(--accent); }

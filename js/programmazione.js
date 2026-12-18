@@ -18,7 +18,9 @@ const Programmazione = (() => {
     'notorious-merlata': 'milano/24450', 'the-space-rozzano': 'milano/rozzano/20142',
     'uci-bicocca': 'milano/6748', 'notorious-sesto': 'milano/sestosangiovanni/6079'
   };
-  const sala = id => ({ id, nome: nomi[id], url: `https://www.mymovies.it/cinema/${pagine[id]}/` });
+  // A piedi da piazzale De Angeli in una ventina di minuti.
+  const vicine = ['citylife-anteo', 'notorious-gloria', 'ariosto'];
+  const sala = id => ({ id, nome: nomi[id], vicina: vicine.includes(id), url: `https://www.mymovies.it/cinema/${pagine[id]}/` });
   const calendario = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Rome' });
   const oggi = (adesso = new Date()) => calendario.format(adesso);
 
@@ -77,7 +79,8 @@ const Programmazione = (() => {
     for (const t of [film.title, film.originalTitle]) {
       for (const x of dove.get(chiave(t)) || []) if (x.finoAl >= soglia) trovate.add(x.id);
     }
-    return sale.filter(id => trovate.has(id)).map(sala);
+    const ordine = [...vicine, ...sale.filter(id => !vicine.includes(id))];
+    return ordine.filter(id => trovate.has(id)).map(sala);
   }
 
   function storia(dati, preferite = sale) {

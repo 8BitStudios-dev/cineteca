@@ -189,7 +189,7 @@ const F = (() => {
 
   /* Nomi delle sale come link agli orari su MyMovies. */
   const linkSale = sale => sale.map(x =>
-    `<a href="${esc(x.url)}" target="_blank" rel="noopener" title="Orari di oggi: ${esc(x.nome)}">${esc(x.nome)}</a>`).join(' · ');
+    `<a href="${esc(x.url)}" target="_blank" rel="noopener"${x.vicina ? ' class="vicina"' : ''} title="Orari di oggi: ${esc(x.nome)}${x.vicina ? ' (a piedi da casa)' : ''}">${x.vicina ? '🚶 ' : ''}${esc(x.nome)}</a>`).join(' · ');
 
   return { linkSale, STELLE, stelleTesto, stelleGradimento, stellePercento, distanza, MESI, dataLunga, dataBreve, meseAnno, giorniA, attesa, countdown,
            durata, soldi, poster, mediaVoti, tramaBreve, trailerUrl, genereTrama, linkTrailer, backdrop, profilo, iniziali, conArticolo, prevendita,
