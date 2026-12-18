@@ -65,7 +65,6 @@ const Detail = (() => {
                                                 : 'data internazionale, non confermata in Italia', avviso: true },
       (() => { const p = F.prevendita(m); return p && { t: `🎫 ${p.testo}`, prev: true, urgente: p.urgente }; })(),
       { t: m.statoCinema === 'in-sala' ? 'In sala' : m.statoCinema === 'in-verifica' ? 'In attesa degli orari di oggi' : F.attesa(m.releaseDate) },
-      m.doveSala?.length && { t: `📍 ${m.doveSala.join(' · ')}` },
       F.durata(m.runtime) && { t: F.durata(m.runtime) },
       ...m.genres.map(g => ({ t: g })),
       m.countries.length && { t: m.countries.join(' · ') },
@@ -89,7 +88,8 @@ const Detail = (() => {
           <div class="d-facts">
             ${fatti.map(f => `<span class="fact${f.accent ? ' fact-accent' : ''}${
               f.avviso ? ' fact-avviso' : ''}${f.prev ? ' fact-prev' : ''}${
-              f.urgente ? ' is-urgente' : ''}">${f.avviso ? '⚠ ' : ''}${F.esc(f.t)}</span>`).join('')}
+              f.urgente ? ' is-urgente' : ''}">${f.avviso ? '⚠ ' : ''}${F.esc(f.t)}</span>`).join('')}${
+              m.doveSala?.length ? `<span class="fact fact-sale">📍 ${F.linkSale(m.doveSala)}</span>` : ''}
           ${m.evento ? `<p class="d-evento">${F.esc(m.evento)}</p>` : ''}
           </div>
         </div>

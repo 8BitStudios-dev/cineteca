@@ -1923,3 +1923,6 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+.dove-sala a, .fact-sale a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.dove-sala a:hover, .fact-sale a:hover { color: var(--accent); }
+.fact-sale { flex-basis: 100%; line-height: 1.6; }
