@@ -11,6 +11,14 @@ const Programmazione = (() => {
     'notorious-merlata': 'Notorious Merlata', 'the-space-rozzano': 'The Space Rozzano',
     'uci-bicocca': 'UCI Bicocca', 'notorious-sesto': 'Notorious Sesto'
   };
+  // Pagina MyMovies della sala, con orari e link ai biglietti.
+  const pagine = {
+    'notorious-gloria': 'milano/5547', 'citylife-anteo': 'milano/23208', 'ducale': 'milano/5441',
+    'ariosto': 'milano/5430', 'mexico': 'milano/5546', 'anteo-palazzo': 'milano/5431',
+    'notorious-merlata': 'milano/24450', 'the-space-rozzano': 'milano/rozzano/20142',
+    'uci-bicocca': 'milano/6748', 'notorious-sesto': 'milano/sestosangiovanni/6079'
+  };
+  const sala = id => ({ id, nome: nomi[id], url: `https://www.mymovies.it/cinema/${pagine[id]}/` });
   const calendario = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Rome' });
   const oggi = (adesso = new Date()) => calendario.format(adesso);
 
@@ -69,7 +77,7 @@ const Programmazione = (() => {
     for (const t of [film.title, film.originalTitle]) {
       for (const x of dove.get(chiave(t)) || []) if (x.finoAl >= soglia) trovate.add(x.id);
     }
-    return sale.filter(id => trovate.has(id)).map(id => nomi[id]);
+    return sale.filter(id => trovate.has(id)).map(sala);
   }
 
   function storia(dati, preferite = sale) {
@@ -104,5 +112,5 @@ const Programmazione = (() => {
     return null;
   }
 
-  return { sale, nomi, oggi, indicizza, stato, saleDi, storia, avviso };
+  return { sale, nomi, sala, oggi, indicizza, stato, saleDi, storia, avviso };
 })();

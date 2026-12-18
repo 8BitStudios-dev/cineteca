@@ -187,7 +187,11 @@ const F = (() => {
   // Su scala da cento, confrontabile con Rotten Tomatoes e Metacritic.
   const stellePercento = n => [0, 20, 40, 65, 82, 95][n] ?? 0;
 
-  return { STELLE, stelleTesto, stelleGradimento, stellePercento, distanza, MESI, dataLunga, dataBreve, meseAnno, giorniA, attesa, countdown,
+  /* Nomi delle sale come link agli orari su MyMovies. */
+  const linkSale = sale => sale.map(x =>
+    `<a href="${esc(x.url)}" target="_blank" rel="noopener" title="Orari di oggi: ${esc(x.nome)}">${esc(x.nome)}</a>`).join(' · ');
+
+  return { linkSale, STELLE, stelleTesto, stelleGradimento, stellePercento, distanza, MESI, dataLunga, dataBreve, meseAnno, giorniA, attesa, countdown,
            durata, soldi, poster, mediaVoti, tramaBreve, trailerUrl, genereTrama, linkTrailer, backdrop, profilo, iniziali, conArticolo, prevendita,
            esc, raggruppa, conteggio };
 })();
