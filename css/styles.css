@@ -1764,3 +1764,76 @@ main{ max-width:var(--maxw); margin-inline:auto; padding:0 var(--pad) 96px; }
   .offerta svg { width:14px; }
   .marchi .logo-servizio,.marchi b { width:22px; height:22px; }
 }
+
+/* ══ Voti della critica, swipe, streaming ═══════════════════ */
+.voti-critica { display:flex; flex-wrap:wrap; gap:6px; margin:8px 0 0; }
+.voto-critica { font-family:var(--ff-mono); font-size:12px; padding:3px 8px; border-radius:20px;
+  border:1px solid var(--line-2); color:var(--ink-2); white-space:nowrap; }
+.voto-critica.is-buono { color:var(--good); border-color:rgba(75,227,155,.4); }
+.voto-critica.is-scarso { color:var(--rotten); border-color:rgba(255,107,107,.4); }
+
+.swipe-invito { display:flex; align-items:center; justify-content:space-between; gap:16px; margin:12px 0 6px;
+  padding:16px 18px; border-radius:var(--r-m); border:1px solid var(--line-2);
+  background:linear-gradient(120deg, rgba(183,140,255,.16), rgba(77,227,255,.1)); }
+.swipe-invito strong { display:block; font-size:17px; margin-bottom:3px; }
+.swipe-invito span { color:var(--ink-2); font-size:14px; }
+
+dialog.swipe[open] { display:flex; }
+dialog.swipe { width:min(440px, 100vw); max-width:100vw; height:min(860px, 100dvh); max-height:100dvh; margin:auto;
+  padding:14px 16px calc(14px + env(safe-area-inset-bottom)); border:0; border-radius:var(--r-l);
+  background:var(--bg); color:var(--ink); flex-direction:column; gap:12px; overflow:hidden; }
+dialog.swipe::backdrop { background:rgba(0,0,0,.72); }
+@media (max-width:520px){ dialog.swipe { border-radius:0; width:100vw; height:100dvh; } }
+.sw-testa { display:flex; align-items:center; gap:10px; }
+.sw-testa > div { flex:1; min-width:0; }
+.sw-testa strong { display:block; font-size:19px; }
+.sw-testa small { color:var(--ink-3); font-family:var(--ff-mono); font-size:12px; }
+.sw-chiudi { width:40px; height:40px; display:grid; place-items:center; border-radius:50%; background:var(--panel-2); font-size:20px; }
+.sw-pila { position:relative; flex:1; min-height:0; }
+.sw-carta { position:absolute; inset:0; border-radius:var(--r-l); overflow:hidden; background:#12141F;
+  box-shadow:var(--shadow); touch-action:none; user-select:none; cursor:grab; will-change:transform; }
+.sw-carta.is-dietro { transform:scale(.95) translateY(10px); opacity:.6; pointer-events:none; }
+.sw-carta img { width:100%; height:100%; object-fit:cover; pointer-events:none; }
+.sw-info { position:absolute; left:0; right:0; bottom:0; padding:60px 18px 16px; color:#fff;
+  background:linear-gradient(transparent, rgba(5,6,11,.92) 45%); }
+.sw-info h3 { margin:0; font-size:22px; line-height:1.15; }
+.sw-info h3 small { font-weight:500; opacity:.75; font-size:16px; }
+.sw-info p { margin:4px 0 0; font-size:14px; opacity:.85; }
+.sw-info .voto-critica { background:rgba(0,0,0,.35); }
+.sw-timbro { position:absolute; top:26px; padding:6px 14px; border:3px solid; border-radius:10px;
+  font:800 24px/1 var(--ff); letter-spacing:.06em; opacity:0; background:rgba(0,0,0,.25); }
+.sw-si { left:20px; color:var(--good); transform:rotate(-12deg); }
+.sw-no { right:20px; color:var(--rotten); transform:rotate(12deg); }
+.sw-fine { position:absolute; inset:0; display:grid; place-items:center; text-align:center; color:var(--ink-2); padding:30px; }
+.sw-stelle { display:flex; justify-content:center; gap:6px; }
+.sw-stelle button { font-size:34px; width:52px; height:52px; color:var(--ink-3); transition:transform .12s, color .12s; }
+.sw-stelle button.is-piena { color:var(--hot); }
+.sw-stelle button:active { transform:scale(1.2); }
+.sw-azioni { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.sw-azioni .btn { min-height:50px; justify-content:center; }
+.sw-aiuto { margin:0; text-align:center; font-size:12px; color:var(--ink-3); }
+
+.streaming { margin:10px 0 26px; }
+.streaming h2 { margin:6px 0 4px; }
+.st-fila { display:grid; grid-auto-flow:column; grid-auto-columns:minmax(160px, 190px); gap:14px;
+  overflow-x:auto; padding:4px 2px 12px; scroll-snap-type:x proximity; }
+.st-card { scroll-snap-align:start; display:flex; flex-direction:column; gap:4px; }
+.st-poster { position:relative; aspect-ratio:2/3; border-radius:var(--r-m); overflow:hidden; background:#12141F; }
+.st-poster img { width:100%; height:100%; object-fit:cover; }
+.st-loghi { position:absolute; left:8px; bottom:8px; display:flex; gap:4px; }
+.st-loghi .logo-servizio { border-radius:7px; }
+.st-card small { color:var(--accent); font-family:var(--ff-mono); font-size:11px; margin-top:4px; }
+.st-card h3 { margin:0; font-size:15px; line-height:1.25; }
+.st-card h3 span { color:var(--ink-3); font-weight:500; }
+.st-card .voti-critica { margin-top:2px; }
+.st-motivo { margin:2px 0 0; font-size:12.5px; color:var(--ink-2); }
+.st-azioni { display:flex; gap:6px; margin-top:auto; padding-top:6px; }
+.st-azioni .btn { min-height:38px; padding:6px 10px; font-size:13px; }
+.st-azioni .btn-primary { flex:1; justify-content:center; }
+.st-filtri { display:flex; overflow-x:auto; }
+.st-filtri button { flex:none; display:flex; align-items:center; gap:6px; }
+.cons .btn { margin-top:8px; min-height:34px; padding:4px 12px; font-size:13px; }
+.st-loghi .logo-servizio { width:28px; height:28px; }
+.sw-info .voto-critica { color:#e8eaf2; border-color:rgba(255,255,255,.35); }
+.sw-info .voto-critica.is-buono { color:#4BE39B; border-color:rgba(75,227,155,.5); }
+.sw-info .voto-critica.is-scarso { color:#FF8A8A; border-color:rgba(255,107,107,.5); }

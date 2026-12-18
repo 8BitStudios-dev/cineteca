@@ -73,6 +73,7 @@ const PerTe = (() => {
       </button>`;
     }).join('')}</div>` + percorsi +
       [['I tuoi gusti', ritratto(esito.profilo, esito.visti) + affinita(tutti)],
+       ['Recuperi su misura', recuperi()],
        ['Da rivedere', daRivedere(tutti)], ['Attori e registi', Persone.sezione(tutti)],
        ['Fuori dai soliti generi', Ciechi.sezione(tutti)], ['Su cui riflettere', cipenserei(tutti)]
       ].filter(([,html]) => html).map(([nome,html]) =>
@@ -110,6 +111,40 @@ const PerTe = (() => {
       Non è un verdetto: se lo apri e ti smentisce, tanto meglio.</p>
     </section>`;
   }
+
+  /* ── recuperi dal mazzo dello swipe ─────────────────────
+     Film dal 1980 che non hai visto (o che hai scorso a sinistra)
+     e che somigliano a quelli a cui hai dato più stelle. */
+  function recuperi() {
+    if (!Swipe.pronto()) {
+      Swipe.carica().then(() => { if (Swipe.pronto() && document.getElementById('view-perte').classList.contains('is-active')) render(); });
+      return '';
+    }
+    const voci = Swipe.recuperi(6);
+    if (!voci.length) return '';
+    return `<section class="s-block"><div class="consigli">
+      ${voci.map(({ film: f, motivi }) => `<div class="cons">
+        <span class="cons-ph">${f.poster ? `<img src="${F.esc(F.poster(f, 'w185'))}" alt="" loading="lazy">` : ''}</span>
+        <span class="cons-body">
+          <b>${F.esc(f.title)}</b>
+          <span class="cons-meta">${F.esc([(f.release || '').slice(0, 4), f.director, f.genres?.[0]].filter(Boolean).join(' · '))}</span>
+          ${Swipe.critica(f)}
+          ${motivi[0] ? `<span class="cons-contra">${F.esc(motivi[0][0].toUpperCase() + motivi[0].slice(1))}</span>` : ''}
+          <button class="btn btn-ghost" data-recupero="${f.tmdbId}">+ Sul divano</button>
+        </span>
+      </div>`).join('')}
+    </div><p class="nota">Dal mazzo dello swipe: film che non hai segnato come visti, scelti sui tuoi voti.</p></section>`;
+  }
+
+  root.addEventListener('click', e => {
+    const btn = e.target.closest('[data-recupero]');
+    if (!btn) return;
+    const id = Number(btn.dataset.recupero);
+    const voce = Swipe.recuperi(50).find(v => v.film.tmdbId === id);
+    if (!voce || Store.haFilm(id)) return;
+    const aggiunto = Store.aggiungi(Swipe.perLibreria(voce.film), 'casa');
+    Avviso.mostra(`${F.esc(voce.film.title)} aggiunto al divano`, 'Annulla', () => Store.disfaAggiunta(aggiunto));
+  });
 
   /* ── i film che aspetti di rivedere ──────────────────── */
   function daRivedere(tutti) {
