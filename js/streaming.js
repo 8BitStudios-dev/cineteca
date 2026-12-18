@@ -105,7 +105,14 @@ const Streaming = (() => {
     render();
   });
 
+  let attesa = null;
   return {
+    /* Per "Il tuo prossimo film": le novità ancora da decidere. */
+    async novita() {
+      if (stato !== 'pronto') { attesa ||= carica(); await attesa; }
+      return stato === 'pronto' ? candidati() : [];
+    },
+    arrivo,
     mostra(visibile) {
       if (!box) return;
       const apertura = visibile && box.hidden;
