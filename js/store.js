@@ -250,6 +250,27 @@ const Store = (() => {
   const scartato  = tmdbId => Boolean((state.scartati || {})[`tmdb-${tmdbId}`]);
   const quantiScartati = () => Object.keys(state.scartati || {}).length;
 
+  /* ── lo swipe sul divano ─────────────────────────────────
+     Destra aggiunge il film fra i visti (con aggiungi). Sinistra
+     lo nasconde dal mazzo e basta: "non l'ho visto" non vuol dire
+     "non mi interessa", quindi il film resta consigliabile. */
+  function segnaSwipe(tmdbId, esito) {
+    state.swipe ||= {};
+    const id = `tmdb-${tmdbId}`;
+    const precedente = Date.parse(state.swipe[id]?.quando) || 0;
+    state.swipe[id] = { esito, quando: new Date(Math.max(Date.now(), precedente + 1)).toISOString() };
+    save();
+  }
+  function annullaSwipe(tmdbId) {
+    // Un annullamento è a sua volta una scelta datata, così vince anche sugli altri dispositivi.
+    segnaSwipe(tmdbId, 'annullato');
+  }
+  const esitoSwipe = tmdbId => {
+    const e = (state.swipe || {})[`tmdb-${tmdbId}`]?.esito;
+    return e && e !== 'annullato' ? e : null;
+  };
+  const quantiSwipe = () => Object.values(state.swipe || {}).filter(v => v.esito !== 'annullato').length;
+
   /* Compresi quelli tolti: serve solo a poterli ripescare. */
   const catalogo = () => {
     const oggi = Programmazione.oggi();
@@ -304,6 +325,10 @@ const Store = (() => {
       state.titoliEsclusi ||= {};
       if (!state.titoliEsclusi[id]) { state.titoliEsclusi[id] = titolo; cambiato = true; }
     }
+    state.swipe ||= {};
+    for (const [id, loro] of Object.entries(remoto.swipe || {})) {
+      if ((loro?.quando || '') > (state.swipe[id]?.quando || '')) { state.swipe[id] = loro; cambiato = true; }
+    }
     for (const campo of ['scartati', 'riammessi']) {
       state[campo] ||= {};
       for (const [id, quando] of Object.entries(remoto[campo] || {})) {
@@ -320,7 +345,7 @@ const Store = (() => {
 
   return { chiave, profilo, salvaProfilo, catalogo, localeOk: () => locale, statoSale: m => Programmazione.stato(m, spettacoli),
            inProgrammazione: m => ['in-sala','in-verifica'].includes(Programmazione.stato(m, spettacoli)), init, refresh, all, tutti, byId, userState, aggiungi, disfaAggiunta, haFilm, idDiTmdb,
-           scarta, riammetti, scartato, quantiScartati,
+           scarta, riammetti, scartato, quantiScartati, segnaSwipe, annullaSwipe, esitoSwipe, quantiSwipe,
            toggleSeen, toggleFav, toggleRewatch, togglePronto, rimuovi, ripristina, spostaIn, setRating, setNote, subscribe,
            stato, fondi, quantiToccati };
 })();

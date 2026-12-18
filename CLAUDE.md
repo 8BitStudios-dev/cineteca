@@ -1,17 +1,16 @@
 # Cineteca · guida per Claude Code
 
-Versione personale basata su [mike3am-dev/cineteca](https://github.com/mike3am-dev/cineteca), con il permesso dell'autore • ramo di pubblicazione `main` • sito su GitHub Pages del proprio account
+Repository `8BitStudios-dev/cineteca`, versione personale basata su [mike3am-dev/cineteca](https://github.com/mike3am-dev/cineteca) con il permesso dell'autore • ramo di pubblicazione `main` • [sito](https://8bitstudios-dev.github.io/cineteca/)
 
 ## Incarico ricorrente
 
-Due passaggi a settimana nel fuso **Europe/Rome**, anche con l'ora legale. Il calendario si imposta nella routine esterna di Claude Code. Questo file contiene le istruzioni da eseguire. Se esiste già una routine quotidiana, sostituirla per evitare duplicazioni.
+Un passaggio **ogni due giovedì alle 12:00** nel fuso **Europe/Rome**, anche con l'ora legale. Il calendario si imposta nella routine esterna di Claude Code, che parte ogni giovedì: procedi solo nelle settimane ISO pari (`[ $(( 10#$(TZ=Europe/Rome date +%V) % 2 )) -eq 0 ]`), altrimenti termina subito senza commit. Questo file contiene le istruzioni da eseguire.
 
-| Quando | Priorità | Cosa verificare |
-|---|---|---|
-| Martedì alle 18:00 | Anticipazioni e ultime occasioni | Controlla la data del cartellone e le novità sui film in calendario. Dai precedenza a uscite imminenti, prevendite, trailer e notizie che aiutano a scegliere cosa vedere entro mercoledì. |
-| Giovedì alle 12:00 | Nuove uscite italiane e recuperi | Controlla se è disponibile il nuovo cartellone. Dai precedenza alle nuove schede, ai trailer e ai film da recuperare. Segnala eventuali discrepanze tra data italiana e programmazione. |
+| Priorità | Cosa verificare |
+|---|---|
+| Nuove uscite italiane e recuperi | Controlla se è disponibile il nuovo cartellone. Dai precedenza alle nuove schede, ai trailer, alle uscite imminenti e ai film da recuperare. Segnala eventuali discrepanze tra data italiana e programmazione. |
 
-In entrambi i passaggi lavora solo sulle tre code descritte sotto. Le priorità servono a scegliere l'ordine. Se una fonte è in ritardo, segnala la data dell'ultimo dato valido e continua con il resto. Non fare una seconda raccolta integrale né lanciare altre sessioni IA. Se le code sono vuote, termina senza commit.
+Lavora solo sulle tre code descritte sotto. Con un passaggio ogni due settimane le notizie più vecchie di 168 ore escono dalla finestra: dai la precedenza a quelle ancora valide e non recuperare articoli scaduti. Se una fonte è in ritardo, segnala la data dell'ultimo dato valido e continua con il resto. Non fare una seconda raccolta integrale né lanciare altre sessioni IA. Se le code sono vuote, termina senza commit.
 
 ## Procedura a basso consumo
 

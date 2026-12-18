@@ -333,6 +333,8 @@ function avviaCineteca() {
     const cercando = filtro.q.trim().length > 0;
     const scopri = !cercando && filtro.status === 'scopri';
     Uscite.mostra(scopri || cercando, filtro.q.trim());
+    Streaming.mostra(scopri);
+    Swipe.invito(!cercando && filtro.status === 'casa');
     $('#lista-titolo').textContent = cercando ? 'Risultati' : { cinema: 'Al cinema', scopri: 'Scopri', casa: 'Sul divano' }[filtro.status];
     $('#view-library').dataset.lista = cercando ? 'ricerca' : filtro.status;
     grid.hidden = scopri;

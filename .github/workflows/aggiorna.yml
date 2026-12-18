@@ -57,6 +57,23 @@ jobs:
           OMDB_KEY: ${{ secrets.OMDB_KEY }}
         run: node tools/enrich.mjs
 
+      - name: Mazzo dello swipe (film dal 1980, voti della critica)
+        if: steps.ora.outputs.procedi == 'si'
+        continue-on-error: true
+        timeout-minutes: 25
+        env:
+          TMDB_KEY: ${{ secrets.TMDB_KEY }}
+          OMDB_KEY: ${{ secrets.OMDB_KEY }}
+        run: node tools/classici.mjs
+
+      - name: Nuovi arrivi sulle piattaforme
+        if: steps.ora.outputs.procedi == 'si'
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          TMDB_KEY: ${{ secrets.TMDB_KEY }}
+        run: node tools/streaming.mjs
+
       - name: Raccogli la rassegna stampa
         if: steps.ora.outputs.procedi == 'si'
         env:
@@ -94,7 +111,8 @@ jobs:
           git config user.name  "Cineteca bot"
           git config user.email "actions@github.com"
           git add data/movies.json data/offerte.json data/notizie.json data/da-curare.json data/curatela.json \
-                  data/da-redigere.json data/schede.json data/scoperte.json data/da-presentare.json data/presentazioni.json
+                  data/da-redigere.json data/schede.json data/scoperte.json data/da-presentare.json data/presentazioni.json \
+                  data/classici.json data/streaming.json
           if git diff --cached --quiet; then
             echo "Nessuna novità: niente da pubblicare."
           else

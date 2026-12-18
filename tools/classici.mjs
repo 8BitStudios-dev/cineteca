@@ -1,0 +1,163 @@
+#!/usr/bin/env node
+/* ══════════════════════════════════════════════════════════
+   classici.mjs — il mazzo dello swipe sul divano
+
+   Raccoglie da TMDB i film usciti dal 1980 in poi, ordinati per
+   numero di voti: in cima i titoli che quasi tutti hanno visto,
+   in fondo quelli più di nicchia. Per ciascuno scarica regia,
+   cast, generi e paesi in italiano, e poi da OMDb i voti di
+   Rotten Tomatoes, Metacritic e IMDb.
+
+   OMDb gratuito concede circa mille richieste al giorno e il
+   catalogo ne usa già un centinaio: questo script ne spende al
+   massimo OMDB_MAX per esecuzione, partendo dai film più noti,
+   e il mazzo si completa nel giro di qualche giorno.
+
+   Uso:  TMDB_KEY=... OMDB_KEY=... node tools/classici.mjs
+   ══════════════════════════════════════════════════════════ */
+
+import { readFile, writeFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import { dirname, join } from 'node:path';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const FILE = join(ROOT, 'data', 'classici.json');
+const API = 'https://api.themoviedb.org/3';
+
+export const PAGINE = Number(process.env.CLASSICI_PAGINE || 100);   // 20 film a pagina
+const OMDB_MAX = Number(process.env.OMDB_MAX || 650);
+const RINNOVO_GIORNI = 90;          // i voti dei vecchi film cambiano poco
+
+const PAESI = {
+  'United States of America': 'USA', 'United Kingdom': 'Gran Bretagna', 'France': 'Francia',
+  'Spain': 'Spagna', 'Germany': 'Germania', 'Italy': 'Italia', 'Japan': 'Giappone',
+  'South Korea': 'Corea del Sud', 'China': 'Cina', 'Canada': 'Canada', 'Australia': 'Australia',
+  'New Zealand': 'Nuova Zelanda', 'Ireland': 'Irlanda', 'Belgium': 'Belgio', 'Netherlands': 'Paesi Bassi',
+  'Sweden': 'Svezia', 'Denmark': 'Danimarca', 'Norway': 'Norvegia', 'Mexico': 'Messico',
+  'Brazil': 'Brasile', 'India': 'India', 'Argentina': 'Argentina', 'Poland': 'Polonia',
+  'Switzerland': 'Svizzera', 'Finland': 'Finlandia', 'Austria': 'Austria', 'Hong Kong': 'Hong Kong',
+  'Czech Republic': 'Repubblica Ceca', 'Czechia': 'Repubblica Ceca', 'Russia': 'Russia',
+  'Israel': 'Israele', 'Iran': 'Iran', 'South Africa': 'Sudafrica', 'Taiwan': 'Taiwan'
+};
+
+async function tmdb(path, params = {}) {
+  const url = new URL(API + path);
+  url.searchParams.set('api_key', process.env.TMDB_KEY);
+  url.searchParams.set('language', 'it-IT');
+  for (const [k, v] of Object.entries(params)) url.searchParams.set(k, v);
+  for (let tentativo = 0; ; tentativo++) {
+    const res = await fetch(url);
+    if (res.ok) return res.json();
+    if (res.status === 429 && tentativo < 4) { await new Promise(r => setTimeout(r, 1500 * (tentativo + 1))); continue; }
+    throw new Error(`TMDB ${res.status} su ${path}`);
+  }
+}
+
+export function votiOmdb(d) {
+  if (!d || d.Response === 'False') return null;
+  const trova = fonte => (d.Ratings || []).find(r => r.Source === fonte)?.Value;
+  const perc = v => { const n = parseInt(v, 10); return Number.isFinite(n) ? n : null; };
+  return {
+    rtScore: perc(trova('Rotten Tomatoes')),
+    metascore: perc(trova('Metacritic')) ?? perc(d.Metascore),
+    imdbRating: parseFloat(d.imdbRating) || null,
+    imdbVotes: parseInt(String(d.imdbVotes).replace(/,/g, ''), 10) || null
+  };
+}
+
+async function omdb(imdbId) {
+  const url = new URL('https://www.omdbapi.com/');
+  url.searchParams.set('apikey', process.env.OMDB_KEY);
+  url.searchParams.set('i', imdbId);
+  const res = await fetch(url);
+  if (res.status === 401) throw Object.assign(new Error('Limite OMDb raggiunto'), { limite: true });
+  if (!res.ok) throw new Error(`OMDb ${res.status}`);
+  const d = await res.json();
+  if (/limit/i.test(d.Error || '')) throw Object.assign(new Error('Limite OMDb raggiunto'), { limite: true });
+  return votiOmdb(d);
+}
+
+/* La scheda compatta che finisce nel JSON pubblico: niente di
+   personale, solo quello che serve alla card e al consigliere. */
+export function scheda(d, rango) {
+  const regia = (d.credits?.crew || []).filter(c => c.job === 'Director').map(c => c.name);
+  return {
+    tmdbId: d.id,
+    imdbId: d.imdb_id || null,
+    rango,
+    title: d.title,
+    originalTitle: d.original_title,
+    release: d.release_date || null,
+    poster: d.poster_path || null,
+    backdrop: d.backdrop_path || null,
+    runtime: d.runtime || null,
+    director: regia[0] || null,
+    genres: (d.genres || []).map(g => g.name),
+    countries: (d.production_countries || []).map(c => PAESI[c.name] || c.name),
+    castDetail: (d.credits?.cast || []).slice(0, 6).map(c => ({ name: c.name })),
+    plot: d.overview || null,
+    tmdbRating: d.vote_average || null,
+    tmdbVotes: d.vote_count || null
+  };
+}
+
+async function main() {
+  if (!process.env.TMDB_KEY) { console.error('✗ TMDB_KEY mancante'); process.exit(1); }
+
+  let vecchio = { film: [] };
+  try { vecchio = JSON.parse(await readFile(FILE, 'utf8')); } catch { /* prima esecuzione */ }
+  const precedenti = new Map(vecchio.film.map(f => [f.tmdbId, f]));
+
+  // 1. L'ordine: dal più votato al più di nicchia.
+  const ordine = [];
+  for (let pagina = 1; pagina <= PAGINE; pagina++) {
+    const { results = [], total_pages = 0 } = await tmdb('/discover/movie', {
+      sort_by: 'vote_count.desc', 'primary_release_date.gte': '1980-01-01',
+      'vote_count.gte': '300', include_adult: 'false', include_video: 'false', page: String(pagina)
+    });
+    for (const r of results) if (r.poster_path && !ordine.includes(r.id)) ordine.push(r.id);
+    if (pagina >= total_pages) break;
+  }
+  console.log(`${ordine.length} film nel mazzo`);
+
+  // 2. Le schede: solo per i film nuovi, gli altri si riusano.
+  const film = [];
+  for (const [i, id] of ordine.entries()) {
+    const prima = precedenti.get(id);
+    if (prima?.director !== undefined && prima.genres?.length) { film.push({ ...prima, rango: i + 1 }); continue; }
+    try {
+      const d = await tmdb(`/movie/${id}`, { append_to_response: 'credits' });
+      film.push({ ...scheda(d, i + 1), ...(prima ? { voti: prima.voti, votiAl: prima.votiAl } : {}) });
+    } catch (err) {
+      console.warn(`  ✗ ${id}: ${err.message}`);
+      if (prima) film.push({ ...prima, rango: i + 1 });
+    }
+  }
+
+  // 3. I voti della critica, a partire dai più noti e dai più vecchi.
+  if (process.env.OMDB_KEY) {
+    const limite = Date.now() - RINNOVO_GIORNI * 86400000;
+    const daFare = film.filter(f => f.imdbId && !(Date.parse(f.votiAl) > limite))
+      .sort((a, b) => Number(Boolean(a.votiAl)) - Number(Boolean(b.votiAl)) || a.rango - b.rango);
+    let chiamate = 0;
+    for (const f of daFare.slice(0, OMDB_MAX)) {
+      try {
+        const v = await omdb(f.imdbId);
+        chiamate++;
+        if (v) Object.assign(f, v);
+        f.votiAl = new Date().toISOString().slice(0, 10);
+      } catch (err) {
+        console.warn(`  ! OMDb: ${err.message}`);
+        if (err.limite) break;
+      }
+    }
+    console.log(`OMDb: ${chiamate} schede aggiornate, ${Math.max(0, daFare.length - chiamate)} in coda`);
+  } else console.warn('· OMDB_KEY assente: voti della critica non aggiornati');
+
+  // Il campo "voti" di versioni precedenti è confluito nella scheda.
+  for (const f of film) delete f.voti;
+  await writeFile(FILE, JSON.stringify({ aggiornato: new Date().toISOString(), film }) + '\n');
+  console.log(`✅ data/classici.json · ${film.length} film · RT ${film.filter(f => f.rtScore != null).length}`);
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) await main();

@@ -555,5 +555,16 @@ const Consiglia = (() => {
   const maiuscola = s =>
     s.replace(/^(\s*(?:<[^>]+>\s*)*)([a-zà-ÿ])/i, (_, tag, c) => tag + c.toUpperCase());
 
-  return { preferenze, classifica, ritratto, profilo, gradimento, perche, contro, gemello, gancio };
+  /* Punteggio di film che non sono in libreria (mazzo dello swipe,
+     nuovi arrivi in streaming). Serve lo stesso profilo dei consigli:
+     senza almeno tre film visti restituisce null e chi chiama ordina
+     per popolarità. */
+  function perGusto(candidati) {
+    const visti = Store.all().filter(m => m.user.seen);
+    if (visti.length < 3) return null;
+    const p = profilo(visti);
+    return candidati.map(film => ({ film, ...valuta({ genres: [], countries: [], ...film }, p) }));
+  }
+
+  return { preferenze, classifica, ritratto, profilo, gradimento, perche, contro, gemello, gancio, perGusto };
 })();
