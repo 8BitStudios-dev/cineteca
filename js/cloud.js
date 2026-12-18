@@ -65,6 +65,17 @@
     blocca('Accesso non disponibile. Controlla la rete e la memoria del browser.');
     return;
   }
+  /* Ricerca su tutto TMDB tramite la funzione Supabase "tmdb": la
+     chiave resta sul server e risponde solo a chi ha accesso. */
+  window.Tmdb = {
+    async chiedi(parametri) {
+      const { data, error } = await sb.functions.invoke(`tmdb?${new URLSearchParams(parametri)}`, { method: 'GET' });
+      if (error) throw error;
+      return data;
+    },
+    cerca: testo => window.Tmdb.chiedi({ cerca: testo }).then(d => d.risultati || []),
+    film: id => window.Tmdb.chiedi({ film: id }).then(d => d.film)
+  };
   let uid, ruolo, base, attivo = false, avviato = false, fusione = false;
   let timer, revisione = 0, coda = Promise.resolve(), ultima = '', stato = 'invio';
   const etichette = { collegato:'Sincronizzato', invio:'Sincronizzo', errore:'Errore', offline:'Offline' };

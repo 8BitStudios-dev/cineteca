@@ -77,6 +77,35 @@ async function omdb(imdbId) {
   return votiOmdb(d);
 }
 
+/* I temi che i generi di TMDB non vedono, ricavati dalle parole
+   chiave del film. Servono al questionario "Serata in due". */
+const TEMI = {
+  giudiziario: /courtroom|court case|trial|lawyer|attorney|judge|jury|prosecutor|lawsuit|wrongful conviction|legal (drama|thriller)/,
+  carcere: /prison|prisoner|jail|inmate|penitentiary|death row|incarceration/,
+  insegnamento: /teacher|professor|mentor|literacy|adult education|teaching|tutor/,
+  'storia vera': /based on (a )?true story|biography|biographical|based on real person|true crime|based on actual events/,
+  storico: /historical|period drama|\d+(st|nd|rd|th) century|world war|cold war|holocaust/,
+  morale: /moral dilemma|morality|guilt|conscience|ethics|redemption|corruption/,
+  psicologico: /psychological|psychology|psychiatr|mental illness|manipulation|obsession|paranoia/,
+  supereroi: /superhero|marvel cinematic universe|dc extended universe|based on comic|comic book/,
+  violento: /gore|brutality|massacre|torture|splatter|extreme violence|graphic violence|serial killer/,
+  musical: /^musical$|musical number|song and dance|jukebox musical|stage musical|based on musical/,
+  demenziale: /spoof|parody|slapstick|stoner|gross-out|raunchy|absurd humor|toilet humor/
+};
+export function temi(keywords = []) {
+  const nomi = keywords.map(k => String(k.name || k).toLowerCase());
+  return Object.keys(TEMI).filter(t => nomi.some(n => TEMI[t].test(n)));
+}
+
+/* La prima frase della trama, o un taglio pulito: basta per una card. */
+export function tramaBreve(testo, max = 200) {
+  const t = String(testo || '').replace(/\s+/g, ' ').trim();
+  if (t.length <= max) return t || null;
+  const frase = t.search(/[.!?](\s|$)/);
+  if (frase > 40 && frase < max) return t.slice(0, frase + 1);
+  return t.slice(0, max - 1).replace(/\s+\S*$/, '') + '…';
+}
+
 /* La scheda compatta che finisce nel JSON pubblico: niente di
    personale, solo quello che serve alla card e al consigliere. */
 export function scheda(d, rango) {
@@ -95,7 +124,9 @@ export function scheda(d, rango) {
     countries: (d.production_countries || []).map(c => PAESI[c.name] || c.name),
     castDetail: (d.credits?.cast || []).slice(0, 6).map(c => ({ name: c.name })),
     tmdbRating: d.vote_average || null,
-    tmdbVotes: d.vote_count || null
+    tmdbVotes: d.vote_count || null,
+    trama: tramaBreve(d.overview),
+    temi: temi(d.keywords?.keywords)
   };
 }
 
@@ -122,10 +153,11 @@ async function main() {
   const film = [];
   for (const [i, id] of ordine.entries()) {
     const prima = precedenti.get(id);
-    if (prima?.director !== undefined && prima.genres?.length) { film.push({ ...prima, rango: i + 1 }); continue; }
+    if (prima?.director !== undefined && prima.genres?.length && prima.temi !== undefined) { film.push({ ...prima, rango: i + 1 }); continue; }
     try {
-      const d = await tmdb(`/movie/${id}`, { append_to_response: 'credits' });
-      film.push({ ...scheda(d, i + 1), ...(prima ? { voti: prima.voti, votiAl: prima.votiAl } : {}) });
+      const d = await tmdb(`/movie/${id}`, { append_to_response: 'credits,keywords' });
+      film.push({ ...scheda(d, i + 1), ...(prima ? Object.fromEntries(['votiAl', 'rtScore', 'metascore', 'imdbRating', 'imdbVotes']
+        .filter(k => prima[k] !== undefined).map(k => [k, prima[k]])) : {}) });
     } catch (err) {
       console.warn(`  ✗ ${id}: ${err.message}`);
       if (prima) film.push({ ...prima, rango: i + 1 });
@@ -152,7 +184,7 @@ async function main() {
     console.log(`OMDb: ${chiamate} schede aggiornate, ${Math.max(0, daFare.length - chiamate)} in coda`);
   } else console.warn('· OMDB_KEY assente: voti della critica non aggiornati');
 
-  // Trama e sfondo non servono allo swipe e triplicavano il peso del file.
+  // La trama intera e lo sfondo triplicavano il peso del file: resta solo la trama breve.
   for (const f of film) { delete f.voti; delete f.plot; delete f.backdrop; }
   await writeFile(FILE, JSON.stringify({ aggiornato: new Date().toISOString(), film }) + '\n');
   console.log(`✅ data/classici.json · ${film.length} film · RT ${film.filter(f => f.rtScore != null).length}`);

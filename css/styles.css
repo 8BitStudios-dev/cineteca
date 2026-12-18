@@ -1841,3 +1841,58 @@ dialog.swipe::backdrop { background:rgba(0,0,0,.72); }
 .rate-testo { margin-left:8px; font-size:13px; font-weight:600; color:var(--hot); }
 .prossimo { margin:4px 0 28px; }
 .prossimo h2 { margin:0 0 10px; }
+
+/* ── Ricerca su TMDB ─────────────────────────────────── */
+.tmdb-ricerca { margin:18px 0; display:flex; flex-direction:column; gap:12px; }
+.tmdb-voce { display:grid; grid-template-columns:72px 1fr; gap:12px; padding:10px; border:1px solid var(--line-2); border-radius:var(--r-m); }
+.tmdb-poster { aspect-ratio:2/3; border-radius:8px; overflow:hidden; background:#12141F; }
+.tmdb-poster img { width:100%; height:100%; object-fit:cover; }
+.tmdb-testo h4 { margin:0; font-size:16px; }
+.tmdb-testo h4 small { color:var(--ink-3); font-weight:500; }
+.tmdb-testo p { margin:4px 0 0; font-size:13.5px; color:var(--ink-2); }
+.tmdb-originale { font-style:italic; }
+.tmdb-azioni { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; align-items:center; }
+.tmdb-azioni .btn { min-height:36px; padding:5px 12px; font-size:13px; }
+
+/* ── Card: generi, trama, trailer ────────────────────── */
+.st-generi { margin:2px 0 0; font-size:12px; color:var(--ink-3); font-family:var(--ff-mono); }
+.st-trama { margin:2px 0 0; font-size:12.5px; line-height:1.4; color:var(--ink-2);
+  display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden; }
+.st-azioni .st-trailer { flex:none; }
+
+/* ── Serata in due ───────────────────────────────────── */
+.coppia-invito { background:linear-gradient(120deg, rgba(255,140,170,.16), rgba(255,200,120,.1)); }
+dialog.coppia[open] { display:flex; }
+dialog.coppia { width:min(520px, 100vw); max-width:100vw; height:min(860px, 100dvh); max-height:100dvh; margin:auto;
+  padding:14px 16px calc(14px + env(safe-area-inset-bottom)); border:0; border-radius:var(--r-l);
+  background:var(--bg); color:var(--ink); flex-direction:column; gap:12px; overflow:hidden; }
+dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
+@media (max-width:520px){ dialog.coppia { border-radius:0; width:100vw; height:100dvh; } }
+.cp-testa { display:flex; align-items:center; gap:10px; }
+.cp-testa > div { flex:1; min-width:0; }
+.cp-testa strong { display:block; font-size:19px; }
+.cp-testa span { color:var(--ink-3); font-size:13px; }
+.cp-barra { height:4px; border-radius:4px; background:var(--line-2); overflow:hidden; }
+.cp-barra span { display:block; height:100%; background:var(--accent); transition:width .25s; }
+.cp-corpo { flex:1; overflow-y:auto; display:flex; flex-direction:column; gap:10px; }
+.cp-domanda { justify-content:center; }
+.cp-domanda h2 { font-size:24px; margin:0 0 8px; }
+.cp-risposte { display:flex; flex-direction:column; gap:10px; }
+.cp-risposta { text-align:left; padding:16px 18px; border-radius:var(--r-m); border:1px solid var(--line-2);
+  background:transparent; color:var(--ink); font:inherit; font-size:16px; cursor:pointer; }
+.cp-risposta:hover, .cp-risposta[aria-pressed="true"] { border-color:var(--accent); background:rgba(183,140,255,.12); }
+.cp-piede { display:flex; justify-content:space-between; gap:8px; }
+.cp-nome { display:flex; flex-direction:column; gap:6px; font-size:13px; color:var(--ink-2); }
+.cp-nome input { font:inherit; font-size:16px; padding:10px 12px; border-radius:var(--r-m); border:1px solid var(--line-2); background:transparent; color:var(--ink); }
+.cp-corpo h3 { margin:8px 0 0; font-size:15px; }
+.cp-chips { display:flex; flex-wrap:wrap; gap:8px; }
+.cp-chip { padding:8px 12px; border-radius:999px; border:1px solid var(--line-2); background:transparent; color:var(--ink); font:inherit; font-size:14px; cursor:pointer; }
+.cp-chip[aria-pressed="true"] { border-color:var(--accent); background:rgba(183,140,255,.18); }
+.cp-film { display:grid; grid-template-columns:96px 1fr; gap:12px; padding-bottom:12px; border-bottom:1px solid var(--line-2); }
+.cp-poster { aspect-ratio:2/3; border-radius:8px; overflow:hidden; background:#12141F; }
+.cp-poster img { width:100%; height:100%; object-fit:cover; }
+.cp-info { display:flex; flex-direction:column; gap:2px; min-width:0; }
+.cp-info small { color:var(--accent); font-family:var(--ff-mono); font-size:11px; }
+.cp-info h3 { margin:0; font-size:16px; }
+.cp-info h3 span { color:var(--ink-3); font-weight:500; }
+.cp-lei { margin:2px 0 0; font-size:12.5px; color:var(--ink-2); }

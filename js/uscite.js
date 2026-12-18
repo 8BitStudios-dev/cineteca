@@ -75,7 +75,7 @@ const Uscite = (() => {
       const fineFrase = testoTrama.search(/[.!?](?=\s|$)/);
       const breve = fineFrase < 0 ? testoTrama : testoTrama.slice(0, fineFrase + 1);
       const seguito = fineFrase < 0 ? '' : testoTrama.slice(fineFrase + 1).trim();
-      const motivo = presentazione?.contesto || preferenze.motivo(m);
+      const motivo = presentazione?.contesto || '';
       const interpreti = (m.cast || []).map(c => typeof c === 'string' ? c : c.name);
       const cast = interpreti.slice(0, 2).join(', ');
       const dati = [...m.genres.slice(0, 2), m.runtime && F.durata(m.runtime)].filter(Boolean);
@@ -100,7 +100,7 @@ const Uscite = (() => {
         ${m.fonteIt ? ` · <a target="_blank" rel="noopener" href="${F.esc(m.fonteIt)}">Data confermata da MYmovies</a>` : ''}</details>
         </div>
         <div class="uscita-azioni"><button class="btn btn-primary" data-aggiungi="${m.tmdbId}" data-lista="${lista}">+ ${lista === 'cinema' ? 'Al cinema' : 'Sul divano'}</button>
-        ${m.trailer ? `<a class="btn btn-ghost" target="_blank" rel="noopener" href="${F.esc(m.trailer)}"><span aria-hidden="true"></span> Trailer</a>` : ''}
+        <a class="btn btn-ghost" target="_blank" rel="noopener" href="${F.esc(F.trailerUrl(m))}"><span aria-hidden="true"></span> Trailer</a>
         ${ricerca ? `<button class="btn btn-ghost" data-aggiungi="${m.tmdbId}" data-lista="visto">✓ Visto</button>` : ''}
         <button class="uscita-salta" data-salta="${m.tmdbId}">Non mi interessa</button></div></article>`;
     }).join('') || `<p>${testo[stato]}</p>`;
