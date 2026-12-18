@@ -26,7 +26,8 @@ function avviaCineteca() {
     let films = Store.all().filter(m => {
       if (!q) {
         if (filtro.status === 'seen') { if (!m.user.seen) return false; }
-        else if (m.user.seen || m.lista !== filtro.status) return false;
+        // Sul divano ci sono anche i film già visti che vuoi rivedere.
+        else if (m.lista !== filtro.status || (m.user.seen && !(filtro.status === 'casa' && m.user.rewatch))) return false;
         return true;
       }
 
@@ -82,8 +83,6 @@ function avviaCineteca() {
         ? { testo: '★'.repeat(v), voto: true }
         : { testo: 'DA VOTARE', davotare: true };
     }
-    // Il popcorn dice già che si può guardare: "uscito" sarebbe una ripetizione.
-    if (m.user.pronto && !m.user.seen) return null;
     const g = F.giorniA(m.releaseDate);
     if (m.lista === 'cinema' && m.statoCinema === 'in-sala') return { testo: 'IN SALA', live: true };
     if (m.lista === 'cinema' && m.statoCinema === 'in-verifica') return { testo: 'ORARI IN ATTESA', hot: false };
@@ -139,8 +138,6 @@ function avviaCineteca() {
     const uscita = badgeUscita(m);
     const voto = badgeVoto(m);
     const prev = F.prevendita(m);
-    // Popcorn: lo decidi tu, non lo deduco dalla data.
-    const pronto = m.user.pronto && !m.user.seen;
 
     return `<div class="card">
       <button class="poster" data-open="${F.esc(m.id)}" aria-label="Apri ${F.esc(m.title)}">
@@ -157,7 +154,6 @@ function avviaCineteca() {
           <span class="badge badge-prev${prev.urgente ? ' is-urgente' : ''}">${
             prev.urgente ? '<i class="live-dot"></i>' : '🎫 '}${F.esc(prev.breve)}</span>
         </span>` : ''}
-        ${pronto ? '<span class="poster-pronto"><span class="badge badge-pronto">🍿 PRONTO</span></span>' : ''}
         ${uscita ? `<span class="poster-bottom">
           <span class="badge ${uscita.voto ? 'badge-mio' : uscita.davotare ? 'badge-davotare'
             : uscita.live ? 'badge-live' : uscita.hot ? 'badge-hot' : 'badge-soon'}">${

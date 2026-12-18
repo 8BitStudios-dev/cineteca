@@ -124,7 +124,7 @@ const Coppia = (() => {
     { id: 'ritmo', testo: 'Che ritmo preferite?', risposte: [
       ['lento', 'Lento, da gustare'], ['dialoghi', 'Dialoghi serrati e personaggi forti'],
       ['colpi', 'Colpi di scena uno dopo l’altro']] },
-    { id: 'chi', testo: 'Chi sceglie stasera?', risposte: () => [
+    { id: 'chi', testo: 'Chi sceglie stasera?', singola: true, risposte: () => [
       ['lei', `Più ${nome()}`], ['pari', 'Metà e metà'], ['io', 'Più io']] }
   ];
 
@@ -195,12 +195,21 @@ const Coppia = (() => {
     return s;
   }
 
+  /* Le risposte sono elenchi: si possono scegliere più opzioni.
+     Le spinte di più scelte si fanno la media, così due risposte non
+     pesano il doppio di una. Elenco vuoto = "Va bene tutto". */
+  const scelte = (risposte, id) => [].concat(risposte[id] || []).filter(v => v !== 'tutto');
+  const media = valori => valori.length ? valori.reduce((s, v) => s + v, 0) / valori.length : 0;
+
   function classifica(risposte) {
     const lista = candidati();
     const gusto = Consiglia.perGusto(lista.map(x => x.f)) || lista.map(() => ({ punti: 0, positivi: 0 }));
     const scala = Math.max(1, ...gusto.map(g => Math.abs(g.punti)));
     // "Va bene tutto" non sposta niente: nessuna spinta, nessun limite, e su chi sceglie vale metà e metà.
-    const pesi = { lei: [0.5, 1.6], pari: [1, 1], io: [1.6, 0.5] }[risposte.chi] || [1, 1];
+    const pesi = { lei: [0.5, 1.6], pari: [1, 1], io: [1.6, 0.5] }[scelte(risposte, 'chi')[0]] || [1, 1];
+    const tempi = scelte(risposte, 'tempo');
+    const limite = tempi.includes('libero') || !tempi.length ? null : Math.max(...tempi.map(v => ({ corto: 105, medio: 135 }[v] || 999)));
+    const rischi = scelte(risposte, 'rischio');
     const lei = coppia() || { ama: [], evita: [] };
     const ama = new Set(lei.ama || []), evita = new Set(lei.evita || []);
     const imparato = appreso();
@@ -211,7 +220,7 @@ const Coppia = (() => {
       const f = x.f;
       const generi = new Set([...(f.genres || []), ...(f.countries || [])]);
       const temiFilm = temi(f);
-      const media = F.mediaVoti(f);
+      const mediaVoti = F.mediaVoti(f);
       const voti = f.tmdbVotes || 0;
       // Gusto tuo, da -10 a +10.
       const tuo = gusto[i].punti / scala * 10;
@@ -230,23 +239,24 @@ const Coppia = (() => {
       // Un film che Pia ha già votato l'avete visto insieme: meglio altro.
       if (giaVotati[f.tmdbId]) punti -= 5;
       for (const [tema, peso] of Object.entries(NO_DI_COPPIA)) if (temiFilm.has(tema)) punti -= peso;
-      for (const domanda of ['serata', 'umore', 'fine', 'peso', 'ritmo']) punti += spinta(SPINTE[domanda][risposte[domanda]], generi, temiFilm);
+      for (const domanda of ['serata', 'umore', 'fine', 'peso', 'ritmo'])
+        punti += media(scelte(risposte, domanda).map(v => spinta(SPINTE[domanda][v], generi, temiFilm)));
 
-      // Il tempo: oltre il limite si perde molto, senza durata nota poco.
-      const limite = { corto: 105, medio: 135 }[risposte.tempo];
+      // Il tempo: oltre il limite più largo scelto si perde molto, senza durata nota poco.
       if (limite && f.runtime) punti -= Math.max(0, f.runtime - limite) / 6;
-      if (risposte.umore === 'stanchi' && f.runtime > 130) punti -= 2;
+      if (scelte(risposte, 'umore').includes('stanchi') && f.runtime > 130) punti -= 2;
 
       // Il rischio.
       let scommessa = false;
-      if (risposte.rischio === 'sicuro') punti += media ? (media - 65) / 4 : -3;
-      if (risposte.rischio === 'tanti') punti += Math.min(6, Math.log10(voti + 1) * 1.6) - 3;
-      if (risposte.rischio === 'scoperta') punti += (voti && voti < 4000 ? 3 : -2) + (media ? (media - 65) / 6 : 0);
-      if (risposte.rischio === 'scommessa') {
-        // Lontano dalle tue abitudini, ma con almeno un aggancio.
-        scommessa = tuo < 2 && (piace.length > 0 || (media || 0) >= 72);
-        punti = punti - tuo * pesi[0] * 0.7 + (scommessa ? 5 : 0);
-      }
+      const effetti = rischi.map(r => {
+        if (r === 'sicuro') return mediaVoti ? (mediaVoti - 65) / 4 : -3;
+        if (r === 'tanti') return Math.min(6, Math.log10(voti + 1) * 1.6) - 3;
+        if (r === 'scoperta') return (voti && voti < 4000 ? 3 : -2) + (mediaVoti ? (mediaVoti - 65) / 6 : 0);
+        // Una scommessa: lontano dalle tue abitudini, ma con almeno un aggancio.
+        scommessa = tuo < 2 && (piace.length > 0 || (mediaVoti || 0) >= 72);
+        return -tuo * pesi[0] * 0.7 + (scommessa ? 5 : 0);
+      });
+      punti += media(effetti);
 
       // Dove si vede stasera.
       if (x.fonte === 'streaming' && (f.servizi || []).some(s => miei.has(s))) punti += 2;
@@ -315,12 +325,14 @@ const Coppia = (() => {
       <div class="cp-barra"><span style="width:${(passo / DOMANDE.length) * 100}%"></span></div>
       <div class="cp-corpo cp-domanda">
         <h2>${F.esc(d.testo)}</h2>
+        ${d.singola ? '' : '<p class="nota">Puoi sceglierne più di una.</p>'}
         <div class="cp-risposte">${risposteD.map(([v, l]) =>
-          `<button class="cp-risposta" data-cp-risposta="${v}" aria-pressed="${risposte[d.id] === v}">${F.esc(l)}</button>`).join('')}
+          `<button class="cp-risposta" data-cp-risposta="${v}" aria-pressed="${[].concat(risposte[d.id] || []).includes(v)}">${F.esc(l)}</button>`).join('')}
           <button class="cp-risposta cp-tutto" data-cp-risposta="tutto" aria-pressed="${risposte[d.id] === 'tutto'}">Va bene tutto</button></div>
       </div>
       <footer class="cp-piede">
         ${passo > 0 ? '<button class="btn btn-ghost" data-cp-indietro>Indietro</button>' : `<button class="btn btn-ghost" data-cp-gusti>Gusti di ${F.esc(nome())}</button>`}
+        ${d.singola ? '' : `<button class="btn btn-primary" data-cp-avanti ${Array.isArray(risposte[d.id]) && risposte[d.id].length ? '' : 'disabled'}>Avanti</button>`}
       </footer>`;
   }
 
@@ -362,7 +374,9 @@ const Coppia = (() => {
             ${votando === f.tmdbId ? `<div class="cp-stelle"><span>${faseVoto === 'mio' ? 'Le tue stelle?' : `E le stelle di ${F.esc(nome())}?`}</span>
               ${[1, 2, 3, 4, 5].map(n => `<button class="btn btn-ghost" data-cp-stelle="${n}" title="${F.esc(F.STELLE?.[n] || n + ' stelle')}">${'★'.repeat(n)}</button>`).join('')}
               <button class="btn btn-ghost" data-cp-stelle="0">${faseVoto === 'mio' ? 'Senza voto' : 'Non l’ha visto'}</button></div>` : `<div class="st-azioni">
-              ${presente ? '' : `<button class="btn btn-primary" data-cp-aggiungi="${f.tmdbId}">+ Divano</button>`}
+              ${!presente ? `<button class="btn btn-primary" data-cp-aggiungi="${f.tmdbId}">+ Divano</button>`
+                : x.fonte === 'rivedere' && !f.user?.rewatch ? `<button class="btn btn-primary" data-cp-rivedere="${F.esc(f.id)}">+ Divano</button>`
+                : x.fonte === 'rivedere' ? '<span class="nota">Sul divano, da rivedere</span>' : ''}
               ${x.fonte !== 'rivedere' ? `<button class="btn btn-ghost" data-cp-visto="${f.tmdbId}">✓ Già visto</button>` : ''}
               ${F.linkTrailer(f)}
               ${presente && f.id ? `<button class="btn btn-ghost" data-open="${F.esc(f.id)}" data-cp-chiudi>Scheda</button>` : ''}
@@ -381,12 +395,17 @@ const Coppia = (() => {
     const b = e.target.closest('button');
     if (!b) return;
     if (b.matches('[data-cp-chiudi]')) { dialog.close(); return; }
+    const avanti = () => { passo++; if (passo >= DOMANDE.length) calcola(); else disegna(); };
     if (b.dataset.cpRisposta) {
-      risposte[DOMANDE[passo].id] = b.dataset.cpRisposta;
-      passo++;
-      if (passo >= DOMANDE.length) calcola(); else disegna();
+      const d = DOMANDE[passo], v = b.dataset.cpRisposta;
+      // "Va bene tutto" e le domande a scelta singola passano subito alla successiva.
+      if (v === 'tutto' || d.singola) { risposte[d.id] = v === 'tutto' ? 'tutto' : [v]; return avanti(); }
+      const prima = Array.isArray(risposte[d.id]) ? risposte[d.id] : [];
+      risposte[d.id] = prima.includes(v) ? prima.filter(x => x !== v) : [...prima, v];
+      disegna();
       return;
     }
+    if (b.matches('[data-cp-avanti]')) return avanti();
     if (b.matches('[data-cp-indietro]')) { passo = Math.max(0, passo - 1); disegna(); return; }
     if (b.matches('[data-cp-gusti]')) { passo = -1; disegna(); return; }
     if (b.dataset.cpGusto) { b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true')); return; }
@@ -419,6 +438,18 @@ const Coppia = (() => {
         if (nuovo) Store.disfaAggiunta(id); else Store.toggleSeen(id);
         if (stellePia) votaPia(x.f, 0);
       });
+      disegnaRisultati();
+      return;
+    }
+    if (b.dataset.cpRivedere) {
+      const id = b.dataset.cpRivedere;
+      const m = Store.byId(id);
+      if (!m) return;
+      if (m.lista !== 'casa') Store.spostaIn(id, 'casa');
+      if (!m.user.rewatch) Store.toggleRewatch(id);
+      const x = proposte.find(p => p.f.id === id);
+      if (x) x.f = { ...x.f, user: { ...x.f.user, rewatch: true } };
+      Avviso.mostra(`${F.esc(m.title)} sul divano, da rivedere`, 'Annulla', () => Store.toggleRewatch(id));
       disegnaRisultati();
       return;
     }
