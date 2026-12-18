@@ -150,7 +150,17 @@ const F = (() => {
     return mesi === 1 ? 'Tra un mese' : `Tra ${mesi} mesi`;
   }
 
-  return { distanza, MESI, dataLunga, dataBreve, meseAnno, giorniA, attesa, countdown,
+  /* La scala delle stelle, come la intende il titolare:
+     1 pessimo · 2 bruttino · 3 bel film · 4 lo rivedrei · 5 tra i preferiti.
+     Il tre è già un giudizio positivo, non una via di mezzo. */
+  const STELLE = ['', 'Pessimo', 'Bruttino', 'Bel film', 'Lo rivedrei', 'Tra i miei preferiti'];
+  const stelleTesto = n => STELLE[n] || '';
+  // Gradimento da -1 a +1 per il consigliere.
+  const stelleGradimento = n => [0, -1, -0.45, 0.35, 0.75, 1][n] ?? 0;
+  // Su scala da cento, confrontabile con Rotten Tomatoes e Metacritic.
+  const stellePercento = n => [0, 20, 40, 65, 82, 95][n] ?? 0;
+
+  return { STELLE, stelleTesto, stelleGradimento, stellePercento, distanza, MESI, dataLunga, dataBreve, meseAnno, giorniA, attesa, countdown,
            durata, soldi, poster, backdrop, profilo, iniziali, conArticolo, prevendita,
            esc, raggruppa, conteggio };
 })();

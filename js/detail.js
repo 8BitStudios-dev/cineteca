@@ -102,8 +102,8 @@ const Detail = (() => {
           <div class="rate" data-act="rate">
             ${[1,2,3,4,5].map(n =>
               `<button class="star${n <= u.myRating ? ' is-on' : ''}" data-star="${n}"
-                       aria-label="${n} stelle">★</button>`).join('')}
-            ${u.myRating ? `<button class="rate-clear" data-star="0">azzera</button>` : ''}
+                       aria-label="${n} ${n === 1 ? 'stella' : 'stelle'}: ${F.stelleTesto(n)}" title="${F.stelleTesto(n)}">★</button>`).join('')}
+            ${u.myRating ? `<span class="rate-testo">${F.stelleTesto(u.myRating)}</span><button class="rate-clear" data-star="0">azzera</button>` : ''}
           </div>
         </section>
 

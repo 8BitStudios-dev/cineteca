@@ -24,6 +24,7 @@ Non chiamare di nuovo le API per aggiornare in blocco questi dati. Le code e i c
 - **Swipe sul divano** (`js/swipe.js`). Destra aggiunge il film ai visti con le stelle scelte; sinistra lo toglie dal mazzo senza segnale negativo, quindi resta consigliabile. L'esito sta in `state.swipe` e si sincronizza per data. I voti alimentano `Consiglia`, che ordina anche streaming e recuperi tramite `Consiglia.perGusto`.
 - **Nuovi in streaming** (`js/streaming.js`) in Scopri: arrivi degli ultimi 45 giorni, prima i servizi del profilo, poi l'affinità. Nei primi giorni le date sono stimate e si mostrano i film dell'ultimo anno.
 - **Per te** usa preferenze, affinità e suggerimenti. La sezione **Recuperi su misura** propone film del mazzo non visti e affini ai voti. **Notizie** consente di aggiungere film identificati. **Statistiche** contiene Visti, analisi e Film esclusi con riammissione.
+- **Stelle**: 1 pessimo, 2 bruttino, 3 bel film, 4 lo rivedrei, 5 tra i preferiti (`F.STELLE`). Il 3 è un giudizio positivo per il consigliere.
 - **Stato personale**. Visto è manuale. Ogni profilo ha liste, scarti, voti, note, preferenze e cronologia propri. Il LED indica la sincronizzazione. La gestione è documentata in [supabase/README.md](supabase/README.md).
 
 ## Aggiunte
