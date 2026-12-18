@@ -116,7 +116,7 @@ const F = (() => {
     const trama = tramaBreve(m.plot || m.trama);
     return (generi ? `<p class="st-generi">${esc(generi)}</p>` : '') + (trama ? `<p class="st-trama">${esc(trama)}</p>` : '');
   };
-  const linkTrailer = m => `<a class="btn btn-ghost st-trailer" target="_blank" rel="noopener" href="${esc(trailerUrl(m))}" aria-label="Trailer di ${esc(m.title || '')}">▶</a>`;
+  const linkTrailer = m => `<a class="btn btn-ghost st-trailer" target="_blank" rel="noopener" href="${esc(trailerUrl(m))}"${!m.trailer && m.tmdbId ? ` data-trailer-id="${Number(m.tmdbId)}"` : ''} aria-label="Trailer di ${esc(m.title || '')}">▶</a>`;
   const poster   = (m, size = 'w500')    => m.posterLocale || img(m.poster, size);
   const backdrop = (m, size = 'w1280')   => img(m.backdrop, size);
   const profilo  = (path, size = 'w185') => img(path, size);

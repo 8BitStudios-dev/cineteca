@@ -107,6 +107,18 @@ const Detail = (() => {
           </div>
         </section>
 
+        ${u.seen && m.tmdbId && typeof Coppia !== 'undefined' ? (() => {
+          const vp = Coppia.votoPia(m.tmdbId);
+          return `<section class="d-section d-voto">
+          <h4>Il voto di ${F.esc(Coppia.nome())}</h4>
+          <div class="rate">
+            ${[1,2,3,4,5].map(n =>
+              `<button class="star${n <= vp ? ' is-on' : ''}" data-pia-star="${n}"
+                       aria-label="${n} ${n === 1 ? 'stella' : 'stelle'}: ${F.stelleTesto(n)}" title="${F.stelleTesto(n)}">★</button>`).join('')}
+            ${vp ? `<span class="rate-testo">${F.stelleTesto(vp)}</span><button class="rate-clear" data-pia-star="0">azzera</button>` : ''}
+          </div>
+        </section>`; })() : ''}
+
         ${m.lista === 'casa' ? Divano.mostra(m, true) : ''}
         ${perche(m)}
 
@@ -372,6 +384,12 @@ const Detail = (() => {
   sheet.addEventListener('click', e => {
     if (e.target.closest('[data-close]')) return close();
 
+    const piaStar = e.target.closest('[data-pia-star]');
+    if (piaStar) {
+      const m = Store.byId(currentId);
+      if (m) Coppia.votaPia(m, Number(piaStar.dataset.piaStar));
+      return render();
+    }
     const star = e.target.closest('[data-star]');
     if (star) { Store.setRating(currentId, Number(star.dataset.star)); return render(); }
 

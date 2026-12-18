@@ -3,6 +3,7 @@
 // mai al browser. Rispondono solo gli utenti con accesso alla Cineteca.
 //   GET ?cerca=testo   → fino a 12 risultati
 //   GET ?film=12345    → scheda completa nel formato della libreria
+//   GET ?trailer=12345 → link YouTube del trailer, italiano se c'è
 
 const API = 'https://api.themoviedb.org/3';
 const CORS = {
@@ -55,13 +56,18 @@ function uscitaIt(d: any) {
   return d.release_date || null;
 }
 
+// Il trailer migliore: prima italiano, poi inglese; un Trailer batte un Teaser.
+function sceltaTrailer(video: any[]) {
+  const punti = (v: any) => (v.iso_639_1 === 'it' ? 0 : v.iso_639_1 === 'en' ? 10 : 20)
+    + (v.type === 'Trailer' ? 0 : 5) + (v.official ? 0 : 1);
+  return video.filter((v: any) => v.site === 'YouTube' && /trailer|teaser/i.test(v.type)).sort((a: any, b: any) => punti(a) - punti(b))[0];
+}
+
 function scheda(d: any) {
   const registi = (d.credits?.crew || []).filter((c: any) => c.job === 'Director').map((c: any) => c.name);
   const castDetail = (d.credits?.cast || []).slice(0, 12)
     .map((c: any) => ({ name: c.name, character: c.character || null, profile: c.profile_path || null }));
-  const video = (d.videos?.results || [])
-    .filter((v: any) => v.site === 'YouTube' && /trailer/i.test(v.type))
-    .sort((a: any, b: any) => Number(a.iso_639_1 !== 'it') - Number(b.iso_639_1 !== 'it'))[0];
+  const video = sceltaTrailer(d.videos?.results || []);
   return {
     tmdbId: d.id, imdbId: d.imdb_id || null,
     title: d.title, originalTitle: d.original_title,
@@ -93,7 +99,13 @@ Deno.serve(async (req) => {
       })) });
     }
     if (Number.isSafeInteger(film) && film > 0) {
-      return json({ film: scheda(await tmdb(`/movie/${film}`, { append_to_response: 'credits,videos,release_dates' })) });
+      return json({ film: scheda(await tmdb(`/movie/${film}`, { append_to_response: 'credits,videos,release_dates', include_video_language: 'it,en,null' })) });
+    }
+    const trailer = Number(url.searchParams.get('trailer'));
+    if (Number.isSafeInteger(trailer) && trailer > 0) {
+      const { results = [] } = await tmdb(`/movie/${trailer}/videos`, { include_video_language: 'it,en,null' });
+      const v = sceltaTrailer(results);
+      return json({ trailer: v ? `https://www.youtube.com/watch?v=${v.key}` : null });
     }
     return json({ errore: 'parametri mancanti' }, 400);
   } catch (err) {

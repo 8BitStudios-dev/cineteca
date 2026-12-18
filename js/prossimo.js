@@ -54,6 +54,8 @@ const Prossimo = (() => {
       let punti = voti[i].punti;
       // Un film in sala ha i giorni contati; uno nei tuoi abbonamenti si guarda stasera.
       if (x.fonte === 'sala') punti += 6;
+      // Un recupero deve valere la serata: chi ha voti bassi scende, chi li ha alti sale.
+      if (x.fonte === 'recupero') punti += ((F.mediaVoti(x.f) ?? 60) - 65) / 3;
       if (x.fonte === 'streaming' && x.f.servizi.some(s => miei.has(s))) punti += 6;
       return { ...x, punti, positivi: voti[i].positivi, motivi: voti[i].motivi };
     }).filter(x => x.positivi > 0)
