@@ -21,7 +21,7 @@ const Consiglia = (() => {
     })();
 
     if (m.user.myRating) {
-      const mio = (m.user.myRating - 3) / 2;                                     // -1..+1
+      const mio = F.stelleGradimento(m.user.myRating);                           // -1..+1, il 3 è positivo
       return critica == null ? mio : mio * 0.7 + (critica - 0.6) * 0.75;
     }
     // Senza il tuo voto resta un segnale debole: l'hai visto, quindi ti interessava.
@@ -80,7 +80,7 @@ const Consiglia = (() => {
         if (!con.length) return null;
         const d = con.map(m => {
           const c = [m.rtScore, m.metascore].filter(x => x != null);
-          return (m.user.myRating / 5 * 100) - (c.reduce((a, b) => a + b, 0) / c.length);
+          return F.stellePercento(m.user.myRating) - (c.reduce((a, b) => a + b, 0) / c.length);
         });
         return Math.round(d.reduce((a, b) => a + b, 0) / d.length);
       })()

@@ -222,7 +222,8 @@ const PerTe = (() => {
     const voci = con.map(m => {
       const c = [m.rtScore, m.metascore].filter(x => x != null);
       const critica = Math.round(c.reduce((a, b) => a + b, 0) / c.length);
-      return { m, mio: m.user.myRating / 5 * 100, critica, delta: Math.round(m.user.myRating / 5 * 100 - critica) };
+      const mio = F.stellePercento(m.user.myRating);
+      return { m, mio, critica, delta: Math.round(mio - critica) };
     }).sort((a, b) => b.delta - a.delta);
 
     return `<section class="s-block">

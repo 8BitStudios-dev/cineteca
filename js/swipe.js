@@ -87,6 +87,8 @@ const Swipe = (() => {
       b.classList.toggle('is-piena', n <= stelle);
       b.setAttribute('aria-pressed', String(n === stelle));
     });
+    const giudizio = dialog.querySelector('.sw-giudizio');
+    if (giudizio) giudizio.textContent = stelle ? F.stelleTesto(stelle) : 'Tocca le stelle per votare';
   }
 
   /* Il film come entra nella libreria: stessa forma del catalogo,
@@ -173,8 +175,9 @@ const Swipe = (() => {
       </header>
       <div class="sw-pila"><p class="sw-fine">Caricamento del mazzo…</p></div>
       <div class="sw-stelle" role="group" aria-label="Il tuo voto">
-        ${[1, 2, 3, 4, 5].map(n => `<button type="button" data-stella="${n}" aria-label="${n} ${n === 1 ? 'stella' : 'stelle'}">★</button>`).join('')}
+        ${[1, 2, 3, 4, 5].map(n => `<button type="button" data-stella="${n}" aria-label="${n} ${n === 1 ? 'stella' : 'stelle'}: ${F.stelleTesto(n)}" title="${F.stelleTesto(n)}">★</button>`).join('')}
       </div>
+      <p class="sw-giudizio" aria-live="polite"></p>
       <div class="sw-azioni">
         <button class="btn btn-ghost" type="button" data-verso="-1">← Non visto</button>
         <button class="btn btn-primary" type="button" data-verso="1">Visto →</button>
