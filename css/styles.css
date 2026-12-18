@@ -1839,3 +1839,5 @@ dialog.swipe::backdrop { background:rgba(0,0,0,.72); }
 .sw-info .voto-critica.is-scarso { color:#FF8A8A; border-color:rgba(255,107,107,.5); }
 .sw-giudizio { margin:-6px 0 0; text-align:center; font-size:14px; font-weight:600; color:var(--hot); min-height:1.3em; }
 .rate-testo { margin-left:8px; font-size:13px; font-weight:600; color:var(--hot); }
+.prossimo { margin:4px 0 28px; }
+.prossimo h2 { margin:0 0 10px; }

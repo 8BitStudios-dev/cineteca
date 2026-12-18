@@ -19,16 +19,33 @@ const Uscite = (() => {
     return indice;
   }
 
+  /* Lo stesso motore dei consigli: generi, registi, attori, paesi e
+     voti bassi. Senza almeno tre film visti si ripiega sulle preferenze
+     dichiarate nel profilo. */
+  function gusto(lista) {
+    const base = Consiglia.preferenze();
+    const voti = Consiglia.perGusto(lista);
+    if (!voti) return base;
+    const indice = new Map(voti.map(v => [v.film.tmdbId, v]));
+    return {
+      punti: m => indice.get(m.tmdbId)?.punti ?? 0,
+      motivo: m => {
+        const motivi = indice.get(m.tmdbId)?.motivi || [];
+        return motivi.length ? motivi.join(', ').replace(/^./, c => c.toUpperCase()) + '.' : base.motivo(m);
+      }
+    };
+  }
+
   let ultimoElenco;
   function render() {
     if (box.hidden) return;
     const oggi = Programmazione.oggi();
-    const preferenze = Consiglia.preferenze();
     proposte = candidati();
     const disponibili = [...proposte.values()].filter(m => !Store.scartato(m.tmdbId)
       && (ricerca ? [m.title, m.originalTitle, m.director, ...(m.cast || [])].some(v =>
           (typeof v === 'string' ? v : v?.name)?.toLocaleLowerCase('it').includes(ricerca))
         : Store.inProgrammazione(m) || (m.suggeribile !== false && m.releaseFonte === 'IT' && m.release > oggi)));
+    const preferenze = gusto(disponibili);
     disponibili.sort((a, b) => {
       const sala = Number(Store.inProgrammazione(b)) - Number(Store.inProgrammazione(a));
       const data = (a.release || '9999').localeCompare(b.release || '9999');
@@ -94,7 +111,12 @@ const Uscite = (() => {
     altri.hidden = disponibili.length <= limite;
   }
 
-  async function carica() {
+  let caricamento = null;
+  function carica() {
+    caricamento ||= scarica();
+    return caricamento;
+  }
+  async function scarica() {
     stato = 'caricamento';
     render();
     try {
@@ -106,7 +128,7 @@ const Uscite = (() => {
       if (!risposta.ok) throw new Error();
       film = await risposta.json();
       stato = 'pronto';
-    } catch { stato = 'errore'; }
+    } catch { stato = 'errore'; caricamento = null; }
     render();
   }
 
@@ -125,12 +147,19 @@ const Uscite = (() => {
       Avviso.mostra('Proposta nascosta', 'Annulla', () => Store.riammetti(id));
     }
   };
-  return { mostra(visibile, query) {
+  return {
+    /* Per "Il tuo prossimo film": i titoli in sala che non hai in libreria. */
+    async inSala() {
+      await carica();
+      return [...candidati().values()].filter(m => Store.inProgrammazione(m) && !Store.scartato(m.tmdbId));
+    },
+    mostra(visibile, query) {
     if (query.toLocaleLowerCase('it') !== ricerca) limite = 6;
     ricerca = query.toLocaleLowerCase('it');
     const apertura = visibile && box.hidden;
     box.hidden = !visibile;
-    if (apertura) carica();
+    // Ogni apertura di Scopri rilegge il calendario.
+    if (apertura) caricamento = scarica();
     else render();
   } };
 })();

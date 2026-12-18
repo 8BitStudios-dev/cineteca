@@ -229,5 +229,5 @@ const Swipe = (() => {
     return voti.filter(v => v.positivi > 0).sort((a, b) => b.punti - a.punti).slice(0, quanti);
   }
 
-  return { apri, carica, invito, recuperi, critica, perLibreria, pronto: () => film.length > 0 };
+  return { apri, carica, invito, recuperi, critica, perLibreria, pronto: () => film.length > 0, tutti: () => film };
 })();

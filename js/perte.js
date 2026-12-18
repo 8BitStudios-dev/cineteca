@@ -62,7 +62,7 @@ const PerTe = (() => {
       Consiglia.classifica(tutti, { lista: 'casa', quanti: 10 }).voci, 3, 'divano');
 
     const consigli = divano.length ? divano : esito.voci.slice(0, 3);
-    root.innerHTML = `<h2>Stasera per te</h2><div class="scelte">${consigli.map(({film}) => {
+    root.innerHTML = Prossimo.sezione(render) + `<h2>Stasera per te</h2><div class="scelte">${consigli.map(({film}) => {
       const p = Consiglia.perche(film, tutti);
       const motivo = p?.vibes?.length ? 'Ricorda ' + p.vibes.slice(0, 2).join(' e ')
         : p?.gancio?.umore || film.director;
