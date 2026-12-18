@@ -1899,3 +1899,4 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
 /* Scelte attive ben visibili anche nel tema scuro. */
 .cp-chip[aria-pressed="true"] { background:var(--accent); border-color:var(--accent); color:var(--on-accent, #0B0D14); font-weight:600; }
 .cp-chip[aria-pressed="true"]::before { content:'✓ '; }
+.cp-risposta.cp-tutto { border-style:dashed; color:var(--ink-2); text-align:center; }
