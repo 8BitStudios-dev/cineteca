@@ -71,7 +71,7 @@
     "runtime": 156,
     "plot": "Paul Atreides, un brillante e dotato giovane nato per un grande destino oltre la sua comprensione, deve viaggiare sul pianeta più pericoloso dell'universo per garantire il futuro della sua famiglia e del suo popolo. Mentre forze malevole esplodono in conflitti per la riserva esclusiva del pianeta della risorsa più preziosa esistente, \"la spezia\", una merce capace di sbloccare il massimo potenziale dell'umanità, soltanto chi riesce a superare la propria paura sopravvivrà.",
     "poster": "/zolKD2yscZd86GviNa6pBPc6N9o.jpg",
-    "backdrop": "/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
+    "backdrop": "/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
     "trailer": "https://www.youtube.com/watch?v=tVbbaQDN5zs"
   },
   {
@@ -135,7 +135,7 @@
       {
         "name": "Monica Barbaro",
         "character": "Lt. Natasha 'Phoenix' Trace",
-        "profile": "/yLhKN6jFrL8LOzXCUxolYMzFe86.jpg"
+        "profile": "/5vwytS9o5t8EINBGOGx677iowQi.jpg"
       },
       {
         "name": "Lewis Pullman",
@@ -378,81 +378,6 @@
     "poster": "/idul2fSUPkk0EHP92EzmES6KGW4.jpg",
     "backdrop": "/8rpDcsfLJypbO6vREc0547VKqEv.jpg",
     "trailer": "https://www.youtube.com/watch?v=MLp7-KB-xdk"
-  },
-  {
-    "tmdbId": 693134,
-    "title": "Dune - Parte due",
-    "originalTitle": "Dune: Part Two",
-    "release": "2024-02-28",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "USA"
-    ],
-    "fonteIt": null,
-    "saga": "Dune - Collezione",
-    "director": "Denis Villeneuve",
-    "genres": [
-      "Fantascienza",
-      "Avventura"
-    ],
-    "cast": [
-      "Timothée Chalamet",
-      "Zendaya",
-      "Rebecca Ferguson",
-      "Javier Bardem",
-      "Josh Brolin",
-      "Austin Butler",
-      "Florence Pugh",
-      "Dave Bautista"
-    ],
-    "castDetail": [
-      {
-        "name": "Timothée Chalamet",
-        "character": "Paul Atreides",
-        "profile": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
-      },
-      {
-        "name": "Zendaya",
-        "character": "Chani",
-        "profile": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
-      },
-      {
-        "name": "Rebecca Ferguson",
-        "character": "Jessica",
-        "profile": "/lJloTOheuQSirSLXNA3JHsrMNfH.jpg"
-      },
-      {
-        "name": "Javier Bardem",
-        "character": "Stilgar",
-        "profile": "/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg"
-      },
-      {
-        "name": "Josh Brolin",
-        "character": "Gurney Halleck",
-        "profile": "/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
-      },
-      {
-        "name": "Austin Butler",
-        "character": "Feyd-Rautha",
-        "profile": "/atdAs4pFGjUQ4m2W8kJYly7N6cC.jpg"
-      },
-      {
-        "name": "Florence Pugh",
-        "character": "Princess Irulan",
-        "profile": "/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
-      },
-      {
-        "name": "Dave Bautista",
-        "character": "Beast Rabban",
-        "profile": "/snk6JiXOOoRjPtHU5VMoy6qbd32.jpg"
-      }
-    ],
-    "runtime": 167,
-    "plot": "Paul Atreides si unisce a Chani e ai Fremen mentre è sul sentiero di guerra per vendicarsi dei cospiratori che hanno annientato la sua famiglia. Di fronte a una scelta tra l'amore della sua vita e il destino dell'universo conosciuto, Paul si sforza di prevenire un terribile futuro che solo lui può prevedere.",
-    "poster": "/nhdQxDCI64rMgypYZpsF7UvbdJA.jpg",
-    "backdrop": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-    "trailer": "https://www.youtube.com/watch?v=Q9LIrwAFLeA"
   },
   {
     "tmdbId": 83533,
@@ -721,7 +646,7 @@
       {
         "name": "Robert Pattinson",
         "character": "Charlie",
-        "profile": "/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
+        "profile": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
       },
       {
         "name": "Alana Haim",
@@ -808,7 +733,7 @@
       {
         "name": "Robert Pattinson",
         "character": "Antinous",
-        "profile": "/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
+        "profile": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
       },
       {
         "name": "Himesh Patel",
@@ -834,7 +759,7 @@
     "runtime": 173,
     "plot": "Ogni leggenda ha un prezzo. Ogni ritorno richiede un sacrificio. Mentre il mare diventa il suo più grande nemico, Ulisse affronta un cammino fatto di illusioni, battaglie e prove impossibili. Un'epica odissea che mette alla prova il coraggio di un uomo contro il volere degli dèi.",
     "poster": "/qQhInj9fw3S2bMbiEujVldthgKe.jpg",
-    "backdrop": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
+    "backdrop": "/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
     "trailer": "https://www.youtube.com/watch?v=A7OOx5-0iq8"
   },
   {
@@ -1356,7 +1281,7 @@
     "runtime": 159,
     "plot": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
     "poster": "/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg",
-    "backdrop": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+    "backdrop": "/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
     "trailer": "https://www.youtube.com/watch?v=Nr5M3PhPrEo"
   },
   {
@@ -1394,7 +1319,7 @@
       {
         "name": "Hailee Steinfeld",
         "character": "Billie Doe (voice)",
-        "profile": "/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg"
+        "profile": "/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg"
       },
       {
         "name": "Rashida Jones",
@@ -1741,84 +1666,6 @@
     "trailer": "https://www.youtube.com/watch?v=XevRk94SJss"
   },
   {
-    "tmdbId": 808,
-    "title": "Shrek",
-    "originalTitle": "Shrek",
-    "release": "2026-12-03",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "USA"
-    ],
-    "fonteIt": "https://www.mymovies.it/film/2001/shrek/",
-    "saga": "Shrek - Collezione",
-    "director": "Andrew Adamson",
-    "genres": [
-      "Animazione",
-      "Commedia",
-      "Fantasy",
-      "Avventura",
-      "Famiglia"
-    ],
-    "cast": [
-      "Mike Myers",
-      "Eddie Murphy",
-      "Cameron Diaz",
-      "John Lithgow",
-      "Vincent Cassel",
-      "Peter Dennis",
-      "Clive Pearse",
-      "Jim Cummings"
-    ],
-    "castDetail": [
-      {
-        "name": "Mike Myers",
-        "character": "Shrek / Blind Mouse (voice)",
-        "profile": "/gjfDl52Kk02MPgUYFjs9bOy33OY.jpg"
-      },
-      {
-        "name": "Eddie Murphy",
-        "character": "Donkey (voice)",
-        "profile": "/qgjMfefsKwSYsyCaIX46uyOXIpy.jpg"
-      },
-      {
-        "name": "Cameron Diaz",
-        "character": "Princess Fiona (voice)",
-        "profile": "/tIWUyvmJayu8gtbrzCWC0L3H8kH.jpg"
-      },
-      {
-        "name": "John Lithgow",
-        "character": "Lord Farquaad (voice)",
-        "profile": "/ajfuBSm1HuVqFJlbTmAlza62Xxr.jpg"
-      },
-      {
-        "name": "Vincent Cassel",
-        "character": "Monsieur Hood (voice)",
-        "profile": "/mItyAI8nARbG9THVV9vnQgiQfEe.jpg"
-      },
-      {
-        "name": "Peter Dennis",
-        "character": "Ogre Hunter (voice)",
-        "profile": "/A2lPsbLYrhXcKL82byfU8FAfaMY.jpg"
-      },
-      {
-        "name": "Clive Pearse",
-        "character": "Ogre Hunter (voice)",
-        "profile": "/aRwEqA2YmmymjuJ0lheFKLE6gwU.jpg"
-      },
-      {
-        "name": "Jim Cummings",
-        "character": "Captain of the Guards (voice)",
-        "profile": "/c0sQPRCM5Ri3F4gVyxPr4AcPmIq.jpg"
-      }
-    ],
-    "runtime": 89,
-    "plot": "Shrek, un orco dal cuore d'oro, insieme al suo \"destriero\" Ciuchino cerca di tornare in possesso della sua palude, ora occupata dai personaggi delle fiabe, i quali sono stati imprigionati dal perfido Lord Farquaad, tiranno della terra di Duloc. L'orco e l'inseparabile asinello devono inoltre darsi da fare per liberare una principessa sottoposta a un sortilegio e tenuta prigioniera in un castello sorvegliato da un drago.",
-    "poster": "/qqxK3j98UZ12mbRXgnAbVKAPwHu.jpg",
-    "backdrop": "/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
-    "trailer": "https://www.youtube.com/watch?v=m7kzgMeXBqM"
-  },
-  {
     "tmdbId": 1499546,
     "title": "Succederà questa notte",
     "originalTitle": "Succederà questa notte",
@@ -2047,292 +1894,6 @@
     "trailer": "https://www.youtube.com/watch?v=Jy1HIBaKivc"
   },
   {
-    "tmdbId": 947493,
-    "title": "Il corsetto",
-    "originalTitle": "Le Corset",
-    "release": "2026-12-10",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Francia",
-      "Belgium"
-    ],
-    "fonteIt": "https://www.mymovies.it/film/2026/il-corsetto/",
-    "saga": null,
-    "director": "Louis Clichy",
-    "genres": [
-      "Animazione",
-      "Dramma",
-      "Famiglia"
-    ],
-    "cast": [
-      "Gary Clichy",
-      "Rod Paradot",
-      "Dimitri Colas",
-      "Aurélie Vassort",
-      "Brune Moulin",
-      "Alexandre Astier",
-      "Jean-Pascal Zadi",
-      "Antoine Philippe"
-    ],
-    "castDetail": [
-      {
-        "name": "Gary Clichy",
-        "character": "Christophe (voice)",
-        "profile": null
-      },
-      {
-        "name": "Rod Paradot",
-        "character": "JB (voice)",
-        "profile": "/6ks9zfw3IFcz6t2IAhokM90D5E1.jpg"
-      },
-      {
-        "name": "Dimitri Colas",
-        "character": "Jean (voice)",
-        "profile": null
-      },
-      {
-        "name": "Aurélie Vassort",
-        "character": "Catherine (voice)",
-        "profile": null
-      },
-      {
-        "name": "Brune Moulin",
-        "character": "Clara (voice)",
-        "profile": null
-      },
-      {
-        "name": "Alexandre Astier",
-        "character": "Michel (voice)",
-        "profile": "/itQkV39IyDouF7lWy9xmwJdgy3f.jpg"
-      },
-      {
-        "name": "Jean-Pascal Zadi",
-        "character": "The Priest (voice)",
-        "profile": "/wkI3RmKxNMtxNBOfSpgMgQsR53K.jpg"
-      },
-      {
-        "name": "Antoine Philippe",
-        "character": "Alcide (voice)",
-        "profile": null
-      }
-    ],
-    "runtime": 90,
-    "plot": "Christophe ha 11 anni e si affaccia all'adolescenza alla fine degli anni ottanta, nella regione francese della Beauce dove sorge la fattoria di famiglia. I tempi sono duri e la raccolta del grano richiede l'aiuto di tutti, con il fratello maggiore che sta già seguendo le orme del padre, un uomo d'altri tempi che ha difficoltà a esprimere le sue emozioni. Le difficoltà per Christophe sono invece fisiche, visto che ha problemi a rimanere \"dritto\" e dovrà indossare un corsetto metallico che lo tenga in piedi. Sarà l'incontro con Michel, l'organista della chiesa, a farlo appassionare all'arte e a un nuovo strumento, e l'arrivo di Clara sul pullman della scuola a farlo invaghire per la prima volta.",
-    "poster": "/lPZw3Wi90kehMvcCzSFLgaS7PU2.jpg",
-    "backdrop": "/15xJ819H4W6bBt5buS9wHJ86HTp.jpg",
-    "trailer": "https://www.youtube.com/watch?v=RwqnXCS-SPE"
-  },
-  {
-    "tmdbId": 1620872,
-    "title": "Il grande Giaffa",
-    "originalTitle": "Il grande Giaffa",
-    "release": "2026-12-10",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Italia"
-    ],
-    "fonteIt": "https://www.mymovies.it/film/2026/il-grande-giaffa/",
-    "saga": null,
-    "director": "Marco Santi",
-    "genres": [
-      "Dramma"
-    ],
-    "cast": [
-      "Edoardo Pesce",
-      "Carlotta Gamba",
-      "Barbara Chichiarelli",
-      "Roberto Zibetti",
-      "Stefano Abbati",
-      "Vincenzo Pirrotta",
-      "Dino Porzio",
-      "Alfonso Postiglione"
-    ],
-    "castDetail": [
-      {
-        "name": "Edoardo Pesce",
-        "character": "Giacomo Falta",
-        "profile": "/l4sfiRcFmyloNHBGyu0vWdJGdiH.jpg"
-      },
-      {
-        "name": "Carlotta Gamba",
-        "character": "",
-        "profile": "/lDPUcEdQMprkz2E3DjvcaiIAszz.jpg"
-      },
-      {
-        "name": "Barbara Chichiarelli",
-        "character": "",
-        "profile": "/hTaARRojE5OQjivkQTzTx3xHSwz.jpg"
-      },
-      {
-        "name": "Roberto Zibetti",
-        "character": "Il  Grande Giason",
-        "profile": "/kSdionRrX4KP1dzYhak892zGOhS.jpg"
-      },
-      {
-        "name": "Stefano Abbati",
-        "character": "",
-        "profile": "/7bMgqpWQKi191Sbix9QORUQbE2g.jpg"
-      },
-      {
-        "name": "Vincenzo Pirrotta",
-        "character": "",
-        "profile": "/KaRQbkVprkVcmFTWwBt2iOGStQ.jpg"
-      },
-      {
-        "name": "Dino Porzio",
-        "character": "",
-        "profile": "/nURqy3ItO3FvX9PKvgfVnLGGHNh.jpg"
-      },
-      {
-        "name": "Alfonso Postiglione",
-        "character": "",
-        "profile": "/uBesn92EoqwwAnZG0TaaXsV7dAA.jpg"
-      }
-    ],
-    "runtime": 100,
-    "plot": "Giacomo Falta è un uomo ignorato da tutti, incapace di trovare un suo posto nel mondo. Quando incontra il carismatico Grande Giason, l'uomo rappresenta tutto ciò che ha sempre voluto essere, Giacomo compie il passo rischioso, convinto che basti indossare una maschera diversa per sentirsi finalmente compreso. È l'inizio di una lunga notte in cui il confine tra identità e illusione si sfuma sempre più, fino a mettere a rischio la sua stessa esistenza.",
-    "poster": "/gT0bV8V9Ta9XF0rvno70Dx6mowe.jpg",
-    "backdrop": "/3zIUE7lffMbo8qnxYrwvQWlF83W.jpg",
-    "trailer": "https://www.youtube.com/watch?v=3nMzqRT8c70"
-  },
-  {
-    "tmdbId": 1632190,
-    "title": "Il mio nemico immaginario",
-    "originalTitle": "Il mio nemico immaginario",
-    "release": "2026-12-10",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Italia"
-    ],
-    "fonteIt": "https://www.mymovies.it/film/2026/il-mio-nemico-immaginario/",
-    "saga": null,
-    "director": "Antónia Lišková",
-    "genres": [
-      "Commedia",
-      "Dramma"
-    ],
-    "cast": [
-      "Fabio Volo",
-      "Giulia Bevilacqua",
-      "Loretta Goggi",
-      "Elena Sophia Senise",
-      "Pietro Serpi",
-      "Christian Roberto",
-      "Alessandro Piccolo",
-      "Luigi Diberti"
-    ],
-    "castDetail": [
-      {
-        "name": "Fabio Volo",
-        "character": "",
-        "profile": "/3h0diimUaBulTJ8Vfy0cNWFXWNM.jpg"
-      },
-      {
-        "name": "Giulia Bevilacqua",
-        "character": "",
-        "profile": "/9loSB7qERM5vmATehXe20TfinAJ.jpg"
-      },
-      {
-        "name": "Loretta Goggi",
-        "character": "",
-        "profile": "/cEOGHjzseGkgVdV4LKQcNsAUTD3.jpg"
-      },
-      {
-        "name": "Elena Sophia Senise",
-        "character": "Emma",
-        "profile": "/kjiVVYAwxisL7ZEmb9PKefyFC4e.jpg"
-      },
-      {
-        "name": "Pietro Serpi",
-        "character": "",
-        "profile": null
-      },
-      {
-        "name": "Christian Roberto",
-        "character": "",
-        "profile": "/4yeffLpS1eK5x3NojYnfYCRM5nF.jpg"
-      },
-      {
-        "name": "Alessandro Piccolo",
-        "character": "",
-        "profile": null
-      },
-      {
-        "name": "Luigi Diberti",
-        "character": "",
-        "profile": "/lNLDMKKAyGIGCEmHln82jB5Sdd0.jpg"
-      }
-    ],
-    "runtime": 0,
-    "plot": "Emma, una bambina di nove anni curiosa e fantasiosa, adora gli unicorni, le astronavi e gli alberi di Natale. Vive con la sua stravagante famiglia: la madre Sara, appassionata di gastronomia molecolare, l’arguta nonna Loredana e il severo padre Leo, insegnante di scienze preoccupato per il mondo fantastico in cui vive Emma. L’amico immaginario di Emma, Mojito, la aiuta a sfuggire alla realtà, ma suoi genitori, sul punto di separarsi, faticano a capirla. Nel frattempo, ricompare Bob, l’amico immaginario dimenticato da Leo, che cerca di riallacciare i rapporti con lui prima di scomparire per sempre. La storia esplora il viaggio di Emma per trovare un equilibrio tra i suoi sogni, la realtà e le dinamiche della sua famiglia.",
-    "poster": "/oGDIz1642ocxXghdVqrXu5kkW9t.jpg",
-    "backdrop": "/cLAYP7cAMr8bxVak171Gw7RWqep.jpg",
-    "trailer": "https://www.youtube.com/watch?v=jGh_vnmEx_o"
-  },
-  {
-    "tmdbId": 1841602,
-    "title": "L'Ultimo Tiziano",
-    "originalTitle": "L'Ultimo Tiziano",
-    "release": "2026-12-15",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [],
-    "fonteIt": "https://www.mymovies.it/film/2026/lultimo-tiziano/",
-    "saga": null,
-    "director": "Valeria Parisi",
-    "genres": [
-      "Documentario"
-    ],
-    "cast": [
-      "Toni Servillo",
-      "Marina Abramović",
-      "Jenny Saville",
-      "Massimo Cacciari",
-      "Miguel Falomir",
-      "David Quammen"
-    ],
-    "castDetail": [
-      {
-        "name": "Toni Servillo",
-        "character": "",
-        "profile": "/35bpNLVbfqWeRVbRf9FOJUq3jMd.jpg"
-      },
-      {
-        "name": "Marina Abramović",
-        "character": "",
-        "profile": "/acyUmjRy0bLQgHk8Utpg88oCwAl.jpg"
-      },
-      {
-        "name": "Jenny Saville",
-        "character": "",
-        "profile": null
-      },
-      {
-        "name": "Massimo Cacciari",
-        "character": "",
-        "profile": "/lPaTNYso8nSRHyMXM5UJd3Prq0b.jpg"
-      },
-      {
-        "name": "Miguel Falomir",
-        "character": "",
-        "profile": null
-      },
-      {
-        "name": "David Quammen",
-        "character": "",
-        "profile": null
-      }
-    ],
-    "runtime": 75,
-    "plot": "A 450 anni dalla morte di Tiziano, il documentario esplora il mistero della sua ultima opera e il testamento artistico del maestro veneziano. Tra la Pietà e il San Sebastiano conservato all’Ermitage, il film indaga gli ultimi anni del pittore attraverso le sue opere, le testimonianze di esperti e il dialogo con le artiste Marina Abramović e Jenny Saville.",
-    "poster": "/bZLr4fF1htH2QE5AIOPVPmx8uMi.jpg",
-    "backdrop": null,
-    "trailer": null
-  },
-  {
     "tmdbId": 1003596,
     "title": "Avengers: Doomsday",
     "originalTitle": "Avengers: Doomsday",
@@ -2404,7 +1965,7 @@
     ],
     "runtime": 151,
     "plot": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
-    "poster": "/6uOkzW0gF1ANWz2flhwXfTUQuLY.jpg",
+    "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
     "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
     "trailer": "https://www.youtube.com/watch?v=tdhPMRtwRik"
   },
@@ -2485,89 +2046,12 @@
     "trailer": "https://www.youtube.com/watch?v=hqO8w77vMpE"
   },
   {
-    "tmdbId": 947520,
-    "title": "Mary Anning - Cacciatrice di fossili",
-    "originalTitle": "Mary Anning, chasseuse de fossiles",
-    "release": "2026-12-17",
-    "releaseFonte": "IT",
-    "suggeribile": true,
-    "countries": [
-      "Switzerland",
-      "Belgium"
-    ],
-    "fonteIt": "https://www.mymovies.it/film/2025/mary-anning-cacciatrice-di-fossili/",
-    "saga": null,
-    "director": "Marcel Barelli",
-    "genres": [
-      "Animazione",
-      "Famiglia",
-      "Avventura"
-    ],
-    "cast": [
-      "Camille D'Hainaut",
-      "Jason Vansilliette",
-      "Alexia Depicker",
-      "Bastien Van Dyck",
-      "Johanne Pastore",
-      "Laurent Bonnet",
-      "Jean-Pierre Baudson",
-      "Claude Musungayi"
-    ],
-    "castDetail": [
-      {
-        "name": "Camille D'Hainaut",
-        "character": "Mary Anning (voice)",
-        "profile": null
-      },
-      {
-        "name": "Jason Vansilliette",
-        "character": "Joseph Anning (voice)",
-        "profile": null
-      },
-      {
-        "name": "Alexia Depicker",
-        "character": "Molly Anning (voice)",
-        "profile": "/z6lI7WH7tMvZDFIcqcnSSRts78f.jpg"
-      },
-      {
-        "name": "Bastien Van Dyck",
-        "character": "Henry (voice)",
-        "profile": null
-      },
-      {
-        "name": "Johanne Pastore",
-        "character": "Elisabeth Philpot (voice)",
-        "profile": null
-      },
-      {
-        "name": "Laurent Bonnet",
-        "character": "Richard Anning (voice)",
-        "profile": "/oO8rwBepVRgWMA8WslfSogjtrVt.jpg"
-      },
-      {
-        "name": "Jean-Pierre Baudson",
-        "character": "Reverend (voice)",
-        "profile": null
-      },
-      {
-        "name": "Claude Musungayi",
-        "character": "Capitain Curios (voice)",
-        "profile": "/aUTANcalm8S2r3cB27dw5UsZBHA.jpg"
-      }
-    ],
-    "runtime": 70,
-    "plot": "A 12 anni, Mary è un’adolescente determinata e curiosa, trascorre le sue giornate intenta a esplorare la costa alla ricerca di fossili, quelle strane pietre provenienti da un’altra epoca. È convinta che se riuscirà a svelare il segreto di un misterioso schizzo lasciatole in eredità dal padre, potrà salvare la sua famiglia dalla povertà. Quello che scoprirà renderà Mary la prima paleontologa dell’era moderna.",
-    "poster": "/9WR9LP4EH4AS5HidnnVdeP6SAal.jpg",
-    "backdrop": "/yY5BIZH3sK1h65KDd525c85gLXP.jpg",
-    "trailer": "https://www.youtube.com/watch?v=YlUSxdg8pq0"
-  },
-  {
     "tmdbId": 1632174,
     "title": "Nella gioia e nel dolore",
     "originalTitle": "Nella gioia e nel dolore",
     "release": "2026-12-17",
     "releaseFonte": "IT",
-    "suggeribile": true,
+    "suggeribile": false,
     "countries": [
       "Italia"
     ],
@@ -2641,7 +2125,7 @@
     "originalTitle": "A Talent for Murder",
     "release": "2026-12-17",
     "releaseFonte": "IT",
-    "suggeribile": true,
+    "suggeribile": false,
     "countries": [
       "Australia",
       "Ireland",
@@ -2963,54 +2447,54 @@
       "Virginia Raffaele",
       "Francesco Paolantoni",
       "Biagio Izzo",
+      "Emilio Solfrizzi",
       "Leo Gullotta",
       "Marina Confalone",
-      "Nunzio Petti",
-      "Emilio Solfrizzi"
+      "Nunzio Petti"
     ],
     "castDetail": [
       {
         "name": "Antonio Albanese",
-        "character": "",
+        "character": "prof. Renzo Capovilla",
         "profile": "/mPBvCc0sR4OKEtq1KHzOLeuL6Tw.jpg"
       },
       {
         "name": "Virginia Raffaele",
-        "character": "",
+        "character": "dott.ssa Gelsomina",
         "profile": "/fOWj56WnC2e6Hm55l1l2jGWiONK.jpg"
       },
       {
         "name": "Francesco Paolantoni",
-        "character": "",
+        "character": "caposala Donato",
         "profile": "/iXspSbOFe7HIDOHGi68hoj4kCsX.jpg"
       },
       {
         "name": "Biagio Izzo",
-        "character": "",
+        "character": "caposala Salvatore",
         "profile": "/tWdLTzbn895Yq8yiTNyW6FKVYYx.jpg"
       },
       {
+        "name": "Emilio Solfrizzi",
+        "character": "Fred D'Argenzo",
+        "profile": "/mKyx4eDgePON3NbdVvxC5S0Zygz.jpg"
+      },
+      {
         "name": "Leo Gullotta",
-        "character": "",
+        "character": "Carmelo",
         "profile": "/wn9LQjKRZxrXm6a5zyfrLs71ChM.jpg"
       },
       {
         "name": "Marina Confalone",
-        "character": "",
+        "character": "Vanessa Di Sangro",
         "profile": "/zfT4a39HmaeN3rEVetEFFRxBXzI.jpg"
       },
       {
         "name": "Nunzio Petti",
-        "character": "",
-        "profile": null
-      },
-      {
-        "name": "Emilio Solfrizzi",
-        "character": "",
+        "character": "Elia",
         "profile": null
       }
     ],
-    "runtime": 0,
+    "runtime": 97,
     "plot": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
     "poster": "/8pyA3EYw0peYDI64l53SvRkUb4G.jpg",
     "backdrop": "/e8zBekBxOyhAbbQBwHAJhlwO2Z5.jpg",
@@ -4033,7 +3517,7 @@
       {
         "name": "Cynthia Erivo",
         "character": "Admiral Kaea",
-        "profile": "/eiFzhLYPkKuud8DIUsganj6K9ip.jpg"
+        "profile": "/gIAXqZwZCBqkh2ppfAV4xcnMxki.jpg"
       },
       {
         "name": "Idris Elba",
@@ -4201,7 +3685,7 @@
     "plot": "Il film esplora cosa significa essere gay in diverse epoche, concentrandosi su “tre esistenze” collegate dai temi della sessualità, del desiderio, del dolore e dell’eredità.",
     "poster": "/bn8iuRIRUjt2JacUroWQzbEqf0U.jpg",
     "backdrop": "/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
-    "trailer": "https://www.youtube.com/watch?v=lBVxKt0gKDY"
+    "trailer": "https://www.youtube.com/watch?v=g_IR1tMOU_w"
   },
   {
     "tmdbId": 1492198,
@@ -4263,7 +3747,7 @@
       {
         "name": "Monica Barbaro",
         "character": "Mira Murati",
-        "profile": "/yLhKN6jFrL8LOzXCUxolYMzFe86.jpg"
+        "profile": "/5vwytS9o5t8EINBGOGx677iowQi.jpg"
       },
       {
         "name": "Billie Lourd",
@@ -5411,6 +4895,83 @@
     "trailer": "https://www.youtube.com/watch?v=Fso81Ypg9T4"
   },
   {
+    "tmdbId": 1062722,
+    "title": "Frankenstein",
+    "originalTitle": "Frankenstein",
+    "release": null,
+    "releaseFonte": null,
+    "suggeribile": false,
+    "countries": [
+      "USA",
+      "Canada"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Guillermo del Toro",
+    "genres": [
+      "Dramma",
+      "Fantasy",
+      "Horror"
+    ],
+    "cast": [
+      "Oscar Isaac",
+      "Jacob Elordi",
+      "Christoph Waltz",
+      "Mia Goth",
+      "Felix Kammerer",
+      "Charles Dance",
+      "David Bradley",
+      "Lars Mikkelsen"
+    ],
+    "castDetail": [
+      {
+        "name": "Oscar Isaac",
+        "character": "Victor Frankenstein",
+        "profile": "/dW5U5yrIIPmMjRThR9KT2xH6nTz.jpg"
+      },
+      {
+        "name": "Jacob Elordi",
+        "character": "The Creature",
+        "profile": "/9FGS8AGjVNtpWuUeoipYWR23sRZ.jpg"
+      },
+      {
+        "name": "Christoph Waltz",
+        "character": "Harlander",
+        "profile": "/jMvLGCVXLaBqjRLf5olyvEucZob.jpg"
+      },
+      {
+        "name": "Mia Goth",
+        "character": "Elizabeth / Claire Frankenstein",
+        "profile": "/rwko7XVaKFcJH1dtAIIsrgLMzHb.jpg"
+      },
+      {
+        "name": "Felix Kammerer",
+        "character": "William Frankenstein",
+        "profile": "/T12faHW0QXunSZbv6YNmDWG7bC.jpg"
+      },
+      {
+        "name": "Charles Dance",
+        "character": "Leopold Frankenstein",
+        "profile": "/28ElvRC5ftOSzZBFM0cn4XrwH36.jpg"
+      },
+      {
+        "name": "David Bradley",
+        "character": "Blind Man",
+        "profile": "/znpkwHitb3pcaJbUmgDqG0YenYp.jpg"
+      },
+      {
+        "name": "Lars Mikkelsen",
+        "character": "Captain Anderson",
+        "profile": "/xw3bJxjf8yT8TS8zigEGWQYSaXH.jpg"
+      }
+    ],
+    "runtime": 149,
+    "plot": "Il dottor Victor Frankenstein, uno scienziato geniale ma egoista, dà vita a una creatura in un mostruoso esperimento che porterà alla rovina sia del creatore che della sua tragica creazione.",
+    "poster": "/73Lhoexx9xTjTBVsb5UUqqOzmH3.jpg",
+    "backdrop": "/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
+    "trailer": "https://www.youtube.com/watch?v=tbo4UP9HlNY"
+  },
+  {
     "tmdbId": 1090869,
     "title": "Il Signore degli Anelli - La caccia a Gollum",
     "originalTitle": "The Lord of the Rings: The Hunt for Gollum",
@@ -5487,5 +5048,83 @@
     "poster": "/wTOA3zswx4wBZpdqOBE17tFA53F.jpg",
     "backdrop": "/utOHI8ahsSHVj4iDSTkfqUz4CMI.jpg",
     "trailer": "https://www.youtube.com/watch?v=xzusELQ8lJU"
+  },
+  {
+    "tmdbId": 940009,
+    "title": "Ray Gunn",
+    "originalTitle": "Ray Gunn",
+    "release": null,
+    "releaseFonte": null,
+    "suggeribile": false,
+    "countries": [
+      "USA",
+      "Spagna"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Brad Bird",
+    "genres": [
+      "Animazione",
+      "Fantascienza",
+      "Crime",
+      "Mistero"
+    ],
+    "cast": [
+      "Sam Rockwell",
+      "Scarlett Johansson",
+      "Tom Waits",
+      "Bobby Cannavale",
+      "Alan Tudyk",
+      "Matt Berry",
+      "Michelle Rodriguez",
+      "Kathryn Hunter"
+    ],
+    "castDetail": [
+      {
+        "name": "Sam Rockwell",
+        "character": "Raymond Gunn (voice)",
+        "profile": "/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg"
+      },
+      {
+        "name": "Scarlett Johansson",
+        "character": "Venus Nova / Red (voice)",
+        "profile": "/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg"
+      },
+      {
+        "name": "Tom Waits",
+        "character": "Eye-Ra (voice)",
+        "profile": "/uxDkURjzHnaglIH2YRWUMJjoDx.jpg"
+      },
+      {
+        "name": "Bobby Cannavale",
+        "character": "Arnold Dom (voice)",
+        "profile": "/wlp20ggyNI7x0xGUtTjC2Xl2XmD.jpg"
+      },
+      {
+        "name": "Alan Tudyk",
+        "character": "Barry Vogel (voice)",
+        "profile": "/jUuUbPuMGonFT5E2pcs4alfqaCN.jpg"
+      },
+      {
+        "name": "Matt Berry",
+        "character": "Francis 'Slugsy' Xavier (voice)",
+        "profile": "/1UCAuXgzQfeANlLnZFVSuq0OFhR.jpg"
+      },
+      {
+        "name": "Michelle Rodriguez",
+        "character": "Roz Dexler (voice)",
+        "profile": "/wVcbrae4eRqGMFZz8Eh52Dl1biP.jpg"
+      },
+      {
+        "name": "Kathryn Hunter",
+        "character": "Vanzine Kaluta (voice)",
+        "profile": "/ni98cNE8kOAj6kcpEVmIfi8iAsw.jpg"
+      }
+    ],
+    "runtime": 120,
+    "plot": "A Metropia, una gigantesca città in un futuro alternativo vista dal 1939, l'investigatore privato Raymond Gunn viene coinvolto in un caso che coinvolge alieni, omicidio e una star multimediale di nome Venus Nova.",
+    "poster": "/lgnUZXIbGUfqC3CYglLNWpOM3nh.jpg",
+    "backdrop": "/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
+    "trailer": "https://www.youtube.com/watch?v=JqMGVVAVYsk"
   }
 ]
