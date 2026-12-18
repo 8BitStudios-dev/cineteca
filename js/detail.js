@@ -89,7 +89,7 @@ const Detail = (() => {
             ${fatti.map(f => `<span class="fact${f.accent ? ' fact-accent' : ''}${
               f.avviso ? ' fact-avviso' : ''}${f.prev ? ' fact-prev' : ''}${
               f.urgente ? ' is-urgente' : ''}">${f.avviso ? '⚠ ' : ''}${F.esc(f.t)}</span>`).join('')}${
-              m.doveSala?.length ? `<span class="fact fact-sale">📍 ${F.linkSale(m.doveSala)}</span>` : ''}
+              m.doveSala?.length ? `<span class="fact fact-sale">${m.doveSala[0].vicina ? "" : "📍 "}${F.linkSale(m.doveSala)}</span>` : ''}
           ${m.evento ? `<p class="d-evento">${F.esc(m.evento)}</p>` : ''}
           </div>
         </div>

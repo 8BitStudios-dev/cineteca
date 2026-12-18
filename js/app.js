@@ -167,7 +167,7 @@ function avviaCineteca() {
           m.releaseFonte === 'US' || m.releaseFonte === 'globale'
             ? '<span class="stimata" title="Data non ancora confermata per l\'Italia">≈</span>' : ''
           } · ${F.esc(m.genres[0] || '—')}${F.durata(m.runtime) ? ` · ${F.durata(m.runtime)}` : ''}</p>
-        ${m.lista === 'cinema' && m.doveSala?.length ? `<p class="dove-sala">📍 ${F.linkSale(m.doveSala)}</p>` : ''}
+        ${m.lista === 'cinema' && m.doveSala?.length ? `<p class="dove-sala">${m.doveSala[0].vicina ? "" : "📍 "}${F.linkSale(m.doveSala)}</p>` : ''}
         ${m.lista === 'casa' && !m.user.seen ? Divano.mostra(m, false, servizi.hidden ? '' : servizio) : ''}
       </div>
     </div>`;
