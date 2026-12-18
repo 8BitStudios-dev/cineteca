@@ -1,5 +1,5 @@
 /* ══════════════════════════════════════════════════════════
-   coppia.js — "Serata in due"
+   coppia.js — "Serata con Pia"
 
    Un questionario amichevole per scegliere un film da vedere in
    due sul divano. I gusti dell'altra persona stanno nel profilo
@@ -64,8 +64,15 @@ const Coppia = (() => {
     ['Western', 'Western'], ['catastrofico', 'Film catastrofici'], ['teen', 'Film per adolescenti'],
     ['sdolcinato', 'Storie troppo sdolcinate'], ['Documentario', 'Documentari']
   ];
-  const coppia = () => Store.profilo()?.coppia || null;
-  const nome = () => coppia()?.nome || 'lei';
+  /* La sezione è per le serate con Pia: i suoi gusti partono già
+     impostati. Se li modifichi da "Gusti di Pia", vale il profilo. */
+  const PIA = {
+    nome: 'Pia',
+    ama: ['storico', 'giudiziario', 'carcere', 'insegnamento', 'morale', 'psicologico', 'storia vera', 'Mistero'],
+    evita: ['Commedia', 'violento', 'supereroi', 'Fantasy', 'Azione', 'musical', 'demenziale']
+  };
+  const coppia = () => Store.profilo()?.coppia || PIA;
+  const nome = () => coppia().nome || 'Pia';
 
   /* ── le domande ───────────────────────────────────────── */
   const DOMANDE = [
@@ -223,8 +230,8 @@ const Coppia = (() => {
     invitoEl.hidden = !visibile;
     if (!visibile) return;
     const c = coppia();
-    invitoEl.innerHTML = `<div><strong>Serata in due</strong>
-      <span>${c ? `Otto domande e qualche proposta che piaccia a te e a ${F.esc(c.nome)}.` : 'Otto domande per scegliere un film che piaccia a entrambi.'}</span></div>
+    invitoEl.innerHTML = `<div><strong>Serata con ${F.esc(c.nome)}</strong>
+      <span>Otto domande e qualche proposta che piaccia a te e a ${F.esc(c.nome)}.</span></div>
       <button class="btn btn-primary" data-coppia>Iniziamo</button>`;
   }
 
@@ -232,12 +239,12 @@ const Coppia = (() => {
     dialog?.remove();
     dialog = document.createElement('dialog');
     dialog.className = 'coppia';
-    dialog.setAttribute('aria-label', 'Serata in due');
+    dialog.setAttribute('aria-label', `Serata con ${nome()}`);
     document.body.append(dialog);
     dialog.addEventListener('click', clic);
     dialog.addEventListener('close', () => dialog?.remove());
     dialog.showModal();
-    passo = coppia() ? 0 : -1; risposte = {};
+    passo = 0; risposte = {};
     disegna();
   }
 
@@ -250,14 +257,14 @@ const Coppia = (() => {
     const c = coppia() || { nome: '', ama: [], evita: [] };
     const chip = (lista, scelti, gruppo) => lista.map(([v, l]) =>
       `<button class="cp-chip" data-cp-gusto="${gruppo}" data-valore="${F.esc(v)}" aria-pressed="${scelti.includes(v)}">${F.esc(l)}</button>`).join('');
-    dialog.innerHTML = testa('Con chi guardi?', 'Lo chiedo una volta sola. Resta nel tuo profilo e puoi cambiarlo quando vuoi.') + `
+    dialog.innerHTML = testa(`Gusti di ${nome()}`, 'Partono già impostati. Se cambi qualcosa, resta salvato nel tuo profilo.') + `
       <div class="cp-corpo">
         <label class="cp-nome">Nome<input type="text" maxlength="30" value="${F.esc(c.nome)}" placeholder="Come si chiama?"></label>
         <h3>Cosa ama</h3><div class="cp-chips">${chip(AMA, c.ama || [], 'ama')}</div>
         <h3>Cosa di solito evita</h3><div class="cp-chips">${chip(EVITA, c.evita || [], 'evita')}</div>
         <p class="nota">Niente viene escluso: quello che evita pesa meno, quello che ama pesa di più.</p>
       </div>
-      <footer class="cp-piede"><button class="btn btn-primary" data-cp-salva-gusti>Salva e inizia</button></footer>`;
+      <footer class="cp-piede"><button class="btn btn-primary" data-cp-salva-gusti>Salva</button></footer>`;
   }
 
   function disegna() {
@@ -266,7 +273,7 @@ const Coppia = (() => {
     if (passo >= DOMANDE.length) return disegnaRisultati();
     const d = DOMANDE[passo];
     const risposteD = typeof d.risposte === 'function' ? d.risposte() : d.risposte;
-    dialog.innerHTML = testa('Serata in due', `Domanda ${passo + 1} di ${DOMANDE.length}`) + `
+    dialog.innerHTML = testa(`Serata con ${nome()}`, `Domanda ${passo + 1} di ${DOMANDE.length}`) + `
       <div class="cp-barra"><span style="width:${(passo / DOMANDE.length) * 100}%"></span></div>
       <div class="cp-corpo cp-domanda">
         <h2>${F.esc(d.testo)}</h2>
@@ -279,7 +286,7 @@ const Coppia = (() => {
   }
 
   async function calcola() {
-    dialog.innerHTML = testa('Serata in due') + '<div class="cp-corpo"><p class="nota">Cerco il film giusto per voi due…</p></div>';
+    dialog.innerHTML = testa(`Serata con ${nome()}`) + '<div class="cp-corpo"><p class="nota">Cerco il film giusto per voi due…</p></div>';
     if (!fonti) await carica();
     proposte = classifica(risposte);
     mostrate = 0;
@@ -343,7 +350,7 @@ const Coppia = (() => {
     if (b.dataset.cpGusto) { b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true')); return; }
     if (b.matches('[data-cp-salva-gusti]')) {
       const scelti = g => [...dialog.querySelectorAll(`[data-cp-gusto="${g}"][aria-pressed="true"]`)].map(x => x.dataset.valore);
-      const nuovoNome = dialog.querySelector('.cp-nome input').value.trim() || 'Lei';
+      const nuovoNome = dialog.querySelector('.cp-nome input').value.trim() || 'Pia';
       Store.salvaProfilo({ ...Store.profilo(), coppia: { nome: nuovoNome, ama: scelti('ama'), evita: scelti('evita') } });
       passo = 0; disegna(); invito(!invitoEl?.hidden);
       return;
