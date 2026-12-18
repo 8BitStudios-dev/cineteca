@@ -1896,3 +1896,6 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
 .cp-info h3 { margin:0; font-size:16px; }
 .cp-info h3 span { color:var(--ink-3); font-weight:500; }
 .cp-lei { margin:2px 0 0; font-size:12.5px; color:var(--ink-2); }
+/* Scelte attive ben visibili anche nel tema scuro. */
+.cp-chip[aria-pressed="true"] { background:var(--accent); border-color:var(--accent); color:var(--on-accent, #0B0D14); font-weight:600; }
+.cp-chip[aria-pressed="true"]::before { content:'✓ '; }

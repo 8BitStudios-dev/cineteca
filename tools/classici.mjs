@@ -90,7 +90,15 @@ const TEMI = {
   supereroi: /superhero|marvel cinematic universe|dc extended universe|based on comic|comic book/,
   violento: /gore|brutality|massacre|torture|splatter|extreme violence|graphic violence|serial killer/,
   musical: /^musical$|musical number|song and dance|jukebox musical|stage musical|based on musical/,
-  demenziale: /spoof|parody|slapstick|stoner|gross-out|raunchy|absurd humor|toilet humor/
+  demenziale: /spoof|parody|slapstick|stoner|gross-out|raunchy|absurd humor|toilet humor/,
+  famiglia: /family relationships|dysfunctional family|family drama|father son relationship|mother daughter relationship|siblings/,
+  sociale: /social issues|poverty|racism|discrimination|immigration|injustice|working class|inequality|social commentary/,
+  giornalismo: /journalis|reporter|newspaper|investigative/,
+  politica: /politic|election|government|president|senator|conspiracy|corruption/,
+  spionaggio: /spy|espionage|secret agent|kgb|mi6|cia agent/,
+  catastrofico: /disaster|earthquake|tsunami|apocalypse|end of the world/,
+  teen: /teen comedy|high school|teenager|coming of age|prom/,
+  sdolcinato: /romantic comedy|christmas romance|holiday romance|feel-good romance|soulmates/
 };
 export function temi(keywords = []) {
   const nomi = keywords.map(k => String(k.name || k).toLowerCase());

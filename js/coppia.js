@@ -27,7 +27,15 @@ const Coppia = (() => {
     supereroi: /\b(supereroe|supereroi|superpoter|avengers|marvel)/i,
     violento: /\b(massacr|brutal|sanguinos|tortur|serial killer|vendetta spietata)/i,
     musical: /\b(musical|a passo di danza tra canzoni)\b/i,
-    demenziale: /\b(demenzial|parodia|spoof|goliardic)/i
+    demenziale: /\b(demenzial|parodia|spoof|goliardic)/i,
+    famiglia: /\b(famiglia|famigliar|padre e (il )?figli|madre e (la )?figli|fratell|sorell)/i,
+    sociale: /\b(povertà|razzis|discrimina|immigrat|ingiustizia|emarginat|periferi|sfruttament)/i,
+    giornalismo: /\b(giornalist|inchiesta|reporter|redazione)/i,
+    politica: /\b(politic|elezion|governo|president[ea]|senator|complotto|potere)/i,
+    spionaggio: /\b(spia|spie\b|spionaggio|agente segreto|controspionaggio|kgb)/i,
+    catastrofico: /\b(catastrof|terremoto|tsunami|apocalis|cataclism)/i,
+    teen: /\b(liceo|adolescent|liceal|ballo di fine anno|campus)/i,
+    sdolcinato: /\b(commedia romantica|vigilia di natale|magia del natale|anima gemella)/i
   };
   /* Quello che non piace a nessuno dei due: pesa più di ogni altra cosa,
      senza sparire del tutto dai risultati. */
@@ -45,11 +53,16 @@ const Coppia = (() => {
     ['storico', 'Film storici'], ['giudiziario', 'Processi e tribunali'], ['carcere', 'Storie di carcere'],
     ['insegnamento', 'Insegnamento e maestri'], ['morale', 'Thriller morali'], ['psicologico', 'Thriller psicologici'],
     ['storia vera', 'Storie vere'], ['Romance', 'Storie d’amore'], ['Musica', 'Musica'], ['Documentario', 'Documentari'],
-    ['Animazione', 'Animazione'], ['Mistero', 'Gialli e misteri']
+    ['Animazione', 'Animazione'], ['Mistero', 'Gialli e misteri'],
+    ['famiglia', 'Drammi familiari'], ['sociale', 'Film di denuncia sociale'], ['giornalismo', 'Inchieste e giornalismo'],
+    ['politica', 'Politica e potere'], ['spionaggio', 'Spionaggio'], ['Italia', 'Cinema italiano']
   ];
   const EVITA = [
     ['Commedia', 'Commedie troppo comiche'], ['violento', 'Film troppo violenti'], ['supereroi', 'Supereroi e cinecomic'],
-    ['Fantasy', 'Fantasy'], ['Azione', 'Azione pura'], ['Horror', 'Horror'], ['Fantascienza', 'Fantascienza'], ['Guerra', 'Guerra']
+    ['Fantasy', 'Fantasy'], ['Azione', 'Azione pura'], ['Horror', 'Horror'], ['Fantascienza', 'Fantascienza'], ['Guerra', 'Guerra'],
+    ['musical', 'Musical'], ['demenziale', 'Commedie demenziali'], ['Animazione', 'Cartoni animati'],
+    ['Western', 'Western'], ['catastrofico', 'Film catastrofici'], ['teen', 'Film per adolescenti'],
+    ['sdolcinato', 'Storie troppo sdolcinate'], ['Documentario', 'Documentari']
   ];
   const coppia = () => Store.profilo()?.coppia || null;
   const nome = () => coppia()?.nome || 'lei';
@@ -157,7 +170,7 @@ const Coppia = (() => {
 
     return lista.map((x, i) => {
       const f = x.f;
-      const generi = new Set(f.genres || []);
+      const generi = new Set([...(f.genres || []), ...(f.countries || [])]);
       const temiFilm = temi(f);
       const media = F.mediaVoti(f);
       const voti = f.tmdbVotes || 0;
