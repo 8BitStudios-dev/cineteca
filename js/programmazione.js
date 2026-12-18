@@ -18,8 +18,8 @@ const Programmazione = (() => {
     'notorious-merlata': 'milano/24450', 'the-space-rozzano': 'milano/rozzano/20142',
     'uci-bicocca': 'milano/6748', 'notorious-sesto': 'milano/sestosangiovanni/6079'
   };
-  // A piedi da piazzale De Angeli in una ventina di minuti.
-  const vicine = ['citylife-anteo', 'notorious-gloria', 'ariosto'];
+  // A piedi da piazzale De Angeli entro una mezz'ora, dalla più vicina.
+  const vicine = ['citylife-anteo', 'notorious-gloria', 'ducale', 'ariosto', 'mexico'];
   const sala = id => ({ id, nome: nomi[id], vicina: vicine.includes(id), url: `https://www.mymovies.it/cinema/${pagine[id]}/` });
   const calendario = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Rome' });
   const oggi = (adesso = new Date()) => calendario.format(adesso);
