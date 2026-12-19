@@ -5,13 +5,13 @@
    nelle tue sale, le novità negli abbonamenti e i recuperi dal
    mazzo dello swipe. Tutti passano dallo stesso profilo di gusto
    (Consiglia.perGusto), così un film in sala e uno su Netflix si
-   confrontano sugli stessi criteri. Al massimo nove per
-   provenienza e venti in tutto,
-   perché la scelta resti varia.
+   confrontano sugli stessi criteri. Otto in tutto e al massimo
+   quattro per provenienza, perché la scelta resti varia. I film
+   già Sul divano restano fuori: sono già una tua scelta.
    ══════════════════════════════════════════════════════════ */
 
 const Prossimo = (() => {
-  const QUANTI = 20, PER_FONTE = 9;
+  const QUANTI = 8, PER_FONTE = 4;
   let fonti = null;           // { sala, streaming, recuperi } dopo il caricamento
   let inCorso = null;
 
@@ -77,6 +77,12 @@ const Prossimo = (() => {
     return 'Da recuperare';
   }
 
+  // Il motivo più specifico (regista, attore, genere…) in una riga sola.
+  function perche(x) {
+    const m = x.motivi?.[0];
+    return m ? m[0].toUpperCase() + m.slice(1) : '';
+  }
+
   function card(x) {
     const { f, fonte } = x;
     const lista = fonte === 'sala' ? 'cinema' : 'casa';
@@ -88,6 +94,7 @@ const Prossimo = (() => {
       </div>
       <small>${F.esc(etichetta(x))}</small>
       <h3>${F.esc(f.title)}${anno ? ` <span>${anno}</span>` : ''}</h3>
+      ${perche(x) ? `<p class="px-perche">${F.esc(perche(x))}</p>` : ''}
       ${Swipe.critica(f)}
       ${F.genereTrama(f)}
       <div class="st-azioni">
@@ -100,42 +107,13 @@ const Prossimo = (() => {
     </article>`;
   }
 
-  /* Un film che hai già Sul divano: niente da aggiungere, si apre la scheda. */
-  function cardLibreria(m) {
-    const anno = (m.release || '').slice(0, 4);
-    return `<article class="st-card">
-      <div class="st-poster">
-        ${m.poster ? `<img loading="lazy" src="${F.esc(F.poster(m, 'w342'))}" alt="" onerror="this.remove()">` : ''}
-      </div>
-      <small>Sul divano</small>
-      <h3>${F.esc(m.title)}${anno ? ` <span>${anno}</span>` : ''}</h3>
-      ${Swipe.critica(m)}
-      ${F.genereTrama(m)}
-      <div class="st-azioni">
-        <button class="btn btn-primary" data-open="${F.esc(m.id)}">Apri la scheda</button>
-        ${F.linkTrailer(m)}
-      </div>
-    </article>`;
-  }
-
-  /* Una sola sezione per decidere cosa guardare: i film che hai già
-     Sul divano (scelti fra i più vicini ai tuoi gusti) e le novità
-     fuori dalla libreria (sale, abbonamenti, recuperi). */
-  let ultime = [], filtro = '', ridisegnaSezione = null, tutte = false;
-  const PRIME = 8;   // le altre dietro «Mostra altri», per non fare una lista infinita
-  function sezione(ridisegna, libreria = []) {
-    ridisegnaSezione = ridisegna;
+  let ultime = [];
+  function sezione(ridisegna) {
     if (!fonti) { carica(ridisegna); return '<section class="prossimo"><h2>Il tuo prossimo film</h2><p class="nota">Sto confrontando sale, streaming e recuperi con i tuoi voti…</p></section>'; }
     ultime = classifica();
-    if (!ultime.length && !libreria.length) return '';
-    const schede = filtro === 'libreria' ? libreria.map(cardLibreria)
-      : filtro === 'novita' ? ultime.map(card)
-      : [...libreria.slice(0, 3).map(cardLibreria), ...ultime.map(card)];
-    const chip = (k, testo) => `<button data-px-filtro="${k}" aria-pressed="${filtro === k}">${testo}</button>`;
+    if (!ultime.length) return '';
     return `<section class="prossimo"><h2>Il tuo prossimo film</h2>
-      ${libreria.length && ultime.length ? `<div class="rubriche px-filtri">${chip('', 'Tutti')}${chip('libreria', 'Già sul divano')}${chip('novita', 'Novità')}</div>` : ''}
-      <div class="st-fila" data-scorre>${(tutte ? schede : schede.slice(0, PRIME)).join('') || '<p class="nota">Niente da proporre qui, per ora.</p>'}</div>
-      ${!tutte && schede.length > PRIME ? `<button class="btn btn-ghost px-altri" data-px-altri>Mostra altri ${schede.length - PRIME}</button>` : ''}</section>`;
+      <div class="st-fila" data-scorre>${ultime.map(card).join('')}</div></section>`;
   }
 
   // I dati cambiano durante la giornata: alla prossima apertura di Per te si ricaricano.
@@ -143,9 +121,6 @@ const Prossimo = (() => {
   document.addEventListener('visibilitychange', () => { if (document.hidden) dimentica(); });
 
   document.getElementById('perte')?.addEventListener('click', e => {
-    const f = e.target.closest('[data-px-filtro]');
-    if (f) { filtro = f.dataset.pxFiltro; tutte = false; ridisegnaSezione?.(); return; }
-    if (e.target.closest('[data-px-altri]')) { tutte = true; ridisegnaSezione?.(); return; }
     const btn = e.target.closest('[data-px-aggiungi], [data-px-salta]');
     if (!btn) return;
     const id = Number(btn.dataset.pxAggiungi || btn.dataset.pxSalta);
