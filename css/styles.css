@@ -2049,3 +2049,30 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
 #credito-offerte, .streaming > .nota:last-child { font-size:11.5px; color:var(--ink-3); }
 .px-filtri { margin:0 0 10px; }
 .px-altri { display:flex; width:100%; justify-content:center; margin-top:10px; }
+
+/* ══ pulizia, secondo giro (telefono) ═════════════════════
+   Il prossimo film in uscita diventa una striscia: locandina
+   piccola, titolo e conto alla rovescia su una riga. Le
+   atmosfere di Per te sono quattro tessere due per due. */
+@media (max-width:700px) {
+  .hero { min-height:0 !important; margin:4px 0 14px; padding:10px; gap:12px; border-radius:16px; align-items:center; }
+  .hero-bg { opacity:.35; }
+  .hero::after { background:linear-gradient(90deg,#090919f2 30%,#090919cc 100%); }
+  .hero-locandina { position:relative; z-index:2; right:auto; bottom:auto; height:84px; width:56px; max-width:none; flex:none; object-fit:cover; border-radius:8px; box-shadow:none; order:-1; }
+  .hero-inner { padding:0 !important; max-width:none; }
+  .hero-kicker { font-size:9.5px; letter-spacing:.12em; margin-bottom:3px; }
+  .hero h1 { font-size:17px; letter-spacing:-.02em; line-height:1.15; margin:0 0 6px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .hero-sub { display:none; }
+  .hero-count { gap:4px; }
+  .cd { padding:2px 6px; border-radius:6px; }
+  .cd b { font-size:12px; }
+  .cd i { font-size:8.5px; }
+  .hero-trailer { position:relative; top:auto; right:auto; width:36px; height:36px; margin:0; flex:none; }
+  .hero-trailer svg { width:14px; height:14px; }
+
+  .atmosfere { grid-template-columns:1fr 1fr; gap:8px; margin:10px 0 22px; }
+  .atmosfera { min-height:92px; padding:12px; border-radius:16px; }
+  .atmosfera strong { font-size:16px; margin-bottom:2px; }
+  .atmosfera span { font-size:12px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+}
+.card-meta .card-ultima { font-family:var(--ff); letter-spacing:0; margin:0 0 4px; font-size:12px; font-weight:650; line-height:1.35; color:var(--orange); }

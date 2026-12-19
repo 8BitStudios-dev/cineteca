@@ -68,42 +68,9 @@ const PerTe = (() => {
       .map(v => v.film).filter((m, i, a) => a.findIndex(x => x.id === m.id) === i);
     root.innerHTML = Prossimo.sezione(render, libreria) + percorsi +
       [['I tuoi gusti', ritratto(esito.profilo, esito.visti) + affinita(tutti)],
-       ['Da rivedere', daRivedere(tutti)], ['Attori e registi', Persone.sezione(tutti)],
-       ['Fuori dai soliti generi', Ciechi.sezione(tutti)], ['Su cui riflettere', cipenserei(tutti)]
+       ['Da rivedere', daRivedere(tutti)], ['Attori e registi', Persone.sezione(tutti)]
       ].filter(([,html]) => html).map(([nome,html]) =>
         `<details class="extra-perte"><summary>${nome}</summary>${html}</details>`).join('');
-  }
-
-  /* ── i titoli su cui hai dei dubbi ────────────────────
-     Sta dopo i consigli, non prima: la scheda serve a decidere
-     cosa guardare, non a farti sentire in colpa per la lista.
-     Ma una coda che cresce all'infinito non la guarda nessuno,
-     e qualcuno deve pur dire quali togliere. */
-  function cipenserei(tutti) {
-    const voci = tutti.filter(m => !m.user.seen)
-      .map(m => ({ m, c: Consiglia.contro(m, tutti) }))
-      .filter(x => x.c && x.c.forte)
-      .sort((a, b) => a.c.punti - b.c.punti)
-      .slice(0, 3);
-    if (!voci.length) return '';
-
-    return `<section class="s-block">
-      <h3>Ci penserei</h3>
-      <div class="consigli">
-        ${voci.map(({ m, c }) => `<button class="cons cons-contro" data-open="${F.esc(m.id)}">
-          <span class="cons-ph">${F.poster(m, 'w185')
-            ? `<img src="${F.poster(m, 'w185')}" alt="" loading="lazy">` : ''}</span>
-          <span class="cons-body">
-            <b>${F.esc(m.title)}</b>
-            <span class="cons-meta">${F.esc(F.dataBreve(m.releaseDate))}${
-              m.genres[0] ? ` · ${F.esc(m.genres[0])}` : ''}</span>
-            <span class="cons-contra">${c.frase}</span>
-          </span>
-        </button>`).join('')}
-      </div>
-      <p class="nota">Titoli che, stando ai tuoi voti, rischiano di deluderti.
-      Non è un verdetto: se lo apri e ti smentisce, tanto meglio.</p>
-    </section>`;
   }
 
   /* ── i film che aspetti di rivedere ──────────────────── */
