@@ -88,7 +88,8 @@ const Swipe = (() => {
       b.classList.toggle('is-piena', n <= stelle);
       b.setAttribute('aria-pressed', String(n === stelle));
     });
-    dialog.querySelector('.sw-rivedi')?.setAttribute('aria-pressed', String(rivedi));
+    const riv = dialog.querySelector('.sw-rivedi');
+    if (riv) riv.innerHTML = F.bottoneDivano('data-sw-rivedi', rivedi);
     const giudizio = dialog.querySelector('.sw-giudizio');
     if (giudizio) giudizio.textContent = stelle ? F.stelleTesto(stelle) : 'Tocca le stelle per votare';
   }
@@ -181,7 +182,7 @@ const Swipe = (() => {
         ${[1, 2, 3, 4, 5].map(n => `<button type="button" data-stella="${n}" aria-label="${n} ${n === 1 ? 'stella' : 'stelle'}: ${F.stelleTesto(n)}" title="${F.stelleTesto(n)}">★</button>`).join('')}
       </div>
       <p class="sw-giudizio" aria-live="polite"></p>
-      <button class="sw-rivedi" type="button" aria-pressed="false">🛋️ Da rivedere: mettilo Sul divano</button>
+      <div class="sw-rivedi">${F.bottoneDivano('data-sw-rivedi')}</div>
       <div class="sw-azioni">
         <button class="btn btn-ghost" type="button" data-verso="-1">← Non visto</button>
         <button class="btn btn-primary" type="button" data-verso="1">Visto →</button>
@@ -194,7 +195,7 @@ const Swipe = (() => {
       if (e.target.closest('.sw-annulla')) return annulla();
       const stella = e.target.closest('[data-stella]');
       if (stella) { const n = Number(stella.dataset.stella); stelle = stelle === n ? 0 : n; return aggiornaStelle(); }
-      if (e.target.closest('.sw-rivedi')) { rivedi = !rivedi; return aggiornaStelle(); }
+      if (e.target.closest('[data-sw-rivedi]')) { rivedi = !rivedi; return aggiornaStelle(); }
       const verso = e.target.closest('[data-verso]');
       if (verso) premuto(Number(verso.dataset.verso));
     });

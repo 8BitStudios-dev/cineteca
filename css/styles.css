@@ -2101,8 +2101,6 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
   .generi button { height:64px; padding:10px 12px; font-size:14px; }
   .generi button:first-child { width:72px; }
 }
-.sw-rivedi { display:block; margin:2px auto 0; padding:7px 14px; border-radius:999px; border:1px solid var(--line, #0002); font-size:13px; color:var(--ink-2, inherit); background:transparent; }
-.sw-rivedi[aria-pressed=true] { background:var(--accent); border-color:var(--accent); color:white; }
 
 /* I tuoi gusti: prosa e statistiche brevi */
 .gusti-prosa { margin:6px 0 0; font-size:16px; line-height:1.65; max-width:62ch; }
@@ -2117,3 +2115,14 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
 .gusti-barra i { height:8px; border-radius:4px; background:linear-gradient(90deg,var(--accent) var(--w),var(--line) var(--w)); }
 .gusti-barra em { font-style:normal; text-align:right; color:var(--ink-2); }
 @media (max-width:700px) { .gusti-stats { grid-template-columns:1fr 1fr; } .gusti-stat { padding:10px 11px; } .gusti-stat p { font-size:13px; } .gusti-prosa { font-size:15px; } }
+
+/* Il pulsante verde "+ divano", uguale ovunque */
+.btn-divano { display:inline-flex; align-items:center; justify-content:center; gap:1px; height:36px; min-width:48px; padding:0 10px; border-radius:999px; border:0; background:#1fae63; color:#fff; cursor:pointer; flex:none; box-shadow:0 2px 8px #1fae6340; }
+.btn-divano b { font-size:18px; line-height:1; font-weight:800; }
+.btn-divano svg { width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+.btn-divano:hover { background:#17924f; }
+.btn-divano.is-attivo { background:transparent; color:#1fae63; box-shadow:inset 0 0 0 2px #1fae63; }
+.btn-divano:disabled { cursor:default; }
+.sw-rivedi { display:flex; justify-content:center; margin-top:2px; }
+.card-meta .btn-divano { float:right; height:30px; min-width:42px; padding:0 8px; margin:0 0 4px 6px; }
+.card-meta .btn-divano svg { width:17px; height:17px; }

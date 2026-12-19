@@ -192,7 +192,15 @@ const F = (() => {
   const linkSale = sale => sale.map(x =>
     `<a href="${esc(x.url)}" target="_blank" rel="noopener"${x.vicina ? ' class="vicina"' : ''} title="Orari di oggi: ${esc(x.nome)}${x.vicina ? ' (a piedi da casa)' : ''}">${x.vicina ? '🚶 ' : ''}${esc(x.nome)}</a>`).join(' · ');
 
-  return { linkSale, STELLE, stelleTesto, stelleGradimento, stellePercento, distanza, MESI, dataLunga, dataBreve, meseAnno, giorniA, attesa, countdown,
+  /* Il pulsante unico per rimettere un film Sul divano: verde, un più e un divano.
+     `attrs` porta i data-* di chi lo usa; `attivo` lo mostra già premuto. */
+  const SOFA = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3"/><path d="M3 13a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v5H3z"/><path d="M5 18v2M19 18v2"/></svg>';
+  function bottoneDivano(attrs, attivo = false) {
+    const etichetta = attivo ? 'Già Sul divano' : 'Mettilo Sul divano';
+    return `<button type="button" class="btn-divano${attivo ? ' is-attivo' : ''}" ${attrs} aria-label="${etichetta}" title="${etichetta}" aria-pressed="${attivo}"><b>${attivo ? '✓' : '+'}</b>${SOFA}</button>`;
+  }
+
+  return { bottoneDivano, linkSale, STELLE, stelleTesto, stelleGradimento, stellePercento, distanza, MESI, dataLunga, dataBreve, meseAnno, giorniA, attesa, countdown,
            durata, soldi, poster, mediaVoti, tramaBreve, trailerUrl, genereTrama, linkTrailer, backdrop, profilo, iniziali, conArticolo, prevendita,
            esc, raggruppa, conteggio };
 })();
