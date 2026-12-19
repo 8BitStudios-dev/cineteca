@@ -2103,3 +2103,17 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
 }
 .sw-rivedi { display:block; margin:2px auto 0; padding:7px 14px; border-radius:999px; border:1px solid var(--line, #0002); font-size:13px; color:var(--ink-2, inherit); background:transparent; }
 .sw-rivedi[aria-pressed=true] { background:var(--accent); border-color:var(--accent); color:white; }
+
+/* I tuoi gusti: prosa e statistiche brevi */
+.gusti-prosa { margin:6px 0 0; font-size:16px; line-height:1.65; max-width:62ch; }
+.gusti-prosa b { color:var(--accent); font-weight:700; }
+.gusti-stats { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:10px; margin:18px 0 8px; }
+.gusti-stat { padding:12px 14px; border-radius:14px; background:var(--panel); border:1px solid var(--line); }
+.gusti-stat h4 { margin:0 0 6px; font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-3); }
+.gusti-stat p { margin:0; font-size:14px; line-height:1.5; }
+.gusti-stat b { font-weight:700; }
+.gusti-barre { display:grid; gap:6px; }
+.gusti-barra { display:grid; grid-template-columns:78px 1fr 44px; align-items:center; gap:8px; font-size:13px; }
+.gusti-barra i { height:8px; border-radius:4px; background:linear-gradient(90deg,var(--accent) var(--w),var(--line) var(--w)); }
+.gusti-barra em { font-style:normal; text-align:right; color:var(--ink-2); }
+@media (max-width:700px) { .gusti-stats { grid-template-columns:1fr 1fr; } .gusti-stat { padding:10px 11px; } .gusti-stat p { font-size:13px; } .gusti-prosa { font-size:15px; } }

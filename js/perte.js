@@ -67,7 +67,7 @@ const PerTe = (() => {
     const libreria = [...consigli, ...Consiglia.classifica(tutti, { lista: 'casa', quanti: 10 }).voci]
       .map(v => v.film).filter((m, i, a) => a.findIndex(x => x.id === m.id) === i);
     root.innerHTML = Prossimo.sezione(render, libreria) + percorsi +
-      [['I tuoi gusti', ritratto(esito.profilo, esito.visti) + affinita(tutti)],
+      [['I tuoi gusti', Gusti.sezione(tutti, esito.profilo)],
        ['Da rivedere', daRivedere(tutti)], ['Attori e registi', Persone.sezione(tutti)]
       ].filter(([,html]) => html).map(([nome,html]) =>
         `<details class="extra-perte"><summary>${nome}</summary>${html}</details>`).join('');
@@ -104,67 +104,6 @@ const PerTe = (() => {
       <p class="nota">${voci.length > 3
         ? `Tre pescati fra i ${voci.length} che vuoi rivedere, diversi ogni giorno. `
         : ''}Quelli che hai segnato pronti vengono per primi.</p>
-    </section>`;
-  }
-
-  /* ── chi sei, secondo i tuoi film ────────────────────── */
-  function ritratto(p, quanti) {
-    const r = Consiglia.ritratto(p);
-    const frase = [];
-
-    // Elenco all'italiana: virgole e una "e" prima dell'ultimo.
-    const elenca = (voci, mappa = x => x) => {
-      const l = voci.map(v => `<b>${F.esc(mappa(v))}</b>`);
-      return l.length > 1 ? `${l.slice(0, -1).join(', ')} e ${l.at(-1)}` : l[0];
-    };
-
-    if (r.generi.length)
-      frase.push(`ti muovi soprattutto tra ${elenca(r.generi, g => g.nome.toLowerCase())}`);
-    if (r.registi.length)
-      frase.push(`torni volentieri da ${elenca(r.registi, x => x.nome)}`);
-    if (r.durata)
-      frase.push(`la tua misura è <b>${F.durata(r.durata)}</b>`);
-
-    const scarto = r.scarto == null ? null
-      : r.scarto > 8  ? `Sei più generoso della critica, di circa ${r.scarto} punti su cento.`
-      : r.scarto < -8 ? `Sei più severo della critica, di circa ${Math.abs(r.scarto)} punti su cento.`
-      : 'I tuoi voti seguono la critica da vicino.';
-
-    return `<section class="ritratto">
-      <span class="ph-kicker">Il tuo ritratto</span>
-      <p class="ritratto-frase">Su ${quanti} film, ${frase.join('; ')}.</p>
-      ${scarto ? `<p class="nota">${scarto}</p>` : `<p class="nota">Vota qualche film con le stelle e il ritratto diventerà molto più preciso.</p>`}
-      ${r.attori.length ? `<div class="ritratto-tag">
-        ${r.attori.map(a => `<span class="fact">${F.esc(a.nome)}</span>`).join('')}
-      </div>` : ''}
-    </section>`;
-  }
-
-  /* ── la coda riordinata ──────────────────────────────── */
-  function affinita(tutti) {
-    const con = tutti.filter(m => m.user.seen && m.user.myRating
-      && (m.rtScore != null || m.metascore != null));
-    if (con.length < 3) return '';
-
-    const voci = con.map(m => {
-      const c = [m.rtScore, m.metascore].filter(x => x != null);
-      const critica = Math.round(c.reduce((a, b) => a + b, 0) / c.length);
-      const mio = F.stellePercento(m.user.myRating);
-      return { m, mio, critica, delta: Math.round(mio - critica) };
-    }).sort((a, b) => b.delta - a.delta);
-
-    return `<section class="s-block">
-      <h3>Tu contro la critica</h3>
-      <div class="s-panel">
-        ${Chart.manubri(
-          voci.map(v => ({ id: v.m.id, titolo: v.m.title, mio: Math.round(v.mio), critica: v.critica })),
-          [{ chiave: 'mio', nome: 'il tuo voto', colore: '#FED035' },
-           { chiave: 'critica', nome: 'la critica', colore: '#01E3FC' }]
-        )}
-        <p class="nota">In cima i film che hai amato più della critica,
-        in fondo quelli su cui sei stato più duro.
-        ${voci[0].delta > 10 ? `Il tuo caso più clamoroso è <b>${F.esc(voci[0].m.title)}</b>.` : ''}</p>
-      </div>
     </section>`;
   }
 
