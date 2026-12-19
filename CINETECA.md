@@ -38,6 +38,10 @@ Per modifiche al codice usa un ramo dedicato e una PR. Esegui `node --test` e `p
 
 L'icona (assets/icon-*.png, assets/logo-mark.png per l'intestazione) è una cinepresa che proietta un fascio di luce. I colori dell'app vengono dal logo: blu notte #091023 per lo sfondo, ciano #01E3FC come accento, magenta #DA42EF come secondo accento, giallo #FED035 per stelle e avvisi, arancio #FE713B per le urgenze. Il tema chiaro usa le stesse tinte scurite per restare leggibile. L'icona maskable per Android non è stata rifatta.
 
+## iPhone
+
+Sotto i 700px la barra in alto sta su una riga sola: logo, ricerca, tema e statistiche con le sole icone. Le finestre a tutto schermo (L'hai visto?, Serata con Pia) e la scheda del film rispettano la Dynamic Island e la barra home con `env(safe-area-inset-*)`. In Sul divano i due inviti stanno affiancati e senza descrizione quando sono visibili entrambi. Per controllare i tagli in Chromium bisogna simulare i margini di sicurezza, che lì valgono zero.
+
 ## Accesso
 
 Niente email: l'account Supabase è unico e usa l'indirizzo fittizio `accesso@cineteca.invalid` (in `js/cloud-config.js`), con il codice come password. La sessione resta salvata sul dispositivo, quindi il codice si inserisce una sola volta. Il codice si cambia dall'app (menu account → Cambia codice). L'indirizzo email precedente è conservato solo nella tabella privata `cineteca_privato.email_precedente`, non leggibile dal client, per poter tornare indietro.
