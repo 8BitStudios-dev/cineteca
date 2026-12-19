@@ -575,41 +575,6 @@ main{ max-width:var(--maxw); margin-inline:auto; padding:0 var(--pad) 96px; }
 .ph-numbers i{ display:block; margin-top:3px; font-style:normal; font-size:10px; letter-spacing:.06em; text-transform:none; color:var(--ink-3); }
 .ph-foot{ margin:clamp(18px,2.6vw,28px) 0 0; font-size:13.5px; color:var(--ink-3); }
 
-/* ── pannello novità ─────────────────────────────────── */
-.novita{
-  margin:8px 0 24px; padding:18px 20px;
-  border:1px solid rgba(255,60,80,.28); border-radius:var(--r-l);
-  background:linear-gradient(135deg, rgba(255,60,80,.09), rgba(218,66,239,.05) 60%, transparent);
-  animation:fade .5s ease both;
-}
-.nov-head{ display:flex; align-items:center; gap:12px; margin-bottom:13px; }
-.nov-et{
-  display:inline-flex; align-items:center; gap:7px;
-  font-size:10.5px; font-weight:800; letter-spacing:.2em; text-transform:uppercase; color:#FF5C7A;
-}
-.nov-et .live-dot{ background:#FF5C7A; }
-.nov-quando{ font-family:var(--ff-mono); font-size:11px; color:var(--ink-3); }
-.nov-chiudi{
-  margin-left:auto; padding:6px 14px; border-radius:999px;
-  border:1px solid var(--line-2); font-size:12px; font-weight:600; color:var(--ink-2);
-  transition:.2s;
-}
-.nov-chiudi:hover{ background:var(--panel-2); color:var(--ink); }
-.nov-lista{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:2px; }
-.nov-riga button{
-  display:flex; align-items:flex-start; gap:11px; width:100%; padding:7px 8px; text-align:left;
-  border-radius:var(--r-s); font-size:13.5px; line-height:1.5; color:var(--ink-2); transition:background .2s;
-}
-.nov-riga button:hover{ background:var(--panel); color:var(--ink); }
-.nov-riga b{ color:var(--ink); font-weight:650; }
-.nov-icona{
-  flex:none; display:grid; place-items:center; width:22px; height:22px; border-radius:6px;
-  background:var(--panel-2); font-size:11px; color:var(--ink-3);
-}
-.nov-voto .nov-icona{ color:var(--hot); }
-.nov-incasso .nov-icona{ color:var(--good); }
-.nov-pronto .nov-icona{ color:var(--hot); }
-.nov-altro{ margin:10px 0 0 41px; font-size:12px; color:var(--ink-3); }
 
 /* ── per te ──────────────────────────────────────────── */
 .ritratto{
@@ -967,7 +932,6 @@ main{ max-width:var(--maxw); margin-inline:auto; padding:0 var(--pad) 96px; }
 
 /* due classifiche affiancate */
 .classifiche{ display:grid; grid-template-columns:repeat(auto-fit,minmax(330px,1fr)); gap:clamp(20px,3vw,44px); }
-.nov-prevendita .nov-icona{ color:var(--hot); background:rgba(254,208,53,.16); }
 
 
 /* notizie raggruppate per tema */
@@ -980,13 +944,6 @@ main{ max-width:var(--maxw); margin-inline:auto; padding:0 var(--pad) 96px; }
 .tema-n{ font-family:var(--ff-mono); font-size:10.5px; font-weight:400; color:var(--ink-3); }
 .cons-coda{ display:block; margin-top:5px; font-size:11.5px; line-height:1.5; color:var(--ink-3); }
 
-.nov-riga{ display:flex; align-items:center; gap:8px; }
-.nov-riga > button{ flex:1; }
-.nov-link{
-  flex:none; padding:5px 12px; border-radius:999px; border:1px solid var(--line-2);
-  font-size:11.5px; font-weight:600; color:var(--ink-2); text-decoration:none; transition:.2s;
-}
-.nov-link:hover{ background:var(--panel-2); color:var(--accent); border-color:var(--accent); }
 
 /* ══ il voto in cima alla scheda: su telefono deve stare
       sopra la piega, non in fondo a uno scroll infinito ══ */
@@ -1538,13 +1495,9 @@ main{ max-width:var(--maxw); margin-inline:auto; padding:0 var(--pad) 96px; }
   .atmosfera { min-height:160px; }
 }
 .ras-scheda b { font-size:17px; line-height:1.24; display:block; overflow:visible; }
-[data-theme=light] .nov-et { color:#ae2543; }
 [data-lista=casa] .grid:not(.is-list) .poster { border-radius:12px; }
 [data-lista=casa] .grid:not(.is-list) .card-meta h3 { font-size:16px; }
-[data-lista=scopri] .novita,[data-lista=casa] .novita { display:none; }
 @media(max-width:700px) {
-  .novita { margin:2px 0 16px; padding:12px 14px; }
-  .nov-head { margin-bottom:6px; }
   [data-lista=casa] .grid:not(.is-list) { grid-template-columns:repeat(auto-fill,minmax(min(135px,45%),1fr)); }
 }
 @media(prefers-reduced-motion:reduce) {
@@ -1990,4 +1943,68 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
 
   /* Il prossimo film in uscita: meno alto. */
   .hero { min-height:250px; }
+}
+
+/* ══ iPhone come un'app nativa ════════════════════════════
+   Barra in basso da bordo a bordo con icone e etichette
+   piccole, intestazione traslucida, titoli e filtri più
+   compatti, schede streaming senza trama. ══ */
+@media (max-width:700px) {
+  #tabs {
+    bottom:0; width:100%; margin:0; gap:0; border-radius:0;
+    padding:5px max(4px, env(safe-area-inset-left)) calc(2px + env(safe-area-inset-bottom)) max(4px, env(safe-area-inset-right));
+    background:color-mix(in srgb, var(--bg) 84%, transparent);
+    backdrop-filter:blur(24px) saturate(180%); -webkit-backdrop-filter:blur(24px) saturate(180%);
+    border-top:.5px solid var(--line-2); box-shadow:none;
+  }
+  .tab, .tab.is-active {
+    padding:3px 0 2px; gap:2px; border-radius:0; font-size:10.5px; font-weight:600; letter-spacing:.01em;
+    background:none; box-shadow:none; color:var(--ink-3);
+  }
+  .tab.is-active { color:var(--accent); }
+  .tab svg { font-size:25px; }
+  main { padding-bottom:calc(72px + env(safe-area-inset-bottom)) !important; }
+
+  .topbar {
+    background:color-mix(in srgb, var(--bg) 80%, transparent);
+    border-bottom:.5px solid var(--line);
+    padding-block:calc(4px + env(safe-area-inset-top)) 7px;
+  }
+  .brand-mark { width:30px; height:30px; }
+  .search { height:36px; border-radius:11px; border:0; background:var(--panel-2); padding:0 10px; gap:7px; }
+  .search input { font-size:16px; }
+  .tema, .topbar .stats-link { background:none; border:0; box-shadow:none; }
+  .tema button, .topbar .stats-link { width:36px; height:36px; }
+
+  #lista-titolo, #perte>h2, #view-stats>h2 { font-size:28px; letter-spacing:-.03em; }
+  .ras-masthead-nome { font-size:30px; }
+  .controls { gap:10px; margin-bottom:10px; }
+  .select { height:34px; }
+  .select select { font-size:14px; }
+  .chips-big .chip, .chip { padding:7px 12px; font-size:13.5px; }
+  .resultbar { font-size:11px; letter-spacing:.04em; margin-bottom:10px; }
+  #percorsi b { font-size:14px; }
+  #percorsi span { font-size:12px; }
+  .btn { padding:9px 16px; font-size:14px; }
+
+  .st-fila { grid-auto-columns:minmax(138px, 40vw); gap:12px; }
+  .st-card .st-trama { display:none; }
+  .st-card h3 { font-size:14px; }
+  .st-card .st-azioni .btn { padding:7px 0; min-height:34px; }
+
+  .ras-apertura-link { min-height:300px; }
+  .ras-apertura-titolo { font-size:21px; }
+}
+@media (max-width:700px) {
+  .tab { border:0; outline-offset:-3px; }
+  .tab:focus:not(:focus-visible) { outline:0; }
+  .linea-tempo button { flex:1 0 140px; min-height:58px; padding:8px 10px 8px 50px; border-radius:14px; }
+  .linea-tempo button:first-child { flex:0 0 72px; padding-left:14px; }
+  .linea-tempo img { left:8px; width:32px; height:46px; border-radius:5px; }
+  #percorsi.linea-tempo { gap:7px; padding:2px 0 10px; }
+  .rubriche { margin:8px 0 6px; gap:6px; }
+  .rubriche button, .sfoglia button { min-height:36px; padding:6px 14px; font-size:13.5px; }
+  .streaming h2 { font-size:22px; letter-spacing:-.02em; }
+  .voti-critica { gap:4px; }
+  .voto-critica { font-size:11px; padding:2px 7px; }
 }
