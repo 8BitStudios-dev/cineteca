@@ -17,6 +17,7 @@ const Swipe = (() => {
   let film = [];              // tutti i film del mazzo
   let coda = [];              // quelli ancora da mostrare, in ordine
   let stelle = 0;
+  let rivedi = false;          // "visto, ma lo rimetto Sul divano"
   let storia = [];            // per l'annulla: [{ f, esito, id }]
   let dialog = null;
 
@@ -73,7 +74,7 @@ const Swipe = (() => {
     pila.innerHTML = primo
       ? (secondo ? carta(secondo, true) : '') + carta(primo)
       : `<p class="sw-fine">${film.length ? 'Hai passato tutto il mazzo. Domani potrebbero esserci nuovi film.' : 'Il mazzo non è ancora pronto: si genera con l’aggiornamento quotidiano.'}</p>`;
-    stelle = 0;
+    stelle = 0; rivedi = false;
     aggiornaStelle();
     dialog.querySelector('.sw-conta').textContent = `${Store.quantiSwipe()} valutati · ${coda.length} da scoprire`;
     dialog.querySelector('.sw-annulla').disabled = !storia.length;
@@ -87,6 +88,7 @@ const Swipe = (() => {
       b.classList.toggle('is-piena', n <= stelle);
       b.setAttribute('aria-pressed', String(n === stelle));
     });
+    dialog.querySelector('.sw-rivedi')?.setAttribute('aria-pressed', String(rivedi));
     const giudizio = dialog.querySelector('.sw-giudizio');
     if (giudizio) giudizio.textContent = stelle ? F.stelleTesto(stelle) : 'Tocca le stelle per votare';
   }
@@ -105,6 +107,7 @@ const Swipe = (() => {
     if (esito === 'visto') {
       id = Store.aggiungi(perLibreria(f), 'visto');
       if (stelle) Store.setRating(id, stelle);
+      if (rivedi && !Store.byId(id)?.user.rewatch) Store.toggleRewatch(id);
     }
     Store.segnaSwipe(f.tmdbId, esito);
     storia.push({ f, esito, id });
@@ -178,6 +181,7 @@ const Swipe = (() => {
         ${[1, 2, 3, 4, 5].map(n => `<button type="button" data-stella="${n}" aria-label="${n} ${n === 1 ? 'stella' : 'stelle'}: ${F.stelleTesto(n)}" title="${F.stelleTesto(n)}">★</button>`).join('')}
       </div>
       <p class="sw-giudizio" aria-live="polite"></p>
+      <button class="sw-rivedi" type="button" aria-pressed="false">🛋️ Da rivedere: mettilo Sul divano</button>
       <div class="sw-azioni">
         <button class="btn btn-ghost" type="button" data-verso="-1">← Non visto</button>
         <button class="btn btn-primary" type="button" data-verso="1">Visto →</button>
@@ -190,6 +194,7 @@ const Swipe = (() => {
       if (e.target.closest('.sw-annulla')) return annulla();
       const stella = e.target.closest('[data-stella]');
       if (stella) { const n = Number(stella.dataset.stella); stelle = stelle === n ? 0 : n; return aggiornaStelle(); }
+      if (e.target.closest('.sw-rivedi')) { rivedi = !rivedi; return aggiornaStelle(); }
       const verso = e.target.closest('[data-verso]');
       if (verso) premuto(Number(verso.dataset.verso));
     });

@@ -2101,3 +2101,5 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
   .generi button { height:64px; padding:10px 12px; font-size:14px; }
   .generi button:first-child { width:72px; }
 }
+.sw-rivedi { display:block; margin:2px auto 0; padding:7px 14px; border-radius:999px; border:1px solid var(--line, #0002); font-size:13px; color:var(--ink-2, inherit); background:transparent; }
+.sw-rivedi[aria-pressed=true] { background:var(--accent); border-color:var(--accent); color:white; }

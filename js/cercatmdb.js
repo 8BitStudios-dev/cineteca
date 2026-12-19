@@ -12,6 +12,14 @@ const CercaTmdb = (() => {
 
   const anno = r => (r.release || '').slice(0, 4);
 
+  // Un film già in cineteca e già visto si può rimettere Sul divano.
+  function rivedibile(tmdbId) {
+    const m = Store.tutti().find(x => x.tmdbId === tmdbId);
+    if (!m?.user.seen) return '<span class="nota">Già nella tua cineteca</span>';
+    if (m.user.rewatch) return '<span class="nota">Già Sul divano, da rivedere</span>';
+    return `<button class="btn btn-primary" data-tmdb-rivedi="${F.esc(m.id)}">🛋️ Rimetti Sul divano</button>`;
+  }
+
   function disegna() {
     if (!box) return;
     if (!ultima) { box.hidden = true; box.innerHTML = ''; return; }
@@ -30,9 +38,10 @@ const CercaTmdb = (() => {
           <h4>${F.esc(r.title)}${anno(r) ? ` <small>${anno(r)}</small>` : ''}</h4>
           ${r.originalTitle && r.originalTitle !== r.title ? `<p class="tmdb-originale">${F.esc(r.originalTitle)}</p>` : ''}
           ${r.plot ? `<p>${F.esc(F.tramaBreve(r.plot, 220))}</p>` : ''}
-          <div class="tmdb-azioni">${presente ? '<span class="nota">Già nella tua cineteca</span>' : `
+          <div class="tmdb-azioni">${presente ? rivedibile(r.tmdbId) : `
             <button class="btn btn-primary" data-tmdb-aggiungi="${r.tmdbId}" data-lista="${futuro ? 'cinema' : 'casa'}">+ ${futuro ? 'Al cinema' : 'Sul divano'}</button>
-            <button class="btn btn-ghost" data-tmdb-aggiungi="${r.tmdbId}" data-lista="visto">✓ Visto</button>`}
+            <button class="btn btn-ghost" data-tmdb-aggiungi="${r.tmdbId}" data-lista="visto">✓ Visto</button>
+            ${futuro ? '' : `<button class="btn btn-ghost" data-tmdb-aggiungi="${r.tmdbId}" data-lista="visto" data-rivedi>↻ Visto, da rivedere</button>`}`}
             <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.themoviedb.org/movie/${Number(r.tmdbId)}">TMDB</a>
           </div>
         </div>
@@ -64,6 +73,8 @@ const CercaTmdb = (() => {
   }
 
   box?.addEventListener('click', async e => {
+    const riv = e.target.closest('[data-tmdb-rivedi]');
+    if (riv) { Store.toggleRewatch(riv.dataset.tmdbRivedi); Avviso.mostra('Rimesso Sul divano'); return disegna(); }
     const btn = e.target.closest('[data-tmdb-aggiungi]');
     if (!btn || btn.disabled) return;
     const id = Number(btn.dataset.tmdbAggiungi);
@@ -72,6 +83,7 @@ const CercaTmdb = (() => {
       const film = await window.Tmdb.film(id);
       if (!film?.tmdbId) throw new Error('scheda vuota');
       const aggiunto = Store.aggiungi(film, btn.dataset.lista);
+      if ('rivedi' in btn.dataset && !Store.byId(aggiunto)?.user.rewatch) Store.toggleRewatch(aggiunto);
       Avviso.mostra(`${F.esc(film.title)} aggiunto`, 'Annulla', () => Store.disfaAggiunta(aggiunto));
     } catch {
       btn.disabled = false; btn.textContent = 'Riprova';
