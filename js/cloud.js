@@ -185,7 +185,7 @@
     if (error) return blocca('Uscita non confermata. Riprova con la rete attiva.');
     location.replace(url);
   }
-  account.innerHTML = '<strong></strong><div class="acc-azioni"><button class="btn btn-ghost" data-sessione="modifica">Modifica profilo</button><button class="btn btn-ghost" data-sessione="backup">Esporta dati</button><button class="btn btn-ghost" data-sessione="codice">Cambia codice</button><button class="btn btn-ghost" data-sessione="esci">Esci</button></div>';
+  account.innerHTML = '<details class="acc-box"><summary><strong></strong><span>Account</span></summary><div class="acc-azioni"><button class="btn btn-ghost" data-sessione="modifica">Modifica profilo</button><button class="btn btn-ghost" data-sessione="backup">Esporta dati</button><button class="btn btn-ghost" data-sessione="codice">Cambia codice</button><button class="btn btn-ghost" data-sessione="esci">Esci</button></div></details>';
   document.querySelectorAll('[data-sessione]').forEach(btn => btn.onclick = () => {
     apri(false);
     if (btn.dataset.sessione === 'esci') return esci();

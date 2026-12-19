@@ -62,18 +62,12 @@ const PerTe = (() => {
       Consiglia.classifica(tutti, { lista: 'casa', quanti: 10 }).voci, 3, 'divano');
 
     const consigli = divano.length ? divano : esito.voci.slice(0, 3);
-    root.innerHTML = Prossimo.sezione(render) + `<h2>Stasera per te</h2><div class="scelte">${consigli.map(({film}) => {
-      const p = Consiglia.perche(film, tutti);
-      const motivo = p?.vibes?.length ? 'Ricorda ' + p.vibes.slice(0, 2).join(' e ')
-        : p?.gancio?.umore || film.director;
-      return `<button class="scelta" data-open="${F.esc(film.id)}">
-        ${film.poster ? `<img alt="" src="${F.esc(F.poster(film,'w342'))}">` : ''}
-        <span><small>${F.esc([film.genres[0], F.durata(film.runtime)].filter(Boolean).join(' · '))}</small>
-        <strong>${F.esc(film.title)}</strong>${F.esc(motivo || '')}</span>
-      </button>`;
-    }).join('')}</div>` + percorsi +
+    // Stasera per te è confluito in Il tuo prossimo film: i film già Sul divano
+    // stanno in testa, poi le novità. Il filtro li separa.
+    const libreria = [...consigli, ...Consiglia.classifica(tutti, { lista: 'casa', quanti: 10 }).voci]
+      .map(v => v.film).filter((m, i, a) => a.findIndex(x => x.id === m.id) === i);
+    root.innerHTML = Prossimo.sezione(render, libreria) + percorsi +
       [['I tuoi gusti', ritratto(esito.profilo, esito.visti) + affinita(tutti)],
-       ['Recuperi su misura', recuperi()],
        ['Da rivedere', daRivedere(tutti)], ['Attori e registi', Persone.sezione(tutti)],
        ['Fuori dai soliti generi', Ciechi.sezione(tutti)], ['Su cui riflettere', cipenserei(tutti)]
       ].filter(([,html]) => html).map(([nome,html]) =>
@@ -111,40 +105,6 @@ const PerTe = (() => {
       Non è un verdetto: se lo apri e ti smentisce, tanto meglio.</p>
     </section>`;
   }
-
-  /* ── recuperi dal mazzo dello swipe ─────────────────────
-     Film dal 1980 che non hai visto (o che hai scorso a sinistra)
-     e che somigliano a quelli a cui hai dato più stelle. */
-  function recuperi() {
-    if (!Swipe.pronto()) {
-      Swipe.carica().then(() => { if (Swipe.pronto() && document.getElementById('view-perte').classList.contains('is-active')) render(); });
-      return '';
-    }
-    const voci = Swipe.recuperi(6);
-    if (!voci.length) return '';
-    return `<section class="s-block"><div class="consigli">
-      ${voci.map(({ film: f, motivi }) => `<div class="cons">
-        <span class="cons-ph">${f.poster ? `<img src="${F.esc(F.poster(f, 'w185'))}" alt="" loading="lazy">` : ''}</span>
-        <span class="cons-body">
-          <b>${F.esc(f.title)}</b>
-          <span class="cons-meta">${F.esc([(f.release || '').slice(0, 4), f.director, f.genres?.[0]].filter(Boolean).join(' · '))}</span>
-          ${Swipe.critica(f)}
-          ${motivi[0] ? `<span class="cons-contra">${F.esc(motivi[0][0].toUpperCase() + motivi[0].slice(1))}</span>` : ''}
-          <button class="btn btn-ghost" data-recupero="${f.tmdbId}">+ Sul divano</button>
-        </span>
-      </div>`).join('')}
-    </div><p class="nota">Dal mazzo dello swipe: film che non hai segnato come visti, scelti sui tuoi voti.</p></section>`;
-  }
-
-  root.addEventListener('click', e => {
-    const btn = e.target.closest('[data-recupero]');
-    if (!btn) return;
-    const id = Number(btn.dataset.recupero);
-    const voce = Swipe.recuperi(50).find(v => v.film.tmdbId === id);
-    if (!voce || Store.haFilm(id)) return;
-    const aggiunto = Store.aggiungi(Swipe.perLibreria(voce.film), 'casa');
-    Avviso.mostra(`${F.esc(voce.film.title)} aggiunto al divano`, 'Annulla', () => Store.disfaAggiunta(aggiunto));
-  });
 
   /* ── i film che aspetti di rivedere ──────────────────── */
   function daRivedere(tutti) {
