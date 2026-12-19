@@ -2033,3 +2033,19 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
   .prossimo .st-card.is-aperta .st-loghi { left:4px; bottom:4px; }
   .prossimo .st-card.is-aperta .st-loghi .logo-servizio { width:22px; height:22px; }
 }
+
+/* ══ pulizia ═══════════════════════════════════════════════
+   L'account è una riga che si apre, non quattro pulsanti
+   sempre in vista; le note di servizio restano, ma piccole. */
+.acc-box > summary { display:flex; align-items:center; gap:10px; list-style:none; cursor:pointer;
+  padding:10px 14px; border-radius:14px; background:var(--panel); border:1px solid var(--line); }
+.acc-box > summary::-webkit-details-marker { display:none; }
+.acc-box > summary strong { flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.acc-box > summary span { font-size:13px; color:var(--ink-3); }
+.acc-box > summary span::after { content:' ›'; display:inline-block; transition:transform .2s; }
+.acc-box[open] > summary span::after { transform:rotate(90deg); }
+.acc-box .acc-azioni { margin-top:8px; flex-wrap:wrap; }
+.account { margin-bottom:18px; }
+#credito-offerte, .streaming > .nota:last-child { font-size:11.5px; color:var(--ink-3); }
+.px-filtri { margin:0 0 10px; }
+.px-altri { display:flex; width:100%; justify-content:center; margin-top:10px; }

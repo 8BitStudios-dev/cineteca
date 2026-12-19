@@ -355,7 +355,7 @@ function avviaCineteca() {
     const etichetta = { cinema: 'da vedere al cinema', casa: 'da vedere a casa', seen: 'già visti' };
     countEl.textContent = cercando
       ? `${films.length} ${films.length === 1 ? 'risultato' : 'risultati'} in tutta la libreria`
-      : `${films.length} film ${etichetta[filtro.status]} · ${tot} in libreria`;
+      : `${films.length} film ${etichetta[filtro.status]}`;
 
     // L'hero ha senso solo sulla lista del cinema, e non mentre cerchi.
     heroEl.hidden = cercando || filtro.status !== 'cinema';

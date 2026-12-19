@@ -99,14 +99,42 @@ const Prossimo = (() => {
     </article>`;
   }
 
-  let ultime = [];
-  function sezione(ridisegna) {
+  /* Un film che hai già Sul divano: niente da aggiungere, si apre la scheda. */
+  function cardLibreria(m) {
+    const anno = (m.release || '').slice(0, 4);
+    return `<article class="st-card">
+      <div class="st-poster">
+        ${m.poster ? `<img loading="lazy" src="${F.esc(F.poster(m, 'w342'))}" alt="" onerror="this.remove()">` : ''}
+      </div>
+      <small>Sul divano</small>
+      <h3>${F.esc(m.title)}${anno ? ` <span>${anno}</span>` : ''}</h3>
+      ${Swipe.critica(m)}
+      ${F.genereTrama(m)}
+      <div class="st-azioni">
+        <button class="btn btn-primary" data-open="${F.esc(m.id)}">Apri la scheda</button>
+        ${F.linkTrailer(m)}
+      </div>
+    </article>`;
+  }
+
+  /* Una sola sezione per decidere cosa guardare: i film che hai già
+     Sul divano (scelti fra i più vicini ai tuoi gusti) e le novità
+     fuori dalla libreria (sale, abbonamenti, recuperi). */
+  let ultime = [], filtro = '', ridisegnaSezione = null, tutte = false;
+  const PRIME = 8;   // le altre dietro «Mostra altri», per non fare una lista infinita
+  function sezione(ridisegna, libreria = []) {
+    ridisegnaSezione = ridisegna;
     if (!fonti) { carica(ridisegna); return '<section class="prossimo"><h2>Il tuo prossimo film</h2><p class="nota">Sto confrontando sale, streaming e recuperi con i tuoi voti…</p></section>'; }
     ultime = classifica();
-    if (!ultime.length) return '';
+    if (!ultime.length && !libreria.length) return '';
+    const schede = filtro === 'libreria' ? libreria.map(cardLibreria)
+      : filtro === 'novita' ? ultime.map(card)
+      : [...libreria.slice(0, 3).map(cardLibreria), ...ultime.map(card)];
+    const chip = (k, testo) => `<button data-px-filtro="${k}" aria-pressed="${filtro === k}">${testo}</button>`;
     return `<section class="prossimo"><h2>Il tuo prossimo film</h2>
-      <div class="st-fila" data-scorre>${ultime.map(card).join('')}</div>
-      <p class="nota">Sale, abbonamenti e recuperi in un’unica classifica, costruita sui tuoi voti.</p></section>`;
+      ${libreria.length && ultime.length ? `<div class="rubriche px-filtri">${chip('', 'Tutti')}${chip('libreria', 'Già sul divano')}${chip('novita', 'Novità')}</div>` : ''}
+      <div class="st-fila" data-scorre>${(tutte ? schede : schede.slice(0, PRIME)).join('') || '<p class="nota">Niente da proporre qui, per ora.</p>'}</div>
+      ${!tutte && schede.length > PRIME ? `<button class="btn btn-ghost px-altri" data-px-altri>Mostra altri ${schede.length - PRIME}</button>` : ''}</section>`;
   }
 
   // I dati cambiano durante la giornata: alla prossima apertura di Per te si ricaricano.
@@ -114,6 +142,9 @@ const Prossimo = (() => {
   document.addEventListener('visibilitychange', () => { if (document.hidden) dimentica(); });
 
   document.getElementById('perte')?.addEventListener('click', e => {
+    const f = e.target.closest('[data-px-filtro]');
+    if (f) { filtro = f.dataset.pxFiltro; tutte = false; ridisegnaSezione?.(); return; }
+    if (e.target.closest('[data-px-altri]')) { tutte = true; ridisegnaSezione?.(); return; }
     const btn = e.target.closest('[data-px-aggiungi], [data-px-salta]');
     if (!btn) return;
     const id = Number(btn.dataset.pxAggiungi || btn.dataset.pxSalta);
