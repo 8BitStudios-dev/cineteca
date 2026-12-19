@@ -1944,3 +1944,67 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
   /* Il prossimo film in uscita: meno alto. */
   .hero { min-height:250px; }
 }
+
+/* ══ iPhone come un'app nativa ════════════════════════════
+   Barra in basso da bordo a bordo con icone e etichette
+   piccole, intestazione traslucida, titoli e filtri più
+   compatti, schede streaming senza trama. ══ */
+@media (max-width:700px) {
+  #tabs {
+    bottom:0; width:100%; margin:0; gap:0; border-radius:0;
+    padding:5px max(4px, env(safe-area-inset-left)) calc(2px + env(safe-area-inset-bottom)) max(4px, env(safe-area-inset-right));
+    background:color-mix(in srgb, var(--bg) 84%, transparent);
+    backdrop-filter:blur(24px) saturate(180%); -webkit-backdrop-filter:blur(24px) saturate(180%);
+    border-top:.5px solid var(--line-2); box-shadow:none;
+  }
+  .tab, .tab.is-active {
+    padding:3px 0 2px; gap:2px; border-radius:0; font-size:10.5px; font-weight:600; letter-spacing:.01em;
+    background:none; box-shadow:none; color:var(--ink-3);
+  }
+  .tab.is-active { color:var(--accent); }
+  .tab svg { font-size:25px; }
+  main { padding-bottom:calc(72px + env(safe-area-inset-bottom)) !important; }
+
+  .topbar {
+    background:color-mix(in srgb, var(--bg) 80%, transparent);
+    border-bottom:.5px solid var(--line);
+    padding-block:calc(4px + env(safe-area-inset-top)) 7px;
+  }
+  .brand-mark { width:30px; height:30px; }
+  .search { height:36px; border-radius:11px; border:0; background:var(--panel-2); padding:0 10px; gap:7px; }
+  .search input { font-size:16px; }
+  .tema, .topbar .stats-link { background:none; border:0; box-shadow:none; }
+  .tema button, .topbar .stats-link { width:36px; height:36px; }
+
+  #lista-titolo, #perte>h2, #view-stats>h2 { font-size:28px; letter-spacing:-.03em; }
+  .ras-masthead-nome { font-size:30px; }
+  .controls { gap:10px; margin-bottom:10px; }
+  .select { height:34px; }
+  .select select { font-size:14px; }
+  .chips-big .chip, .chip { padding:7px 12px; font-size:13.5px; }
+  .resultbar { font-size:11px; letter-spacing:.04em; margin-bottom:10px; }
+  #percorsi b { font-size:14px; }
+  #percorsi span { font-size:12px; }
+  .btn { padding:9px 16px; font-size:14px; }
+
+  .st-fila { grid-auto-columns:minmax(138px, 40vw); gap:12px; }
+  .st-card .st-trama { display:none; }
+  .st-card h3 { font-size:14px; }
+  .st-card .st-azioni .btn { padding:7px 0; min-height:34px; }
+
+  .ras-apertura-link { min-height:300px; }
+  .ras-apertura-titolo { font-size:21px; }
+}
+@media (max-width:700px) {
+  .tab { border:0; outline-offset:-3px; }
+  .tab:focus:not(:focus-visible) { outline:0; }
+  .linea-tempo button { flex:1 0 140px; min-height:58px; padding:8px 10px 8px 50px; border-radius:14px; }
+  .linea-tempo button:first-child { flex:0 0 72px; padding-left:14px; }
+  .linea-tempo img { left:8px; width:32px; height:46px; border-radius:5px; }
+  #percorsi.linea-tempo { gap:7px; padding:2px 0 10px; }
+  .rubriche { margin:8px 0 6px; gap:6px; }
+  .rubriche button, .sfoglia button { min-height:36px; padding:6px 14px; font-size:13.5px; }
+  .streaming h2 { font-size:22px; letter-spacing:-.02em; }
+  .voti-critica { gap:4px; }
+  .voto-critica { font-size:11px; padding:2px 7px; }
+}

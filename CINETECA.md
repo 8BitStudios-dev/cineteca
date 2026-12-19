@@ -34,13 +34,17 @@ Le aggiunte personali avvengono solo nell’app. Per ampliare il catalogo pubbli
 
 Per modifiche al codice usa un ramo dedicato e una PR. Esegui `node --test` e `python3 -m unittest discover -s test`. Per gli asset della PWA aggiorna `index.html` e `sw.js` tramite `node tools/versione.mjs`. Le sole risposte editoriali non richiedono un aggiornamento manuale della versione.
 
+## Riquadro Novità
+
+Il riquadro rosso «Novità» (cosa è cambiato dall'ultima apertura, comprese le segnalazioni di prevendita) è stato tolto su richiesta.
+
 ## Logo e colori
 
 L'icona (assets/icon-*.png, assets/logo-mark.png per l'intestazione) è una cinepresa che proietta un fascio di luce. I colori dell'app vengono dal logo: blu notte #091023 per lo sfondo, ciano #01E3FC come accento, magenta #DA42EF come secondo accento, giallo #FED035 per stelle e avvisi, arancio #FE713B per le urgenze. Il tema chiaro usa le stesse tinte scurite per restare leggibile. L'icona maskable per Android non è stata rifatta.
 
 ## iPhone
 
-Sotto i 700px la barra in alto sta su una riga sola: logo, ricerca, tema e statistiche con le sole icone. Le finestre a tutto schermo (L'hai visto?, Serata con Pia) e la scheda del film rispettano la Dynamic Island e la barra home con `env(safe-area-inset-*)`. In Sul divano i due inviti stanno affiancati e senza descrizione quando sono visibili entrambi. Per controllare i tagli in Chromium bisogna simulare i margini di sicurezza, che lì valgono zero.
+Sotto i 700px l'app prende lo stile di un'app iOS: barra delle sezioni da bordo a bordo con icone e etichette piccole (la sezione attiva è in ciano), intestazione traslucida, titoli, filtri e voti più compatti, schede streaming senza trama. La barra in alto sta su una riga sola: logo, ricerca, tema e statistiche con le sole icone. Le finestre a tutto schermo (L'hai visto?, Serata con Pia) e la scheda del film rispettano la Dynamic Island e la barra home con `env(safe-area-inset-*)`. In Sul divano i due inviti stanno affiancati e senza descrizione quando sono visibili entrambi. Per controllare i tagli in Chromium bisogna simulare i margini di sicurezza, che lì valgono zero.
 
 ## Accesso
 
