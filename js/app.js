@@ -161,7 +161,7 @@ function avviaCineteca() {
         </span>` : ''}
       </button>
       <div class="card-meta">
-        ${m.avvisoSale?.tipo === 'ultima' ? '<span class="badge badge-hot">⌛ Ultima occasione?</span><p>Resta in una sola delle tue sale.</p>' : ''}
+        ${m.avvisoSale?.tipo === 'ultima' ? '<p class="card-ultima">⌛ Ultima occasione</p>' : ''}
         <h3>${F.esc(m.title)}</h3>
         <p>${F.esc(F.dataBreve(m.releaseDate))}${
           m.releaseFonte === 'US' || m.releaseFonte === 'globale'
@@ -339,6 +339,8 @@ function avviaCineteca() {
     Swipe.invito(!cercando && filtro.status === 'casa');
     Coppia.invito(!cercando && filtro.status === 'casa');
     $('#lista-titolo').textContent = cercando ? 'Risultati' : { cinema: 'Al cinema', scopri: 'Scopri', casa: 'Sul divano' }[filtro.status];
+    // In Scopri il primo titolo è già «Nuovi in streaming»: il nome della scheda sta nella barra in basso.
+    $('#lista-titolo').hidden = !cercando && filtro.status === 'scopri';
     $('#view-library').dataset.lista = cercando ? 'ricerca' : filtro.status;
     grid.hidden = scopri;
     emptyEl.hidden = scopri || films.length > 0 || cercando;

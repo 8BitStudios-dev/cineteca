@@ -44,7 +44,7 @@ L'icona (assets/icon-*.png, assets/logo-mark.png per l'intestazione) è una cine
 
 ## iPhone
 
-Sotto i 700px l'app prende lo stile di un'app iOS: barra delle sezioni da bordo a bordo con icone e etichette piccole (la sezione attiva è in ciano), intestazione traslucida, titoli, filtri e voti più compatti, schede streaming senza trama. La barra in alto sta su una riga sola: logo, ricerca, tema e statistiche con le sole icone. Le finestre a tutto schermo (L'hai visto?, Serata con Pia) e la scheda del film rispettano la Dynamic Island e la barra home con `env(safe-area-inset-*)`. In Sul divano i due inviti stanno affiancati e senza descrizione quando sono visibili entrambi. Per controllare i tagli in Chromium bisogna simulare i margini di sicurezza, che lì valgono zero.
+Sotto i 700px l'app prende lo stile di un'app iOS: barra delle sezioni da bordo a bordo con icone e etichette piccole (la sezione attiva è in ciano), intestazione traslucida, titoli, filtri e voti più compatti, schede streaming senza trama. Il prossimo film in uscita è una striscia compatta, le atmosfere di Per te sono tessere due per due e in Scopri il primo titolo è «Nuovi in streaming». La barra in alto sta su una riga sola: logo, ricerca, tema e statistiche con le sole icone. Le finestre a tutto schermo (L'hai visto?, Serata con Pia) e la scheda del film rispettano la Dynamic Island e la barra home con `env(safe-area-inset-*)`. In Sul divano i due inviti stanno affiancati e senza descrizione quando sono visibili entrambi. Per controllare i tagli in Chromium bisogna simulare i margini di sicurezza, che lì valgono zero.
 
 ## Accesso
 
