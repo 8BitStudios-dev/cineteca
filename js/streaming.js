@@ -51,7 +51,7 @@ const Streaming = (() => {
 
   function card({ f, miei }) {
     const quando = f.stimato ? '' : 'Arrivato ' + F.dataBreve(new Date(arrivo(f) + 'T12:00:00'));
-    const trama = F.tramaBreve(f.plot || f.trama, 140);
+    const trama = String(f.plot || f.trama || '').replace(/\s+/g, ' ').trim();
     const servizi = (miei.length ? miei : f.servizi).slice(0, 3);
     return `<article class="st-card">
       <div class="st-poster">
