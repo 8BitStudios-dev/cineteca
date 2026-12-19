@@ -2126,3 +2126,5 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
 .sw-rivedi { display:flex; justify-content:center; margin-top:2px; }
 .card-meta .btn-divano { float:right; height:30px; min-width:42px; padding:0 8px; margin:0 0 4px 6px; }
 .card-meta .btn-divano svg { width:17px; height:17px; }
+.btn-divano.con-testo { gap:4px; padding:0 14px 0 10px; font-size:13px; font-weight:650; }
+.btn-divano.con-testo span { margin-left:4px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:22ch; }

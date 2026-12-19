@@ -91,7 +91,8 @@ const Prossimo = (() => {
       ${Swipe.critica(f)}
       ${F.genereTrama(f)}
       <div class="st-azioni">
-        <button class="btn btn-primary" data-px-aggiungi="${f.tmdbId}" data-lista="${lista}">+ ${lista === 'cinema' ? 'Al cinema' : 'Divano'}</button>
+        ${lista === 'cinema' ? `<button class="btn btn-primary" data-px-aggiungi="${f.tmdbId}" data-lista="cinema">+ Al cinema</button>`
+          : F.bottoneDivano(`data-px-aggiungi="${f.tmdbId}" data-lista="casa"`)}
         <button class="btn btn-ghost" data-px-aggiungi="${f.tmdbId}" data-lista="visto" aria-label="Già visto">✓</button>
         ${F.linkTrailer(f)}
         <button class="btn btn-ghost" data-px-salta="${f.tmdbId}" aria-label="Non mi interessa">✕</button>

@@ -99,7 +99,8 @@ const Uscite = (() => {
         <a target="_blank" rel="noopener" href="https://www.themoviedb.org/movie/${Number(m.tmdbId)}">TMDB</a>
         ${m.fonteIt ? ` · <a target="_blank" rel="noopener" href="${F.esc(m.fonteIt)}">Data confermata da MYmovies</a>` : ''}</details>
         </div>
-        <div class="uscita-azioni"><button class="btn btn-primary" data-aggiungi="${m.tmdbId}" data-lista="${lista}">+ ${lista === 'cinema' ? 'Al cinema' : 'Sul divano'}</button>
+        <div class="uscita-azioni">${lista === 'cinema' ? `<button class="btn btn-primary" data-aggiungi="${m.tmdbId}" data-lista="cinema">+ Al cinema</button>`
+          : F.bottoneDivano(`data-aggiungi="${m.tmdbId}" data-lista="casa"`)}
         <a class="btn btn-ghost" target="_blank" rel="noopener" href="${F.esc(F.trailerUrl(m))}"><span aria-hidden="true"></span> Trailer</a>
         ${ricerca ? `<button class="btn btn-ghost" data-aggiungi="${m.tmdbId}" data-lista="visto">✓ Visto</button>` : ''}
         <button class="uscita-salta" data-salta="${m.tmdbId}">Non mi interessa</button></div></article>`;

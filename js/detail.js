@@ -169,11 +169,13 @@ const Detail = (() => {
         <svg viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
         ${u.seen ? 'Visto' : 'Segna come visto'}
       </button>
-      ${puoSpostare ? `<button class="btn btn-ghost" data-act="sposta">
+      ${puoSpostare && !(m.listaScelta === 'cinema' && !aCasa) ? `<button class="btn btn-ghost" data-act="sposta">
         <span class="btn-emoji">${m.listaScelta === 'cinema' ? '🛋️' : '🎟️'}</span>
-        ${m.listaScelta === 'cinema' ? (aCasa ? 'Tienilo in Da vedere' : 'Da vedere a casa') : 'Rimettilo al cinema'}
+        ${m.listaScelta === 'cinema' ? 'Tienilo in Da vedere' : 'Rimettilo al cinema'}
       </button>` : ''}
-      ${F.bottoneDivano('data-act="rewatch"', u.rewatch)}
+      ${u.seen ? F.bottoneDivano('data-act="rewatch"', u.rewatch)
+        : aCasa ? F.bottoneDivano('disabled', true)
+        : puoSpostare ? F.bottoneDivano('data-act="sposta"') : ''}
     </div>`;
   }
 

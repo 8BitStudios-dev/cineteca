@@ -39,7 +39,8 @@ const CercaTmdb = (() => {
           ${r.originalTitle && r.originalTitle !== r.title ? `<p class="tmdb-originale">${F.esc(r.originalTitle)}</p>` : ''}
           ${r.plot ? `<p>${F.esc(F.tramaBreve(r.plot, 220))}</p>` : ''}
           <div class="tmdb-azioni">${presente ? rivedibile(r.tmdbId) : `
-            <button class="btn btn-primary" data-tmdb-aggiungi="${r.tmdbId}" data-lista="${futuro ? 'cinema' : 'casa'}">+ ${futuro ? 'Al cinema' : 'Sul divano'}</button>
+            ${futuro ? `<button class="btn btn-primary" data-tmdb-aggiungi="${r.tmdbId}" data-lista="cinema">+ Al cinema</button>`
+              : F.bottoneDivano(`data-tmdb-aggiungi="${r.tmdbId}" data-lista="casa"`)}
             <button class="btn btn-ghost" data-tmdb-aggiungi="${r.tmdbId}" data-lista="visto">✓ Visto</button>
             ${futuro ? '' : `${F.bottoneDivano(`data-tmdb-aggiungi="${r.tmdbId}" data-lista="visto" data-rivedi`)}`}`}
             <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.themoviedb.org/movie/${Number(r.tmdbId)}">TMDB</a>

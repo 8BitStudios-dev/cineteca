@@ -63,7 +63,7 @@ const Streaming = (() => {
       ${Swipe.critica(f)}
       ${trama ? `<p class="st-trama">${F.esc(trama)}</p>` : F.genereTrama(f)}
       <div class="st-azioni">
-        <button class="btn btn-primary" data-st-aggiungi="${f.tmdbId}" data-lista="casa">+ Divano</button>
+        ${F.bottoneDivano(`data-st-aggiungi="${f.tmdbId}" data-lista="casa"`)}
         <button class="btn btn-ghost" data-st-aggiungi="${f.tmdbId}" data-lista="visto" aria-label="Già visto">✓</button>
         ${F.linkTrailer(f)}
         <button class="btn btn-ghost" data-st-salta="${f.tmdbId}" aria-label="Non mi interessa">✕</button>

@@ -195,9 +195,9 @@ const F = (() => {
   /* Il pulsante unico per rimettere un film Sul divano: verde, un più e un divano.
      `attrs` porta i data-* di chi lo usa; `attivo` lo mostra già premuto. */
   const SOFA = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3"/><path d="M3 13a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v5H3z"/><path d="M5 18v2M19 18v2"/></svg>';
-  function bottoneDivano(attrs, attivo = false) {
+  function bottoneDivano(attrs, attivo = false, testo = '') {
     const etichetta = attivo ? 'Già Sul divano' : 'Mettilo Sul divano';
-    return `<button type="button" class="btn-divano${attivo ? ' is-attivo' : ''}" ${attrs} aria-label="${etichetta}" title="${etichetta}" aria-pressed="${attivo}"><b>${attivo ? '✓' : '+'}</b>${SOFA}</button>`;
+    return `<button type="button" class="btn-divano${attivo ? ' is-attivo' : ''}${testo ? ' con-testo' : ''}" ${attrs} aria-label="${etichetta}${testo ? ': ' + testo : ''}" title="${etichetta}" aria-pressed="${attivo}"><b>${attivo ? '✓' : '+'}</b>${SOFA}${testo ? `<span>${testo}</span>` : ''}</button>`;
   }
 
   return { bottoneDivano, linkSale, STELLE, stelleTesto, stelleGradimento, stellePercento, distanza, MESI, dataLunga, dataBreve, meseAnno, giorniA, attesa, countdown,
