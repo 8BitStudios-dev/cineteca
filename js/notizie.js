@@ -164,7 +164,9 @@ const Notizie = (() => {
       const film = filmDi(id);
       if (!film) continue;
       const cinema = Store.inProgrammazione(film) || film.release > Programmazione.oggi();
-      bottoni.push(`<button class="ras-tag ras-tag-agg" data-aggiungi="${film.tmdbId}" data-lista="${cinema ? 'cinema' : 'casa'}">+ ${cinema ? 'Al cinema' : 'Sul divano'} · ${F.esc(film.title)}</button>`);
+      bottoni.push(cinema
+        ? `<button class="ras-tag ras-tag-agg" data-aggiungi="${film.tmdbId}" data-lista="cinema">+ Al cinema · ${F.esc(film.title)}</button>`
+        : F.bottoneDivano(`data-aggiungi="${film.tmdbId}" data-lista="casa"`, false, F.esc(film.title)));
     }
     return bottoni.length ? `<div class="ras-tags">${bottoni.join('')}</div>` : '';
   }
