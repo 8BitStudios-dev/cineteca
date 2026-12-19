@@ -1988,7 +1988,7 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
   .btn { padding:9px 16px; font-size:14px; }
 
   .st-fila { grid-auto-columns:minmax(138px, 40vw); gap:12px; }
-  .st-card .st-trama { display:none; }
+  .st-card .st-trama { font-size:13px; -webkit-line-clamp:4; }
   .st-card h3 { font-size:14px; }
   .st-card .st-azioni .btn { padding:7px 0; min-height:34px; }
 
