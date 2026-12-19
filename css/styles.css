@@ -1953,3 +1953,41 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
   .grid:not(.is-list) .marchi .logo-servizio,
   .grid:not(.is-list) .marchi b { width:22px; height:22px; }
 }
+
+/* ── iPhone: niente sotto la Dynamic Island o la barra Home ─────────── */
+@media (max-width:520px) {
+  dialog.swipe, dialog.coppia { padding-top:calc(14px + env(safe-area-inset-top)); }
+}
+@media (max-width:760px) {
+  .sheet-panel { max-height:calc(100dvh - env(safe-area-inset-top) - 6px); padding-bottom:env(safe-area-inset-bottom); }
+}
+
+/* ── Telefono: barra in alto su una sola riga ─────────────────────────
+   Logo con la spia di sincronizzazione, ricerca, un solo tasto per il
+   tema (mostra quello a cui passare) e le statistiche. */
+@media (max-width:700px) {
+  .topbar { flex-wrap:nowrap; gap:8px; padding-block:calc(6px + env(safe-area-inset-top)) 8px; }
+  .brand { position:relative; flex:none; }
+  .brand-text { display:none; }
+  .brand-info { position:absolute; right:-3px; bottom:2px; }
+  .brand-stato { font-size:0; gap:0; }
+  .search { order:0; flex:1 1 auto; flex-basis:auto; min-width:0; }
+  .search kbd { display:none; }
+  .tema { margin-left:0; flex:none; background:var(--panel-2); }
+  .tema [aria-pressed=true] { display:none; }
+  .tema button { width:44px; padding:0; }
+  .tema button span { display:none; }
+  .topbar .stats-link { flex:none; width:44px; padding:0; }
+  .topbar .stats-link span { display:none; }
+  .topbar .stats-link svg { display:block; }
+
+  /* Gli inviti di Sul divano affiancati, senza la descrizione. */
+  .inviti:has(#swipe-invito:not([hidden])):has(#coppia-invito:not([hidden])) { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:10px 0 4px; }
+  .inviti:has(#coppia-invito:not([hidden])):has(#swipe-invito:not([hidden])) .swipe-invito { flex-direction:column; align-items:stretch; gap:10px; padding:12px 14px; margin:0; }
+  .inviti:has(#coppia-invito:not([hidden])):has(#swipe-invito:not([hidden])) .swipe-invito span { display:none; }
+  .inviti:has(#coppia-invito:not([hidden])):has(#swipe-invito:not([hidden])) .swipe-invito strong { font-size:15px; margin:0; }
+  .inviti:has(#coppia-invito:not([hidden])):has(#swipe-invito:not([hidden])) .swipe-invito .btn { width:100%; min-height:40px; padding-block:8px; }
+
+  /* Il prossimo film in uscita: meno alto. */
+  .hero { min-height:250px; }
+}
