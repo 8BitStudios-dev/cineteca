@@ -49,3 +49,7 @@ Sotto i 700px l'app prende lo stile di un'app iOS: barra delle sezioni da bordo 
 ## Accesso
 
 Niente email: l'account Supabase è unico e usa l'indirizzo fittizio `accesso@cineteca.invalid` (in `js/cloud-config.js`), con il codice come password. La sessione resta salvata sul dispositivo, quindi il codice si inserisce una sola volta. Il codice si cambia dall'app (menu account → Cambia codice). L'indirizzo email precedente è conservato solo nella tabella privata `cineteca_privato.email_precedente`, non leggibile dal client, per poter tornare indietro.
+
+### Sul divano e Notizie su iPhone
+
+Su schermo stretto le pillole dell'offerta sono più basse, le card dei generi (Tutti, Brividi, ...) alte 64px. In Notizie i titoli delle liste sono più piccoli, i sottotitoli di sezione sono nascosti, i pulsanti "+ Sul divano" restano solo nell'apertura e l'intestazione di "Se ne parla" è più corta.
