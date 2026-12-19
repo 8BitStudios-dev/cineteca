@@ -26,3 +26,9 @@ test('temi nuovi del questionario', () => {
   assert.deepEqual(temi([{ name: 'investigative journalism' }, { name: 'espionage' }]), ['giornalismo', 'spionaggio']);
   assert.deepEqual(temi([{ name: 'high school' }, { name: 'romantic comedy' }]), ['teen', 'sdolcinato']);
 });
+
+test('intercala mette un italiano ogni N film e salta i doppioni', async () => {
+  const { intercala } = await import('../tools/classici.mjs');
+  assert.deepEqual(intercala([1, 2, 3, 4], [9, 2, 8, 7], 2), [1, 2, 9, 3, 4, 8, 7]);
+  assert.deepEqual(intercala([], [5], 3), [5]);
+});

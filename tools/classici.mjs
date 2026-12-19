@@ -25,6 +25,10 @@ const FILE = join(ROOT, 'data', 'classici.json');
 const API = 'https://api.themoviedb.org/3';
 
 export const PAGINE = Number(process.env.CLASSICI_PAGINE || 100);   // 20 film a pagina
+// Il mazzo per voti globali è quasi tutto americano: una seconda pesca
+// prende i film di produzione italiana e li intercala, uno ogni OGNI_IT.
+const PAGINE_IT = Number(process.env.CLASSICI_PAGINE_IT || 15);
+const OGNI_IT = 6;
 const OMDB_MAX = Number(process.env.OMDB_MAX || 650);
 const RINNOVO_GIORNI = 90;          // i voti dei vecchi film cambiano poco
 
@@ -39,6 +43,18 @@ const PAESI = {
   'Czech Republic': 'Repubblica Ceca', 'Czechia': 'Repubblica Ceca', 'Russia': 'Russia',
   'Israel': 'Israele', 'Iran': 'Iran', 'South Africa': 'Sudafrica', 'Taiwan': 'Taiwan'
 };
+
+// Inserisce gli extra nella lista principale, uno ogni `ogni` voci; i doppioni si saltano.
+export function intercala(principali, extra, ogni) {
+  const visti = new Set(principali);
+  const coda = extra.filter(id => !visti.has(id));
+  const out = [];
+  principali.forEach((id, i) => {
+    out.push(id);
+    if ((i + 1) % ogni === 0 && coda.length) out.push(coda.shift());
+  });
+  return [...out, ...coda];
+}
 
 async function tmdb(path, params = {}) {
   const url = new URL(API + path);
@@ -155,7 +171,17 @@ async function main() {
     for (const r of results) if (r.poster_path && !ordine.includes(r.id)) ordine.push(r.id);
     if (pagina >= total_pages) break;
   }
-  console.log(`${ordine.length} film nel mazzo`);
+  const italiani = [];
+  for (let pagina = 1; pagina <= PAGINE_IT; pagina++) {
+    const { results = [], total_pages = 0 } = await tmdb('/discover/movie', {
+      sort_by: 'vote_count.desc', 'primary_release_date.gte': '1980-01-01', with_origin_country: 'IT',
+      'vote_count.gte': '40', include_adult: 'false', include_video: 'false', page: String(pagina)
+    });
+    for (const r of results) if (r.poster_path && !italiani.includes(r.id)) italiani.push(r.id);
+    if (pagina >= total_pages) break;
+  }
+  ordine.splice(0, ordine.length, ...intercala(ordine, italiani, OGNI_IT));
+  console.log(`${ordine.length} film nel mazzo, ${italiani.length} pescati fra gli italiani`);
 
   // 2. Le schede: solo per i film nuovi, gli altri si riusano.
   const film = [];
