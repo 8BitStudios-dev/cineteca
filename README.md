@@ -2,7 +2,7 @@
 
 Versione personale basata su [Cineteca di mike3am-dev](https://github.com/mike3am-dev/cineteca), usata con il permesso dell'autore. Le differenze principali sono le sale seguite (zona De Angeli, Milano) e un progetto Supabase dedicato.
 
-PWA statica in JavaScript con profili privati su invito. Il sito, il codice e il catalogo comune sono pubblici. La schermata iniziale richiede un link personale via email, da aprire nello stesso browser. Supabase verifica l’identità e l’ammissione prima di caricare la libreria.
+PWA statica in JavaScript con profili privati su invito. Il sito, il codice e il catalogo comune sono pubblici. La schermata iniziale chiede solo un codice di accesso personale, una volta per dispositivo; si cambia dal menu dell'account con «Cambia codice». Supabase verifica l’identità e l’ammissione prima di caricare la libreria.
 
 ## Accesso e dati
 
