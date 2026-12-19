@@ -2076,3 +2076,28 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
   .atmosfera span { font-size:12px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
 }
 .card-meta .card-ultima { font-family:var(--ff); letter-spacing:0; margin:0 0 4px; font-size:12px; font-weight:650; line-height:1.35; color:var(--orange); }
+
+/* ══ pulizia, terzo giro (telefono) ══════════════════════
+   Sul divano: l'offerta è una pillola bassa sotto la scheda.
+   Notizie: titoli più piccoli, niente sottotitoli di sezione,
+   i pulsanti «+ Sul divano / + Al cinema» restano solo
+   nell'apertura e nelle schede dei film. */
+@media (max-width:700px) {
+  .grid:not(.is-list) .card-meta:has(.offerta) p { margin-bottom:6px; }
+  .offerta { min-height:0; padding:5px 6px 5px 9px; border-radius:10px; gap:6px; }
+  .offerta strong { font-size:11.5px; }
+  .offerta .logo-servizio { width:20px; height:20px; }
+
+  .ras-testa-sotto { display:none; }
+  .ras-sezione { margin-bottom:26px; }
+  .ras-scheda b { font-size:15px; line-height:1.3; }
+  .ras-riga-link b { font-size:15px; }
+  :is(.ras-scheda, .ras-riga, .ras-tema-voci) .ras-tags { display:none; }
+  .ras-tema-testa { min-height:84px; padding:12px; }
+  .ras-apertura .ras-tags { flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; }
+  .ras-tag { font-size:12px; padding:5px 10px; }
+}
+@media (max-width:700px) {
+  .generi button { height:64px; padding:10px 12px; font-size:14px; }
+  .generi button:first-child { width:72px; }
+}
