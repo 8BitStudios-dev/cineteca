@@ -349,5 +349,6 @@ const Store = (() => {
            inProgrammazione: m => ['in-sala','in-verifica'].includes(Programmazione.stato(m, spettacoli)), init, refresh, all, tutti, byId, userState, aggiungi, disfaAggiunta, haFilm, idDiTmdb,
            scarta, riammetti, scartato, quantiScartati, segnaSwipe, annullaSwipe, esitoSwipe, quantiSwipe,
            toggleSeen, toggleFav, toggleRewatch, togglePronto, rimuovi, ripristina, spostaIn, setRating, setNote, subscribe,
-           stato, fondi, quantiToccati };
+           stato, fondi, quantiToccati,
+           permanenza: m => Programmazione.permanenza(m, storicoSale, Programmazione.oggi()) };
 })();

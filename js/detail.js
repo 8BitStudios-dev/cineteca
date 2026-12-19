@@ -97,6 +97,7 @@ const Detail = (() => {
 
       <div class="d-body">
         ${comandi(m)}
+        ${inSala(m)}
 
         <section class="d-section d-voto">
           <h4>Il mio voto</h4>
@@ -157,6 +158,60 @@ const Detail = (() => {
 
      Il popcorn dice "ce l'ho, si guarda stasera": su un film ancora
      in sala non vuol dire niente, quindi lì non compare. */
+  /* ── fino a quando è in sala, e un promemoria ───────── */
+  function inSala(m) {
+    if (m.statoCinema !== 'in-sala' && m.statoCinema !== 'in-verifica') return '';
+    const p = Store.permanenza(m);
+    const fine = p ? new Date(p.finoAl + 'T12:00:00') : null;
+    const fineTesto = fine ? fine.toLocaleDateString('it-IT', { weekday: 'long', day: 'numeric', month: 'long' }) : '';
+    const domani = new Date(Date.now() + 86400000).toISOString().slice(0, 10);
+    const predefinita = p && p.finoAl < domani ? p.finoAl : domani;
+    const righe = p ? [
+      `In sala ${p.almeno ? 'da almeno' : 'da'} ${p.giorni} ${p.giorni === 1 ? 'giorno' : 'giorni'}, oggi in ${p.sale || 'nessuna delle'} ${p.sale === 1 ? 'sala' : 'sale'} fra le tue${p.picco > p.sale ? ` (erano ${p.picco})` : ''}.`,
+      `La settimana di programmazione dei cinema finisce <b>${F.esc(fineTesto)}</b>: fino ad allora è quasi certo che resti.`,
+      p.stima === 'ultima' ? '⌛ È rimasto in una sola sala: dopo mercoledì potrebbe sparire.'
+        : p.stima === 'calo' ? 'Le sale stanno calando: meglio non aspettare oltre la prossima settimana.'
+        : 'Le sale tengono: probabilmente resta anche la settimana prossima.'
+    ] : ['Orari pubblicati solo per oggi: nessun cinema annuncia quando smette di proiettarlo.'];
+    return `<section class="d-insala">
+      <h3>Fino a quando è in sala</h3>
+      ${righe.map(r => `<p>${r}</p>`).join('')}
+      <form class="d-promemoria" data-promemoria>
+        <input type="date" name="giorno" value="${predefinita}" min="${Programmazione.oggi()}" aria-label="Giorno">
+        <input type="time" name="ora" value="20:30" aria-label="Ora">
+        <button class="btn btn-primary" type="submit">🔔 Promemoria</button>
+      </form>
+      <p class="nota">Crea un evento nel Calendario dell'iPhone con un avviso il giorno prima e tre ore prima.</p>
+    </section>`;
+  }
+
+  function promemoria(m, giorno, ora) {
+    const due = n => String(n).padStart(2, '0');
+    const [a, me, g] = giorno.split('-').map(Number), [h, mi] = ora.split(':').map(Number);
+    const inizio = new Date(a, me - 1, g, h, mi);
+    const fine = new Date(inizio.getTime() + ((m.runtime || 120) + 20) * 60000);
+    const locale = d => `${d.getFullYear()}${due(d.getMonth() + 1)}${due(d.getDate())}T${due(d.getHours())}${due(d.getMinutes())}00`;
+    const testo = s => String(s).replace(/[\\;,]/g, x => '\\' + x).replace(/\n/g, '\\n');
+    const sale = (m.doveSala || []).map(s => s.nome).join(', ');
+    const link = m.doveSala?.[0]?.url || '';
+    const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Cineteca//IT', 'CALSCALE:GREGORIAN', 'BEGIN:VEVENT',
+      `UID:${m.id}-${giorno}@cineteca`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').slice(0, 15)}Z`,
+      `DTSTART:${locale(inizio)}`, `DTEND:${locale(fine)}`,
+      `SUMMARY:${testo('🎬 ' + m.title + ' al cinema')}`,
+      `DESCRIPTION:${testo((sale ? 'Dove: ' + sale + '\n' : '') + 'Controlla gli orari prima di uscire.')}`,
+      ...(link ? [`URL:${link}`] : []),
+      'BEGIN:VALARM', 'ACTION:DISPLAY', 'TRIGGER:-P1D', `DESCRIPTION:${testo('Domani: ' + m.title)}`, 'END:VALARM',
+      'BEGIN:VALARM', 'ACTION:DISPLAY', 'TRIGGER:-PT3H', `DESCRIPTION:${testo('Stasera: ' + m.title)}`, 'END:VALARM',
+      'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+    const nome = m.title.replace(/[^\p{L}\p{N}]+/gu, '-').slice(0, 40) + '.ics';
+    const a2 = document.createElement('a');
+    a2.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar;charset=utf-8' }));
+    a2.download = nome;
+    document.body.append(a2); a2.click(); a2.remove();
+    setTimeout(() => URL.revokeObjectURL(a2.href), 30000);
+    return ics;
+  }
+
   function comandi(m) {
     const u = m.user;
     const aCasa = m.lista === 'casa';
@@ -377,6 +432,7 @@ const Detail = (() => {
   }
 
   /* ── interazioni ─────────────────────────────────────── */
+  sheet.addEventListener('submit', e => e.preventDefault());
   sheet.addEventListener('click', e => {
     if (e.target.closest('[data-close]')) return close();
 
@@ -389,6 +445,13 @@ const Detail = (() => {
     const star = e.target.closest('[data-star]');
     if (star) { Store.setRating(currentId, Number(star.dataset.star)); return render(); }
 
+    const form = e.target.closest('[data-promemoria]');
+    if (form && e.target.closest('button[type=submit]')) {
+      e.preventDefault();
+      const m = Store.byId(currentId);
+      if (m) promemoria(m, form.giorno.value, form.ora.value);
+      return;
+    }
     const btn = e.target.closest('[data-act]');
     if (!btn) return;
     // "Visto" cambia mezza scheda (il consiglio lascia il posto al voto),
@@ -413,5 +476,5 @@ const Detail = (() => {
     }
   });
 
-  return { open, close, isOpen };
+  return { open, close, isOpen, promemoria };
 })();
