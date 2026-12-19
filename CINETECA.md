@@ -37,3 +37,7 @@ Per modifiche al codice usa un ramo dedicato e una PR. Esegui `node --test` e `p
 ## Logo e colori
 
 L'icona (assets/icon-*.png, assets/logo-mark.png per l'intestazione) è una cinepresa che proietta un fascio di luce. I colori dell'app vengono dal logo: blu notte #091023 per lo sfondo, ciano #01E3FC come accento, magenta #DA42EF come secondo accento, giallo #FED035 per stelle e avvisi, arancio #FE713B per le urgenze. Il tema chiaro usa le stesse tinte scurite per restare leggibile. L'icona maskable per Android non è stata rifatta.
+
+## Accesso
+
+Niente email: l'account Supabase è unico e usa l'indirizzo fittizio `accesso@cineteca.invalid` (in `js/cloud-config.js`), con il codice come password. La sessione resta salvata sul dispositivo, quindi il codice si inserisce una sola volta. Il codice si cambia dall'app (menu account → Cambia codice). L'indirizzo email precedente è conservato solo nella tabella privata `cineteca_privato.email_precedente`, non leggibile dal client, per poter tornare indietro.
