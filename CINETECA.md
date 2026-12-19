@@ -33,3 +33,7 @@ Non chiamare di nuovo le API per aggiornare in blocco questi dati. Le code e i c
 Le aggiunte personali avvengono solo nell’app. Per ampliare il catalogo pubblico su richiesta, verifica ID, titolo, anno, regista, cast e data italiana TMDB tipo 3 con una fonte italiana. Per omonimi irrisolti chiedi chiarimento. Esegui `node tools/importa.mjs <tmdbId> "Titolo italiano"`, poi `node tools/enrich.mjs` e `node tools/date-da-controllare.mjs`. Non inserire dati personali.
 
 Per modifiche al codice usa un ramo dedicato e una PR. Esegui `node --test` e `python3 -m unittest discover -s test`. Per gli asset della PWA aggiorna `index.html` e `sw.js` tramite `node tools/versione.mjs`. Le sole risposte editoriali non richiedono un aggiornamento manuale della versione.
+
+## Logo e colori
+
+L'icona (assets/icon-*.png, assets/logo-mark.png per l'intestazione) è una cinepresa che proietta un fascio di luce. I colori dell'app vengono dal logo: blu notte #091023 per lo sfondo, ciano #01E3FC come accento, magenta #DA42EF come secondo accento, giallo #FED035 per stelle e avvisi, arancio #FE713B per le urgenze. Il tema chiaro usa le stesse tinte scurite per restare leggibile. L'icona maskable per Android non è stata rifatta.

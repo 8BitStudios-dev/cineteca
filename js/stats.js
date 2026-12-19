@@ -11,10 +11,10 @@ const Stats = (() => {
 
   const COL = {
     rt:   '#FF6B6B',
-    mc:   '#FFC24D',
-    imdb: '#4DE3FF',
+    mc:   '#FED035',
+    imdb: '#01E3FC',
     ok:   '#4BE39B',
-    viola:'#B78CFF'
+    viola:'#DA42EF'
   };
 
   /* Voti diversi, scala unica 0–100, così sono confrontabili. */
@@ -335,7 +335,7 @@ const Stats = (() => {
 
     return blocco('Firme e bandiere', `
       <div class="firme">
-        ${tavola('Registi', registi, 'var(--viola, #B78CFF)')}
+        ${tavola('Registi', registi, 'var(--viola, #DA42EF)')}
         ${tavola('Paesi di produzione', paesi, 'var(--accent)')}
       </div>`);
   }

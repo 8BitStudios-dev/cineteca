@@ -231,8 +231,8 @@ const PerTe = (() => {
       <div class="s-panel">
         ${Chart.manubri(
           voci.map(v => ({ id: v.m.id, titolo: v.m.title, mio: Math.round(v.mio), critica: v.critica })),
-          [{ chiave: 'mio', nome: 'il tuo voto', colore: '#FFC24D' },
-           { chiave: 'critica', nome: 'la critica', colore: '#4DE3FF' }]
+          [{ chiave: 'mio', nome: 'il tuo voto', colore: '#FED035' },
+           { chiave: 'critica', nome: 'la critica', colore: '#01E3FC' }]
         )}
         <p class="nota">In cima i film che hai amato più della critica,
         in fondo quelli su cui sei stato più duro.
