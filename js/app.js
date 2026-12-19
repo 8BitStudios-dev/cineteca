@@ -597,6 +597,15 @@ function avviaCineteca() {
     if (!document.hidden) riprendi();
   });
 
+  /* Sinossi delle schede: un tocco la apre per intero, un altro la richiude. */
+  document.addEventListener('click', e => {
+    const trama = e.target.closest('.st-trama');
+    if (trama) { trama.classList.toggle('is-aperta'); return; }
+    // Il tuo prossimo film su telefono: la scheda compatta si apre al tocco.
+    const card = e.target.closest('.prossimo .st-card');
+    if (card && !e.target.closest('button, a')) card.classList.toggle('is-aperta');
+  });
+
   /* ── avvio ───────────────────────────────────────────── */
   return Promise.all([Store.refresh(), Schede.carica()])
     .then(([info]) => {

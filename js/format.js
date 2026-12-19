@@ -113,7 +113,8 @@ const F = (() => {
   /* Generi e trama breve, il contenuto standard delle card di Scopri e Per te. */
   const genereTrama = m => {
     const generi = (m.genres || []).slice(0, 3).join(' · ');
-    const trama = tramaBreve(m.plot || m.trama);
+    // Testo intero: le righe le taglia il CSS e un tocco lo apre.
+    const trama = String(m.plot || m.trama || '').replace(/\s+/g, ' ').trim();
     return (generi ? `<p class="st-generi">${esc(generi)}</p>` : '') + (trama ? `<p class="st-trama">${esc(trama)}</p>` : '');
   };
   const linkTrailer = m => `<a class="btn btn-ghost st-trailer" target="_blank" rel="noopener" href="${esc(trailerUrl(m))}"${!m.trailer && m.tmdbId ? ` data-trailer-id="${Number(m.tmdbId)}"` : ''} aria-label="Trailer di ${esc(m.title || '')}">▶</a>`;
