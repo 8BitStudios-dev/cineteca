@@ -2128,3 +2128,12 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
 .card-meta .btn-divano svg { width:17px; height:17px; }
 .btn-divano.con-testo { gap:4px; padding:0 14px 0 10px; font-size:13px; font-weight:650; }
 .btn-divano.con-testo span { margin-left:4px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:22ch; }
+
+/* Fino a quando è in sala */
+.d-insala { margin:18px 0; padding:14px 16px; border-radius:16px; background:var(--panel); border:1px solid var(--line); }
+.d-insala h3 { margin:0 0 8px; font-size:15px; }
+.d-insala p { margin:0 0 6px; font-size:14px; line-height:1.5; }
+.d-insala b { color:var(--accent); }
+.d-promemoria { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 6px; }
+.d-promemoria input { font:inherit; font-size:15px; padding:8px 10px; border-radius:12px; border:1px solid var(--line); background:var(--bg); color:var(--ink); }
+.d-promemoria .btn { flex:1 1 140px; }
