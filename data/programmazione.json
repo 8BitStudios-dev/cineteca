@@ -164,14 +164,6 @@
         "finoAl": "2026-12-19"
       },
       {
-        "titolo": "L'essere amato",
-        "finoAl": "2026-12-19"
-      },
-      {
-        "titolo": "La Gradiva",
-        "finoAl": "2026-12-19"
-      },
-      {
         "titolo": "Mustang",
         "finoAl": "2026-12-19"
       },
@@ -190,10 +182,6 @@
       {
         "titolo": "Wild Horse Nine",
         "finoAl": "2026-12-19"
-      },
-      {
-        "titolo": "È andata così",
-        "finoAl": "2026-12-19"
       }
     ],
     "notorious-merlata": [
@@ -207,10 +195,6 @@
       },
       {
         "titolo": "Hexe - Il regno delle streghe",
-        "finoAl": "2026-12-19"
-      },
-      {
-        "titolo": "Hunger Games - L'alba sulla mietitura",
         "finoAl": "2026-12-19"
       },
       {
@@ -325,10 +309,6 @@
       },
       {
         "titolo": "Hunger Games - L'alba sulla mietitura",
-        "finoAl": "2026-12-19"
-      },
-      {
-        "titolo": "I Swear - È più forte di me",
         "finoAl": "2026-12-19"
       },
       {
@@ -522,20 +502,16 @@
         "Il caso Marie-Claire",
         "Il corsetto",
         "Il fuoco che ti porti dentro",
-        "L'essere amato",
-        "La Gradiva",
         "Mustang",
         "Nella gioia e nel dolore",
         "Succederà questa notte",
         "Un Talento per il Crimine",
-        "Wild Horse Nine",
-        "È andata così"
+        "Wild Horse Nine"
       ],
       "notorious-merlata": [
         "Avengers - Doomsday",
         "Dune - Parte Tre",
         "Hexe - Il regno delle streghe",
-        "Hunger Games - L'alba sulla mietitura",
         "Nella gioia e nel dolore",
         "Un Talento per il Crimine"
       ],
@@ -569,7 +545,6 @@
         "Dune - Parte Tre",
         "Hexe - Il regno delle streghe",
         "Hunger Games - L'alba sulla mietitura",
-        "I Swear - È più forte di me",
         "La notte delle fragole",
         "Nella gioia e nel dolore",
         "Scrooge e gli Spiriti del Natale",
@@ -610,7 +585,7 @@
       "Ti presento i Fotter": 2
     },
     "2026-12-19": {
-      "Hunger Games - L'alba sulla mietitura": 5,
+      "Hunger Games - L'alba sulla mietitura": 4,
       "Nella gioia e nel dolore": 10,
       "Scrooge e gli Spiriti del Natale": 4,
       "Se domani non torno": 2,
@@ -619,7 +594,7 @@
       "Hexe - Il regno delle streghe": 5,
       "Il canto della foresta": 1,
       "Il corsetto": 2,
-      "L'essere amato": 2,
+      "L'essere amato": 1,
       "La notte delle fragole": 4,
       "Mary Anning - Cacciatrice di Fossili": 1,
       "Mustang": 2,
@@ -628,12 +603,10 @@
       "Fjord": 3,
       "Il Re dei Re - La più grande storia mai raccontata": 3,
       "Il fuoco che ti porti dentro": 2,
-      "I Swear - È più forte di me": 4,
+      "I Swear - È più forte di me": 3,
       "Club Kid": 1,
       "Il caso Marie-Claire": 1,
-      "La Gradiva": 1,
       "Un Talento per il Crimine": 4,
-      "È andata così": 1,
       "Exit 8": 1,
       "Puella Magi Madoka Magica the Movie - Il Risveglio di Walpurgisnacht": 1,
       "Ti presento i Fotter": 2
