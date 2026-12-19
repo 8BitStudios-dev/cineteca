@@ -32,8 +32,8 @@ function avviaCineteca() {
       }
 
       return [m.title, m.originalTitle, m.director, m.plot,
-              ...m.genres, ...m.countries,
-              ...m.cast.map(c => typeof c === 'string' ? c : c.name)]
+              ...(m.genres || []), ...(m.countries || []),
+              ...(m.cast || []).map(c => typeof c === 'string' ? c : c.name)]
         .filter(Boolean).join(' ').toLowerCase().includes(q);
     });
 
@@ -162,6 +162,7 @@ function avviaCineteca() {
       </button>
       <div class="card-meta">
         ${m.avvisoSale?.tipo === 'ultima' ? '<p class="card-ultima">⌛ Ultima occasione</p>' : ''}
+        ${m.user.seen && !m.user.rewatch ? F.bottoneDivano(`data-divano="${F.esc(m.id)}"`) : ''}
         <h3>${F.esc(m.title)}</h3>
         <p>${F.esc(F.dataBreve(m.releaseDate))}${
           m.releaseFonte === 'US' || m.releaseFonte === 'globale'
@@ -601,6 +602,19 @@ function avviaCineteca() {
 
   /* Sinossi delle schede: un tocco la apre per intero, un altro la richiude. */
   document.addEventListener('click', e => {
+    const divano = e.target.closest('[data-divano]');
+    if (divano) {
+      const id = divano.dataset.divano;
+      const m = Store.byId(id);
+      if (!m) return;
+      // Visto: torna Sul divano da rivedere. Non visto: si sposta da casa.
+      if (m.user.seen) { if (!m.user.rewatch) Store.toggleRewatch(id); }
+      else Store.spostaIn(id, 'casa');
+      Avviso.mostra('Messo Sul divano', 'Annulla', () => m.user.seen
+        ? Store.byId(id)?.user.rewatch && Store.toggleRewatch(id)
+        : Store.spostaIn(id, m.listaScelta));
+      return;
+    }
     const trama = e.target.closest('.st-trama');
     if (trama) { trama.classList.toggle('is-aperta'); return; }
     // Il tuo prossimo film su telefono: la scheda compatta si apre al tocco.

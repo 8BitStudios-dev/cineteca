@@ -375,7 +375,7 @@ const Coppia = (() => {
               ${[1, 2, 3, 4, 5].map(n => `<button class="btn btn-ghost" data-cp-stelle="${n}" title="${F.esc(F.STELLE?.[n] || n + ' stelle')}">${'★'.repeat(n)}</button>`).join('')}
               <button class="btn btn-ghost" data-cp-stelle="0">${faseVoto === 'mio' ? 'Senza voto' : 'Non l’ha visto'}</button></div>` : `<div class="st-azioni">
               ${!presente ? `<button class="btn btn-primary" data-cp-aggiungi="${f.tmdbId}">+ Divano</button>`
-                : x.fonte === 'rivedere' && !f.user?.rewatch ? `<button class="btn btn-primary" data-cp-rivedere="${F.esc(f.id)}">+ Divano</button>`
+                : x.fonte === 'rivedere' && !f.user?.rewatch ? F.bottoneDivano(`data-cp-rivedere="${F.esc(f.id)}"`)
                 : x.fonte === 'rivedere' ? '<span class="nota">Sul divano, da rivedere</span>' : ''}
               ${x.fonte !== 'rivedere' ? `<button class="btn btn-ghost" data-cp-visto="${f.tmdbId}">✓ Già visto</button>` : ''}
               ${F.linkTrailer(f)}

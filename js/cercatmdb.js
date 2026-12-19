@@ -14,10 +14,10 @@ const CercaTmdb = (() => {
 
   // Un film già in cineteca e già visto si può rimettere Sul divano.
   function rivedibile(tmdbId) {
-    const m = Store.tutti().find(x => x.tmdbId === tmdbId);
-    if (!m?.user.seen) return '<span class="nota">Già nella tua cineteca</span>';
-    if (m.user.rewatch) return '<span class="nota">Già Sul divano, da rivedere</span>';
-    return `<button class="btn btn-primary" data-tmdb-rivedi="${F.esc(m.id)}">🛋️ Rimetti Sul divano</button>`;
+    const m = Store.byId(Store.idDiTmdb(Number(tmdbId)) || Store.idDiTmdb(tmdbId));
+    if (!m) return '';
+    const giaSulDivano = m.user.seen ? m.user.rewatch : m.lista === 'casa';
+    return giaSulDivano ? F.bottoneDivano('disabled', true) : F.bottoneDivano(`data-divano="${F.esc(m.id)}"`);
   }
 
   function disegna() {
@@ -41,7 +41,7 @@ const CercaTmdb = (() => {
           <div class="tmdb-azioni">${presente ? rivedibile(r.tmdbId) : `
             <button class="btn btn-primary" data-tmdb-aggiungi="${r.tmdbId}" data-lista="${futuro ? 'cinema' : 'casa'}">+ ${futuro ? 'Al cinema' : 'Sul divano'}</button>
             <button class="btn btn-ghost" data-tmdb-aggiungi="${r.tmdbId}" data-lista="visto">✓ Visto</button>
-            ${futuro ? '' : `<button class="btn btn-ghost" data-tmdb-aggiungi="${r.tmdbId}" data-lista="visto" data-rivedi>↻ Visto, da rivedere</button>`}`}
+            ${futuro ? '' : `${F.bottoneDivano(`data-tmdb-aggiungi="${r.tmdbId}" data-lista="visto" data-rivedi`)}`}`}
             <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.themoviedb.org/movie/${Number(r.tmdbId)}">TMDB</a>
           </div>
         </div>
@@ -73,8 +73,7 @@ const CercaTmdb = (() => {
   }
 
   box?.addEventListener('click', async e => {
-    const riv = e.target.closest('[data-tmdb-rivedi]');
-    if (riv) { Store.toggleRewatch(riv.dataset.tmdbRivedi); Avviso.mostra('Rimesso Sul divano'); return disegna(); }
+    if (e.target.closest('[data-divano]')) return setTimeout(disegna);
     const btn = e.target.closest('[data-tmdb-aggiungi]');
     if (!btn || btn.disabled) return;
     const id = Number(btn.dataset.tmdbAggiungi);
