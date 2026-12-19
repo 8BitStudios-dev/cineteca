@@ -213,7 +213,7 @@ const Swipe = (() => {
     disegna();
   }
 
-  /* ── invito nella lista Sul divano ───────────────────── */
+  /* ── invito in Per te ──────────────────────────────── */
   const invitoEl = document.getElementById('swipe-invito');
   invitoEl?.addEventListener('click', e => { if (e.target.closest('[data-swipe]')) apri(); });
   function invito(visibile) {

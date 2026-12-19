@@ -56,17 +56,7 @@ const PerTe = (() => {
     }
 
     const percorsi = atmosfere(tutti);
-    // Pesco fra i primi dieci per affinità, non fra tutti: resta
-    // una proposta sensata, ma cambia faccia ogni giorno.
-    const divano = pescaOggi(
-      Consiglia.classifica(tutti, { lista: 'casa', quanti: 10 }).voci, 3, 'divano');
-
-    const consigli = divano.length ? divano : esito.voci.slice(0, 3);
-    // Stasera per te è confluito in Il tuo prossimo film: i film già Sul divano
-    // stanno in testa, poi le novità. Il filtro li separa.
-    const libreria = [...consigli, ...Consiglia.classifica(tutti, { lista: 'casa', quanti: 10 }).voci]
-      .map(v => v.film).filter((m, i, a) => a.findIndex(x => x.id === m.id) === i);
-    root.innerHTML = Prossimo.sezione(render, libreria) + percorsi +
+    root.innerHTML = Prossimo.sezione(render) + percorsi +
       [['I tuoi gusti', Gusti.sezione(tutti, esito.profilo)],
        ['Da rivedere', daRivedere(tutti)], ['Attori e registi', Persone.sezione(tutti)]
       ].filter(([,html]) => html).map(([nome,html]) =>

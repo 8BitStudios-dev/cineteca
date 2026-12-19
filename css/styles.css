@@ -2145,3 +2145,15 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
 .aggiorna-spia.is-pronta svg { stroke:var(--accent); }
 .aggiorna-spia.is-gira svg { animation:aggiorna-gira .8s linear infinite; stroke:var(--accent); }
 @keyframes aggiorna-gira { to { transform:rotate(360deg); } }
+
+/* Il tuo prossimo film: il motivo in una riga */
+.px-perche { margin:2px 0 4px; font-size:12.5px; line-height:1.35; color:var(--accent); }
+@media (max-width:700px) {
+  .prossimo .st-card .px-perche { font-size:11.5px; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+  .prossimo .st-card.is-aperta .px-perche { -webkit-line-clamp:unset; }
+  #view-perte > .swipe-invito { margin:10px 0 18px; }
+}
+@media (max-width:700px) {
+  .prossimo .st-card:not(.is-aperta) { grid-template-rows:auto auto 1fr; }
+  .prossimo .st-card:not(.is-aperta) > .st-poster { grid-row:1 / span 3; }
+}

@@ -337,7 +337,7 @@ function avviaCineteca() {
     Uscite.mostra(scopri || cercando, filtro.q.trim());
     CercaTmdb.mostra(cercando ? filtro.q : '');
     Streaming.mostra(scopri);
-    Swipe.invito(!cercando && filtro.status === 'casa');
+    Swipe.invito(true);   // sta in Per te: si vede solo lì
     Coppia.invito(!cercando && filtro.status === 'casa');
     $('#lista-titolo').textContent = cercando ? 'Risultati' : { cinema: 'Al cinema', scopri: 'Scopri', casa: 'Sul divano' }[filtro.status];
     // In Scopri il primo titolo è già «Nuovi in streaming»: il nome della scheda sta nella barra in basso.
