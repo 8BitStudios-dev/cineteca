@@ -152,27 +152,11 @@
         "finoAl": "2026-12-20"
       },
       {
-        "titolo": "Il cerchio",
-        "finoAl": "2026-12-20"
-      },
-      {
         "titolo": "Il corsetto",
         "finoAl": "2026-12-20"
       },
       {
         "titolo": "Il fuoco che ti porti dentro",
-        "finoAl": "2026-12-20"
-      },
-      {
-        "titolo": "L'essere amato",
-        "finoAl": "2026-12-20"
-      },
-      {
-        "titolo": "La Gradiva",
-        "finoAl": "2026-12-20"
-      },
-      {
-        "titolo": "Mustang",
         "finoAl": "2026-12-20"
       },
       {
@@ -337,10 +321,6 @@
       },
       {
         "titolo": "Hunger Games - L'alba sulla mietitura",
-        "finoAl": "2026-12-20"
-      },
-      {
-        "titolo": "I Swear - È più forte di me",
         "finoAl": "2026-12-20"
       },
       {
@@ -633,12 +613,8 @@
         "Fjord",
         "I Swear - È più forte di me",
         "Il caso Marie-Claire",
-        "Il cerchio",
         "Il corsetto",
         "Il fuoco che ti porti dentro",
-        "L'essere amato",
-        "La Gradiva",
-        "Mustang",
         "Nella gioia e nel dolore",
         "Succederà questa notte",
         "Un Talento per il Crimine",
@@ -686,7 +662,6 @@
         "Exit 8",
         "Hexe - Il regno delle streghe",
         "Hunger Games - L'alba sulla mietitura",
-        "I Swear - È più forte di me",
         "La notte delle fragole",
         "Nella gioia e nel dolore",
         "Scrooge e gli Spiriti del Natale",
@@ -765,18 +740,15 @@
       "Il corsetto": 2,
       "La notte delle fragole": 4,
       "Mary Anning - Cacciatrice di Fossili": 1,
-      "Mustang": 2,
+      "Mustang": 1,
       "Succederà questa notte": 8,
       "Wild Horse Nine": 2,
       "Fjord": 3,
       "Il Re dei Re - La più grande storia mai raccontata": 3,
       "Il fuoco che ti porti dentro": 2,
-      "I Swear - È più forte di me": 4,
+      "I Swear - È più forte di me": 3,
       "Club Kid": 1,
       "Il caso Marie-Claire": 1,
-      "Il cerchio": 1,
-      "L'essere amato": 1,
-      "La Gradiva": 1,
       "Un Talento per il Crimine": 4,
       "Exit 8": 3,
       "Oceania": 1,
