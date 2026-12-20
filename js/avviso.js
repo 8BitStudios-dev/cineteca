@@ -13,8 +13,9 @@ const Avviso = (() => {
     if (!box) {
       box = document.createElement('div');
       box.className = 'avviso';
-      document.body.appendChild(box);
     }
+    // Fuori da un dialog modale i pulsanti sono inerti.
+    (document.querySelector('dialog[open]') || document.body).appendChild(box);
     clearTimeout(timer);
 
     box.innerHTML = `<span>${testo}</span>${

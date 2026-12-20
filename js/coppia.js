@@ -433,7 +433,9 @@ const Coppia = (() => {
       if (mieStelle) Store.setRating(id, mieStelle);
       if (stellePia) votaPia(x.f, stellePia);
       // Un film già visto esce dalle proposte: al suo posto arriva il successivo.
-      proposte = proposte.filter(p => p !== x);
+      const indice = proposte.indexOf(x);
+      proposte.splice(indice, 1);
+      disegnaRisultati();
       Avviso.mostra(`${F.esc(x.f.title)} segnato come visto`, 'Annulla', () => {
         Store.disfaAggiunta(id);
         if (stellePia) {
@@ -442,10 +444,9 @@ const Coppia = (() => {
           else delete voti[x.f.tmdbId];
           Store.salvaProfilo({ ...Store.profilo(), votiCoppia: voti });
         }
-        proposte.unshift(x);
+        proposte.splice(indice, 0, x);
         disegnaRisultati();
       });
-      disegnaRisultati();
       return;
     }
     if (b.dataset.cpRivedere) {
@@ -456,12 +457,12 @@ const Coppia = (() => {
       Store.toggleRewatch(id);
       const x = proposte.find(p => p.f.id === id);
       if (x) x.f = { ...x.f, user: { ...x.f.user, rewatch: true } };
+      disegnaRisultati();
       Avviso.mostra(`${F.esc(m.title)} sul divano, da rivedere`, 'Annulla', () => {
         if (Store.byId(id)?.user.rewatch) Store.toggleRewatch(id);
         if (x) x.f = { ...x.f, user: m.user };
         disegnaRisultati();
       });
-      disegnaRisultati();
       return;
     }
     if (b.dataset.cpAggiungi) {
@@ -469,8 +470,8 @@ const Coppia = (() => {
       if (!x) return;
       const { arrivi, servizi, vistoIl, stimato, popularity, rango, votiAl, backdrop, trama, temi: _t, ...base } = x.f;
       const aggiunto = Store.aggiungi({ ...base, plot: x.f.plot || trama || null, cast: base.cast || (x.f.castDetail || []).map(c => c.name || c) }, 'casa');
-      Avviso.mostra(`${F.esc(x.f.title)} aggiunto`, 'Annulla', () => Store.disfaAggiunta(aggiunto));
       disegnaRisultati();
+      Avviso.mostra(`${F.esc(x.f.title)} aggiunto`, 'Annulla', () => { Store.disfaAggiunta(aggiunto); disegnaRisultati(); });
     }
   }
 
