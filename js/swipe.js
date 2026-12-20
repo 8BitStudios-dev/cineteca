@@ -29,10 +29,9 @@ const Swipe = (() => {
     return mazzo;
   }
 
-  const giaDeciso = f => Store.haFilm(f.tmdbId) || Store.esitoSwipe(f.tmdbId) || Store.scartato(f.tmdbId);
-
   function preparaCoda() {
-    const restano = film.filter(f => !giaDeciso(f));
+    const presenti = new Set(Store.all().map(m => m.tmdbId));
+    const restano = film.filter(f => !presenti.has(f.tmdbId) && !Store.esitoSwipe(f.tmdbId) && !Store.scartato(f.tmdbId));
     coda = [];
     for (let i = 0; i < restano.length; i += FASCIA) {
       const fascia = restano.slice(i, i + FASCIA);
@@ -229,7 +228,8 @@ const Swipe = (() => {
   /* ── recuperi per te: film del mazzo affini ai tuoi gusti ─ */
   function recuperi(quanti = 6) {
     if (!film.length) return [];
-    const candidati = film.filter(f => !Store.haFilm(f.tmdbId) && !Store.scartato(f.tmdbId) && Store.esitoSwipe(f.tmdbId) !== 'visto');
+    const presenti = new Set(Store.all().map(m => m.tmdbId));
+    const candidati = film.filter(f => !presenti.has(f.tmdbId) && !Store.scartato(f.tmdbId) && Store.esitoSwipe(f.tmdbId) !== 'visto');
     const voti = Consiglia.perGusto(candidati);
     if (!voti) return [];
     return voti.filter(v => v.positivi > 0).sort((a, b) => b.punti - a.punti).slice(0, quanti);

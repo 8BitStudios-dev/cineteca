@@ -33,7 +33,8 @@ const Streaming = (() => {
     const anno = new Date(Date.parse(oggi) - 365 * 86400000).toISOString().slice(0, 10);
     // Con dati veri contano gli arrivi recenti; finché le date sono stimate
     // (primi giorni) si ripiega sui film usciti nell'ultimo anno.
-    return dati.film.filter(f => f.servizi?.length && !Store.haFilm(f.tmdbId) && !Store.scartato(f.tmdbId)
+    const presenti = new Set(Store.all().map(m => m.tmdbId));
+    return dati.film.filter(f => f.servizi?.length && !presenti.has(f.tmdbId) && !Store.scartato(f.tmdbId)
       && (f.stimato ? (f.release || '') >= anno : arrivo(f) >= soglia));
   }
 

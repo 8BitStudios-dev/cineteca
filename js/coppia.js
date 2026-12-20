@@ -178,13 +178,15 @@ const Coppia = (() => {
       lista.push({ f, fonte });
     };
     const mazzo = new Map(Swipe.tutti().map(f => [f.tmdbId, f]));
-    for (const m of Store.all()) {
+    const libreria = Store.all();
+    const presenti = new Set(libreria.map(m => m.tmdbId));
+    for (const m of libreria) {
       if (m.lista === 'casa' && !m.user.seen) metti({ ...mazzo.get(m.tmdbId), ...m }, 'lista');
       else if (m.user.seen && m.user.myRating >= 4) metti({ ...mazzo.get(m.tmdbId), ...m }, 'rivedere');
     }
-    for (const f of fonti.streaming) if (!Store.haFilm(f.tmdbId)) metti({ ...mazzo.get(f.tmdbId), ...f }, 'streaming');
-    for (const f of fonti.sala) if (!Store.haFilm(f.tmdbId)) metti({ ...mazzo.get(f.tmdbId), ...f }, 'sala');
-    for (const f of mazzo.values()) if (!Store.haFilm(f.tmdbId) && Store.esitoSwipe(f.tmdbId) !== 'visto') metti(f, 'mazzo');
+    for (const f of fonti.streaming) if (!presenti.has(f.tmdbId)) metti({ ...mazzo.get(f.tmdbId), ...f }, 'streaming');
+    for (const f of fonti.sala) if (!presenti.has(f.tmdbId)) metti({ ...mazzo.get(f.tmdbId), ...f }, 'sala');
+    for (const f of mazzo.values()) if (!presenti.has(f.tmdbId) && Store.esitoSwipe(f.tmdbId) !== 'visto') metti(f, 'mazzo');
     return lista;
   }
 
