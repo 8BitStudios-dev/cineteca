@@ -59,6 +59,9 @@
   let timer, revisione = 0, coda = Promise.resolve(), ultima = '', stato = 'invio';
   const etichette = { collegato:'Sincronizzato', invio:'Sincronizzo', errore:'Errore', offline:'Offline' };
 
+  let pendenti = 0;
+  window.puoAggiornare = () => attivo && avviato && !pendenti && stato === 'collegato' && Store.localeOk() && navigator.onLine;
+
   function segnala(nuovo) {
     stato = nuovo;
     if (nuovo === 'collegato') ultima = new Date().toLocaleString('it-IT', {dateStyle:'short',timeStyle:'short'});
@@ -111,6 +114,7 @@
   }
   function sincronizzaOra() {
     clearTimeout(timer);
+    pendenti++;
     coda = coda.then(async () => {
       if (!attivo) return;
       if (!navigator.onLine) { segnala('offline'); return; }
@@ -124,7 +128,7 @@
     }).catch(err => {
       if (err?.code === '42501') ferma('Accesso non autorizzato. Verifica il tuo invito.');
       if (attivo) segnala('errore');
-    });
+    }).finally(() => { pendenti--; });
     return coda;
   }
   Store.subscribe(() => {

@@ -1,14 +1,5 @@
-/* ══════════════════════════════════════════════════════════
-   Service worker — prima la rete, la cache è il paracadute.
-
-   La versione precedente serviva prima la cache: bastava
-   aggiungere uno script all'index perché il browser continuasse
-   a servire la pagina vecchia, senza il file nuovo, rompendo
-   la app. Qui la rete vince sempre e la cache interviene solo
-   quando la rete non c'è.
-   ══════════════════════════════════════════════════════════ */
-
-const CACHE = 'cineteca-v202612201600';
+// Shell versionata atomica, dati pubblici prima dalla rete.
+const CACHE = 'cineteca-v202612202351';
 const SHELL = [
   './css/accesso.css','./css/profilo.css','./js/profilo.js','./js/sincronizza.js',
   ...['amazon', 'amazonhbomax', 'amazoniwonderfull', 'amazonmgmplus', 'amazonparamountplus', 'amazonprimevideo', 'appletvplus', 'cgtv', 'chili', 'disneyplus', 'itunes', 'max', 'netflix', 'nowtv', 'paramountplus', 'skygo', 'timvision', 'wuaki'].map(n => `./assets/servizi/${n}.webp`),
@@ -18,12 +9,21 @@ const SHELL = [
   './data/offerte.json', './data/notizie.json', './data/movies.json', './data/programmazione.json', './data/uscite.json', './manifest.webmanifest', './assets/icon-180.png', './assets/icon-192.png', './assets/logo-mark.png'
 ];
 
+const versione = CACHE.split('-v')[1];
+const risorse = SHELL.map(u => /\.(js|css)$/.test(u) ? `${u}?v=${versione}` : u);
 self.addEventListener('install', e => {
-  e.waitUntil(
-    caches.open(CACHE)
-      .then(c => Promise.allSettled(SHELL.map(u => c.add(u))))
-      .then(() => self.skipWaiting())
-  );
+  e.waitUntil((async () => {
+    const cache = await caches.open(CACHE);
+    await cache.addAll(risorse.map(u => new Request(u, { cache: 'reload' })));
+    for (const pagina of ['./', './index.html']) {
+      const html = await (await cache.match(pagina)).text();
+      if (!html.includes(`js/app.js?v=${versione}`)) throw Error('Versioni discordanti');
+    }
+  })());
+});
+
+self.addEventListener('message', e => {
+  if (e.data === 'ATTIVA') e.waitUntil(self.skipWaiting());
 });
 
 self.addEventListener('activate', e => {
@@ -46,25 +46,26 @@ self.addEventListener('fetch', e => {
     return;
   }
 
-  e.respondWith(
-    // Riconvalida la home anche se il browser ha ancora la versione precedente.
-    fetch(request, pagina ? { cache: 'no-cache' } : {})
-      .then(res => {
-        // Solo le risposte valide meritano di finire in cache.
-        if (res && res.ok && res.type !== 'opaque') {
-          const copia = res.clone();
-          caches.open(CACHE).then(c => c.put(request, copia)).catch(() => {});
-        }
+  const relativo = './' + url.href.slice(self.registration.scope.length);
+  if (pagina || (risorse.includes(relativo) && /\.(css|js)\?/.test(relativo))) {
+    e.respondWith(caches.open(CACHE).then(async cache =>
+      await cache.match(pagina ? './index.html' : request) || fetch(request)));
+    return;
+  }
+  // Il controllo versione deve vedere l'HTML remoto senza sovrascrivere la shell.
+  if (!relativo.startsWith('./data/') && !relativo.startsWith('./assets/')) return;
+  e.respondWith((async () => {
+    const cache = await caches.open(CACHE);
+    const chiave = url.origin + url.pathname;
+    try {
+      const res = await fetch(request);
+      if (res.ok) {
+        await cache.put(chiave, res.clone()).catch(() => {});
         return res;
-      })
-      .catch(async () => {
-        // La shell è precaricata senza la versione nella query.
-        const cache = await caches.open(CACHE);
-        const hit = await cache.match(request, { ignoreSearch: ['style', 'script'].includes(request.destination) });
-        if (hit) return hit;
-        // Navigazione offline senza corrispondenza: rimando alla home.
-        if (request.mode === 'navigate') return cache.match('./index.html');
-        return Response.error();
-      })
-  );
+      }
+      return await cache.match(chiave) || res;
+    } catch {
+      return await cache.match(chiave) || Response.error();
+    }
+  })());
 });

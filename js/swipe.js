@@ -148,11 +148,11 @@ const Swipe = (() => {
       si.style.opacity = Math.max(0, Math.min(1, dx / SOGLIA));
       no.style.opacity = Math.max(0, Math.min(1, -dx / SOGLIA));
     });
-    const fine = () => {
+    const fine = e => {
       if (x0 === null) return;
       x0 = null;
       const rapido = Math.abs(dx) > 40 && Date.now() - t0 < 250;
-      if (Math.abs(dx) > SOGLIA || rapido) return vola(carta, Math.sign(dx));
+      if (e.type === 'pointerup' && Math.abs(dx) > Math.abs(e.clientY - y0) && (Math.abs(dx) > SOGLIA || rapido)) return vola(carta, Math.sign(dx));
       carta.style.transition = 'transform .2s';
       carta.style.transform = '';
       si.style.opacity = no.style.opacity = 0;
