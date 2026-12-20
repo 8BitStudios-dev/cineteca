@@ -91,7 +91,7 @@ const Coppia = (() => {
   function appreso() {
     const somma = new Map(), conta = new Map();
     for (const v of Object.values(votiPia())) {
-      const g = F.stelleGradimento[v.stelle] || 0;
+      const g = F.stelleGradimento(v.stelle) || 0;
       for (const k of new Set([...(v.genres || []), ...(v.temi || [])])) {
         somma.set(k, (somma.get(k) || 0) + g);
         conta.set(k, (conta.get(k) || 0) + 1);

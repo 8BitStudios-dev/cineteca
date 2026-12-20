@@ -43,8 +43,9 @@ const Gusti = (() => {
 
     if (votati.length >= 10) {
       const m = media(votati.map(x => x.user.myRating));
-      const cinque = pct(votati.filter(x => x.user.myRating === 5).length, votati.length);
-      frasi.push(m >= 3.6 ? `Sei un giudice generoso: la tua media è ${b(uno(m) + ' stelle')} e dai il massimo a un film su ${Math.max(1, Math.round(100 / Math.max(cinque, 1)))}.`
+      const massimi = votati.filter(x => x.user.myRating === 5).length;
+      const cinque = pct(massimi, votati.length);
+      frasi.push(m >= 3.6 ? `Sei un giudice generoso: la tua media è ${b(uno(m) + ' stelle')} e ${massimi ? 'dai il massimo a un film su ' + Math.round(votati.length / massimi) : 'non hai ancora dato cinque stelle'}.`
         : m <= 2.8 ? `Sei un giudice severo: la tua media è ${b(uno(m) + ' stelle')} e le cinque stelle le concedi solo al ${cinque}% dei film.`
         : `Hai la mano equilibrata: media di ${b(uno(m) + ' stelle')}, con un ${cinque}% di film da cinque stelle.`);
     }

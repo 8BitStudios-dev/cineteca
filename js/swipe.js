@@ -25,7 +25,7 @@ const Swipe = (() => {
     mazzo ||= fetch('data/classici.json', { cache: 'no-cache' })
       .then(r => r.ok ? r.json() : { film: [] })
       .catch(() => ({ film: [] }))
-      .then(d => { film = (d.film || []).filter(f => f.tmdbId && f.poster).sort((a, b) => a.rango - b.rango); return film; });
+      .then(d => { film = (d.film || []).filter(f => f.tmdbId && f.poster).sort((a, b) => a.rango - b.rango); if (!film.length) mazzo = null; return film; });
     return mazzo;
   }
 

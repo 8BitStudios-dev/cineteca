@@ -111,7 +111,7 @@ const Streaming = (() => {
   return {
     /* Per "Il tuo prossimo film": le novità ancora da decidere. */
     async novita() {
-      if (stato !== 'pronto') { attesa ||= carica(); await attesa; }
+      if (stato !== 'pronto') { attesa ||= carica().finally(() => { attesa = null; }); await attesa; }
       return stato === 'pronto' ? candidati() : [];
     },
     arrivo,
