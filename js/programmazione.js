@@ -119,7 +119,7 @@ const Programmazione = (() => {
      oggi e nessun cinema annuncia una data di fine: si sa da quanti
      giorni è in cartellone, in quante sale e se le sale calano. La
      settimana di programmazione italiana va da giovedì a mercoledì,
-     quindi la data sicura è il prossimo mercoledì. */
+     il mercoledì è solo un riferimento. */
   function permanenza(film, storico, giorno = oggi()) {
     const nomi = [chiave(film.title), chiave(film.originalTitle)];
     const saleIn = r => Math.max(...nomi.map(n => r.conteggi.get(n) || 0));
@@ -127,10 +127,12 @@ const Programmazione = (() => {
     if (!presenze.length) return null;
     const primo = presenze.at(-1).data;
     const giorni = Math.round((Date.parse(giorno) - Date.parse(primo)) / 86400000) + 1;
+    if (storico[0].data !== giorno) return null;
     const adesso = saleIn(storico[0]);
+    if (!adesso) return null;
     const picco = Math.max(...presenze.map(saleIn));
-    const d = new Date(giorno + 'T12:00:00');
-    d.setDate(d.getDate() + (3 - d.getDay() + 7) % 7);        // mercoledì
+    const d = new Date(giorno + 'T12:00:00Z');
+    d.setUTCDate(d.getUTCDate() + (3 - d.getUTCDay() + 7) % 7);        // mercoledì
     const finoAl = calendario.format(d);
     const stima = adesso <= 1 && picco >= 2 ? 'ultima' : adesso && adesso <= picco / 2 ? 'calo' : 'stabile';
     return { giorni, almeno: primo === storico.at(-1).data, sale: adesso, picco, finoAl, stima };
