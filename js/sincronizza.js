@@ -12,7 +12,7 @@ async function sincronizza(sb, id, attivo, unisci) {
     const remoto = riga?.data || {};
     unisci({ ...remoto, movies: remoto.movies || {} });
     const locale = Store.stato();
-    const campi = ['movies','extra','scartati','riammessi','titoliEsclusi','profilo'];
+    const campi = ['movies','swipe','extra','scartati','riammessi','titoliEsclusi','profilo'];
     if (campi.every(k => uguali(locale[k] || {}, remoto[k] || {}))) return;
     const data = { ...remoto, ...locale };
     const richiesta = riga

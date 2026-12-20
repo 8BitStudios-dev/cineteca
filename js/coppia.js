@@ -427,7 +427,7 @@ const Coppia = (() => {
       const stellePia = Number(b.dataset.cpStelle);
       votando = null; faseVoto = 'mio';
       if (!x) return disegnaRisultati();
-      const nuovo = !Store.haFilm(x.f.tmdbId);
+      const precedente = votiPia()[x.f.tmdbId];
       const { arrivi, servizi, vistoIl, stimato, popularity, rango, votiAl, backdrop, trama, temi: _t, user, ...base } = x.f;
       const id = Store.aggiungi({ ...base, plot: x.f.plot || trama || null, cast: base.cast || (x.f.castDetail || []).map(c => c.name || c) }, 'visto');
       if (mieStelle) Store.setRating(id, mieStelle);
@@ -435,8 +435,15 @@ const Coppia = (() => {
       // Un film già visto esce dalle proposte: al suo posto arriva il successivo.
       proposte = proposte.filter(p => p !== x);
       Avviso.mostra(`${F.esc(x.f.title)} segnato come visto`, 'Annulla', () => {
-        if (nuovo) Store.disfaAggiunta(id); else Store.toggleSeen(id);
-        if (stellePia) votaPia(x.f, 0);
+        Store.disfaAggiunta(id);
+        if (stellePia) {
+          const voti = { ...votiPia() };
+          if (precedente) voti[x.f.tmdbId] = precedente;
+          else delete voti[x.f.tmdbId];
+          Store.salvaProfilo({ ...Store.profilo(), votiCoppia: voti });
+        }
+        proposte.unshift(x);
+        disegnaRisultati();
       });
       disegnaRisultati();
       return;
@@ -445,11 +452,15 @@ const Coppia = (() => {
       const id = b.dataset.cpRivedere;
       const m = Store.byId(id);
       if (!m) return;
-      if (m.lista !== 'casa') Store.spostaIn(id, 'casa');
-      if (!m.user.rewatch) Store.toggleRewatch(id);
+      if (m.user.rewatch) return;
+      Store.toggleRewatch(id);
       const x = proposte.find(p => p.f.id === id);
       if (x) x.f = { ...x.f, user: { ...x.f.user, rewatch: true } };
-      Avviso.mostra(`${F.esc(m.title)} sul divano, da rivedere`, 'Annulla', () => Store.toggleRewatch(id));
+      Avviso.mostra(`${F.esc(m.title)} sul divano, da rivedere`, 'Annulla', () => {
+        if (Store.byId(id)?.user.rewatch) Store.toggleRewatch(id);
+        if (x) x.f = { ...x.f, user: m.user };
+        disegnaRisultati();
+      });
       disegnaRisultati();
       return;
     }

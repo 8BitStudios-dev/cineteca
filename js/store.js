@@ -92,7 +92,7 @@ const Store = (() => {
   /* ── azioni ──────────────────────────────────────────── */
   const toggleSeen = id => {
     const seen = !userState(id).seen;
-    return patch(id, { seen, seenAt: seen ? new Date().toISOString() : null });
+    return patch(id, { seen, rewatch: false, seenAt: seen ? new Date().toISOString() : null });
   };
   const toggleFav = id => patch(id, { fav: !userState(id).fav });
   const togglePronto = id => patch(id, { pronto: !userState(id).pronto });
@@ -176,7 +176,7 @@ const Store = (() => {
     const user = userState(m.id);
     const listaScelta = user.listaScelta || m.lista || (user.seen ? "casa" : null);
     const statoCinema = Programmazione.stato(m, spettacoli, oggi);
-    const lista = !user.seen && listaScelta === 'cinema' && !statoCinema ? 'casa' : listaScelta;
+    const lista = user.rewatch ? 'casa' : !user.seen && listaScelta === 'cinema' && !statoCinema ? 'casa' : listaScelta;
     const avvisoSale = !user.seen && listaScelta === 'cinema' && statoCinema !== 'in-uscita'
       ? Programmazione.avviso(m, storicoSale, oggi) : null;
     const doveSala = statoCinema === 'in-sala' || statoCinema === 'in-verifica'
@@ -197,9 +197,13 @@ const Store = (() => {
      direttamente fra quelli già guardati — la cineteca virtuale si
      costruisce così, un film alla volta — e per l'app è un film da
      casa con la spunta: dove l'avresti visto non conta più. */
+  // Solo in memoria, per il toast e la cronologia del mazzo.
+  const precedenti = new Map();
   function aggiungi(film, lista) {
     const originale = catalog.find(x => x.tmdbId === film.tmdbId);
     const id = originale?.id || `tmdb-${film.tmdbId}`;
+    precedenti.set(id, { prima: userState(id), extra: state.extra?.[id],
+      escluso: scartato(film.tmdbId), tmdbId: film.tmdbId, presente: !!byId(id) });
     const visto = lista === 'visto';
     const dove = visto ? 'casa' : lista;
     state.extra = state.extra || {};
@@ -213,17 +217,21 @@ const Store = (() => {
       state.movies[id] = { updatedAt: state.movies[id].updatedAt };
     }
     patch(id, visto
-      ? { listaScelta: dove, rimosso: false, annullato: false, seen: true, seenAt: new Date().toISOString() }
+      ? { listaScelta: dove, rimosso: false, annullato: false, rewatch: false, seen: true, seenAt: new Date().toISOString() }
       : { listaScelta: dove, rimosso: false, annullato: false });
     return id;
   }
-  /* L'"annulla" di un'aggiunta appena fatta: il film aggiunto da te
-     sparisce del tutto, come se non fosse mai entrato — così una
-     proposta torna proponibile. Per un film del catalogo, che non si
-     può cancellare, resta il vecchio "tolto dalla libreria". */
   function disfaAggiunta(id) {
-    if ((state.extra || {})[id]) { delete state.extra[id]; patch(id, { annullato: true, rimosso: true }); }
-    else patch(id, { annullato:true, rimosso:true });
+    const prima = precedenti.get(id);
+    if (!prima) return;
+    precedenti.delete(id);
+    if (!prima.extra) delete state.extra[id];
+    // Mantieni una revisione più recente anche quando il film deve sparire.
+    const ripristino = { ...prima.prima, updatedAt: state.movies[id].updatedAt };
+    if (!prima.presente) Object.assign(ripristino, { annullato: true, rimosso: true });
+    state.movies[id] = ripristino;
+    if (prima.escluso) scarta(prima.tmdbId);
+    patch(id, {});
   }
   const idDiTmdb = tmdbId => all().find(m => m.tmdbId === tmdbId)?.id || null;
   const haFilm = tmdbId => !!idDiTmdb(tmdbId);
