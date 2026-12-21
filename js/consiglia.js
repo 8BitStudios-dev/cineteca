@@ -93,7 +93,7 @@ const Consiglia = (() => {
      (l'anti-consiglio, più sotto) ha bisogno di leggere il solo lato
      positivo. Sommarli subito renderebbe impossibile distinguere un
      film mediocre da uno molto amato e molto sospetto insieme. */
-  function valuta(film, p) {
+  function valuta(film, p, soloPositivi = false) {
     const motivi = [];
     let positivi = 0, negativi = 0;
 
@@ -128,8 +128,8 @@ const Consiglia = (() => {
       const media = critica.reduce((a, b) => a + b, 0) / critica.length;
       const q = (media - 60) * 0.32;
       if (q >= 0) positivi += q; else negativi += q;
-      if (media >= 80) motivi.push(`la critica lo promuove (${Math.round(media)}/100)`);
-      if (media < 45)  motivi.push(`la critica lo boccia (${Math.round(media)}/100)`);
+      if (media > 60) motivi.push(`media della critica sopra la soglia di 60 (${media.toFixed(1)}/100)`);
+      if (!soloPositivi && media < 45)  motivi.push(`la critica lo boccia (${Math.round(media)}/100)`);
     }
 
     if (p.durata && film.runtime) {
@@ -139,8 +139,9 @@ const Consiglia = (() => {
 
     // L'hai segnato come pronto: è quello che puoi guardare davvero stasera.
     if (film.user?.pronto) positivi += 10;
-    if (film.genres.some(g => p.preferiti.has(g))) positivi += 8;
-    if (Divano.offerte(film)?.miei.length) positivi += 6;
+    const preferito = film.genres.find(g => p.preferiti.has(g));
+    if (preferito) { positivi += 8; motivi.push(`${preferito} è tra i generi che hai scelto`); }
+    if (Divano.offerte(film)?.miei.length) { positivi += 6; motivi.push('è nei tuoi abbonamenti'); }
 
     return { punti: positivi + negativi, positivi, negativi,
              motivi: [...new Set(motivi)].slice(0, 3) };
@@ -421,7 +422,7 @@ const Consiglia = (() => {
     const stampa = [film.rtScore, film.metascore].filter(x => x != null);
     if (stampa.length) {
       const media = Math.round(stampa.reduce((a, b) => a + b, 0) / stampa.length);
-      if (media < 45) {
+      if (!soloPositivi && media < 45) {
         caveat = p.scarto != null && p.scarto > 8
           ? `La critica lo massacra (${media}/100), ma tu tendi a essere più generoso di lei.`
           : `Sappilo: la critica lo massacra, ${media}/100.`;
@@ -563,7 +564,7 @@ const Consiglia = (() => {
     const visti = Store.all().filter(m => m.user.seen);
     if (visti.length < 3) return null;
     const p = profilo(visti);
-    return candidati.map(film => ({ film, ...valuta({ genres: [], countries: [], ...film }, p) }));
+    return candidati.map(film => ({ film, ...valuta({ genres: [], countries: [], ...film }, p, true) }));
   }
 
   return { preferenze, classifica, ritratto, profilo, gradimento, perche, contro, gemello, gancio, perGusto };

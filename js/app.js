@@ -612,7 +612,7 @@ function avviaCineteca() {
       else Store.spostaIn(id, 'casa');
       Avviso.mostra('Messo Sul divano', 'Annulla', () => m.user.seen
         ? Store.byId(id)?.user.rewatch && Store.toggleRewatch(id)
-        : Store.spostaIn(id, m.listaScelta));
+        : Store.spostaIn(id, m.user.listaScelta));
       return;
     }
     const trama = e.target.closest('.st-trama');

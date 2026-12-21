@@ -25,14 +25,13 @@ const Swipe = (() => {
     mazzo ||= fetch('data/classici.json', { cache: 'no-cache' })
       .then(r => r.ok ? r.json() : { film: [] })
       .catch(() => ({ film: [] }))
-      .then(d => { film = (d.film || []).filter(f => f.tmdbId && f.poster).sort((a, b) => a.rango - b.rango); return film; });
+      .then(d => { film = (d.film || []).filter(f => f.tmdbId && f.poster).sort((a, b) => a.rango - b.rango); if (!film.length) mazzo = null; return film; });
     return mazzo;
   }
 
-  const giaDeciso = f => Store.haFilm(f.tmdbId) || Store.esitoSwipe(f.tmdbId) || Store.scartato(f.tmdbId);
-
   function preparaCoda() {
-    const restano = film.filter(f => !giaDeciso(f));
+    const presenti = new Set(Store.all().map(m => m.tmdbId));
+    const restano = film.filter(f => !presenti.has(f.tmdbId) && !Store.esitoSwipe(f.tmdbId) && !Store.scartato(f.tmdbId));
     coda = [];
     for (let i = 0; i < restano.length; i += FASCIA) {
       const fascia = restano.slice(i, i + FASCIA);
@@ -148,11 +147,11 @@ const Swipe = (() => {
       si.style.opacity = Math.max(0, Math.min(1, dx / SOGLIA));
       no.style.opacity = Math.max(0, Math.min(1, -dx / SOGLIA));
     });
-    const fine = () => {
+    const fine = e => {
       if (x0 === null) return;
       x0 = null;
       const rapido = Math.abs(dx) > 40 && Date.now() - t0 < 250;
-      if (Math.abs(dx) > SOGLIA || rapido) return vola(carta, Math.sign(dx));
+      if (e.type === 'pointerup' && Math.abs(dx) > Math.abs(e.clientY - y0) && (Math.abs(dx) > SOGLIA || rapido)) return vola(carta, Math.sign(dx));
       carta.style.transition = 'transform .2s';
       carta.style.transform = '';
       si.style.opacity = no.style.opacity = 0;
@@ -229,7 +228,8 @@ const Swipe = (() => {
   /* ── recuperi per te: film del mazzo affini ai tuoi gusti ─ */
   function recuperi(quanti = 6) {
     if (!film.length) return [];
-    const candidati = film.filter(f => !Store.haFilm(f.tmdbId) && !Store.scartato(f.tmdbId) && Store.esitoSwipe(f.tmdbId) !== 'visto');
+    const presenti = new Set(Store.all().map(m => m.tmdbId));
+    const candidati = film.filter(f => !presenti.has(f.tmdbId) && !Store.scartato(f.tmdbId) && Store.esitoSwipe(f.tmdbId) !== 'visto');
     const voti = Consiglia.perGusto(candidati);
     if (!voti) return [];
     return voti.filter(v => v.positivi > 0).sort((a, b) => b.punti - a.punti).slice(0, quanti);

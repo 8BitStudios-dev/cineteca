@@ -91,7 +91,7 @@ const Coppia = (() => {
   function appreso() {
     const somma = new Map(), conta = new Map();
     for (const v of Object.values(votiPia())) {
-      const g = F.stelleGradimento[v.stelle] || 0;
+      const g = F.stelleGradimento(v.stelle) || 0;
       for (const k of new Set([...(v.genres || []), ...(v.temi || [])])) {
         somma.set(k, (somma.get(k) || 0) + g);
         conta.set(k, (conta.get(k) || 0) + 1);
@@ -178,13 +178,15 @@ const Coppia = (() => {
       lista.push({ f, fonte });
     };
     const mazzo = new Map(Swipe.tutti().map(f => [f.tmdbId, f]));
-    for (const m of Store.all()) {
+    const libreria = Store.all();
+    const presenti = new Set(libreria.map(m => m.tmdbId));
+    for (const m of libreria) {
       if (m.lista === 'casa' && !m.user.seen) metti({ ...mazzo.get(m.tmdbId), ...m }, 'lista');
       else if (m.user.seen && m.user.myRating >= 4) metti({ ...mazzo.get(m.tmdbId), ...m }, 'rivedere');
     }
-    for (const f of fonti.streaming) if (!Store.haFilm(f.tmdbId)) metti({ ...mazzo.get(f.tmdbId), ...f }, 'streaming');
-    for (const f of fonti.sala) if (!Store.haFilm(f.tmdbId)) metti({ ...mazzo.get(f.tmdbId), ...f }, 'sala');
-    for (const f of mazzo.values()) if (!Store.haFilm(f.tmdbId) && Store.esitoSwipe(f.tmdbId) !== 'visto') metti(f, 'mazzo');
+    for (const f of fonti.streaming) if (!presenti.has(f.tmdbId)) metti({ ...mazzo.get(f.tmdbId), ...f }, 'streaming');
+    for (const f of fonti.sala) if (!presenti.has(f.tmdbId)) metti({ ...mazzo.get(f.tmdbId), ...f }, 'sala');
+    for (const f of mazzo.values()) if (!presenti.has(f.tmdbId) && Store.esitoSwipe(f.tmdbId) !== 'visto') metti(f, 'mazzo');
     return lista;
   }
 
@@ -427,30 +429,42 @@ const Coppia = (() => {
       const stellePia = Number(b.dataset.cpStelle);
       votando = null; faseVoto = 'mio';
       if (!x) return disegnaRisultati();
-      const nuovo = !Store.haFilm(x.f.tmdbId);
+      const precedente = votiPia()[x.f.tmdbId];
       const { arrivi, servizi, vistoIl, stimato, popularity, rango, votiAl, backdrop, trama, temi: _t, user, ...base } = x.f;
       const id = Store.aggiungi({ ...base, plot: x.f.plot || trama || null, cast: base.cast || (x.f.castDetail || []).map(c => c.name || c) }, 'visto');
       if (mieStelle) Store.setRating(id, mieStelle);
       if (stellePia) votaPia(x.f, stellePia);
       // Un film già visto esce dalle proposte: al suo posto arriva il successivo.
-      proposte = proposte.filter(p => p !== x);
-      Avviso.mostra(`${F.esc(x.f.title)} segnato come visto`, 'Annulla', () => {
-        if (nuovo) Store.disfaAggiunta(id); else Store.toggleSeen(id);
-        if (stellePia) votaPia(x.f, 0);
-      });
+      const indice = proposte.indexOf(x);
+      proposte.splice(indice, 1);
       disegnaRisultati();
+      Avviso.mostra(`${F.esc(x.f.title)} segnato come visto`, 'Annulla', () => {
+        Store.disfaAggiunta(id);
+        if (stellePia) {
+          const voti = { ...votiPia() };
+          if (precedente) voti[x.f.tmdbId] = precedente;
+          else delete voti[x.f.tmdbId];
+          Store.salvaProfilo({ ...Store.profilo(), votiCoppia: voti });
+        }
+        proposte.splice(indice, 0, x);
+        disegnaRisultati();
+      });
       return;
     }
     if (b.dataset.cpRivedere) {
       const id = b.dataset.cpRivedere;
       const m = Store.byId(id);
       if (!m) return;
-      if (m.lista !== 'casa') Store.spostaIn(id, 'casa');
-      if (!m.user.rewatch) Store.toggleRewatch(id);
+      if (m.user.rewatch) return;
+      Store.toggleRewatch(id);
       const x = proposte.find(p => p.f.id === id);
       if (x) x.f = { ...x.f, user: { ...x.f.user, rewatch: true } };
-      Avviso.mostra(`${F.esc(m.title)} sul divano, da rivedere`, 'Annulla', () => Store.toggleRewatch(id));
       disegnaRisultati();
+      Avviso.mostra(`${F.esc(m.title)} sul divano, da rivedere`, 'Annulla', () => {
+        if (Store.byId(id)?.user.rewatch) Store.toggleRewatch(id);
+        if (x) x.f = { ...x.f, user: m.user };
+        disegnaRisultati();
+      });
       return;
     }
     if (b.dataset.cpAggiungi) {
@@ -458,8 +472,8 @@ const Coppia = (() => {
       if (!x) return;
       const { arrivi, servizi, vistoIl, stimato, popularity, rango, votiAl, backdrop, trama, temi: _t, ...base } = x.f;
       const aggiunto = Store.aggiungi({ ...base, plot: x.f.plot || trama || null, cast: base.cast || (x.f.castDetail || []).map(c => c.name || c) }, 'casa');
-      Avviso.mostra(`${F.esc(x.f.title)} aggiunto`, 'Annulla', () => Store.disfaAggiunta(aggiunto));
       disegnaRisultati();
+      Avviso.mostra(`${F.esc(x.f.title)} aggiunto`, 'Annulla', () => { Store.disfaAggiunta(aggiunto); disegnaRisultati(); });
     }
   }
 

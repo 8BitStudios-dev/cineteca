@@ -20,6 +20,7 @@ const CercaTmdb = (() => {
     return giaSulDivano ? F.bottoneDivano('disabled', true) : F.bottoneDivano(`data-divano="${F.esc(m.id)}"`);
   }
 
+  Store.subscribe(() => { if (ultima) disegna(); });
   function disegna() {
     if (!box) return;
     if (!ultima) { box.hidden = true; box.innerHTML = ''; return; }

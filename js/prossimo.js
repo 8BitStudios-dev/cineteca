@@ -28,11 +28,12 @@ const Prossimo = (() => {
   }
 
   function candidati() {
+    const presenti = new Set(Store.all().map(m => m.tmdbId));
     const visti = new Set();
     const lista = [];
     const aggiungi = (f, fonte) => {
       const chiave = `${(f?.title || '').toLowerCase()}|${(f?.release || '').slice(0, 4)}`;
-      if (!f?.tmdbId || visti.has(f.tmdbId) || visti.has(chiave) || Store.haFilm(f.tmdbId) || Store.scartato(f.tmdbId)) return;
+      if (!f?.tmdbId || visti.has(f.tmdbId) || visti.has(chiave) || presenti.has(f.tmdbId) || Store.scartato(f.tmdbId)) return;
       visti.add(f.tmdbId); visti.add(chiave);
       lista.push({ f, fonte });
     };
@@ -58,7 +59,7 @@ const Prossimo = (() => {
       if (x.fonte === 'recupero') punti += ((F.mediaVoti(x.f) ?? 60) - 65) / 3;
       if (x.fonte === 'streaming' && x.f.servizi.some(s => miei.has(s))) punti += 6;
       return { ...x, punti, positivi: voti[i].positivi, motivi: voti[i].motivi };
-    }).filter(x => x.positivi > 0)
+    }).filter(x => x.positivi > 0 && x.motivi.length)
       .sort((a, b) => b.punti - a.punti)
       .forEach(x => {
         if (scelti.length >= QUANTI || (conta[x.fonte] || 0) >= PER_FONTE) return;
@@ -118,6 +119,7 @@ const Prossimo = (() => {
 
   // I dati cambiano durante la giornata: alla prossima apertura di Per te si ricaricano.
   const dimentica = () => { fonti = null; };
+  Store.subscribe(dimentica);
   document.addEventListener('visibilitychange', () => { if (document.hidden) dimentica(); });
 
   document.getElementById('perte')?.addEventListener('click', e => {
