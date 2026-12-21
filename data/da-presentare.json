@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-21T00:40:33.759Z",
+  "preparato": "2026-12-21T12:33:48.857Z",
   "film": [
     {
       "id": "tmdb-1170608",
@@ -64,38 +64,6 @@
       "tramaTmdb": "Violette Toussaint è la guardiana di un cimitero. Passanti e clienti abituali vanno a riscaldarsi nella sua casa, dove risate e lacrime si mescolano tra una tazza di caffè e l'altra. La sua routine quotidiana è scandita dalle loro confidenze. Un giorno, un uomo bussa alla sua porta. Si chiama Julien Seul ed è un commissario di polizia che ha delle domande su una coppia che riposa nel cimitero. La sua indagine ha inizio e i legami tra i vivi e i morti vengono alla luce, e alcune anime che si pensavano oscure si rivelano luminose.",
       "motivi": [],
       "impronta": "Cambiare l'acqua ai fiori|534|Jean-Pierre Jeunet"
-    },
-    {
-      "id": "tmdb-1391239",
-      "tmdbId": 1391239,
-      "imdbId": "tt34718200",
-      "origine": "trailer",
-      "titolo": "The Debut - La grande occasione",
-      "titoloOriginale": "The Debut",
-      "anno": "2027",
-      "uscitaItalia": "2027-01-01",
-      "regia": "Jesse Eisenberg",
-      "generi": [
-        "Musica",
-        "Commedia",
-        "Dramma"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 105,
-      "tagline": "Certe cose succedono quando meno te lo aspetti",
-      "cast": [
-        "Julianne Moore (Mona Friedman)",
-        "Paul Giamatti (Jerry Blankenbuehler)",
-        "Halle Bailey (Stef Mercer)",
-        "Colton Ryan (Zachary Feldman)",
-        "Eldar İsgəndərov (Piotr)",
-        "K. Todd Freeman (Martin Reed)"
-      ],
-      "tramaTmdb": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica.",
-      "motivi": [],
-      "impronta": "The Debut - La grande occasione|380|Jesse Eisenberg"
     },
     {
       "id": "tmdb-1578",
