@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-21T12:33:48.857Z",
+  "preparato": "2026-12-21T19:22:43.385Z",
   "film": [
     {
       "id": "tmdb-1170608",
@@ -13,7 +13,8 @@
       "regia": "Denis Villeneuve",
       "generi": [
         "Fantascienza",
-        "Dramma"
+        "Dramma",
+        "Azione"
       ],
       "paesi": [
         "USA",
@@ -34,36 +35,68 @@
       "impronta": "Dune - Parte tre|419|Denis Villeneuve"
     },
     {
-      "id": "tmdb-1421967",
-      "tmdbId": 1421967,
-      "imdbId": "tt29122074",
+      "id": "tmdb-1421903",
+      "tmdbId": 1421903,
+      "imdbId": "tt35514120",
       "origine": "trailer",
-      "titolo": "Cambiare l'acqua ai fiori",
-      "titoloOriginale": "Changer l'Eau des Fleurs",
+      "titolo": "Werwulf",
+      "titoloOriginale": "Werwulf",
       "anno": "2027",
-      "uscitaItalia": "2027-01-05",
-      "regia": "Jean-Pierre Jeunet",
+      "uscitaItalia": "2027-01-01",
+      "regia": "Robert Eggers",
       "generi": [
-        "Dramma"
+        "Horror",
+        "Fantasy"
       ],
       "paesi": [
-        "Francia",
-        "Italia",
-        "Belgio"
+        "Regno Unito",
+        "USA"
       ],
-      "durata": 132,
+      "durata": 120,
       "tagline": null,
       "cast": [
-        "Leïla Bekhti (Violette Toussaint)",
-        "Matthias Schoenaerts (Philippe Toussaint)",
-        "Melvil Poupaud (Julien Seul)",
-        "Anouk Grinberg (Célia)",
-        "Sergio Castellitto (Sasha)",
-        "Alban Lenoir (Swan Letellier)"
+        "Aaron Taylor-Johnson (Man)",
+        "Lily-Rose Depp (Woman)",
+        "Willem Dafoe (Old Hunter)",
+        "Vidal Arzoni (Young Man)",
+        "Bodhi Rae Breathnach (Girl)",
+        "Ralph Ineson (Tall Hunter)"
       ],
-      "tramaTmdb": "Violette Toussaint è la guardiana di un cimitero. Passanti e clienti abituali vanno a riscaldarsi nella sua casa, dove risate e lacrime si mescolano tra una tazza di caffè e l'altra. La sua routine quotidiana è scandita dalle loro confidenze. Un giorno, un uomo bussa alla sua porta. Si chiama Julien Seul ed è un commissario di polizia che ha delle domande su una coppia che riposa nel cimitero. La sua indagine ha inizio e i legami tra i vivi e i morti vengono alla luce, e alcune anime che si pensavano oscure si rivelano luminose.",
+      "tramaTmdb": "Nella Gran Bretagna medievale, una creatura misteriosa si aggira per la campagna nebbiosa, trasformando il folklore locale in una realtà terrificante mentre gli abitanti del villaggio affrontano un'antica minaccia soprannaturale.",
       "motivi": [],
-      "impronta": "Cambiare l'acqua ai fiori|534|Jean-Pierre Jeunet"
+      "impronta": "Werwulf|229|Robert Eggers"
+    },
+    {
+      "id": "tmdb-1422041",
+      "tmdbId": 1422041,
+      "imdbId": "tt35511966",
+      "origine": "trailer",
+      "titolo": "La bola negra",
+      "titoloOriginale": "La bola negra",
+      "anno": "2027",
+      "uscitaItalia": "2027-01-14",
+      "regia": "Javier Ambrossi",
+      "generi": [
+        "Dramma",
+        "Guerra"
+      ],
+      "paesi": [
+        "Spagna",
+        "Francia"
+      ],
+      "durata": 159,
+      "tagline": null,
+      "cast": [
+        "Guitarricadelafuente (Sebastián)",
+        "Miguel Bernardeau (Rafael)",
+        "Carlos González (Alberto)",
+        "Milo Quifes (Carlos)",
+        "Lola Dueñas (Teresa)",
+        "Penélope Cruz (Nené Romero)"
+      ],
+      "tramaTmdb": "Il film esplora cosa significa essere gay in diverse epoche, concentrandosi su “tre esistenze” collegate dai temi della sessualità, del desiderio, del dolore e dell’eredità.",
+      "motivi": [],
+      "impronta": "La bola negra|173|Javier Ambrossi"
     },
     {
       "id": "tmdb-1578",
