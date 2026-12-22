@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-21T19:22:43.385Z",
+  "preparato": "2026-12-22T02:50:40.805Z",
   "film": [
     {
       "id": "tmdb-1170608",
@@ -26,7 +26,7 @@
         "Timothée Chalamet (Paul Atreides)",
         "Zendaya (Chani)",
         "Jason Momoa (Hayt / Duncan Idaho)",
-        "Florence Pugh (Princess Irulan)",
+        "Florence Pugh (Empress Irulan)",
         "Rebecca Ferguson (Lady Jessica)",
         "Isaach de Bankolé (Farok)"
       ],
@@ -45,8 +45,7 @@
       "uscitaItalia": "2027-01-01",
       "regia": "Robert Eggers",
       "generi": [
-        "Horror",
-        "Fantasy"
+        "Horror"
       ],
       "paesi": [
         "Regno Unito",
@@ -67,380 +66,381 @@
       "impronta": "Werwulf|229|Robert Eggers"
     },
     {
-      "id": "tmdb-1422041",
-      "tmdbId": 1422041,
-      "imdbId": "tt35511966",
+      "id": "tmdb-1078446",
+      "tmdbId": 1078446,
+      "imdbId": "tt32432428",
       "origine": "trailer",
-      "titolo": "La bola negra",
-      "titoloOriginale": "La bola negra",
-      "anno": "2027",
-      "uscitaItalia": "2027-01-14",
-      "regia": "Javier Ambrossi",
-      "generi": [
-        "Dramma",
-        "Guerra"
-      ],
-      "paesi": [
-        "Spagna",
-        "Francia"
-      ],
-      "durata": 159,
-      "tagline": null,
-      "cast": [
-        "Guitarricadelafuente (Sebastián)",
-        "Miguel Bernardeau (Rafael)",
-        "Carlos González (Alberto)",
-        "Milo Quifes (Carlos)",
-        "Lola Dueñas (Teresa)",
-        "Penélope Cruz (Nené Romero)"
-      ],
-      "tramaTmdb": "Il film esplora cosa significa essere gay in diverse epoche, concentrandosi su “tre esistenze” collegate dai temi della sessualità, del desiderio, del dolore e dell’eredità.",
-      "motivi": [],
-      "impronta": "La bola negra|173|Javier Ambrossi"
-    },
-    {
-      "id": "tmdb-1578",
-      "tmdbId": 1578,
-      "imdbId": "tt0081398",
-      "origine": "scoperta",
-      "titolo": "Toro scatenato",
-      "titoloOriginale": "Raging Bull",
-      "anno": "1981",
-      "uscitaItalia": "1981-02-12",
-      "regia": "Martin Scorsese",
-      "generi": [
-        "Dramma",
-        "Storia"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 129,
-      "tagline": null,
-      "cast": [
-        "Robert De Niro (Jake LaMotta)",
-        "Cathy Moriarty (Vickie LaMotta)",
-        "Joe Pesci (Joey LaMotta)",
-        "Frank Vincent (Salvy Batts)",
-        "Nicholas Colasanto (Tommy Como)",
-        "Theresa Saldana (Lenore)"
-      ],
-      "tramaTmdb": "1941 - Jack La Motta inizia a tirare i primi pugni a New York, ma non riesce a sfondare perchè non vuole sottostare alle regole della malavita che controlla la boxe. Jack però é così bravo che riesce comunque a vincere il titolo della sua categoria. Ma gli anni dei trionfi passano ed arriva anche la crisi.",
-      "motivi": [
-        "storia: tra i più votati"
-      ],
-      "impronta": "Toro scatenato|307|Martin Scorsese"
-    },
-    {
-      "id": "tmdb-197",
-      "tmdbId": 197,
-      "imdbId": "tt0112573",
-      "origine": "scoperta",
-      "titolo": "Braveheart - Cuore impavido",
-      "titoloOriginale": "Braveheart",
-      "anno": "1995",
-      "uscitaItalia": "1995-12-01",
-      "regia": "Mel Gibson",
-      "generi": [
-        "Storia",
-        "Dramma",
-        "Guerra",
-        "Azione"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 177,
-      "tagline": "L'uomo che osò sfidare il suo re",
-      "cast": [
-        "Mel Gibson (William Wallace)",
-        "Catherine McCormack (Murron MacClannough)",
-        "Sophie Marceau (Princess Isabelle)",
-        "Patrick McGoohan (King Edward)",
-        "Angus Macfadyen (Robert the Bruce)",
-        "Brendan Gleeson (Hamish Campbell)"
-      ],
-      "tramaTmdb": "Nell'anno 1280 la Scozia rimane senza eredi al trono e il re d'Inghilterra, Edoardo I, mette in atto un piano per estendere i propri domini. Fa uccidere molti nobili scozzesi pretendenti al trono e scatena gli eserciti contro le popolazioni rurali. Rimasto orfano per queste rappresaglie, il giovane William Wallace viene messo sotto la tutela dello zio Argyle. Molti anni dopo, William fa ritorno al proprio villaggio, ritrovando gli amici d'infanzia e la bella Murron. Le intenzioni di vivere in pace nella dimora di famiglia vengono meno quando, dopo aver sposato Murron in segreto, questa viene u",
-      "motivi": [
-        "storia: tra i più votati"
-      ],
-      "impronta": "Braveheart - Cuore impavido|600|Mel Gibson"
-    },
-    {
-      "id": "tmdb-361743",
-      "tmdbId": 361743,
-      "imdbId": "tt1745960",
-      "origine": "scoperta",
-      "titolo": "Top Gun: Maverick",
-      "titoloOriginale": "Top Gun: Maverick",
-      "anno": "2022",
-      "uscitaItalia": "2022-05-25",
-      "regia": "Joseph Kosinski",
+      "titolo": "Un'altra notte violenta e silenziosa",
+      "titoloOriginale": "Violent Night 2",
+      "anno": "2026",
+      "uscitaItalia": "2026-12-03",
+      "regia": "Tommy Wirkola",
       "generi": [
         "Azione",
-        "Dramma"
+        "Commedia"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 131,
-      "tagline": null,
+      "durata": 110,
+      "tagline": "Babbo Natale è tornato",
       "cast": [
-        "Tom Cruise (Capt. Pete 'Maverick' Mitchell)",
-        "Miles Teller (Lt. Bradley 'Rooster' Bradshaw)",
-        "Jennifer Connelly (Penny Benjamin)",
-        "Bashir Salahuddin (Wo-1. Bernie 'Hondo' Coleman)",
-        "Jon Hamm (Adm. Beau 'Cyclone' Simpson)",
-        "Charles Parnell (Adm. Solomon 'Warlock' Bates)"
+        "David Harbour (Santa Claus)",
+        "Jared Harris (Mason)",
+        "Daniela Melchior (Erica)",
+        "Kristen Bell (Mrs. Claus)",
+        "Joe Pantoliano (Hartman)",
+        "Maxwell Jacob Friedman (Denny)"
       ],
-      "tramaTmdb": "Dopo più di trent’anni di servizio nella Marina, il capitano Pete “Maverick” Mitchell si ritrova a essere quello che sognava, un pilota collaudatore che può spingersi oltre ogni limite, schivando l’avanzamento di carriera che metterebbe un freno alla sua libertà. Quando viene richiamato a addestrare i migliori allievi Top Gun per una missione di altissima specializzazione, Maverick incontra il tenente Bradley Bradshaw, nome in codice “Rooster”, figlio del compianto “Goose”. Alle prese con un futuro incerto e con i fantasmi del passato, Maverick deve confrontarsi con le sue paure più profonde, ",
-      "motivi": [
-        "azione: tra i più votati"
-      ],
-      "impronta": "Top Gun: Maverick|600|Joseph Kosinski"
+      "tramaTmdb": "Il non proprio bonario San Nicola torna in azione per fermare uno spietato boss della criminalità che sta seminando il terrore tra i negozianti del centro commerciale Silver Bell Mall. Ma quando Babbo Natale perde di vista il vero spirito del Natale, si ritrova nel cuore di una vivace comunità che anima il centro commerciale e che ha disperatamente bisogno del suo aiuto. Privato dei suoi poteri magici, dovrà trovare un nuovo modo per affrontare i criminali che minacciano il mall, mentre il tempo stringe. Per riuscirci dovrà ritrovare la fiducia nella bontà delle persone e chiedere l'aiuto dell",
+      "motivi": [],
+      "impronta": "Un'altra notte violenta e silenziosa|600|Tommy Wirkola"
     },
     {
-      "id": "tmdb-791523",
-      "tmdbId": 791523,
-      "imdbId": "tt2056785",
+      "id": "tmdb-186",
+      "tmdbId": 186,
+      "imdbId": "tt0425210",
       "origine": "scoperta",
-      "titolo": "Wildwood - I segreti del bosco proibito",
-      "titoloOriginale": "Wildwood",
-      "anno": "2026",
-      "uscitaItalia": "2026-10-22",
-      "regia": "Travis Knight",
-      "generi": [
-        "Animazione",
-        "Fantasy",
-        "Avventura"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 132,
-      "tagline": null,
-      "cast": [
-        "Peyton Elizabeth Lee (Prue McKeel (voice))",
-        "Jacob Tremblay (Curtis Mehlberg (voice))",
-        "Carey Mulligan (Alexandra (voice))",
-        "Mahershala Ali (Brenden (voice))",
-        "Richard E. Grant (Owl Rex (voice))",
-        "Angela Bassett (The General (voice))"
-      ],
-      "tramaTmdb": "Wildwood, nei dintorni di Portland, è un posto da cui tenersi lontani e che dovrebbe rimanere nascosto a tutti. Prue McKeel, tuttavia, è costretta a raggiungerlo dopo che il fratellino Mac è stato rapito da uno stormo di corvi e trasportato nei meandri della foresta. Insieme allo sfortunato compagno di classe Curtis, Prue corre a salvare Mac da un pericolo che sembra uscito dalle pagine di una favola.",
-      "motivi": [
-        "se ne parla adesso"
-      ],
-      "impronta": "Wildwood - I segreti del bosco proibito|404|Travis Knight"
-    },
-    {
-      "id": "tmdb-391",
-      "tmdbId": 391,
-      "imdbId": "tt0058461",
-      "origine": "scoperta",
-      "titolo": "Per un pugno di dollari",
-      "titoloOriginale": "Per un pugno di dollari",
-      "anno": "1964",
-      "uscitaItalia": "1964-09-12",
-      "regia": "Sergio Leone",
-      "generi": [
-        "Western"
-      ],
-      "paesi": [
-        "Germania",
-        "Italia",
-        "Spagna"
-      ],
-      "durata": 101,
-      "tagline": "A suo modo è forse l'uomo più pericoloso che sia mai vissuto!",
-      "cast": [
-        "Clint Eastwood (Joe)",
-        "Marianne Koch (Marisol)",
-        "Gian Maria Volonté (Ramón Rojo)",
-        "Wolfgang Lukschy (John Baxter)",
-        "Sieghardt Rupp (Esteban Rojo)",
-        "Joseph Egger (Piripero)"
-      ],
-      "tramaTmdb": "Un pistolero senza nome giunge in una cittadina al confine tra Stati Uniti e Messico. Questo luogo è dominato da due famiglie rivali che si fronteggiano seminando il terrore tra la popolazione. Il pistolero, giocando d'astuzia, le farà sterminare a vicenda.",
-      "motivi": [
-        "western: tra i più votati"
-      ],
-      "impronta": "Per un pugno di dollari|257|Sergio Leone"
-    },
-    {
-      "id": "tmdb-826",
-      "tmdbId": 826,
-      "imdbId": "tt0050212",
-      "origine": "scoperta",
-      "titolo": "Il ponte sul fiume Kwai",
-      "titoloOriginale": "The Bridge on the River Kwai",
-      "anno": "1958",
-      "uscitaItalia": "1958-01-30",
-      "regia": "David Lean",
+      "titolo": "Slevin - Patto criminale",
+      "titoloOriginale": "Lucky Number Slevin",
+      "anno": "2006",
+      "uscitaItalia": "2006-08-25",
+      "regia": "Paul McGuigan",
       "generi": [
         "Dramma",
-        "Storia",
-        "Guerra"
+        "Thriller",
+        "Crime",
+        "Mistero"
       ],
       "paesi": [
+        "Canada",
+        "Germania",
         "Regno Unito"
       ],
-      "durata": 161,
-      "tagline": "Si estende su un intero nuovo mondo di intrattenimento!",
+      "durata": 110,
+      "tagline": "Il momento, il luogo, il numero sbagliato.",
       "cast": [
-        "William Holden (Cmdr. Shears)",
-        "Alec Guinness (Col. Nicholson)",
-        "Jack Hawkins (Maj. Warden)",
-        "Sessue Hayakawa (Col. Saito)",
-        "James Donald (Maj. Clipton)",
-        "Geoffrey Horne (Lt. Joyce)"
+        "Josh Hartnett (Slevin)",
+        "Morgan Freeman (The Boss)",
+        "Ben Kingsley (The Rabbi)",
+        "Lucy Liu (Lindsey)",
+        "Bruce Willis (Mr. Goodkat)",
+        "Stanley Tucci (Det. Brikowski)"
       ],
-      "tramaTmdb": "Nella giungla birmana alcuni ufficiali e soldati inglesi sono prigionieri dei giapponesi. Questi ultimi impongono agli inglesi di costruire un ponte, essenziale per i loro trasporti di guerra. I prigionieri si rifiutano di farlo. Ma in un secondo tempo, il colonnello comandante degli inglesi Nicholson, per dimostrare la propria superiorità, si dedica con i suoi alla costruzione di un ponte imponente, mettendosi per così dire in competizione con gli avversari in una specie di paradossale fanatismo patriottico.",
+      "tramaTmdb": "New York. A causa di uno scambio di identità Slevin rimane coinvolto nella guerra ordita da due capi criminali acerrimi nemici: Il Rabbino e Il Boss. Slevin è costantemente sorvegliato dall'inflessibile Detective Brikowski e dallo scellerato assassino Goodkat. Per riuscire ad uscirne vivo Slevin dovrà tramare un'ingegnosa congiura...",
       "motivi": [
-        "storia: tra i più votati"
+        "mistero: tra i più votati"
       ],
-      "impronta": "Il ponte sul fiume Kwai|514|David Lean"
+      "impronta": "Slevin - Patto criminale|335|Paul McGuigan"
     },
     {
-      "id": "tmdb-76203",
-      "tmdbId": 76203,
-      "imdbId": "tt2024544",
+      "id": "tmdb-11906",
+      "tmdbId": 11906,
+      "imdbId": "tt0076786",
       "origine": "scoperta",
-      "titolo": "12 anni schiavo",
-      "titoloOriginale": "12 Years a Slave",
-      "anno": "2014",
-      "uscitaItalia": "2014-01-23",
-      "regia": "Steve McQueen",
+      "titolo": "Suspiria",
+      "titoloOriginale": "Suspiria",
+      "anno": "1977",
+      "uscitaItalia": "1977-02-01",
+      "regia": "Dario Argento",
       "generi": [
-        "Dramma",
-        "Storia"
+        "Horror",
+        "Mistero"
       ],
       "paesi": [
-        "Regno Unito",
-        "USA"
-      ],
-      "durata": 134,
-      "tagline": "La straordinaria storia vera di Solomon Northup",
-      "cast": [
-        "Chiwetel Ejiofor (Solomon Northup)",
-        "Michael Fassbender (Edwin Epps)",
-        "Lupita Nyong'o (Patsey)",
-        "Benedict Cumberbatch (William Ford)",
-        "Paul Dano (John Tibeats)",
-        "Sarah Paulson (Mary Epps)"
-      ],
-      "tramaTmdb": "Il film è basato sull'autobiografia del 1853 di Solomon Northup, un uomo di colore libero che è stato costretto alla schiavitù. L'uomo, istruito, sposato e cittadino di New York, venne attirato a Washington con una offerta di lavoro, per poi essere rapito e ridotto in schiavitù per anni sotto vari padroni. Tornò libero quando un carpentiere canadese e anti-schiavista riuscì a ottenere, assieme alla moglie di Northup, la sua liberazione.",
-      "motivi": [
-        "storia: tra i più votati"
-      ],
-      "impronta": "12 anni schiavo|440|Steve McQueen"
-    },
-    {
-      "id": "tmdb-613",
-      "tmdbId": 613,
-      "imdbId": "tt0363163",
-      "origine": "scoperta",
-      "titolo": "La caduta - Gli ultimi giorni di Hitler",
-      "titoloOriginale": "Der Untergang",
-      "anno": "2005",
-      "uscitaItalia": "2005-04-29",
-      "regia": "Oliver Hirschbiegel",
-      "generi": [
-        "Dramma",
-        "Storia",
-        "Guerra"
-      ],
-      "paesi": [
-        "Austria",
-        "Germania",
         "Italia"
       ],
-      "durata": 156,
-      "tagline": "Aprile 1945, una nazione attende la sua... Caduta",
-      "cast": [
-        "Bruno Ganz (Adolf Hitler)",
-        "Alexandra Maria Lara (Traudl Junge)",
-        "Corinna Harfouch (Magda Goebbels)",
-        "Ulrich Matthes (Joseph Goebbels)",
-        "Juliane Köhler (Eva Braun)",
-        "Heino Ferch (Albert Speer)"
-      ],
-      "tramaTmdb": "L'orribile parabola del nazismo racchiusa negli ultimi dodici giorni di Hitler, vissuti nel fondo di un bunker. La storia è narrata dalla sua giovane segretaria, Traudl Junge, che visse quei giorni col Fuhrer e i suoi fedelissimi. L'esercito russo sta ormai circondando Berlino, la capitale è un cumulo di macerie e la sconfitta della Germania è inevitabile. All'interno del bunker, durante i festeggiamenti per il 56° compleanno del Fürhrer, in molti, fra cui il Ministro degli Interni Himmler, pregano Hitler affinché lasci Berlino per un luogo più sicuro. Nel frattempo, in superficie, alcuni raga",
-      "motivi": [
-        "storia: tra i più votati"
-      ],
-      "impronta": "La caduta - Gli ultimi giorni di Hitler|600|Oliver Hirschbiegel"
-    },
-    {
-      "id": "tmdb-491480",
-      "tmdbId": 491480,
-      "imdbId": "tt7533152",
-      "origine": "scoperta",
-      "titolo": "Il ragazzo che catturò il vento",
-      "titoloOriginale": "The Boy Who Harnessed the Wind",
-      "anno": "2019",
-      "uscitaItalia": "2019-02-14",
-      "regia": "Chiwetel Ejiofor",
-      "generi": [
-        "Dramma",
-        "Storia"
-      ],
-      "paesi": [
-        "Malawi",
-        "Regno Unito",
-        "USA"
-      ],
-      "durata": 113,
+      "durata": 98,
       "tagline": null,
       "cast": [
-        "Maxwell Simba (William Kamkwamba)",
-        "Chiwetel Ejiofor (Trywell Kamkwamba)",
-        "Aïssa Maïga (Agnes Kamkwamba)",
-        "Lily Banda (Annie Kamkwamba)",
-        "Joseph Marcell (Chief Wembe)",
-        "Lemogang Tsipa (Mike Kachigunda)"
+        "Jessica Harper (Suzy Bannion)",
+        "Stefania Casini (Sara Simms)",
+        "Flavio Bucci (Daniel)",
+        "Miguel Bosé (Mark)",
+        "Barbara Magnolfi (Olga Ivanova)",
+        "Susanna Javicoli (Sonia)"
       ],
-      "tramaTmdb": "Contro tutte le difficoltà, un ragazzo di tredici anni in Malawi realizza le sue idee per salvare la sua famiglia e il suo villaggio dalla carestia.",
+      "tramaTmdb": "Susy va a Friburgo per iscriversi a un'accademia di danza, ma un paio di compagne vengono massacrate in maniera orripilante. Sull'edificio che ospita la scuola, una vecchia costruzione isolata e immersa in un bosco, grava un'antica maledizione e la direttrice sembra essere in comunicazione con l'aldilà. O meglio, con una strega dura a morire...",
       "motivi": [
-        "storia: tra i più votati"
+        "horror: tra i più votati"
       ],
-      "impronta": "Il ragazzo che catturò il vento|148|Chiwetel Ejiofor"
+      "impronta": "Suspiria|346|Dario Argento"
     },
     {
-      "id": "tmdb-9023",
-      "tmdbId": 9023,
-      "imdbId": "tt0166813",
+      "id": "tmdb-36685",
+      "tmdbId": 36685,
+      "imdbId": "tt0073629",
       "origine": "scoperta",
-      "titolo": "Spirit - Cavallo selvaggio",
-      "titoloOriginale": "Spirit: Stallion of the Cimarron",
-      "anno": "2002",
-      "uscitaItalia": "2002-12-19",
-      "regia": "Kelly Asbury",
+      "titolo": "The Rocky Horror Picture Show",
+      "titoloOriginale": "The Rocky Horror Picture Show",
+      "anno": "1975",
+      "uscitaItalia": "1975-09-29",
+      "regia": "Jim Sharman",
       "generi": [
-        "Avventura",
-        "Animazione",
-        "Dramma",
-        "Famiglia",
-        "Western"
+        "Commedia",
+        "Fantascienza",
+        "Horror"
+      ],
+      "paesi": [
+        "Regno Unito",
+        "USA",
+        "Netherlands Antilles"
+      ],
+      "durata": 95,
+      "tagline": "Irriverente. Trasgressivo. Sexy.",
+      "cast": [
+        "Tim Curry (Dr. Frank-N-Furter)",
+        "Susan Sarandon (Janet Weiss)",
+        "Barry Bostwick (Brad Majors)",
+        "Richard O'Brien (Riff Raff)",
+        "Patricia Quinn (Magenta)",
+        "Nell Campbell (Columbia)"
+      ],
+      "tramaTmdb": "Janet e Brad, due fidanzati molto pudichi, trovano rifugio da un temporale in un castello inquietante. Il non meno inquietante maggiordomo Riff Raff li introduce al padrone di casa, il Dr. Frank-N-Furter, abbigliato solo di tacchi a spillo, calze a rete, baby doll e guanti di pizzo. Sono capitati in un'occasione molto speciale: la convention dei trans-vestiti della Transilvania, il fatidico momento in cui Frank-N-Furter darà vita a Rocky, la perfetta creatura sessuale. I due fidanzatini sono sconvolti dai bizzarri personaggi che abitano il castello ma sono costretti a rimanere per la notte, ch",
+      "motivi": [
+        "horror: tra i più votati"
+      ],
+      "impronta": "The Rocky Horror Picture Show|600|Jim Sharman"
+    },
+    {
+      "id": "tmdb-9426",
+      "tmdbId": 9426,
+      "imdbId": "tt0091064",
+      "origine": "scoperta",
+      "titolo": "La mosca",
+      "titoloOriginale": "The Fly",
+      "anno": "1987",
+      "uscitaItalia": "1987-01-08",
+      "regia": "David Cronenberg",
+      "generi": [
+        "Horror",
+        "Fantascienza"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 83,
-      "tagline": "Capo. Eroe. Leggenda.",
+      "durata": 100,
+      "tagline": "Abbiate paura. Molta paura.",
       "cast": [
-        "Matt Damon (Spirit (voice))",
-        "James Cromwell (The Colonel (voice))",
-        "Daniel Studi (Little Creek (voice))",
-        "Chopper Bernet (Sgt. Adams (voice))",
-        "Jeff LeBeau (Murphy / Railroad Foreman (voice))",
-        "John Rubano (Soldier (voice))"
+        "Jeff Goldblum (Seth Brundle)",
+        "Geena Davis (Veronica Quaife)",
+        "John Getz (Stathis Borans)",
+        "Joy Boushel (Tawny)",
+        "Leslie Carlson (Dr. Cheevers)",
+        "George Chuvalo (Marky)"
       ],
-      "tramaTmdb": "Spirit è la storia di un mustang, un cavallo selvaggio, e del suo viaggio nel vecchio west, del suo primo e poco felice incontro con l'uomo, della sua capacità di non essere domato e restare selvaggio, nonostante il rapporto di rispetto creato con il pellerossa Little Creek.",
+      "tramaTmdb": "Lo scienziato Seth Brundle inventa una macchina in grado di teletrasportare la materia e decide di sperimentarla in prima persona, non accorgendosi però, che nella cabina di teletrasporto è entrata anche una mosca. Il teletrasporto funziona alla perfezione, ma qualcosa in Seth sta cambiando.",
       "motivi": [
-        "western: tra i più votati"
+        "horror: tra i più votati"
       ],
-      "impronta": "Spirit - Cavallo selvaggio|275|Kelly Asbury"
+      "impronta": "La mosca|292|David Cronenberg"
+    },
+    {
+      "id": "tmdb-2503",
+      "tmdbId": 2503,
+      "imdbId": "tt0440963",
+      "origine": "scoperta",
+      "titolo": "The Bourne Ultimatum - Il ritorno dello sciacallo",
+      "titoloOriginale": "The Bourne Ultimatum",
+      "anno": "2007",
+      "uscitaItalia": "2007-11-01",
+      "regia": "Paul Greengrass",
+      "generi": [
+        "Azione",
+        "Dramma",
+        "Mistero",
+        "Thriller"
+      ],
+      "paesi": [
+        "USA",
+        "Regno Unito"
+      ],
+      "durata": 115,
+      "tagline": "Ricorda tutto non dimentica nulla",
+      "cast": [
+        "Matt Damon (Jason Bourne)",
+        "Julia Stiles (Nicky Parsons)",
+        "David Strathairn (Noah Vosen)",
+        "Scott Glenn (CIA Director Ezra Kramer)",
+        "Paddy Considine (Simon Ross)",
+        "Edgar Ramírez (Paz)"
+      ],
+      "tramaTmdb": "Jason Bourne è tornato. La sua angoscia è sempre alimentata dal bisogno di sapere chi e perché lo ha trasformato in una macchina per uccidere cancellandone l'identità. A questo si aggiunge il desiderio di vendicare la morte della sua compagna. Il teatro dell'azione è estremamente vario: da Mosca a Londra, da Torino fino a Tangeri passando per la Spagna fino a un epilogo che dovrebbe essere programmaticamente destinato a chiudere la trilogia.",
+      "motivi": [
+        "mistero: tra i più votati"
+      ],
+      "impronta": "The Bourne Ultimatum - Il ritorno dello sciacallo|445|Paul Greengrass"
+    },
+    {
+      "id": "tmdb-176",
+      "tmdbId": 176,
+      "imdbId": "tt0387564",
+      "origine": "scoperta",
+      "titolo": "Saw - L'enigmista",
+      "titoloOriginale": "Saw",
+      "anno": "2005",
+      "uscitaItalia": "2005-01-14",
+      "regia": "James Wan",
+      "generi": [
+        "Horror",
+        "Mistero",
+        "Crime"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 100,
+      "tagline": "Ogni puzzle ha i suoi pezzi",
+      "cast": [
+        "Leigh Whannell (Adam)",
+        "Cary Elwes (Lawrence Gordon)",
+        "Tobin Bell (Jigsaw)",
+        "Danny Glover (David Tapp)",
+        "Ken Leung (Steven Sing)",
+        "Dina Meyer (Kerry)"
+      ],
+      "tramaTmdb": "Due uomini si svegliano imprigionati nel covo di un feroce serial killer e dovranno dar vita ad una lotta all'ultimo sangue contro un vero e proprio genio del male, la cui pericolosità è senza uguali.",
+      "motivi": [
+        "horror: tra i più votati"
+      ],
+      "impronta": "Saw - L'enigmista|200|James Wan"
+    },
+    {
+      "id": "tmdb-682507",
+      "tmdbId": 682507,
+      "imdbId": "tt9411972",
+      "origine": "scoperta",
+      "titolo": "La ragazza della palude",
+      "titoloOriginale": "Where the Crawdads Sing",
+      "anno": "2022",
+      "uscitaItalia": "2022-07-14",
+      "regia": "Olivia Newman",
+      "generi": [
+        "Dramma",
+        "Mistero",
+        "Romance"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 126,
+      "tagline": "Certe verità sono destinate a riemergere",
+      "cast": [
+        "Daisy Edgar-Jones (Kya Clark)",
+        "Taylor John Smith (Tate Walker)",
+        "Harris Dickinson (Chase Andrews)",
+        "David Strathairn (Tom Milton)",
+        "Michael Hyatt (Mabel)",
+        "Sterling Macer Jr. (Jumpin')"
+      ],
+      "tramaTmdb": "Una giovane di nome Kya viene abbandonata dalla sua famiglia e cresce da sola nelle paludi fuori dalla sua piccola città. Tuttavia, quando il suo ex fidanzato viene trovato morto, Kya viene messa sotto i riflettori, immediatamente etichettata dalla gente del posto e dalle forze dell'ordine come la principale sospettata dell'omicidio.",
+      "motivi": [
+        "mistero: tra i più votati"
+      ],
+      "impronta": "La ragazza della palude|335|Olivia Newman"
+    },
+    {
+      "id": "tmdb-6114",
+      "tmdbId": 6114,
+      "imdbId": "tt0103874",
+      "origine": "scoperta",
+      "titolo": "Dracula di Bram Stoker",
+      "titoloOriginale": "Bram Stoker's Dracula",
+      "anno": "1993",
+      "uscitaItalia": "1993-01-21",
+      "regia": "Francis Ford Coppola",
+      "generi": [
+        "Romance",
+        "Horror"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 128,
+      "tagline": "L'amore non muore mai",
+      "cast": [
+        "Gary Oldman (Dracula)",
+        "Winona Ryder (Mina Murray / Elisabeta)",
+        "Anthony Hopkins (Professor Abraham Van Helsing)",
+        "Keanu Reeves (Jonathan Harker)",
+        "Sadie Frost (Lucy Westenra)",
+        "Cary Elwes (Lord Arthur Holmwood)"
+      ],
+      "tramaTmdb": "Anno 1462, Costantinopoli era caduta. I musulmani turchi dilagavano in Europa, minacciando tutto il mondo cristiano. Dalla Transilvania si levò a difesa della chiesa un cavaliere rumeno del sacro ordine del Dragone, conosciuto come Draculia. Quando ritornò a casa, scoprì che Elisabeta, principessa romena nonché sua moglie, era morta suicida quando ricevette, dai turchi sconfitti, la falsa notizia della morte dell'amato marito. Alle parole del prete, che sentenziò la dannazione di Elisabeta in quanto suicida, rinnegò Dio e la chiesa, che aveva difeso, e diventò un vampiro.",
+      "motivi": [
+        "horror: tra i più votati"
+      ],
+      "impronta": "Dracula di Bram Stoker|578|Francis Ford Coppola"
+    },
+    {
+      "id": "tmdb-63311",
+      "tmdbId": 63311,
+      "imdbId": "tt1189073",
+      "origine": "scoperta",
+      "titolo": "La pelle che abito",
+      "titoloOriginale": "La piel que habito",
+      "anno": "2011",
+      "uscitaItalia": "2011-09-23",
+      "regia": "Pedro Almodóvar",
+      "generi": [
+        "Dramma",
+        "Horror",
+        "Mistero",
+        "Thriller"
+      ],
+      "paesi": [
+        "Spagna"
+      ],
+      "durata": 117,
+      "tagline": null,
+      "cast": [
+        "Antonio Banderas (Dr. Robert Ledgard)",
+        "Elena Anaya (Vera Cruz / Gal)",
+        "Marisa Paredes (Marilia)",
+        "Jan Cornet (Vicente)",
+        "Roberto Álamo (Zeca)",
+        "Eduard Fernández (Fulgencio)"
+      ],
+      "tramaTmdb": "Da quando sua moglie è morta, bruciata in un incidente d'auto, il dottor Robert Ledgard, eminente chirurgo plastico, ha lavorato alla creazione di una nuova pelle con la quale avrebbe potuto salvarla. Dodici anni dopo riesce a coltivarla nel suo laboratorio, una pelle sensibile alle carezze ad insieme un'autentica corazza contro tutte le aggressioni sia esterne che interne delle quali è vittima il nostro organo più esteso. Oltre agli anni di studio e di sperimentazioni Robert aveva bisogno di ...",
+      "motivi": [
+        "mistero: tra i più votati"
+      ],
+      "impronta": "La pelle che abito|501|Pedro Almodóvar"
+    },
+    {
+      "id": "tmdb-1813",
+      "tmdbId": 1813,
+      "imdbId": "tt0118971",
+      "origine": "scoperta",
+      "titolo": "L'avvocato del diavolo",
+      "titoloOriginale": "The Devil's Advocate",
+      "anno": "1997",
+      "uscitaItalia": "1997-12-19",
+      "regia": "Taylor Hackford",
+      "generi": [
+        "Horror",
+        "Dramma",
+        "Mistero"
+      ],
+      "paesi": [
+        "Germania",
+        "USA"
+      ],
+      "durata": 144,
+      "tagline": "Il Male trova sempre una strada",
+      "cast": [
+        "Keanu Reeves (Kevin Lomax)",
+        "Al Pacino (John Milton)",
+        "Charlize Theron (Mary Ann Lomax)",
+        "Jeffrey Jones (Eddie Barzoon)",
+        "Judith Ivey (Mrs. Lomax)",
+        "Connie Nielsen (Christabella)"
+      ],
+      "tramaTmdb": "Kevin Lomax è un giovane avvocato di successo della Florida. Non ha mai perso una causa, benchè talvolta consapevole della colpevolezza dei propri clienti. E' felicemente sposato con Mary Ann e ha un buon rapporto con la madre. L'eco dei suoi successi giunge all'orecchio di John Milton, fondatore e capo di uno degli studi legali più prestigiosi di New York, che gli fa un'offerta a dir poco allettante.",
+      "motivi": [
+        "mistero: tra i più votati"
+      ],
+      "impronta": "L'avvocato del diavolo|404|Taylor Hackford"
     }
   ]
 }
