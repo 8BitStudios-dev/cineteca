@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-22T02:50:30.574Z",
+  "preparato": "2026-12-22T12:23:30.700Z",
   "film": [
     {
       "id": "tmdb-806704",
@@ -40,10 +40,11 @@
       "titolo": "The Exorcist: Martyrs",
       "titoloOriginale": null,
       "anno": "2027",
-      "uscitaItalia": "2027-03-12",
+      "uscitaItalia": "2027-03-11",
       "regia": "Mike Flanagan",
       "generi": [
-        "Horror"
+        "Horror",
+        "Thriller"
       ],
       "paesi": [
         "United States"
@@ -106,8 +107,7 @@
       "uscitaItalia": "2027-01-01",
       "regia": "Robert Eggers",
       "generi": [
-        "Horror",
-        "Fantasy"
+        "Horror"
       ],
       "paesi": [
         "Gran Bretagna",
@@ -139,7 +139,8 @@
       "regia": "Denis Villeneuve",
       "generi": [
         "Fantascienza",
-        "Dramma"
+        "Dramma",
+        "Azione"
       ],
       "paesi": [
         "United States",
@@ -151,11 +152,11 @@
         "Timothée Chalamet (Paul Atreides)",
         "Zendaya (Chani)",
         "Jason Momoa (Hayt / Duncan Idaho)",
-        "Florence Pugh (Princess Irulan)",
-        "Rebecca Ferguson (Lady Jessica)",
-        "Isaach de Bankolé (Farok)",
-        "Charlotte Rampling (Reverend Mother Mohiam)",
-        "Anya Taylor-Joy (Alia Atreides)"
+        "Florence Pugh (Empress Irulan)",
+        "Anya Taylor-Joy (Alia Atreides)",
+        "Robert Pattinson (Scytale)",
+        "Dave Whitehead (Guild Navigator (voice))",
+        "Ida Brooke (Ghanima)"
       ],
       "tramaTmdb": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
       "impronta": "Dune - Parte tre|419|Denis Villeneuve"
