@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-23T01:39:55.414Z",
+  "preparato": "2026-12-23T11:58:52.343Z",
   "film": [
     {
       "id": "tmdb-806704",
@@ -114,7 +114,7 @@
         "United States"
       ],
       "durata": 120,
-      "tagline": "Every nightmare has a beginning.",
+      "tagline": "Colui che degli uomini si nutre.",
       "cast": [
         "Aaron Taylor-Johnson (Man)",
         "Lily-Rose Depp (Woman)",
@@ -621,7 +621,9 @@
       "uscitaItalia": "2026-10-15",
       "regia": "Brian Duffield",
       "generi": [
-        "Thriller"
+        "Thriller",
+        "Dramma",
+        "Horror"
       ],
       "paesi": [
         "United States"
