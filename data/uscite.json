@@ -115,7 +115,7 @@
       {
         "name": "Jennifer Connelly",
         "character": "Penny Benjamin",
-        "profile": "/bpILtSl6z5xc6YOAiPnDBlXDYMJ.jpg"
+        "profile": "/wdmcJagSRJ65AuJ4IUCzuHAdvgy.jpg"
       },
       {
         "name": "Bashir Salahuddin",
@@ -148,82 +148,6 @@
     "poster": "/ygjXVgEALlUA5U8Ov5DhSJqJjUe.jpg",
     "backdrop": "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
     "trailer": "https://www.youtube.com/watch?v=95j_EVjYI_M"
-  },
-  {
-    "tmdbId": 1325734,
-    "title": "The Drama - Un segreto è per sempre",
-    "originalTitle": "The Drama",
-    "release": "2026-04-02",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "USA"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Kristoffer Borgli",
-    "genres": [
-      "Romance",
-      "Commedia",
-      "Dramma"
-    ],
-    "cast": [
-      "Zendaya",
-      "Robert Pattinson",
-      "Alana Haim",
-      "Mamoudou Athie",
-      "Hailey Benton Gates",
-      "Sydney Lemmon",
-      "Hannah Gross",
-      "Anna Baryshnikov"
-    ],
-    "castDetail": [
-      {
-        "name": "Zendaya",
-        "character": "Emma",
-        "profile": "/3WdOloHpjtjL96uVOhFRRCcYSwq.jpg"
-      },
-      {
-        "name": "Robert Pattinson",
-        "character": "Charlie",
-        "profile": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
-      },
-      {
-        "name": "Alana Haim",
-        "character": "Rachel",
-        "profile": "/uOU4uueRxH5BYhzNjzPxJOxZStJ.jpg"
-      },
-      {
-        "name": "Mamoudou Athie",
-        "character": "Mike",
-        "profile": "/dUsJ41XjNUEHGQjQcGjBsytrGqo.jpg"
-      },
-      {
-        "name": "Hailey Benton Gates",
-        "character": "Misha",
-        "profile": "/q3GFo0wx7e0iz7P22dd9sSXZSwn.jpg"
-      },
-      {
-        "name": "Sydney Lemmon",
-        "character": "Pauline",
-        "profile": "/heGyUuth1HInFdywZ6y8gqjf0q6.jpg"
-      },
-      {
-        "name": "Hannah Gross",
-        "character": "Alice",
-        "profile": "/p94oyYrrywfSH3vkimTL1cbaWQt.jpg"
-      },
-      {
-        "name": "Anna Baryshnikov",
-        "character": "Sam",
-        "profile": "/a7zp0wIARHtWR8RokyGo7mzOYxj.jpg"
-      }
-    ],
-    "runtime": 106,
-    "plot": "Una coppia, nei giorni che precedono le nozze, attraversa una profonda crisi scaturita da una serie di rivelazioni inaspettate, che smentiscono quello che uno dei due futuri coniugi pensava di sapere dell'altro.",
-    "poster": "/3zdr031LjTG71QyeC7mWdyU19bE.jpg",
-    "backdrop": "/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
-    "trailer": "https://www.youtube.com/watch?v=9O0_pVjK17A"
   },
   {
     "tmdbId": 1084244,
@@ -303,83 +227,6 @@
     "trailer": "https://www.youtube.com/watch?v=52hxgmyUzQY"
   },
   {
-    "tmdbId": 1368337,
-    "title": "Odissea",
-    "originalTitle": "The Odyssey",
-    "release": "2026-07-16",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Regno Unito",
-      "USA"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Christopher Nolan",
-    "genres": [
-      "Avventura",
-      "Azione",
-      "Fantasy"
-    ],
-    "cast": [
-      "Matt Damon",
-      "Tom Holland",
-      "Anne Hathaway",
-      "Robert Pattinson",
-      "Himesh Patel",
-      "Charlize Theron",
-      "John Leguizamo",
-      "Travis Scott"
-    ],
-    "castDetail": [
-      {
-        "name": "Matt Damon",
-        "character": "Odysseus",
-        "profile": "/aCvBXTAR9B1qRjIRzMBYhhbm1fR.jpg"
-      },
-      {
-        "name": "Tom Holland",
-        "character": "Telemachus",
-        "profile": "/5OK84Wn1bIEIThFKcVoaN087mLj.jpg"
-      },
-      {
-        "name": "Anne Hathaway",
-        "character": "Penelope",
-        "profile": "/s6tflSD20MGz04ZR2R1lZvhmC4Y.jpg"
-      },
-      {
-        "name": "Robert Pattinson",
-        "character": "Antinous",
-        "profile": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
-      },
-      {
-        "name": "Himesh Patel",
-        "character": "Eurylochus",
-        "profile": "/icqsXLmU0FxBGTv63kkA0GcrecO.jpg"
-      },
-      {
-        "name": "Charlize Theron",
-        "character": "Calypso",
-        "profile": "/gd7ShD0yt4bsR2STeQ19KQ6hvXL.jpg"
-      },
-      {
-        "name": "John Leguizamo",
-        "character": "Eumaeus",
-        "profile": "/kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg"
-      },
-      {
-        "name": "Travis Scott",
-        "character": "Bard",
-        "profile": "/eBdm7HQS6lLGg4BocgfoJ5qB9yp.jpg"
-      }
-    ],
-    "runtime": 173,
-    "plot": "Ogni leggenda ha un prezzo. Ogni ritorno richiede un sacrificio. Mentre il mare diventa il suo più grande nemico, Ulisse affronta un cammino fatto di illusioni, battaglie e prove impossibili. Un'epica odissea che mette alla prova il coraggio di un uomo contro il volere degli dèi.",
-    "poster": "/qQhInj9fw3S2bMbiEujVldthgKe.jpg",
-    "backdrop": "/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
-    "trailer": "https://www.youtube.com/watch?v=fkYXlkNkX4U"
-  },
-  {
     "tmdbId": 969681,
     "title": "Spider-Man: Brand New Day",
     "originalTitle": "Spider-Man: Brand New Day",
@@ -454,6 +301,84 @@
     "poster": "/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
     "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
     "trailer": "https://www.youtube.com/watch?v=W2OheZ8Pj74"
+  },
+  {
+    "tmdbId": 1168719,
+    "title": "Silent Friend",
+    "originalTitle": "Silent Friend",
+    "release": "2026-09-03",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "Francia",
+      "Germania",
+      "Hungary",
+      "China",
+      "Belgium"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Enyedi Ildikó",
+    "genres": [
+      "Dramma"
+    ],
+    "cast": [
+      "Tony Leung Chiu-wai",
+      "Luna Wedler",
+      "Enzo Brumm",
+      "Sylvester Groth",
+      "Martin Wuttke",
+      "Johannes Hegemann",
+      "Rainer Bock",
+      "Léa Seydoux"
+    ],
+    "castDetail": [
+      {
+        "name": "Tony Leung Chiu-wai",
+        "character": "Tony",
+        "profile": "/idGzkwbm0BiLdrrKfcXecFNXbDu.jpg"
+      },
+      {
+        "name": "Luna Wedler",
+        "character": "Grete",
+        "profile": "/2ykQMktlyynFjKWQ764LTBaT1xn.jpg"
+      },
+      {
+        "name": "Enzo Brumm",
+        "character": "Hannes",
+        "profile": "/4JVcHbpDeeV02lOOC1lDCaKhMmz.jpg"
+      },
+      {
+        "name": "Sylvester Groth",
+        "character": "Anton",
+        "profile": "/fmmWf9lOWmIsJX7IxroTuyiyTtQ.jpg"
+      },
+      {
+        "name": "Martin Wuttke",
+        "character": "Herr Fuchs",
+        "profile": "/sywdmaZIpQOOCzAymFixwypDe1g.jpg"
+      },
+      {
+        "name": "Johannes Hegemann",
+        "character": "Thomas",
+        "profile": "/qPrRQrRyQvlnvGpB6n08QOQ5xfv.jpg"
+      },
+      {
+        "name": "Rainer Bock",
+        "character": "Prof. Winterhalter",
+        "profile": "/wLn46JXsZDt0pVnheUEWJZ8IvHo.jpg"
+      },
+      {
+        "name": "Léa Seydoux",
+        "character": "Alice Sauvage",
+        "profile": "/xcYZOScYqziWjPcf3xIfQUMBYlZ.jpg"
+      }
+    ],
+    "runtime": 147,
+    "plot": "Nel cuore di un giardino botanico in una città universitaria medievale in Germania si erge un maestoso ginkgo biloba. Questo testimone silenzioso ha osservato per oltre un secolo i tranquilli ritmi di trasformazione attraverso tre vite umane. 2020: un neuroscienziato di Hong Kong, esplorando la mente dei neonati, inizia un esperimento inaspettato con il vecchio albero. 1972: una giovane studentessa subisce un profondo cambiamento grazie al semplice atto di osservare e connettersi con un geranio. 1908: la prima donna ammessa all’università scopre, attraverso la lente della fotografia, i sacri schemi dell’universo nascosti nella più umile delle piante.  Seguiamo i loro goffi e impacciati tentativi di stabilire dei legami – ognuno profondamente radicato nel proprio presente – mentre vengono trasformati dal potere silenzioso, persistente e misterioso della natura. L’antico ginkgo biloba ci avvicina al senso dell’essere umani: al nostro desiderio di sentirci a casa.",
+    "poster": "/bUUd6D7E0DuzxwSo4qnu136LW5v.jpg",
+    "backdrop": "/iOIc1rD53iF5D5y5pVGEs8uUTVc.jpg",
+    "trailer": "https://www.youtube.com/watch?v=TaRZnpAmtJk"
   },
   {
     "tmdbId": 1423191,
@@ -532,153 +457,6 @@
     "poster": "/D8rnntI88rgzWKDK2yuxm25HTQ.jpg",
     "backdrop": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
     "trailer": "https://www.youtube.com/watch?v=w_k72lFKSkc"
-  },
-  {
-    "tmdbId": 1398486,
-    "title": "Maigret - L'amore e la morte",
-    "originalTitle": "Maigret et le mort amoureux",
-    "release": "2026-09-24",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Francia",
-      "Belgium"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Pascal Bonitzer",
-    "genres": [
-      "Mistero",
-      "Dramma",
-      "Crime"
-    ],
-    "cast": [
-      "Denis Podalydès",
-      "Olivier Rabourdin",
-      "Micha Lescot",
-      "Laurent Poitrenaux",
-      "Irène Jacob",
-      "Manuel Guillot",
-      "Anne Alvaro",
-      "Julia Faure"
-    ],
-    "castDetail": [
-      {
-        "name": "Denis Podalydès",
-        "character": "Commissioner Jules Maigret",
-        "profile": "/uKEvUFBjdkDuNQgDoEVwFw1TvSa.jpg"
-      },
-      {
-        "name": "Olivier Rabourdin",
-        "character": "Judge",
-        "profile": "/r15C7VnXnyMJk8JyNQOJGaauiKA.jpg"
-      },
-      {
-        "name": "Micha Lescot",
-        "character": "Mazeron",
-        "profile": "/sKEi3DKXvgKVUObbAEQpYqo5L1l.jpg"
-      },
-      {
-        "name": "Laurent Poitrenaux",
-        "character": "Philippe",
-        "profile": "/6yfD3nolyHqWhnxFBV2unNeF2KD.jpg"
-      },
-      {
-        "name": "Irène Jacob",
-        "character": "Louise Maigret",
-        "profile": "/yDpLjFtglSDlq3pvITr7O5AQfvg.jpg"
-      },
-      {
-        "name": "Manuel Guillot",
-        "character": "Janvier",
-        "profile": "/9CCf47gNbScsuWBgytN69yi3Bjo.jpg"
-      },
-      {
-        "name": "Anne Alvaro",
-        "character": "Jacotte Larrieu",
-        "profile": "/qVGJMYoNm0wLLCVa8xSmDaHWBxe.jpg"
-      },
-      {
-        "name": "Julia Faure",
-        "character": "Juliette",
-        "profile": "/5DvDNQ0Rs85Ytn3VtBAXdzGZ8PT.jpg"
-      }
-    ],
-    "runtime": 80,
-    "plot": "Il commissario Maigret viene convocato d’urgenza al Quai d’Orsay (Ministero degli Affari Esteri) in seguito all’omicidio di Monsieur Berthier-Lagès, un celebre ex ambasciatore. Scopre ben presto che Berthier-Lagès aveva intrattenuto per cinquant’anni una corrispondenza amorosa con la principessa de Vuynes, il cui marito, in uno strano scherzo del destino, è appena morto.",
-    "poster": "/gJVCjUPmzRPfrNlLWUcdOZuhuw2.jpg",
-    "backdrop": "/g4dglmohwnvl1yCYObZjmxZY9Do.jpg",
-    "trailer": "https://www.youtube.com/watch?v=QYRSE2j6dRA"
-  },
-  {
-    "tmdbId": 1404604,
-    "title": "Santiago - Un cammino per ricominciare",
-    "originalTitle": "Compostelle",
-    "release": "2026-09-24",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Francia",
-      "Belgium"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Yann Samuell",
-    "genres": [
-      "Dramma",
-      "Commedia"
-    ],
-    "cast": [
-      "Alexandra Lamy",
-      "Julien Le Berre",
-      "Eric Métayer",
-      "Mélanie Doutey",
-      "Cyril Gueï",
-      "Malik Amraoui",
-      "Maëlle Vidou"
-    ],
-    "castDetail": [
-      {
-        "name": "Alexandra Lamy",
-        "character": "Fred",
-        "profile": "/m52fdEhVo6sBjEhgyM6bqFwC1HA.jpg"
-      },
-      {
-        "name": "Julien Le Berre",
-        "character": "Adam",
-        "profile": "/gR81sOU7NH38DhRNc38TUbdJigA.jpg"
-      },
-      {
-        "name": "Eric Métayer",
-        "character": "Paul",
-        "profile": "/36DH0axgKHqk9kU5PAf2rL2A95a.jpg"
-      },
-      {
-        "name": "Mélanie Doutey",
-        "character": "Nadège",
-        "profile": "/xgLVvAhEOIY9Wsrcwpiw7mykmDB.jpg"
-      },
-      {
-        "name": "Cyril Gueï",
-        "character": "",
-        "profile": "/8YwG32TepV8DYR1tvRwojG0YI8W.jpg"
-      },
-      {
-        "name": "Malik Amraoui",
-        "character": "Mossi",
-        "profile": "/jltlBQadywhj343GXu6yixmsICd.jpg"
-      },
-      {
-        "name": "Maëlle Vidou",
-        "character": "Estella",
-        "profile": null
-      }
-    ],
-    "runtime": 113,
-    "plot": "Adam, un adolescente dalla vita turbolenta e Fred, una professoressa che sta attraversando un periodo difficile, non si conoscono. Eppure, grazie a un’associazione, intraprendono insieme il cammino di Santiago di Compostela. Lei ha bisogno di rimettere ordine nella sua vita, lui di placare la sua rabbia e il suo sentimento di abbandono. Chilometro dopo chilometro, lungo le incantevoli tappe del cammino, tra scontri, stanchezza e momenti felici, i due costruiscono a poco a poco un legame delicato. Di fronte alle difficoltà del cammino, entrambi impareranno che ogni passo può essere una rinascita e che, a volte, gli incontri più improbabili sono quelli che cambiano davvero la vita.",
-    "poster": "/sKkVmciht8qqC0wmAfUdVCTaeMz.jpg",
-    "backdrop": "/lW9uSLT4t7trf1rG0nnOj14AoXT.jpg",
-    "trailer": "https://www.youtube.com/watch?v=DYteV8r5qL8"
   },
   {
     "tmdbId": 1412795,
@@ -1702,6 +1480,82 @@
     "trailer": "https://www.youtube.com/watch?v=qtqQVu0ReCY"
   },
   {
+    "tmdbId": 1329664,
+    "title": "È andata così",
+    "originalTitle": "È andata così",
+    "release": "2026-11-26",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "Albania",
+      "Italia",
+      "Spagna"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Gianni Zanasi",
+    "genres": [
+      "Commedia"
+    ],
+    "cast": [
+      "Michele Riondino",
+      "Valerio Mastandrea",
+      "Valentina Lodovini",
+      "Leonardo Lidi",
+      "Alma Giardina",
+      "Pier Luigi Pasino",
+      "Michelangelo Dalisi",
+      "Andréa Furet"
+    ],
+    "castDetail": [
+      {
+        "name": "Michele Riondino",
+        "character": "Tony",
+        "profile": "/9ipWrqJVYjZk0c2j2yDAEKZd2Fu.jpg"
+      },
+      {
+        "name": "Valerio Mastandrea",
+        "character": "Christophe",
+        "profile": "/tE7JkSuyv2N8vtEN0YypsCAxW9B.jpg"
+      },
+      {
+        "name": "Valentina Lodovini",
+        "character": "Cecilia",
+        "profile": "/huddz8gIP0hp2sg1hIEB2UGQ0sp.jpg"
+      },
+      {
+        "name": "Leonardo Lidi",
+        "character": "Guido",
+        "profile": "/ebEfmmTSHDOcXkkBRgFijC5wEj9.jpg"
+      },
+      {
+        "name": "Alma Giardina",
+        "character": "Elisa",
+        "profile": "/eYVhy5ChMs379Rd0i4S9qAWWnGU.jpg"
+      },
+      {
+        "name": "Pier Luigi Pasino",
+        "character": "",
+        "profile": "/qV2bJvJIwEUYBivQARVZ0uUO88f.jpg"
+      },
+      {
+        "name": "Michelangelo Dalisi",
+        "character": "",
+        "profile": "/uSS4iG8HJ2mM1BYXm0cVtgVJriR.jpg"
+      },
+      {
+        "name": "Andréa Furet",
+        "character": "Amanda",
+        "profile": "/sSggbYoEaBtWfhVJ4K2TNQNDDSX.jpg"
+      }
+    ],
+    "runtime": 120,
+    "plot": "Cecilia (Valentina Lodovini), determinata e appassionata, due figli a carico e tre relazioni fallite alle spalle. Per fronteggiare un’improvvisa situazione di crisi chiede aiuto agli uomini della sua vita: Christophe (Valerio Mastandrea), il suo primo grande amore e padre della sua figlia maggiore, regista teatrale che vive nel ricordo della sua sfolgorante carriera. Guido (Leonardo Lidi), padre del suo secondo figlio, ex manager promettente, che ha deciso di dare una svolta alla sua vita diventando un rider. E, infine, Tony (Michele Riondino), sedicente manager musicale, ma l’unico che l’ha sposata… per poi lasciarla per un’altra.",
+    "poster": "/IpSuXa9O1yWq38g0bzhEmlXUX6.jpg",
+    "backdrop": "/fA3I8Q5mtCWa52E2i2YHM8Bgmx9.jpg",
+    "trailer": "https://www.youtube.com/watch?v=JdC-v6sZUos"
+  },
+  {
     "tmdbId": 1585239,
     "title": "Club Kid",
     "originalTitle": "Club Kid",
@@ -1715,8 +1569,8 @@
     "saga": null,
     "director": "Jordan Firstman",
     "genres": [
-      "Commedia",
-      "Dramma"
+      "Dramma",
+      "Commedia"
     ],
     "cast": [
       "Jordan Firstman",
@@ -1772,8 +1626,8 @@
     ],
     "runtime": 122,
     "plot": "Festaiolo così incallito da trasformare la sua passione in un lavoro come organizzatore di party esclusivi, Peter passa la sua vita muovendosi tra gli angoli più cool della scena gay di New York, in una serata dopo l'altra sempre attraversate da copiose dosi di musica, sesso e stupefacenti. Un giorno però riceve la visita di una donna che vuole affidargli un bambino sui dieci anni, Arlo, a suo dire figlio di Peter. L'uomo è doppiamente incredulo, non solo per la notizia improvvisa ma perché convinto di non essere mai stato con una donna. Per non abbandonare il piccolo Arlo, Peter si mette però di impegno in questa nuova veste genitoriale, cercando di conciliare uno stile di vita edonistico e dissoluto con una responsabilità che non aveva mai avuto.",
-    "poster": "/bf6WZ3fxnI7wqr3cjHooEAzUrdE.jpg",
-    "backdrop": "/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
+    "poster": "/vsO8WCvIbuurrhGJyNQ7VApArOz.jpg",
+    "backdrop": "/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
     "trailer": "https://www.youtube.com/watch?v=51EPh6iX0E0"
   },
   {
@@ -2094,7 +1948,7 @@
     ],
     "fonteIt": "https://www.mymovies.it/film/2026/il-caso-marieclaire/",
     "saga": null,
-    "director": "Yvo Muller",
+    "director": "Lauriane Escaffre",
     "genres": [
       "Storia",
       "Dramma"
@@ -2307,7 +2161,7 @@
     "runtime": 151,
     "plot": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
     "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-    "backdrop": "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+    "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
     "trailer": "https://www.youtube.com/watch?v=tdhPMRtwRik"
   },
   {
@@ -2368,7 +2222,7 @@
       {
         "name": "Robert Pattinson",
         "character": "Scytale",
-        "profile": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
+        "profile": "/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
       },
       {
         "name": "Dave Whitehead",
@@ -2620,80 +2474,79 @@
     "trailer": "https://www.youtube.com/watch?v=6ESrTTwDrHM"
   },
   {
-    "tmdbId": 1599230,
-    "title": "Elsinore",
-    "originalTitle": "Elsinore",
+    "tmdbId": 1145110,
+    "title": "किंग",
+    "originalTitle": "किंग",
     "release": "2026-12-24",
     "releaseFonte": "IT",
     "suggeribile": true,
     "countries": [
-      "Italia",
-      "Regno Unito",
-      "USA"
+      "India"
     ],
     "fonteIt": null,
     "saga": null,
-    "director": "Simon Stone",
+    "director": "Siddharth Anand",
     "genres": [
-      "Dramma"
+      "Azione",
+      "Thriller"
     ],
     "cast": [
-      "Andrew Scott",
-      "Olivia Colman",
-      "Billie Piper",
-      "Johnny Flynn",
-      "Luke Thompson",
-      "David Dawson",
-      "Matthew Beard",
-      "Joe Locke"
+      "शाहरुख़ ख़ान",
+      "Suhana Khan",
+      "Deepika Padukone",
+      "Abhishek Bachchan",
+      "रानी मुखर्जी",
+      "अनिल कपूर",
+      "Jaideep Ahlawat",
+      "Raghav Juyal"
     ],
     "castDetail": [
       {
-        "name": "Andrew Scott",
-        "character": "Ian Charleson",
-        "profile": "/akbGBP3RI4siNLPr8Pa6YcD2NJt.jpg"
+        "name": "शाहरुख़ ख़ान",
+        "character": "King/Vijay",
+        "profile": "/tKeQhSyXyzlzxNtxFq24iIvzXrC.jpg"
       },
       {
-        "name": "Olivia Colman",
-        "character": "Margaret Johnson",
-        "profile": "/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
+        "name": "Suhana Khan",
+        "character": "Meher",
+        "profile": "/iOwA7DenXjNqF9CpUnPoKeAZrRm.jpg"
       },
       {
-        "name": "Billie Piper",
-        "character": "Patsy",
-        "profile": "/yCzwrP8iPQac943hW3nNA4ViuDd.jpg"
+        "name": "Deepika Padukone",
+        "character": "",
+        "profile": "/rzvvBQ0r6oiqDdzcsdTRB7jN4Rx.jpg"
       },
       {
-        "name": "Johnny Flynn",
-        "character": "Richard Eyre",
-        "profile": "/tS3HIDFJbD8uSLAvaxZfrPc3aM0.jpg"
+        "name": "Abhishek Bachchan",
+        "character": "",
+        "profile": "/cALtfAvfUtS0Luf8MZaSiLfFRwd.jpg"
       },
       {
-        "name": "Luke Thompson",
-        "character": "Georgie Randall",
-        "profile": "/2MG3W8vmwYLcZaZzARv5O7GaLe2.jpg"
+        "name": "रानी मुखर्जी",
+        "character": "",
+        "profile": "/t82PAPb2ZGicWvHco72V2XEh0Lo.jpg"
       },
       {
-        "name": "David Dawson",
-        "character": "Derek Jarman",
-        "profile": "/9sHtnm3knBGygvoxybwVBTR4S7a.jpg"
+        "name": "अनिल कपूर",
+        "character": "",
+        "profile": "/dwvnpiwg9m2zj0VHzlgzEotFl0G.jpg"
       },
       {
-        "name": "Matthew Beard",
-        "character": "Sean",
-        "profile": "/qbFEcaQLnE0bU8xutnsmYzKrjn0.jpg"
+        "name": "Jaideep Ahlawat",
+        "character": "",
+        "profile": "/uILn4y8EWbMdeu71laMsh8zHY0M.jpg"
       },
       {
-        "name": "Joe Locke",
-        "character": "Nicholas",
-        "profile": "/h9yUwpFMoJhfCVZXzVmoNDDUhti.jpg"
+        "name": "Raghav Juyal",
+        "character": "",
+        "profile": "/ncJa8IBYfDknQLpjeciaQy6dXkH.jpg"
       }
     ],
-    "runtime": 111,
+    "runtime": 198,
     "plot": "",
-    "poster": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
-    "backdrop": "/AlUUcnCiPbZUcAKoiS7GyXN7y6Z.jpg",
-    "trailer": "https://www.youtube.com/watch?v=uXc8m8lFxqo"
+    "poster": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+    "backdrop": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
+    "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg"
   },
   {
     "tmdbId": 1493004,
@@ -2785,7 +2638,8 @@
     "genres": [
       "Avventura",
       "Commedia",
-      "Fantasy"
+      "Fantasy",
+      "Azione"
     ],
     "cast": [
       "Dwayne Johnson",
@@ -3569,7 +3423,7 @@
     "plot": "",
     "poster": "/qy5ytiCeyR9uW5HsLDOFaOQ8yEr.jpg",
     "backdrop": "/m8s442rSiRc6tXxmxeqs7UWTP2D.jpg",
-    "trailer": "https://www.youtube.com/watch?v=wF_pSyIW8I0"
+    "trailer": "https://www.youtube.com/watch?v=J8SRHXrQSb8"
   },
   {
     "tmdbId": 1793631,
@@ -4120,7 +3974,7 @@
       {
         "name": "Guitarricadelafuente",
         "character": "Sebastián",
-        "profile": "/cN87zOL9OcWh6zTu3FhevggKmJj.jpg"
+        "profile": "/hr2eLAfe9RsuBc0zZC7JPtJ2IR3.jpg"
       },
       {
         "name": "Miguel Bernardeau",
@@ -4135,7 +3989,7 @@
       {
         "name": "Milo Quifes",
         "character": "Carlos",
-        "profile": "/cdRaJG0WZklQSPmTMkUnKMkJGqj.jpg"
+        "profile": "/vniYP6wozDkntBQImES2kJrBSOW.jpg"
       },
       {
         "name": "Lola Dueñas",
@@ -4617,6 +4471,82 @@
     "trailer": "https://www.youtube.com/watch?v=QREXer-Rlkg"
   },
   {
+    "tmdbId": 1599230,
+    "title": "Elsinore",
+    "originalTitle": "Elsinore",
+    "release": "2027-01-28",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Italia",
+      "Regno Unito",
+      "USA"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Simon Stone",
+    "genres": [
+      "Dramma"
+    ],
+    "cast": [
+      "Andrew Scott",
+      "Olivia Colman",
+      "Billie Piper",
+      "Johnny Flynn",
+      "Luke Thompson",
+      "David Dawson",
+      "Matthew Beard",
+      "Joe Locke"
+    ],
+    "castDetail": [
+      {
+        "name": "Andrew Scott",
+        "character": "Ian Charleson",
+        "profile": "/4F8XpjyQCvtuu21WFm5d8RF5Rl.jpg"
+      },
+      {
+        "name": "Olivia Colman",
+        "character": "Margaret Johnson",
+        "profile": "/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
+      },
+      {
+        "name": "Billie Piper",
+        "character": "Patsy",
+        "profile": "/yCzwrP8iPQac943hW3nNA4ViuDd.jpg"
+      },
+      {
+        "name": "Johnny Flynn",
+        "character": "Richard Eyre",
+        "profile": "/tS3HIDFJbD8uSLAvaxZfrPc3aM0.jpg"
+      },
+      {
+        "name": "Luke Thompson",
+        "character": "Georgie Randall",
+        "profile": "/2MG3W8vmwYLcZaZzARv5O7GaLe2.jpg"
+      },
+      {
+        "name": "David Dawson",
+        "character": "Derek Jarman",
+        "profile": "/9sHtnm3knBGygvoxybwVBTR4S7a.jpg"
+      },
+      {
+        "name": "Matthew Beard",
+        "character": "Sean",
+        "profile": "/qbFEcaQLnE0bU8xutnsmYzKrjn0.jpg"
+      },
+      {
+        "name": "Joe Locke",
+        "character": "Nicholas",
+        "profile": "/h9yUwpFMoJhfCVZXzVmoNDDUhti.jpg"
+      }
+    ],
+    "runtime": 111,
+    "plot": "La storia vera, intensa e profondamente toccante di Ian Charleson, uno dei più grandi attori della sua generazione. Quando la vita lo mette di fronte a una grave malattia, Charleson si prepara ad affrontare una coraggiosa battaglia personale: interpretare Amleto al National Theatre di Londra, in quella che diventerà una delle sue interpretazioni più emozionanti. Sostenuto dalla famiglia e dagli amici più cari, trasforma la sua più grande sfida nel suo più grande trionfo, diventando fonte di ispirazione per chi gli sta accanto.",
+    "poster": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+    "backdrop": "/AlUUcnCiPbZUcAKoiS7GyXN7y6Z.jpg",
+    "trailer": "https://www.youtube.com/watch?v=1klYotETjsY"
+  },
+  {
     "tmdbId": 1594607,
     "title": "Magari un'altra volta",
     "originalTitle": "Magari un'altra volta",
@@ -4861,7 +4791,7 @@
       {
         "name": "Andrew Garfield",
         "character": "Sam Altman",
-        "profile": "/5ydZ6TluPtxlz5G8nlWMB7SGmow.jpg"
+        "profile": "/beO5YvbTjrr5yy8hW26KVDMSr35.jpg"
       },
       {
         "name": "Jura Borisov",
@@ -5323,7 +5253,7 @@
       {
         "name": "Sandra Hüller",
         "character": "Rose",
-        "profile": "/eytKTAVD9fP8kklbW4dMilbceig.jpg"
+        "profile": "/jQfKXVCPTH9KEnzHHU4QemCnlMe.jpg"
       },
       {
         "name": "Caro Braun",
@@ -5597,6 +5527,84 @@
     "trailer": "https://www.youtube.com/watch?v=5qdxfybLFBI"
   },
   {
+    "tmdbId": 1316999,
+    "title": "Tangles - Il filo che ci unisce",
+    "originalTitle": "Tangles",
+    "release": "2027-02-25",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "USA",
+      "Canada"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2026/tangles/",
+    "saga": null,
+    "director": "Leah Nelson",
+    "genres": [
+      "Animazione",
+      "Dramma",
+      "Commedia",
+      "Storia"
+    ],
+    "cast": [
+      "Julia Louis-Dreyfus",
+      "Abbi Jacobson",
+      "Bryan Cranston",
+      "Samira Wiley",
+      "Beanie Feldstein",
+      "Seth Rogen",
+      "Wanda Sykes",
+      "Bowen Yang"
+    ],
+    "castDetail": [
+      {
+        "name": "Julia Louis-Dreyfus",
+        "character": "Midge Leavitt (voice)",
+        "profile": "/iEfHQNrVbVFesDPjdySom9nqsFg.jpg"
+      },
+      {
+        "name": "Abbi Jacobson",
+        "character": "Sarah Leavitt (voice)",
+        "profile": "/tYTlv2MmiOjPfkOE9ywGAaqllbv.jpg"
+      },
+      {
+        "name": "Bryan Cranston",
+        "character": "Rob Leavitt (voice)",
+        "profile": "/kNyTXGkiSP8W4Gs60hF7UoxZnWN.jpg"
+      },
+      {
+        "name": "Samira Wiley",
+        "character": "Donimo (voice)",
+        "profile": "/m45A0hYcpnGckwxqs7j0I6Sp2Dj.jpg"
+      },
+      {
+        "name": "Beanie Feldstein",
+        "character": "Hannah Leavitt (voice)",
+        "profile": "/lyK1s3TcUKQidfVDnNPt3TAc6mI.jpg"
+      },
+      {
+        "name": "Seth Rogen",
+        "character": "Zach (voice)",
+        "profile": "/nYl9bvQzaPQLzlf0wf75clLN6Hi.jpg"
+      },
+      {
+        "name": "Wanda Sykes",
+        "character": "Paula (voice)",
+        "profile": "/toPTeiRGN1Ha0DaXl8587i9aHUi.jpg"
+      },
+      {
+        "name": "Bowen Yang",
+        "character": "Dale (voice)",
+        "profile": "/qzjyaEe7jjLaKSmzQ2dmtcjyCpe.jpg"
+      }
+    ],
+    "runtime": 102,
+    "plot": "Sarah vive una frenetica vita da illustratrice e attivista nella San Francisco degli anni Novanta, ma quando sua madre inizia a comportarsi in modo inconsueto si trova costretta a fare ritorno nella piccola città natale da cui era fuggita anni prima. La diagnosi non tarda ad arrivare: la memoria della madre sta svanendo. Tra continui viaggi in aereo, sorelle reticenti, litigi, una promettente nuova storia d’amore, tenerezze ritrovate e fili dei ricordi da tirare, Sarah è convinta di essere l’unica persona che sta prendendo sul serio la situazione. Di fronte a una realtà disorientante, dovrà ritrovare l’equilibrio, imparando ad accettare la bellezza imperfetta della propria famiglia, per diventare la figlia di cui hanno bisogno e la persona che merita di essere.",
+    "poster": "/xHKVQ21ZHUJAkgv3GcXcAFVic6X.jpg",
+    "backdrop": "/aPhUs8mUaqyVwgYUI5Pk4kLch9k.jpg",
+    "trailer": "https://www.youtube.com/watch?v=KLItYz5dCX8"
+  },
+  {
     "tmdbId": 1297467,
     "title": "The Exorcist - I martiri",
     "originalTitle": "The Exorcist: Martyrs",
@@ -5607,7 +5615,7 @@
       "USA"
     ],
     "fonteIt": null,
-    "saga": null,
+    "saga": "L'esorcista - Collezione",
     "director": "Mike Flanagan",
     "genres": [
       "Horror",
@@ -5894,8 +5902,8 @@
         "profile": "/tqtVxv36oQf4LlHpR3nlfUCm6M4.jpg"
       }
     ],
-    "runtime": 122,
-    "plot": "A Metropia, una gigantesca città in un futuro alternativo vista dal 1939, l'investigatore privato Raymond Gunn viene coinvolto in un caso che coinvolge alieni, omicidio e una star multimediale di nome Venus Nova.",
+    "runtime": 120,
+    "plot": "Nella retrofuturistica città di Metropia, l'investigatore privato Raymond Gunn è trascinato in un caso che coinvolge alieni, omicidi e una star multimediale di nome Venus Nova.",
     "poster": "/ykRu6dOIVxJSfKqsHOG0ongVedI.jpg",
     "backdrop": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
     "trailer": "https://www.youtube.com/watch?v=JqMGVVAVYsk"
