@@ -46,3 +46,13 @@ test('scheda compatta del mazzo', () => {
   assert.deepEqual(s.countries, ['USA']);
   assert.deepEqual(s.castDetail, [{ name: 'A' }, { name: 'B' }]);
 });
+
+test('Apple TV+ richiede sia il piano italiano sia un originale', async()=>{
+  const {ammesso} = await import('../tools/streaming.mjs');
+  const piano = {provider_id:350,provider_name:'Apple TV'};
+  const film = {original_title:'Tenzing'};
+  assert.ok(ammesso(piano,film));
+  assert.ok(!ammesso({...piano,provider_id:2},film));
+  assert.ok(!ammesso(piano,{original_title:'The Accountant'}));
+  assert.ok(ammesso({provider_name:'Netflix'},{original_title:'The Accountant'}));
+});

@@ -47,14 +47,15 @@ test('Le schede distinguono assenza di offerte e dati mancanti o scaduti', () =>
   assert.equal(Divano.logo('Nuovo servizio'), 'Nuovo servizio');
 });
 
-test('Apple TV distingue il canone dal noleggio e mostra il prezzo del servizio selezionato', () => {
+test('Apple TV+ esclude i noleggi dello Store e mantiene gli altri servizi', () => {
   const film = {title:'Film', offerte:{verifica:new Date().toISOString(), inclusi:['Netflix'],
-    noleggi:{'Amazon Video':299,'Apple TV Store':499}}};
-  const apple = () => Divano.mostra(film, false, 'Apple TV');
-  assert.match(Divano.mostra(film), /Incluso/);
-  assert.match(apple(), /Noleggio.*4,99.*Apple TV Store/);
-  assert.doesNotMatch(apple(), /Netflix|2,99/);
+    noleggi:{'Amazon Video':299,'Apple TV Store':499,'Apple iTunes':99}}};
+  const offerte = Divano.offerte(film);
+  assert.equal(offerte.minimo,299);
+  assert.equal(offerte.noleggi.length,1);
+  assert.ok(!Divano.filtri(offerte).includes('Apple TV+'));
+  assert.match(Divano.mostra(film), /Incluso.*Netflix/);
   film.offerte.inclusi.push('Apple TV+');
-  assert.match(apple(), /Incluso.*Apple TV/);
-  assert.equal(Divano.filtri(Divano.offerte(film)).filter(k=>k==='Apple TV').length,1);
+  assert.match(Divano.mostra(film,false,'Apple TV+'), /Incluso.*Apple TV\+/);
+  assert.ok(Divano.filtri(Divano.offerte(film)).includes('Apple TV+'));
 });

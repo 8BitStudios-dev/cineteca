@@ -6,7 +6,11 @@ const Store = (() => {
     if (!KEY) throw new Error('Profilo non verificato');
     return KEY + ':' + campo;
   };
-  const profilo = () => state.profilo || null;
+  function profilo() {
+    const p = state.profilo;
+    if (!p?.servizi?.includes('Apple TV')) return p || null;
+    return { ...p, servizi:[...new Set(p.servizi.map(s => s === 'Apple TV' ? 'Apple TV+' : s))] };
+  }
   let cartellone;
   function selezionaSale() {
     const sale = profilo()?.sale;

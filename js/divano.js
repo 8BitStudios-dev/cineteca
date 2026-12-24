@@ -1,7 +1,7 @@
 /* Offerte italiane. I prezzi sono in centesimi e riguardano solo il noleggio. */
 const Divano = (() => {
   const euro = new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'EUR' });
-  const nomi = { 'Apple TV Plus':'Apple TV', 'Apple TV+':'Apple TV', 'Apple iTunes':'Apple TV Store', 'Disney Plus':'Disney+', 'Amazon Prime Video':'Prime Video',
+  const nomi = { 'Apple TV Plus':'Apple TV+', 'Apple iTunes':'Apple TV Store', 'Disney Plus':'Disney+', 'Amazon Prime Video':'Prime Video',
     'Amazon Prime Video with Ads':'Prime Video', 'Paramount Plus':'Paramount+', 'Now TV':'NOW' };
   const nome = n => Object.hasOwn(nomi, n) ? nomi[n] : n;
   const elenco = v => [...new Set(v.map(nome))];
@@ -10,9 +10,11 @@ const Divano = (() => {
     const o = m.offerte;
     const eta = ora - Date.parse(o?.verifica);
     if (!o || !(eta >= 0 && eta < 48 * 3600000)) return null;
-    const noleggi = Object.entries(o.noleggi || {}).filter(([,p]) => p === null || (Number.isInteger(p) && p > 0))
+    const noleggi = Object.entries(o.noleggi || {})
+      .filter(([n]) => !['Apple TV Store','Apple TV','Apple TV+','iTunes'].includes(nome(n)))
+      .filter(([,p]) => p === null || (Number.isInteger(p) && p > 0))
       .sort((a,b) => (a[1] ?? Infinity) - (b[1] ?? Infinity));
-    const inclusi = elenco(o.inclusi || []);
+    const inclusi = elenco(o.inclusi || []).filter(n => !['Apple TV','Apple TV Store','iTunes'].includes(n));
     const gratis = elenco(o.gratis || []);
     const preferiti = typeof Store === 'undefined' ? [] : Store.profilo()?.servizi || [];
     const miei = preferiti.filter(s => inclusi.includes(s));
@@ -21,7 +23,7 @@ const Divano = (() => {
 
   // Loghi del catalogo italiano JustWatch, inclusi i canali venduti a parte.
   const loghi = new Map(Object.entries({
-    'Prime Video':'amazonprimevideo', 'Amazon Video':'amazon', 'Apple TV Store':'itunes', 'Apple TV':'appletvplus',
+    'Prime Video':'amazonprimevideo', 'Amazon Video':'amazon', 'Apple TV Store':'itunes', 'Apple TV+':'appletvplus',
     'Disney+':'disneyplus', Netflix:'netflix', 'Sky Go':'skygo', NOW:'nowtv',
     'HBO Max':'max', 'HBO Max Amazon Channel':'amazonhbomax', Timvision:'timvision',
     'Rakuten TV':'wuaki', CHILI:'chili', 'Paramount+':'paramountplus',
@@ -40,7 +42,6 @@ const Divano = (() => {
     if (!o) return [];
     const servizi = new Set(o.inclusi);
     if (o.miei.length) servizi.add('I miei abbonamenti');
-    if (o.noleggi.some(([n]) => nome(n) === 'Apple TV Store')) servizi.add('Apple TV');
     if (o.gratis.length) servizi.add('Gratis');
     if (o.noleggi.length) servizi.add('Noleggio');
     if (o.minimo != null && o.minimo <= 99) servizi.add('Fino a 0,99 €');
@@ -52,21 +53,20 @@ const Divano = (() => {
     let tipo = 'attesa', titolo = o ? 'Ancora non disponibile' : 'Da verificare';
     let servizi = [], costo = '';
     if (o) {
-      const apple = filtro === 'Apple TV';
-      const noleggi = apple ? o.noleggi.filter(([n]) => nome(n) === 'Apple TV Store') : o.noleggi;
+      const noleggi = o.noleggi;
       const soloNoleggio = filtro === 'Noleggio' || filtro === 'Fino a 0,99 €';
       const incluso = o.inclusi.includes(filtro);
       if (o.miei.length && (!filtro || filtro === 'I miei abbonamenti')) {
         tipo = 'stream'; titolo = 'Nel tuo piano'; servizi = o.miei;
-      } else if (o.gratis.length && !apple && !incluso && !soloNoleggio) {
+      } else if (o.gratis.length && !incluso && !soloNoleggio) {
         tipo = 'stream'; titolo = 'Gratis'; servizi = o.gratis;
-      } else if (incluso || (o.inclusi.length && !soloNoleggio && !apple)) {
+      } else if (incluso || (o.inclusi.length && !soloNoleggio)) {
         tipo = 'stream'; titolo = 'Incluso'; servizi = incluso ? [filtro] : o.inclusi;
       } else if (noleggi.length) {
         const [n, cent] = noleggi[0];
         tipo = cent && cent <= 99 ? 'promo' : 'noleggio';
         titolo = 'Noleggio';
-        costo = cent ? (apple ? '' : 'da ') + prezzo(cent) : '';
+        costo = cent ? 'da ' + prezzo(cent) : '';
         servizi = [nome(n)];
       }
     }
