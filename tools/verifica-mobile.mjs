@@ -87,19 +87,36 @@ try {
   await page.waitForSelector('.px-perche');
   await page.locator('.avviso').waitFor({state:'hidden'});
   assert.deepEqual(await page.locator('.px-gruppo > h3').allTextContents(),
-    ['🎬 Ora al cinema','🍿 Novità Streaming','📺 Da recuperare']);
+    ['📺 Da recuperare','🍿 Novità Streaming','🎬 Ora al cinema']);
   for (const width of [320,375,440]) {
     await page.setViewportSize({width,height:956});
     assert.ok(await page.locator('.px-gruppo').evaluateAll(gruppi =>
-      gruppi.every(g => g.scrollWidth <= g.clientWidth && g.querySelectorAll('article').length <= 4)));
+      gruppi.every((g,i) => g.scrollWidth <= g.clientWidth && g.querySelectorAll('article').length <= [6,4,2][i])));
   }
   await page.screenshot({path:'/tmp/perte.png'});
   const proposta = page.locator('[data-px-aggiungi][data-lista=casa]').first();
   const tmdb = Number(await proposta.getAttribute('data-px-aggiungi'));
   await proposta.locator('xpath=ancestor::article').locator('h3').click();
+  const aperta = page.locator('.prossimo .is-aperta');
+  await aperta.locator('[data-px-visto]').click();
+  assert.equal(await aperta.locator('.px-stelle button:visible').count(),5);
+  assert.equal(await page.evaluate(id=>Store.haFilm(id),tmdb),false);
+  await page.locator('.prossimo .st-card').nth(1).locator('h3').click();
+  assert.equal(await aperta.count(),1);
+  assert.equal(await page.locator('.px-stelle:visible').count(),0);
+  const secondo = Number(await aperta.locator('[data-px-salta]').getAttribute('data-px-salta'));
+  await aperta.locator('[data-px-visto]').click();
+  await aperta.locator('[data-px-voto="4"]').click();
+  await page.waitForFunction(id=>Store.byId(Store.idDiTmdb(id))?.user.myRating===4,secondo);
+  await page.click('.avviso-azione');
+  await proposta.locator('xpath=ancestor::article').locator('h3').click();
+  await aperta.locator('[data-px-salta]').click();
+  assert.ok(await page.evaluate(id=>Store.rinviato(id) && !Store.scartato(id),tmdb));
+  await page.click('.avviso-azione');
+  await proposta.locator('xpath=ancestor::article').locator('h3').click();
   await proposta.click();
   await page.waitForSelector('.px-perche');
-  assert.equal(await page.locator(`[data-px-aggiungi="${tmdb}"]`).count(),0);
+  assert.equal(await page.locator(`[data-px-aggiungi="${tmdb}"][data-lista=casa]`).count(),0);
   await page.click('.avviso-azione');
   await page.waitForSelector(`[data-px-aggiungi="${tmdb}"]`,{state:'attached'});
   await ready();

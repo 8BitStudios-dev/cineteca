@@ -199,7 +199,7 @@ const Store = (() => {
      casa con la spunta: dove l'avresti visto non conta più. */
   // Solo in memoria, per il toast e la cronologia del mazzo.
   const precedenti = new Map();
-  function aggiungi(film, lista) {
+  function aggiungi(film, lista, voto) {
     const originale = catalog.find(x => x.tmdbId === film.tmdbId);
     const id = originale?.id || `tmdb-${film.tmdbId}`;
     precedenti.set(id, { prima: userState(id), extra: state.extra?.[id],
@@ -217,7 +217,7 @@ const Store = (() => {
       state.movies[id] = { updatedAt: state.movies[id].updatedAt };
     }
     patch(id, visto
-      ? { listaScelta: dove, rimosso: false, annullato: false, rewatch: false, seen: true, seenAt: new Date().toISOString() }
+      ? { ...(Number.isInteger(voto) && voto >= 1 && voto <= 5 ? { myRating:voto } : {}), listaScelta: dove, rimosso: false, annullato: false, rewatch: false, seen: true, seenAt: new Date().toISOString() }
       : { listaScelta: dove, rimosso: false, annullato: false });
     return id;
   }
@@ -240,6 +240,15 @@ const Store = (() => {
      Un "no" detto a un trailer o a una proposta vale per sempre:
      quel film non torna né fra i trailer né fra le scoperte. È
      stato personale come il resto, quindi viaggia con la sincronia. */
+  // Separato dagli scarti permanenti. Anche Annulla è una revisione sincronizzabile.
+  function rinviaConsiglio(id, attivo = true) {
+    state.rinvii ||= {};
+    const quando = Math.max(Date.now(), (state.rinvii[id]?.quando || 0) + 1);
+    state.rinvii[id] = { quando, fino: attivo ? quando + 90 * 86400000 : 0 };
+    save();
+  }
+  const rinviato = (id, ora = Date.now()) => (state.rinvii?.[id]?.fino || 0) > ora;
+
   function scarta(tmdbId, film) {
     const id = `tmdb-${tmdbId}`;
     state.scartati ||= {};
@@ -335,6 +344,10 @@ const Store = (() => {
       state.titoliEsclusi ||= {};
       if (!state.titoliEsclusi[id]) { state.titoliEsclusi[id] = titolo; cambiato = true; }
     }
+    state.rinvii ||= {};
+    for (const [id, loro] of Object.entries(remoto.rinvii || {})) {
+      if (loro?.quando > (state.rinvii[id]?.quando || 0)) { state.rinvii[id] = loro; cambiato = true; }
+    }
     state.swipe ||= {};
     for (const [id, loro] of Object.entries(remoto.swipe || {})) {
       if ((loro?.quando || '') > (state.swipe[id]?.quando || '')) { state.swipe[id] = loro; cambiato = true; }
@@ -355,7 +368,7 @@ const Store = (() => {
 
   return { chiave, profilo, salvaProfilo, catalogo, localeOk: () => locale, statoSale: m => Programmazione.stato(m, spettacoli),
            inProgrammazione: m => ['in-sala','in-verifica'].includes(Programmazione.stato(m, spettacoli)), init, refresh, all, tutti, byId, userState, aggiungi, disfaAggiunta, haFilm, idDiTmdb,
-           scarta, riammetti, scartato, quantiScartati, segnaSwipe, annullaSwipe, esitoSwipe, quantiSwipe,
+           rinviaConsiglio, rinviato, scarta, riammetti, scartato, quantiScartati, segnaSwipe, annullaSwipe, esitoSwipe, quantiSwipe,
            toggleSeen, toggleFav, toggleRewatch, togglePronto, rimuovi, ripristina, spostaIn, setRating, setNote, subscribe,
            stato, fondi, quantiToccati,
            permanenza: m => Programmazione.permanenza(m, storicoSale, Programmazione.oggi()) };

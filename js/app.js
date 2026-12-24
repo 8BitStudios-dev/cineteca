@@ -622,7 +622,18 @@ function avviaCineteca() {
     if (trama) { trama.classList.toggle('is-aperta'); return; }
     // Il tuo prossimo film su telefono: la scheda compatta si apre al tocco.
     const card = e.target.closest('.prossimo .st-card');
-    if (card && !e.target.closest('button, a')) card.classList.toggle('is-aperta');
+    if (card && !e.target.closest('button, a, .px-stelle')) {
+      const apri = !card.classList.contains('is-aperta');
+      for (const altra of document.querySelectorAll('.prossimo .st-card.is-aperta')) {
+        altra.classList.remove('is-aperta');
+        altra.querySelector('.px-stelle').hidden = true;
+        altra.querySelector('[data-px-visto]').setAttribute('aria-expanded', 'false');
+      }
+      if (apri) {
+        card.classList.add('is-aperta');
+        card.scrollIntoView({block:'nearest',inline:'nearest'});
+      }
+    }
   });
 
   /* ── avvio ───────────────────────────────────────────── */

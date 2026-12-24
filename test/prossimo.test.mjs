@@ -12,7 +12,7 @@ async function render(libreria, mazzo, sala=[], streaming=[], scarti=[]) {
   const p = runInNewContext(script+'; Prossimo', {
     document:{addEventListener(){},getElementById(){}},
     Store:{subscribe(){},all:()=>libreria,profilo:()=>({generi:[],servizi:['Max']}),
-      catalogo,esitoSwipe(){},scartato:id=>scarti.includes(id), statoSale:()=> 'in-sala'},
+      catalogo,esitoSwipe(){},rinviato:()=>false,scartato:id=>scarti.includes(id), statoSale:()=> 'in-sala'},
     Swipe:{carica:async()=>[],tutti:()=>mazzo,critica:()=>''},
     Uscite:{inSala:async()=>sala,catalogo},Streaming:{novita:async()=>streaming,catalogo},
     Divano:{offerte(){},logo:()=>''},
@@ -37,5 +37,5 @@ test('Deduplica le fonti, rispetta gli scarti e apre i salvati',async()=>{
   assert.equal(html.match(/Film 10/g).length,1);
   assert.ok(!html.includes('Film 8'));
   assert.match(html,/data-open="sette"/);
-  assert.match(html,/Ora al cinema[\s\S]*Film 10[\s\S]*Novità Streaming[\s\S]*Film 9[\s\S]*Da recuperare[\s\S]*Film 7/);
+  assert.match(html,/Da recuperare[\s\S]*Film 7[\s\S]*Novità Streaming[\s\S]*Film 9[\s\S]*Ora al cinema[\s\S]*Film 10/);
 });
