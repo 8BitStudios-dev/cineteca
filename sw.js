@@ -1,5 +1,5 @@
 // Shell versionata atomica, dati pubblici prima dalla rete.
-const CACHE = 'cineteca-v202612240121';
+const CACHE = 'cineteca-v202612241204';
 const SHELL = [
   './css/accesso.css','./css/profilo.css','./js/profilo.js','./js/sincronizza.js',
   ...['amazon', 'amazonhbomax', 'amazoniwonderfull', 'amazonmgmplus', 'amazonparamountplus', 'amazonprimevideo', 'appletvplus', 'cgtv', 'chili', 'disneyplus', 'itunes', 'max', 'netflix', 'nowtv', 'paramountplus', 'skygo', 'timvision', 'wuaki'].map(n => `./assets/servizi/${n}.webp`),

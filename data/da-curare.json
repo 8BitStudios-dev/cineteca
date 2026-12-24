@@ -1,6 +1,19 @@
 {
-  "preparato": "2026-12-24T01:46:31.065Z",
+  "preparato": "2026-12-24T12:03:57.766Z",
   "articoli": [
+    {
+      "link": "https://variety.com/2026/film/box-office/avengers-doomsday-india-record-box-office-year-higher-1236984187/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-24T09:56:33.000Z",
+      "titolo": "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’",
+      "sommario": "India’s biggest box office year on record has been built on fuller cinemas as well as costlier tickets, according to executives at multiplex chains PVR Inox and Cinepolis India, who also see Hollywood taking a larger slice of the market. Films released from January through November grossed INR14,471 crore ($1.56 billio",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Dune - Parte tre",
+        "Avengers: Doomsday"
+      ]
+    },
     {
       "link": "https://deadline.com/video/jesse-eisenberg-career-interview-the-debut/",
       "fonte": "Deadline",
@@ -14,24 +27,24 @@
       ]
     },
     {
-      "link": "https://deadline.com/2026/12/clint-eastwood-saved-oscars-charlton-heston-video-1973-1237257553/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-23T20:50:57.000Z",
-      "titolo": "The Night Clint Eastwood Saved The Oscars From Charlton Heston (Video)",
-      "sommario": "Clint Eastwood, who died Tuesday at age 96, was the winner of four Oscars and the Academy’s Thalberg Award, but he also may be remembered for one of the great unplanned moments in Oscar show history. In 1973 Eastwood was in his seat at the Academy Awards when he was suddenly pulled backstage. He had […]",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Clint Eastwood"
-      ]
-    },
-    {
       "link": "https://variety.com/2026/film/global/cannes-thierry-fremaux-remembers-clint-eastwood-1236984039/",
       "fonte": "Variety",
       "lingua": "en",
       "data": "2026-12-23T20:19:45.000Z",
       "titolo": "Cannes Chief Thierry Frémaux Pays Tribute to Clint Eastwood: ‘His Body of Work Is Inseparable From His Presence, His Face, His Physicality’",
       "sommario": "Like everyone around the world, I felt a profound sadness. Clint had always been there, for all of us. And he will continue to be there through his films. A lot of people will be revisiting his films tonight. I’ve always revisited them, every year. Clint bridged the gap between the Hollywood studio system and […]",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Clint Eastwood"
+      ]
+    },
+    {
+      "link": "https://deadline.com/2026/12/clint-eastwood-saved-oscars-charlton-heston-video-1973-1237257553/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-23T20:50:57.000Z",
+      "titolo": "The Night Clint Eastwood Saved The Oscars From Charlton Heston (Video)",
+      "sommario": "Clint Eastwood, who died Tuesday at age 96, was the winner of four Oscars and the Academy’s Thalberg Award, but he also may be remembered for one of the great unplanned moments in Oscar show history. In 1973 Eastwood was in his seat at the Academy Awards when he was suddenly pulled backstage. He had […]",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Clint Eastwood"
@@ -62,19 +75,6 @@
       ]
     },
     {
-      "link": "https://www.slashfilm.com/2355089/anything-but-ghosts-trailer-obsession-director-curry-barker-movie/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-23T13:28:49.000Z",
-      "titolo": "Anything But Ghosts Trailer: Obsession Director Curry Barker Returns With A Ghost-Hunting Comedy",
-      "sommario": "Obsession filmmaker Curry Barker is back with Anything But Ghosts, a horror-comedy about sham ghost hunters who get in over their heads. Watch the trailer.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Obsession",
-        "Curry Barker"
-      ]
-    },
-    {
       "link": "https://variety.com/2026/film/news/avengers-doomsday-directors-bad-reviews-deaths-kids-movie-1236984067/",
       "fonte": "Variety",
       "lingua": "en",
@@ -99,18 +99,6 @@
       ]
     },
     {
-      "link": "https://variety.com/2026/artisans/features/werwulf-aaron-taylor-johnson-movement-coach-robert-eggers-1236975228/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-23T19:54:31.000Z",
-      "titolo": "‘Werwulf’: Aaron Taylor-Johnson Spent Six Months Learning to Contort and Move His Body in a ‘Feral’ Way",
-      "sommario": "Aaron Taylor-Johnson spent six months learning to contort and move his body in a feral way for Robert Eggers’ “Werwulf,” which might be the director’s bleakest horror movie yet. The film marks Eggers’ fifth directorial effort after “The Witch,” “The Lighthouse,” “The Northman” and “Nosferatu.” Set in the 13th century, ",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Werwulf"
-      ]
-    },
-    {
       "link": "https://deadline.com/2026/12/club-kid-jordan-firstman-interview-1237234877/",
       "fonte": "Deadline",
       "lingua": "en",
@@ -120,6 +108,18 @@
       "sezioneProvvisoria": "passato",
       "soggetti": [
         "Club Kid"
+      ]
+    },
+    {
+      "link": "https://www.slashfilm.com/2355089/anything-but-ghosts-trailer-obsession-director-curry-barker-movie/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-23T13:28:49.000Z",
+      "titolo": "Anything But Ghosts Trailer: Obsession Director Curry Barker Returns With A Ghost-Hunting Comedy",
+      "sommario": "Obsession filmmaker Curry Barker is back with Anything But Ghosts, a horror-comedy about sham ghost hunters who get in over their heads. Watch the trailer.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Obsession"
       ]
     },
     {
@@ -135,18 +135,6 @@
       ]
     },
     {
-      "link": "https://www.slashfilm.com/2355813/avengers-doomsday-red-hulk-post-credits-scene-explained-directors/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-23T21:00:00.000Z",
-      "titolo": "Avengers: Doomsday's Red Hulk Post-Credits Scene Explained By Directors",
-      "sommario": "The Avengers: Doomsday post-credits scene is one of the strangest Marvel Cinematic Universe teases yet, and that's what Anthony & Joe Russo intended.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Avengers: Doomsday"
-      ]
-    },
-    {
       "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-directors-criticism-interview-downey-1236783376/",
       "fonte": "Hollywood Reporter",
       "lingua": "en",
@@ -154,6 +142,18 @@
       "titolo": "‘Avengers: Doomsday’ Directors Push Back: “People Forget These Are Kids’ Movies”",
       "sommario": "Joe Russo defends 'Doomsday' while assuring, \"We’ll see the payoff in the next movie.\"",
       "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://www.slashfilm.com/2355813/avengers-doomsday-red-hulk-post-credits-scene-explained-directors/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-23T21:00:00.000Z",
+      "titolo": "Avengers: Doomsday's Red Hulk Post-Credits Scene Explained By Directors",
+      "sommario": "The Avengers: Doomsday post-credits scene is one of the strangest Marvel Cinematic Universe teases yet, and that's what Anthony & Joe Russo intended.",
+      "sezioneProvvisoria": "approfondimento",
       "soggetti": [
         "Avengers: Doomsday"
       ]
@@ -195,6 +195,16 @@
       ]
     },
     {
+      "link": "https://variety.com/2026/film/news/the-revenge-of-la-llorona-release-date-m-night-shyamalan-1236983961/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-23T20:00:08.000Z",
+      "titolo": "‘The Revenge of La Llorona’ Sets May 2027 Release Date, M. Night Shyamalan’s Next Movie Coming in 2028",
+      "sommario": "Warner Bros. Pictures, Clockwork and New Line Cinema have added and rescheduled several films on their calendars heading into the new year, including “The Conjuring” spinoff “The Revenge of La Llorona,” Mary Bronstein’s “Nasty” and an untitled M. Night Shyamalan blockbuster. New Line has re-dated “The Revenge of La Llo",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
       "link": "https://www.slashfilm.com/2355442/avengers-doomsday-directors-cut-russo-brothers/",
       "fonte": "/Film",
       "lingua": "en",
@@ -207,24 +217,17 @@
       ]
     },
     {
-      "link": "https://variety.com/2026/film/news/the-revenge-of-la-llorona-release-date-m-night-shyamalan-1236983961/",
-      "fonte": "Variety",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-tributes-hollywood-reactions-1236782675/",
+      "fonte": "Hollywood Reporter",
       "lingua": "en",
-      "data": "2026-12-23T20:00:08.000Z",
-      "titolo": "‘The Revenge of La Llorona’ Sets May 2027 Release Date, M. Night Shyamalan’s Next Movie Coming in 2028",
-      "sommario": "Warner Bros. Pictures, Clockwork and New Line Cinema have added and rescheduled several films on their calendars heading into the new year, including “The Conjuring” spinoff “The Revenge of La Llorona,” Mary Bronstein’s “Nasty” and an untitled M. Night Shyamalan blockbuster. New Line has re-dated “The Revenge of La Llo",
+      "data": "2026-12-24T04:08:21.000Z",
+      "titolo": "Clint Eastwood Remembered by Leonardo DiCaprio, Morgan Freeman, Hilary Swank and More: “A Legend and an Absolute Original”",
+      "sommario": "The prolific actor and four-time Oscar-winning director died Tuesday.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://variety.com/2026/film/news/jenna-ortega-nasty-movie-wins-title-aniston-naughty-1236983975/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-23T19:55:00.000Z",
-      "titolo": "Jenna Ortega’s ‘Nasty’ Sets September Release Date After Movie Title Dispute With Jennifer Aniston’s ‘Naughty’ (EXCLUSIVE)",
-      "sommario": "Christmas has come early for Mary Bronstein. The director’s latest film “Nasty” will keep its title, despite recent opposition from Universal Pictures and its forthcoming Christmas comedy “Naughty.” Variety told you a month ago that Bronstein’s next movie – a Jenna Ortega vehicle about an Olympic hopeful with a nightma",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
+      "soggetti": [
+        "Morgan Freeman",
+        "Clint Eastwood"
+      ]
     },
     {
       "link": "https://www.slashfilm.com/2349450/werwulf-robert-eggers-movie-review/",
@@ -275,18 +278,6 @@
       ]
     },
     {
-      "link": "https://variety.com/2026/film/news/clint-eastwood-cause-of-death-1236983366/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-23T19:37:42.000Z",
-      "titolo": "Clint Eastwood’s Cause of Death Revealed",
-      "sommario": "Clint Eastwood died of natural causes on Tuesday, his family confirmed to the Monterey County Coroner and Sheriff’s Office (via Page Six). “Under California law, when someone passes away from natural causes while under the care of a physician, the death generally does not need to be reported to the coroner. Our office ",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Clint Eastwood"
-      ]
-    },
-    {
       "link": "https://deadline.com/2026/12/leonardo-dicaprio-clint-eastwood-tribute-1237257479/",
       "fonte": "Deadline",
       "lingua": "en",
@@ -319,6 +310,7 @@
       "sommario": "Over the years, actors like Matt Damon and Tom Hanks noted the late Oscar winner was an outlier in Hollywood: A director who was always ready for the next scene.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
+        "Tom Hanks",
         "Clint Eastwood"
       ]
     },
@@ -344,18 +336,6 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Clint Eastwood"
-      ]
-    },
-    {
-      "link": "https://www.slashfilm.com/2352379/avengers-doomsday-doctor-doom-backstory-marvel-kang/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-22T22:00:00.000Z",
-      "titolo": "Avengers: Doomsday Gives Doctor Doom The Backstory Of A Different Marvel Villain",
-      "sommario": "Avengers: Doomsday gives the villainous Doctor Doom a backstory that's strikingly similar to Kang's backstory in a Marvel animated series.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Avengers: Doomsday"
       ]
     },
     {
@@ -393,18 +373,6 @@
       "sommario": "Avengers: The Kang Dynasty writer Jeff Loveness has released Citizen Kang Dynasty, a wild short film about his experience working on the canceled Marvel movie.",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
-    },
-    {
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-tributes-hollywood-reactions-1236782675/",
-      "fonte": "Hollywood Reporter",
-      "lingua": "en",
-      "data": "2026-12-23T18:48:34.000Z",
-      "titolo": "Clint Eastwood Remembered by Leonardo DiCaprio, Morgan Freeman, Hilary Swank and More: “A Legend and an Absolute Original”",
-      "sommario": "The prolific actor and four-time Oscar-winning director died Tuesday.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Clint Eastwood"
-      ]
     },
     {
       "link": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-film-philosophy-explained-1236783176/",
@@ -487,6 +455,18 @@
       ]
     },
     {
+      "link": "https://movieplayer.it/news/avengers-spider-man-cinema-anno-raggiunge-importante-traguardo_172621/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-24T11:00:55.000Z",
+      "titolo": "Il box office nel 2026 raggiunge un importante traguardo, tra Avengers e Spider-Man",
+      "sommario": "Per la prima volta dal 2019, il botteghino nordamericano ha superato la soglia dei 10 miliardi di dollari. A trainare la ripresa non sono stati soltanto i grandi franchise, ma anche il cinema indipendente e gli spettatori della Generazione Z. Due Avengers, due Spider-Man e sette anni di distanza. Il 2026 ha riportato l",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Spider-Man: Brand New Day"
+      ]
+    },
+    {
       "link": "https://www.badtaste.it/articoli/avengers-doomsday-dentro-la-tuta-di-spider-man-ce-qualcuno-le-parole-dei-fratelli-russo-su-tom-holland",
       "fonte": "BadTaste",
       "lingua": "it",
@@ -501,61 +481,25 @@
       ]
     },
     {
-      "link": "https://www.badtaste.it/articoli/avengers-doomsday-esiste-una-versione-estesa-del-film-i-fratelli-russo-svelano-la-verita-sul-montaggio",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-23T19:30:34.000Z",
-      "titolo": "Avengers: Doomsday, esiste una versione estesa del film? I fratelli Russo svelano la verità sul montaggio",
-      "sommario": "I fratelli Russo fanno chiarezza sull’esistenza di una versione estesa di Avengers: Doomsday e spiegano perché hanno scelto di limitare la durata del film a due ore e mezza.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Avengers: Doomsday"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/avengers-doomsday-joe-russo-replica-alle-critiche-a-volte-si-dimentica-che-sono-film-per-bambini",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-23T18:01:40.000Z",
-      "titolo": "Avengers: Doomsday, Joe Russo replica alle critiche: “A volte si dimentica che sono film per bambini”",
-      "sommario": "Joe Russo commenta le reazioni contrastanti ad Avengers: Doomsday e spiega quale dovrebbe essere, secondo lui, il principale obiettivo dei film dei Marvel Studios.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Avengers: Doomsday"
-      ]
-    },
-    {
-      "link": "https://www.screenweek.it/anything-but-ghosts-il-trailer-del-nuovo-film-di-curry-barker/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-23T17:51:55.000Z",
-      "titolo": "Anything but Ghosts: il trailer del nuovo film di Curry Barker",
-      "sommario": "",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Curry Barker"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/avengers-doomsday-gli-account-social-anticipano-secret-wars-e-confermano-alcune-teorie-dei-fan",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-23T12:50:08.000Z",
-      "titolo": "Avengers: Doomsday, gli account social anticipano Secret Wars (e confermano alcune teorie dei fan)",
-      "sommario": "Dopo Avengers: Doomsday, i social Marvel svelano chi è vivo, morto o a Battleworld: Hawkeye, Black Widow e gli X-Men ci sono, Thor e Loki restano nel Valhalla.",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": [
-        "Avengers: Doomsday"
-      ]
-    },
-    {
-      "link": "https://movieplayer.it/news/avengers-doomsday-sarebbe-dovuto-essere-kang-dynasty-perche-cambiato_172604/",
+      "link": "https://movieplayer.it/news/avengers-doomsday-joe-russo-replica-recensioni-negative-film-bambini_172619/",
       "fonte": "MoviePlayer",
       "lingua": "it",
-      "data": "2026-12-23T12:00:51.000Z",
-      "titolo": "Avengers: Doomsday sarebbe dovuto essere The Kang Dynasty: perché è cambiato?",
-      "sommario": "Kevin Feige ha fatto chiarezza sulle circostanze che hanno portato alla trasformazione di Avengers: The Kang Dynasty in Doomsday, rivelando che l'interesse per il Dottor Destino era maturato prima del licenziamento di Jonathan Majors. Kang il Conquistatore avrebbe dovuto raccogliere l'eredità di Thanos, diventando il g",
+      "data": "2026-12-24T10:00:17.000Z",
+      "titolo": "Avengers: Doomsday, Joe Russo replica alle recensioni negative: \"Dimenticate che sono film per bambini\"",
+      "sommario": "Di fronte alla fredda accoglienza della critica, Joe Russo ha difeso le scelte narrative di Avengers: Doomsday ricordando la natura dei cinecomic Marvel. Le sue dichiarazioni hanno però alimentato un'ulteriore polemica. Prima il film Marvel più adulto mai realizzato, ora un film destinato soprattutto a risvegliare il b",
       "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/avengers-doomsday-ce-un-joe-russo-che-da-anni-riceve-le-critiche-dei-fan-marvel-per-colpe-non-sue",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-24T08:15:16.000Z",
+      "titolo": "Avengers: Doomsday, c’è un Joe Russo che da anni riceve le critiche dei fan Marvel per colpe non sue",
+      "sommario": "Le critiche rivolte ad Avengers: Doomsday hanno travolto sui social uno sceneggiatore che da anni deve fare i conti con la sua omonimia con Joe Russo.",
+      "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Avengers: Doomsday"
       ]
@@ -597,6 +541,124 @@
       ]
     },
     {
+      "link": "https://www.badtaste.it/articoli/avengers-doomsday-esiste-una-versione-estesa-del-film-i-fratelli-russo-svelano-la-verita-sul-montaggio",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-23T19:30:34.000Z",
+      "titolo": "Avengers: Doomsday, esiste una versione estesa del film? I fratelli Russo svelano la verità sul montaggio",
+      "sommario": "I fratelli Russo fanno chiarezza sull’esistenza di una versione estesa di Avengers: Doomsday e spiegano perché hanno scelto di limitare la durata del film a due ore e mezza.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/avengers-doomsday-joe-russo-replica-alle-critiche-a-volte-si-dimentica-che-sono-film-per-bambini",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-23T18:01:40.000Z",
+      "titolo": "Avengers: Doomsday, Joe Russo replica alle critiche: “A volte si dimentica che sono film per bambini”",
+      "sommario": "Joe Russo commenta le reazioni contrastanti ad Avengers: Doomsday e spiega quale dovrebbe essere, secondo lui, il principale obiettivo dei film dei Marvel Studios.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://movieplayer.it/news/avengers-doomsday-sarebbe-dovuto-essere-kang-dynasty-perche-cambiato_172604/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-23T12:00:51.000Z",
+      "titolo": "Avengers: Doomsday sarebbe dovuto essere The Kang Dynasty: perché è cambiato?",
+      "sommario": "Kevin Feige ha fatto chiarezza sulle circostanze che hanno portato alla trasformazione di Avengers: The Kang Dynasty in Doomsday, rivelando che l'interesse per il Dottor Destino era maturato prima del licenziamento di Jonathan Majors. Kang il Conquistatore avrebbe dovuto raccogliere l'eredità di Thanos, diventando il g",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/clint-eastwood-la-causa-della-morte-e-le-parole-della-figlia-che-oggi-assumono-un-altro-significato",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-24T07:45:12.000Z",
+      "titolo": "Clint Eastwood, la causa della morte e le parole della figlia che oggi assumono un altro significato",
+      "sommario": "Le autorità della contea di Monterey confermano la causa della morte di Clint Eastwood, mentre emergono nuovi dettagli sugli ultimi mesi di vita del regista.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Clint Eastwood"
+      ]
+    },
+    {
+      "link": "https://www.screenweek.it/follemente-capitolo-ii-il-teaser-trailer-del-film-di-paolo-genovese/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-24T10:32:23.000Z",
+      "titolo": "FolleMente: Capitolo II, il teaser trailer del film di Paolo Genovese",
+      "sommario": "",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.screenweek.it/jumanji-open-world-il-gioco-invade-il-mondo-reale/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-23T15:02:26.000Z",
+      "titolo": "Jumanji: Open World, il gioco invade il mondo reale",
+      "sommario": "Dagli struzzi di The Next Level agli omaggi al film con Robin Williams: come è nato il finale della trilogia.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Jumanji: Open World"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/avengers-doomsday-gli-account-social-anticipano-secret-wars-e-confermano-alcune-teorie-dei-fan",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-23T12:50:08.000Z",
+      "titolo": "Avengers: Doomsday, gli account social anticipano Secret Wars (e confermano alcune teorie dei fan)",
+      "sommario": "Dopo Avengers: Doomsday, i social Marvel svelano chi è vivo, morto o a Battleworld: Hawkeye, Black Widow e gli X-Men ci sono, Thor e Loki restano nel Valhalla.",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://www.screenweek.it/jumanji-open-world-chiude-la-nuova-trilogia-nel-mondo-reale/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-23T13:00:33.000Z",
+      "titolo": "Jumanji: Open World chiude la nuova trilogia nel mondo reale",
+      "sommario": "Il terzo film del reboot di Jake Kasdan si conferma un intrattenimento urlato e privo di mistero, coerente con l'attuale panorama di Hollywood.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Jumanji: Open World"
+      ]
+    },
+    {
+      "link": "https://www.screenweek.it/the-exorcist-i-martiri-secondo-trailer-ufficiale-del-film/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-21T17:45:15.000Z",
+      "titolo": "The Exorcist - I Martiri: secondo trailer ufficiale del film",
+      "sommario": "",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "The Exorcist: Martyrs"
+      ]
+    },
+    {
+      "link": "https://www.screenweek.it/dalla-luna-piena-al-terrore-puro-come-werwulf-riscrive-le-regole-dei-mostri-universal/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-23T08:00:13.000Z",
+      "titolo": "Dalla luna piena al terrore puro: come \"Werwulf\" riscrive le regole dei Mostri Universal",
+      "sommario": "Dopo Nosferatu, Robert Eggers torna alle radici del folklore europeo, mettendo in discussione le convenzioni cinematografiche che hanno definito la figura del lupo mannaro.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Werwulf"
+      ]
+    },
+    {
       "link": "https://www.badtaste.it/articoli/tra-seven-e-jackie-brown-su-netflix-brad-pitt-e-un-antieroe-tra-oscar-violenza-e-segreti-di-hollywood",
       "fonte": "BadTaste",
       "lingua": "it",
@@ -606,6 +668,28 @@
       "sezioneProvvisoria": "curiosita",
       "soggetti": [
         "Brad Pitt"
+      ]
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/inazuma-eleven-re-atteso-remake-rinviato-ultimo-minuto-918311.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-23T15:39:00.000Z",
+      "titolo": "Inazuma Eleven RE: l'atteso remake è stato rinviato all'ultimo minuto",
+      "sommario": "Level-5 rivede design e funzionalità di Inazuma Eleven RE, ma la finestra di lancio inizialmente annunciata non verrà rispettata. Come qualcuno di voi ricorderà sicuramente, Inazuma Eleven RE era atteso entro la fine dell'anno corrente e l'assenza di novità concrete sul progetto a pochi giorni dal Natale non era certo ",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://movieplayer.it/news/clint-eastwood-western-horror-sottovalutato-fantasma_172607/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-23T12:00:05.000Z",
+      "titolo": "Clint Eastwood ha diretto un western sottovalutato che sembra un horror: il suo protagonista è un fantasma?",
+      "sommario": "L'attore e regista, scomparso a 96 anni, ha esplorato il lato più oscuro del West in due film che mescolano il western con atmosfere misteriose e suggestioni soprannaturali. Tra i tanti generi attraversati da Clint Eastwood (scomparso nella notte tra il 22 e il 23 dicembre a 96 anni) nel corso della sua lunghissima car",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Clint Eastwood"
       ]
     },
     {
@@ -622,131 +706,14 @@
       ]
     },
     {
-      "link": "https://www.screenweek.it/jumanji-open-world-il-gioco-invade-il-mondo-reale/",
+      "link": "https://www.screenweek.it/anything-but-ghosts-il-trailer-del-nuovo-film-di-curry-barker/",
       "fonte": "ScreenWeek",
       "lingua": "it",
-      "data": "2026-12-23T15:02:26.000Z",
-      "titolo": "Jumanji: Open World, il gioco invade il mondo reale",
-      "sommario": "Dagli struzzi di The Next Level agli omaggi al film con Robin Williams: come è nato il finale della trilogia.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Jumanji: Open World"
-      ]
-    },
-    {
-      "link": "https://www.screenweek.it/jumanji-open-world-chiude-la-nuova-trilogia-nel-mondo-reale/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-23T13:00:33.000Z",
-      "titolo": "Jumanji: Open World chiude la nuova trilogia nel mondo reale",
-      "sommario": "Il terzo film del reboot di Jake Kasdan si conferma un intrattenimento urlato e privo di mistero, coerente con l'attuale panorama di Hollywood.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Jumanji: Open World"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/la-preside-2-torna-su-rai-1-aura-di-amici-26-confermata-nel-cast-possibile-incrocio-con-il-serale",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-23T13:56:22.000Z",
-      "titolo": "La Preside 2 torna su Rai 1: Aura di Amici 26 confermata nel cast, possibile incrocio con il Serale",
-      "sommario": "Aura di Amici 26 torna in La Preside 2 accanto a Luisa Ranieri: data di uscita su Rai 1, dettagli sulle riprese e ipotesi Serale.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/mamma-ho-perso-laereo-un-report-rivela-quale-attore-non-sara-nel-sequel-con-macaulay-culkin",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-23T13:16:32.000Z",
-      "titolo": "Mamma ho perso l'aereo: un report rivela quale attore non sarà nel sequel con Macaulay Culkin",
-      "sommario": "Il nuovo Mamma, ho perso l’aereo con Macaulay Culkin sarebbe senza Joe Pesci, non invitato a tornare, e senza Catherine O’Hara, scomparsa a gennaio 2026.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.badtaste.it/recensioni/le-nuove-disavventure-di-cliff-booth-la-recensione-david-fincher-al-servizio-del-piacere-di-tarantino",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-23T09:00:46.000Z",
-      "titolo": "Le nuove disavventure di Cliff Booth, la recensione: David Fincher al servizio del piacere di Tarantino",
-      "sommario": "Brad Pitt torna nel film scritto da Tarantino e diretto da David Fincher, su Netflix dal 23 dicembre",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Le nuove disavventure di Cliff Booth",
-        "Brad Pitt"
-      ]
-    },
-    {
-      "link": "https://www.screenweek.it/dalla-luna-piena-al-terrore-puro-come-werwulf-riscrive-le-regole-dei-mostri-universal/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-23T08:00:13.000Z",
-      "titolo": "Dalla luna piena al terrore puro: come \"Werwulf\" riscrive le regole dei Mostri Universal",
-      "sommario": "Dopo Nosferatu, Robert Eggers torna alle radici del folklore europeo, mettendo in discussione le convenzioni cinematografiche che hanno definito la figura del lupo mannaro.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Werwulf"
-      ]
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/inazuma-eleven-re-atteso-remake-rinviato-ultimo-minuto-918311.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-23T15:39:00.000Z",
-      "titolo": "Inazuma Eleven RE: l'atteso remake è stato rinviato all'ultimo minuto",
-      "sommario": "Level-5 rivede design e funzionalità di Inazuma Eleven RE, ma la finestra di lancio inizialmente annunciata non verrà rispettata. Come qualcuno di voi ricorderà sicuramente, Inazuma Eleven RE era atteso entro la fine dell'anno corrente e l'assenza di novità concrete sul progetto a pochi giorni dal Natale non era certo ",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/il-testamento-di-clint-eastwood-e-un-mistero-otto-figli-e-un-patrimonio-al-limite-del-mezzo-miliardo",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-23T13:07:18.000Z",
-      "titolo": "Il testamento di Clint Eastwood è un mistero: otto figli e un patrimonio al limite del mezzo miliardo",
-      "sommario": "Come Clint Eastwood ha costruito la sua fortuna e cosa si sa sull'eredità destinata agli otto figli.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Clint Eastwood"
-      ]
-    },
-    {
-      "link": "https://movieplayer.it/news/clint-eastwood-western-horror-sottovalutato-fantasma_172607/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-23T12:00:05.000Z",
-      "titolo": "Clint Eastwood ha diretto un western sottovalutato che sembra un horror: il suo protagonista è un fantasma?",
-      "sommario": "L'attore e regista, scomparso a 96 anni, ha esplorato il lato più oscuro del West in due film che mescolano il western con atmosfere misteriose e suggestioni soprannaturali. Tra i tanti generi attraversati da Clint Eastwood (scomparso nella notte tra il 22 e il 23 dicembre a 96 anni) nel corso della sua lunghissima car",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Clint Eastwood"
-      ]
-    },
-    {
-      "link": "https://www.screenweek.it/the-exorcist-i-martiri-secondo-trailer-ufficiale-del-film/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-21T17:45:15.000Z",
-      "titolo": "The Exorcist - I Martiri: secondo trailer ufficiale del film",
+      "data": "2026-12-23T17:51:55.000Z",
+      "titolo": "Anything but Ghosts: il trailer del nuovo film di Curry Barker",
       "sommario": "",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "The Exorcist: Martyrs"
-      ]
-    },
-    {
-      "link": "https://movieplayer.it/news/clint-eastwood-morto-leggenda-cinema-96-anni_172601/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-23T08:04:27.000Z",
-      "titolo": "Clint Eastwood è morto: la leggenda del cinema aveva 96 anni",
-      "sommario": "La scomparsa di Clint Eastwood, morto all'età di 96 anni, ha suscitato un'ondata di commozione nel mondo del cinema, da Steven Spielberg ad Arnold Schwarzenegger, amici e colleghi hanno ricordato l'uomo dietro la leggenda. Prima ancora di mettere piede negli Stati Uniti, Arnold Schwarzenegger sapeva chi avrebbe voluto ",
-      "sezioneProvvisoria": "passato",
-      "soggetti": [
-        "Clint Eastwood"
-      ]
+      "soggetti": []
     },
     {
       "link": "https://www.screenweek.it/werwulf-e-le-sei-settimane-di-silenzio-di-aaron-taylor-johnson/",
@@ -785,16 +752,36 @@
       ]
     },
     {
-      "link": "https://www.badtaste.it/articoli/che-fine-hanno-fatto-rick-dalton-e-sharon-tate-le-nuove-disavventure-di-cliff-booth-svela-il-loro-destino",
+      "link": "https://movieplayer.it/news/clint-eastwood-morto-leggenda-cinema-96-anni_172601/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-23T08:04:27.000Z",
+      "titolo": "Clint Eastwood è morto: la leggenda del cinema aveva 96 anni",
+      "sommario": "La scomparsa di Clint Eastwood, morto all'età di 96 anni, ha suscitato un'ondata di commozione nel mondo del cinema, da Steven Spielberg ad Arnold Schwarzenegger, amici e colleghi hanno ricordato l'uomo dietro la leggenda. Prima ancora di mettere piede negli Stati Uniti, Arnold Schwarzenegger sapeva chi avrebbe voluto ",
+      "sezioneProvvisoria": "passato",
+      "soggetti": [
+        "Clint Eastwood"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/la-preside-2-torna-su-rai-1-aura-di-amici-26-confermata-nel-cast-possibile-incrocio-con-il-serale",
       "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-23T07:00:13.000Z",
-      "titolo": "Che fine hanno fatto Rick Dalton e Sharon Tate? Le nuove disavventure di Cliff Booth svela il loro destino",
-      "sommario": "Che fine hanno fatto Rick Dalton e Sharon Tate dopo C'era una volta a... Hollywood? Le nuove disavventure di Cliff Booth svela cosa è successo ai due protagonisti.",
+      "data": "2026-12-23T13:56:22.000Z",
+      "titolo": "La Preside 2 torna su Rai 1: Aura di Amici 26 confermata nel cast, possibile incrocio con il Serale",
+      "sommario": "Aura di Amici 26 torna in La Preside 2 accanto a Luisa Ranieri: data di uscita su Rai 1, dettagli sulle riprese e ipotesi Serale.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Le nuove disavventure di Cliff Booth"
-      ]
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/mamma-ho-perso-laereo-un-report-rivela-quale-attore-non-sara-nel-sequel-con-macaulay-culkin",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-23T13:16:32.000Z",
+      "titolo": "Mamma ho perso l'aereo: un report rivela quale attore non sarà nel sequel con Macaulay Culkin",
+      "sommario": "Il nuovo Mamma, ho perso l’aereo con Macaulay Culkin sarebbe senza Joe Pesci, non invitato a tornare, e senza Catherine O’Hara, scomparsa a gennaio 2026.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
     },
     {
       "link": "https://www.cineblog.it/post/avengers-doomsday-montaggio-scene-tagliate",
@@ -809,12 +796,25 @@
       ]
     },
     {
-      "link": "https://www.badtaste.it/articoli/spielberg-hilary-swank-e-tutta-hollywood-ricordano-clint-eastwood-era-un-vero-amico",
+      "link": "https://www.badtaste.it/recensioni/le-nuove-disavventure-di-cliff-booth-la-recensione-david-fincher-al-servizio-del-piacere-di-tarantino",
       "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-23T09:09:58.000Z",
-      "titolo": "Spielberg, Hilary Swank e tutta Hollywood ricordano Clint Eastwood: \"Era un vero amico\"",
-      "sommario": "Clint Eastwood è morto a 96 anni nel suo ranch di Carmel. Gli omaggi di Spielberg, Schwarzenegger, Hilary Swank, Morgan Freeman e Hollywood intera.",
+      "data": "2026-12-23T09:00:46.000Z",
+      "titolo": "Le nuove disavventure di Cliff Booth, la recensione: David Fincher al servizio del piacere di Tarantino",
+      "sommario": "Brad Pitt torna nel film scritto da Tarantino e diretto da David Fincher, su Netflix dal 23 dicembre",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Le nuove disavventure di Cliff Booth",
+        "Brad Pitt"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/il-testamento-di-clint-eastwood-e-un-mistero-otto-figli-e-un-patrimonio-al-limite-del-mezzo-miliardo",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-23T13:07:18.000Z",
+      "titolo": "Il testamento di Clint Eastwood è un mistero: otto figli e un patrimonio al limite del mezzo miliardo",
+      "sommario": "Come Clint Eastwood ha costruito la sua fortuna e cosa si sa sull'eredità destinata agli otto figli.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Clint Eastwood"
@@ -833,74 +833,12 @@
       ]
     },
     {
-      "link": "https://www.everyeye.it/notizie/the-legend-of-zelda-aspettavano-sentir-parlare-link-mistero-continua-918114.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-22T15:51:00.000Z",
-      "titolo": "The Legend of Zelda: tutti aspettavano di sentir parlare Link, ma il mistero continua",
-      "sommario": "Il primo trailer mostra Hyrule sul grande schermo, ma lascia aperto un interrogativo centrale: il film darà voce a Link? Il Nintendo Direct trasmesso questo pomeriggio ci ha finalmente permesso di ammirare la Hyrule creata per il grande schermo nel primo trailer del film live-action di The Legend of Zelda . Prosegui la",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "The Legend of Zelda"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/improvvisamente-a-natale-mi-sposo-come-finisce-il-film-con-diego-abatantuono-la-verita-su-serena-e-il-destino-delle-nozze",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-23T20:00:51.000Z",
-      "titolo": "Improvvisamente a Natale mi sposo, come finisce il film con Diego Abatantuono: la verità su Serena e il destino delle nozze",
-      "sommario": "Scopri come finisce Improvvisamente a Natale mi sposo, il film con Diego Abatantuono: il segreto di Serena e il destino del matrimonio.",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/oceania-2-ce-anche-giorgia-nella-colonna-sonora-chi-canta-le-canzoni-italiane-del-film-disney",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-23T18:30:27.000Z",
-      "titolo": "Oceania 2, c'è anche Giorgia nella colonna sonora: chi canta le canzoni italiane del film Disney",
-      "sommario": "Scopri chi canta in italiano in Oceania 2: da Chiara Grispo a Giorgia, tutti gli artisti che interpretano le canzoni del film Disney.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/improvvisamente-a-natale-mi-sposo-dove-e-stato-girato-il-film-con-diego-abatantuono-le-dolomiti-da-cartolina",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-23T18:00:07.000Z",
-      "titolo": "Improvvisamente a Natale mi sposo, dove è stato girato il film con Diego Abatantuono: le Dolomiti da cartolina",
-      "sommario": "Scopri dove è stato girato Improvvisamente a Natale mi sposo con Diego Abatantuono: tutte le location tra i paesaggi innevati delle Dolomiti.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/gta-6-film-videoclip-travis-scott-e-lucia-918364.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-23T21:37:00.000Z",
-      "titolo": "GTA 6 sembra un film nel nuovo videoclip di Travis Scott: c'è anche Lucia!",
-      "sommario": "Manni Perez torna nei panni di Lucia Caminos nel nuovo videoclip di Travis Scott, offrendo ai fan un assaggio di come potrebbe essere un film di GTA 6. Che aspetto avrebbe Lucia Caminos in una produzione live action di GTA 6 ? Una risposta parziale arriva dal nuovo videoclip di Travis Scott , Burn This Shit Down , che ",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": []
-    },
-    {
       "link": "https://www.screenweek.it/the-legend-of-zelda-trailer-ufficiale-del-film-sony-pictures/",
       "fonte": "ScreenWeek",
       "lingua": "it",
       "data": "2026-12-22T14:48:12.000Z",
       "titolo": "The Legend of Zelda: trailer ufficiale del film Sony Pictures",
       "sommario": "",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://movieplayer.it/news/signore-anelli-tre-parole-ian-mckellen-differenza-jamie-dornan_172603/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-23T11:00:17.000Z",
-      "titolo": "Il Signore degli Anelli: con tre parole Ian McKellen ha fatto la differenza per Jamie Dornan sul set",
-      "sommario": "Jamie Dornan ha raccontato l'emozionante incontro con Ian McKellen durante il suo primo giorno di riprese di The Hunt for Gollum, il nuovo film ambientato nella Terra di Mezzo in cui raccoglierà l'eredità di Viggo Mortensen. Presentarsi sul set de Il Signore degli Anelli nei panni di Aragorn, sapendo di dover raccoglie",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
@@ -935,12 +873,32 @@
       "soggetti": []
     },
     {
-      "link": "https://www.screenweek.it/bentornati-al-sud-il-trailer-del-nuovo-film-con-siani-e-bisio/",
-      "fonte": "ScreenWeek",
+      "link": "https://www.badtaste.it/articoli/improvvisamente-a-natale-mi-sposo-come-finisce-il-film-con-diego-abatantuono-la-verita-su-serena-e-il-destino-delle-nozze",
+      "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-17T11:55:02.000Z",
-      "titolo": "Bentornati al Sud: il trailer del nuovo film con Siani e Bisio",
-      "sommario": "",
+      "data": "2026-12-23T20:00:51.000Z",
+      "titolo": "Improvvisamente a Natale mi sposo, come finisce il film con Diego Abatantuono: la verità su Serena e il destino delle nozze",
+      "sommario": "Scopri come finisce Improvvisamente a Natale mi sposo, il film con Diego Abatantuono: il segreto di Serena e il destino del matrimonio.",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/oceania-2-ce-anche-giorgia-nella-colonna-sonora-chi-canta-le-canzoni-italiane-del-film-disney",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-23T18:30:27.000Z",
+      "titolo": "Oceania 2, c'è anche Giorgia nella colonna sonora: chi canta le canzoni italiane del film Disney",
+      "sommario": "Scopri chi canta in italiano in Oceania 2: da Chiara Grispo a Giorgia, tutti gli artisti che interpretano le canzoni del film Disney.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/improvvisamente-a-natale-mi-sposo-dove-e-stato-girato-il-film-con-diego-abatantuono-le-dolomiti-da-cartolina",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-23T18:00:07.000Z",
+      "titolo": "Improvvisamente a Natale mi sposo, dove è stato girato il film con Diego Abatantuono: le Dolomiti da cartolina",
+      "sommario": "Scopri dove è stato girato Improvvisamente a Natale mi sposo con Diego Abatantuono: tutte le location tra i paesaggi innevati delle Dolomiti.",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
@@ -985,25 +943,59 @@
       "soggetti": []
     },
     {
-      "link": "https://www.everyeye.it/notizie/limited-run-games-cancella-versione-fisica-castlevania-2-giochi-novita-arrivo-918116.html",
+      "link": "https://www.everyeye.it/notizie/gta-6-film-videoclip-travis-scott-e-lucia-918364.html",
       "fonte": "Everyeye",
       "lingua": "it",
-      "data": "2026-12-22T15:59:00.000Z",
-      "titolo": "Limited Run Games cancella la versione fisica di Castlevania e altri 2 giochi: tutte le novità in arrivo",
-      "sommario": "Scopriamo quali sono i giochi in edizione fisica cancellati da Limited Run Games e quali invece arriveranno prossimamente. Ormai da tempo, Limited Run Games è un punto di riferimento per chi ama i videogiochi in formato fisico . Negli ultimi giorni, però, pare che qualcosa sia andato storto e l'azienda ha pubblicato il",
+      "data": "2026-12-23T21:37:00.000Z",
+      "titolo": "GTA 6 sembra un film nel nuovo videoclip di Travis Scott: c'è anche Lucia!",
+      "sommario": "Manni Perez torna nei panni di Lucia Caminos nel nuovo videoclip di Travis Scott, offrendo ai fan un assaggio di come potrebbe essere un film di GTA 6. Che aspetto avrebbe Lucia Caminos in una produzione live action di GTA 6 ? Una risposta parziale arriva dal nuovo videoclip di Travis Scott , Burn This Shit Down , che ",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/che-fine-hanno-fatto-rick-dalton-e-sharon-tate-le-nuove-disavventure-di-cliff-booth-svela-il-loro-destino",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-23T07:00:13.000Z",
+      "titolo": "Che fine hanno fatto Rick Dalton e Sharon Tate? Le nuove disavventure di Cliff Booth svela il loro destino",
+      "sommario": "Che fine hanno fatto Rick Dalton e Sharon Tate dopo C'era una volta a... Hollywood? Le nuove disavventure di Cliff Booth svela cosa è successo ai due protagonisti.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Le nuove disavventure di Cliff Booth"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/spielberg-hilary-swank-e-tutta-hollywood-ricordano-clint-eastwood-era-un-vero-amico",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-23T09:09:58.000Z",
+      "titolo": "Spielberg, Hilary Swank e tutta Hollywood ricordano Clint Eastwood: \"Era un vero amico\"",
+      "sommario": "Clint Eastwood è morto a 96 anni nel suo ranch di Carmel. Gli omaggi di Spielberg, Schwarzenegger, Hilary Swank, Morgan Freeman e Hollywood intera.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Clint Eastwood"
+      ]
+    },
+    {
+      "link": "https://movieplayer.it/news/signore-anelli-tre-parole-ian-mckellen-differenza-jamie-dornan_172603/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-23T11:00:17.000Z",
+      "titolo": "Il Signore degli Anelli: con tre parole Ian McKellen ha fatto la differenza per Jamie Dornan sul set",
+      "sommario": "Jamie Dornan ha raccontato l'emozionante incontro con Ian McKellen durante il suo primo giorno di riprese di The Hunt for Gollum, il nuovo film ambientato nella Terra di Mezzo in cui raccoglierà l'eredità di Viggo Mortensen. Presentarsi sul set de Il Signore degli Anelli nei panni di Aragorn, sapendo di dover raccoglie",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
     {
-      "link": "https://movieplayer.it/news/avengers-doomsday-disney-ascoltato-fan-scena-post-credit-visibile_172581/",
-      "fonte": "MoviePlayer",
+      "link": "https://www.everyeye.it/notizie/the-legend-of-zelda-aspettavano-sentir-parlare-link-mistero-continua-918114.html",
+      "fonte": "Everyeye",
       "lingua": "it",
-      "data": "2026-12-22T10:00:04.000Z",
-      "titolo": "Avengers: Doomsday, Disney ha ascoltato i fan e ora la scena post-credit è visibile senza limitazioni",
-      "sommario": "Disney ha deciso di eliminare l'esclusiva del formato Infinity Vision, rendendo disponibile la scena dopo i titoli di coda di Avengers: Doomsday in tutte le proiezioni: Andrew Cripps ha spiegato le ragioni del dietrofront. Per un appassionato del Marvel Cinematic Universe, abbandonare la sala cinematografica prima dell",
-      "sezioneProvvisoria": "approfondimento",
+      "data": "2026-12-22T15:51:00.000Z",
+      "titolo": "The Legend of Zelda: tutti aspettavano di sentir parlare Link, ma il mistero continua",
+      "sommario": "Il primo trailer mostra Hyrule sul grande schermo, ma lascia aperto un interrogativo centrale: il film darà voce a Link? Il Nintendo Direct trasmesso questo pomeriggio ci ha finalmente permesso di ammirare la Hyrule creata per il grande schermo nel primo trailer del film live-action di The Legend of Zelda . Prosegui la",
+      "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Avengers: Doomsday"
+        "The Legend of Zelda"
       ]
     },
     {
@@ -1017,18 +1009,6 @@
       "soggetti": []
     },
     {
-      "link": "https://www.badtaste.it/articoli/dal-poncho-al-mito-di-hollywood-addio-a-clint-eastwood-i-5-film-che-lo-hanno-reso-una-leggenda-immortale",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-23T07:43:10.000Z",
-      "titolo": "Dal poncho al mito di Hollywood, addio a Clint Eastwood: i 5 film che lo hanno reso una leggenda immortale",
-      "sommario": "Dal poliziesco al western, cinque pellicole raccontano il talento di Eastwood: in vetta c'è un cult di Sergio Leone.",
-      "sezioneProvvisoria": "passato",
-      "soggetti": [
-        "Clint Eastwood"
-      ]
-    },
-    {
       "link": "https://movieplayer.it/news/uomini-donne-armando-barbara-giorgia-elimina-raffaele_172599/",
       "fonte": "MoviePlayer",
       "lingua": "it",
@@ -1036,6 +1016,28 @@
       "titolo": "Uomini e Donne anticipazioni: Armando attacca Barbara, Giorgia elimina un corteggiatore",
       "sommario": "Nelle nuove registrazioni del dating show di Maria De Filippi scoppia lo scontro tra Armando Incarnato e Barbara De Santi. Nel Trono Classico Giorgia elimina un corteggiatore mentre Martina bacia Giacomo in esterna. Nuove registrazioni per Uomini e Donne, il dating show condotto da Maria De Filippi, affiancata in studi",
       "sezioneProvvisoria": "passato",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.cineblog.it/post/alien-remake-pattinson-reeves-progetto",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-19T22:46:49.000Z",
+      "titolo": "Pattinson e Reeves producono il remake di Alien: Scott cede il capolavoro a una nuova visione",
+      "sommario": "Robert Pattinson e Matt Reeves producono il remake di The Hidden, il cult del 1987. Scopri i dettagli del progetto e cosa aspettarsi.",
+      "sezioneProvvisoria": "passato",
+      "soggetti": [
+        "Robert Pattinson"
+      ]
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/limited-run-games-cancella-versione-fisica-castlevania-2-giochi-novita-arrivo-918116.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-22T15:59:00.000Z",
+      "titolo": "Limited Run Games cancella la versione fisica di Castlevania e altri 2 giochi: tutte le novità in arrivo",
+      "sommario": "Scopriamo quali sono i giochi in edizione fisica cancellati da Limited Run Games e quali invece arriveranno prossimamente. Ormai da tempo, Limited Run Games è un punto di riferimento per chi ama i videogiochi in formato fisico . Negli ultimi giorni, però, pare che qualcosa sia andato storto e l'azienda ha pubblicato il",
+      "sezioneProvvisoria": "notizia",
       "soggetti": []
     }
   ]
