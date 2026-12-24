@@ -498,6 +498,9 @@ function avviaCineteca() {
     cambiaLista(LISTE[j], dx < 0 ? 1 : -1);
   }, { passive: true });
 
+  qInput.addEventListener('keydown', e => {
+    if (e.key === 'Enter' && !e.isComposing) qInput.blur();
+  });
   qInput.addEventListener('input', () => {
     selezione = '';
     filtro.q = qInput.value;

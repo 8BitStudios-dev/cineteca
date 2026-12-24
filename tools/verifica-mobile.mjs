@@ -9,6 +9,13 @@ const server = createServer(async (req,res)=>{
   if (incompleta && path==='/js/app.js') return res.writeHead(503).end();
   const r = await fetch('http://localhost:8123'+req.url);
   res.writeHead(r.status,{'Content-Type':r.headers.get('content-type'),'Cache-Control':'no-store'});
+  // Mantieni il caso di ricerca anche quando l'uscita esce dal calendario.
+  if (path === '/data/uscite.json') {
+    const film = await r.json();
+    if (!film.some(m => m.tmdbId === 1458099))
+      film.push({tmdbId:1458099,title:'Pickpocket',genres:[],release:'2027-01-21'});
+    return res.end(JSON.stringify(film));
+  }
   if (nuova && ['/','/index.html','/sw.js'].includes(path))
     return res.end((await r.text()).replace(/(cineteca-v|v=)\d{12}/g,(_,p)=>p+'209912312359'));
   res.end(Buffer.from(await r.arrayBuffer()));
@@ -36,6 +43,17 @@ try {
   const ready = ()=>page.waitForFunction(()=>window.puoAggiornare?.());
   await ready();
   await page.evaluate(async()=>{await navigator.serviceWorker.ready});
+  await page.click('.tab[data-status=scopri]');
+  const ricerca = page.locator('#q');
+  for (const width of [320, 375, 440]) {
+    await page.setViewportSize({width,height:956});
+    await ricerca.fill('Pickpocket');
+    await ricerca.press('Enter');
+    assert.equal(await ricerca.evaluate(el=>el===document.activeElement),false);
+    await page.locator('#uscite [data-aggiungi="1458099"]').first().waitFor();
+    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth),width);
+    await ricerca.fill('');
+  }
   await page.click('[data-view=perte]');
   await page.click('[data-swipe]');
   const card = page.locator('.sw-carta:not(.is-dietro)').first();

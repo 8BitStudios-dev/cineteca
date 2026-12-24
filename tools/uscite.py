@@ -56,6 +56,22 @@ def titoli_cartellone(sale, oggi):
     return {v["titolo"] for v in voci if v["finoAl"] >= riferimento}
 
 
+def integra_annunci(proposte, annunci, inizio, fine):
+    """Recupera le uscite documentate mancanti, rispettando eventuali rinvii su TMDB."""
+    indice = {m["tmdbId"]: m for m in proposte}
+    for annuncio in annunci:
+        if not inizio <= annuncio["release"] <= fine:
+            continue
+        identita = annuncio["tmdbId"]
+        scheda = indice.get(identita, {})
+        if (scheda.get("release") or "") >= inizio and scheda["release"] != annuncio["release"]:
+            continue
+        indice[identita] = {**annuncio, **scheda, "title": annuncio["title"],
+                            "release": annuncio["release"], "releaseFonte": "IT",
+                            "suggeribile": True, "fonteIt": scheda.get("fonteIt") or annuncio["fonteIt"]}
+    return sorted(indice.values(), key=lambda m: (m["release"] or "9999", m["title"]))
+
+
 def raccogli():
     oggi = datetime.now(ZoneInfo("Europe/Rome")).date()
     fine = oggi + timedelta(days=60)
@@ -81,12 +97,15 @@ def raccogli():
     citati = {s["tmdbId"] for n in notizie["notizie"] for s in n.get("soggetti", [])
               if s.get("tipo") == "film" and s.get("tmdbId")}
     candidati.update(dict.fromkeys(citati))
+    annunci = json.loads((ROOT / "data/annunci.json").read_text())
+    confermati = {a["tmdbId"] for a in annunci if oggi.isoformat() <= a["release"] <= fine.isoformat()}
+    candidati.update(dict.fromkeys(confermati))
     proposte = []
     for identita in candidati:
         d = tmdb(f"movie/{identita}", append_to_response="release_dates,credits,videos", include_video_language="it,en,null")
         date = sorted({r["release_date"][:10] for paese in d["release_dates"]["results"] if paese["iso_3166_1"] == "IT"
-                       for r in paese["release_dates"] if r["type"] == 3 and ((identita in in_sala or identita in citati) or oggi.isoformat() <= r["release_date"][:10] <= fine.isoformat())})
-        if not date and identita not in in_sala and identita not in citati:
+                       for r in paese["release_dates"] if r["type"] == 3 and ((identita in in_sala or identita in citati or identita in confermati) or oggi.isoformat() <= r["release_date"][:10] <= fine.isoformat())})
+        if not date and identita not in in_sala and identita not in citati and identita not in confermati:
             continue
         generi = [g["name"] for g in d["genres"]]
         regia = next((c["name"] for c in d["credits"]["crew"] if c["job"] == "Director"), "")
@@ -102,7 +121,7 @@ def raccogli():
                              trailer="https://www.youtube.com/watch?v="+trailer[0]["key"] if trailer else None))
     if not candidati or not calendario_it:
         raise ValueError("Fonti prive di risultati: conservo il calendario precedente")
-    return sorted(proposte, key=lambda m: (m["release"] or "9999", m["title"]))
+    return integra_annunci(proposte, annunci, oggi.isoformat(), fine.isoformat())
 
 
 if __name__ == "__main__":

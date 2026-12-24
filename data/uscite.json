@@ -4471,6 +4471,31 @@
     "trailer": "https://www.youtube.com/watch?v=QREXer-Rlkg"
   },
   {
+    "tmdbId": 1458099,
+    "title": "Pickpocket",
+    "originalTitle": "The Only Living Pickpocket in New York",
+    "release": "2027-01-21",
+    "fonteIt": "https://www.comingsoon.it/cinema/news/the-only-living-pickpocket-in-new-york-arriva-nei-cinema-italiani-a/n238585/",
+    "director": "Noah Segan",
+    "genres": [
+      "Thriller"
+    ],
+    "countries": [
+      "USA"
+    ],
+    "cast": [
+      "John Turturro",
+      "Steve Buscemi",
+      "Giancarlo Esposito",
+      "Tatiana Maslany"
+    ],
+    "runtime": 88,
+    "poster": "/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
+    "plot": "Un borseggiatore di New York deve ritrovare ciò che ha rubato prima che il proprietario si vendichi.",
+    "releaseFonte": "IT",
+    "suggeribile": true
+  },
+  {
     "tmdbId": 1599230,
     "title": "Elsinore",
     "originalTitle": "Elsinore",

@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - tools/uscite.py
+      - data/annunci.json
 permissions:
   contents: write
   pages: write
