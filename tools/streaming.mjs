@@ -15,6 +15,8 @@
    Uso:  TMDB_KEY=... node tools/streaming.mjs
    ══════════════════════════════════════════════════════════ */
 
+import { chiave } from './apple.mjs';
+import originali from './apple-originals.json' with { type: 'json' };
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
@@ -26,11 +28,17 @@ const API = 'https://api.themoviedb.org/3';
 // Nome TMDB → nome mostrato dall'app (lo stesso usato in Divano e nel profilo).
 export const SERVIZI = {
   'Netflix': 'Netflix', 'Amazon Prime Video': 'Prime Video', 'Disney Plus': 'Disney+',
-  // TMDB ha rinominato Apple TV+ in Apple TV: si accettano tutti i nomi.
-  'Apple TV Plus': 'Apple TV', 'Apple TV+': 'Apple TV', 'Apple TV': 'Apple TV', 'Now TV': 'NOW', 'NOW': 'NOW',
+  // Apple TV è il nome attuale del piano 350. Lo Store usa un altro ID.
+  'Apple TV Plus': 'Apple TV+', 'Apple TV+': 'Apple TV+', 'Apple TV': 'Apple TV+', 'Now TV': 'NOW', 'NOW': 'NOW',
   'Sky Go': 'Sky Go', 'HBO Max': 'HBO Max', 'Max': 'HBO Max', 'Paramount Plus': 'Paramount+',
   'Paramount+': 'Paramount+', 'Timvision': 'Timvision', 'TimVision': 'Timvision'
 };
+const apple = new Set(originali);
+export function ammesso(provider, film) {
+  const servizio = SERVIZI[provider.provider_name];
+  return Boolean(servizio) && (servizio !== 'Apple TV+' ||
+    (provider.provider_id === 350 && apple.has(chiave(film.original_title || film.title))));
+}
 const PAGINE = 3;             // 60 film per servizio
 const MEMORIA_GIORNI = 120;   // dopo, un film uscito dall'abbonamento si dimentica
 
@@ -91,7 +99,7 @@ async function main() {
         'vote_count.gte': '20', include_adult: 'false', page: String(pagina)
       });
       for (const r of results) {
-        if (!r.poster_path) continue;
+        if (!r.poster_path || !ammesso(p, r)) continue;
         const voce = foto.get(r.id) || { servizi: new Set(), dati: {
           tmdbId: r.id, title: r.title, originalTitle: r.original_title, release: r.release_date || null,
           poster: r.poster_path, backdrop: r.backdrop_path || null, plot: r.overview || null,

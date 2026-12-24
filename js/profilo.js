@@ -10,7 +10,7 @@ const Profilo = (() => {
     'Documentario', 'Musica', 'Famiglia', 'Storia', 'Guerra', 'Western'
   ];
   const servizi = [
-    'Netflix', 'Prime Video', 'Apple TV', 'Disney+', 'HBO Max', 'NOW', 'Sky Go',
+    'Netflix', 'Prime Video', 'Apple TV+', 'Disney+', 'HBO Max', 'NOW', 'Sky Go',
     'Paramount+', 'Timvision', 'CG TV STREAMING', 'MGM Plus Amazon Channel',
     'HBO Max Amazon Channel', 'Paramount+ Amazon Channel', 'iWonder Full Amazon channel'
   ];

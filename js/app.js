@@ -259,9 +259,9 @@ function avviaCineteca() {
       }
     }
     if (!gruppi.has(servizio)) servizio = '';
-    const ordine = ['', 'I miei abbonamenti', ...Store.profilo().servizi, 'Apple TV', 'Netflix', 'Prime Video', 'Disney+', 'HBO Max', 'Noleggio', 'Gratis', 'Fino a 0,99 €'];
+    const ordine = ['', 'I miei abbonamenti', ...Store.profilo().servizi, 'Apple TV+', 'Netflix', 'Prime Video', 'Disney+', 'HBO Max', 'Noleggio', 'Gratis', 'Fino a 0,99 €'];
     const posizione = k => ordine.includes(k) ? ordine.indexOf(k) : ordine.length;
-    const html = [...gruppi.keys()].sort((a,b) => posizione(a) - posizione(b) || a.localeCompare(b)).map(k => `<button data-servizio="${F.esc(k)}" aria-pressed="${servizio === k}">${Divano.logo(k || 'Tutti i servizi', k === 'Apple TV')}</button>`).join('');
+    const html = [...gruppi.keys()].sort((a,b) => posizione(a) - posizione(b) || a.localeCompare(b)).map(k => `<button data-servizio="${F.esc(k)}" aria-pressed="${servizio === k}">${Divano.logo(k || 'Tutti i servizi', k === 'Apple TV+')}</button>`).join('');
     if (servizi.innerHTML !== html) servizi.innerHTML = html;
     return gruppi.get(servizio);
   }

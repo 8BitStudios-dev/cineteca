@@ -13,7 +13,6 @@
     ],
     "noleggi": {
       "Amazon Video": 399,
-      "Apple TV Store": 499,
       "Rakuten TV": 399,
       "Timvision": 499
     },
@@ -28,7 +27,6 @@
     ],
     "noleggi": {
       "Amazon Video": 399,
-      "Apple TV Store": 399,
       "Rakuten TV": 399,
       "Timvision": 399
     },
@@ -40,7 +38,6 @@
     "inclusi": [],
     "noleggi": {
       "Amazon Video": 499,
-      "Apple TV Store": 499,
       "Rakuten TV": 499
     },
     "url": "https://www.justwatch.com/it/film/ti-auguro-ogni-bene",
@@ -49,17 +46,16 @@
   "1026227": {
     "gratis": [],
     "inclusi": [
-      "Netflix",
       "Amazon Prime Video",
-      "Timvision",
-      "Now TV",
-      "HBO Max Amazon Channel",
+      "Amazon Prime Video with Ads",
       "HBO Max",
-      "Amazon Prime Video with Ads"
+      "HBO Max Amazon Channel",
+      "Netflix",
+      "Now TV",
+      "Timvision"
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -97,7 +93,6 @@
     ],
     "noleggi": {
       "Amazon Video": 399,
-      "Apple TV Store": 399,
       "CHILI": 399,
       "Rakuten TV": 399,
       "Timvision": 399
@@ -127,7 +122,6 @@
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "Rakuten TV": null,
       "Timvision": null
     },
@@ -142,7 +136,6 @@
     ],
     "noleggi": {
       "Amazon Video": 499,
-      "Apple TV Store": 499,
       "Rakuten TV": 499,
       "Timvision": 499
     },
@@ -152,13 +145,12 @@
   "1100988": {
     "gratis": [],
     "inclusi": [
-      "Timvision",
+      "HBO Max",
       "HBO Max Amazon Channel",
-      "HBO Max"
+      "Timvision"
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "Rakuten TV": null
     },
     "url": "https://www.themoviedb.org/movie/1100988-28-years-later/watch?locale=IT",
@@ -172,7 +164,6 @@
     ],
     "noleggi": {
       "Amazon Video": 499,
-      "Apple TV Store": 599,
       "CHILI": 499,
       "Rakuten TV": 499,
       "Timvision": 499
@@ -200,7 +191,6 @@
     "inclusi": [],
     "noleggi": {
       "Amazon Video": 399,
-      "Apple TV Store": 499,
       "Rakuten TV": 499
     },
     "url": "https://www.justwatch.com/it/film/deep-water-2026",
@@ -248,7 +238,6 @@
     ],
     "noleggi": {
       "Amazon Video": 399,
-      "Apple TV Store": 499,
       "Rakuten TV": 399,
       "Timvision": 399
     },
@@ -263,7 +252,6 @@
     ],
     "noleggi": {
       "Amazon Video": 399,
-      "Apple TV Store": 499,
       "Rakuten TV": 399,
       "Timvision": 399
     },
@@ -275,7 +263,6 @@
     "inclusi": [],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "Rakuten TV": null
     },
     "url": "https://www.themoviedb.org/movie/1212763-evil-dead-burn/watch?locale=IT",
@@ -286,7 +273,6 @@
     "inclusi": [],
     "noleggi": {
       "Amazon Video": 499,
-      "Apple TV Store": 499,
       "Rakuten TV": 499
     },
     "url": "https://www.justwatch.com/it/film/hopper-il-segreto-della-marmotta",
@@ -297,7 +283,6 @@
     "inclusi": [],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -307,11 +292,10 @@
   "1228246": {
     "gratis": [],
     "inclusi": [
-      "Sky Go",
-      "Now TV"
+      "Now TV",
+      "Sky Go"
     ],
     "noleggi": {
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -326,7 +310,6 @@
     ],
     "noleggi": {
       "Amazon Video": 499,
-      "Apple TV Store": 599,
       "CHILI": 399,
       "Rakuten TV": 499
     },
@@ -337,13 +320,12 @@
     "gratis": [],
     "inclusi": [
       "Amazon Prime Video",
-      "Timvision",
+      "Amazon Prime Video with Ads",
       "MGM Plus Amazon Channel",
-      "Amazon Prime Video with Ads"
+      "Timvision"
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -355,7 +337,6 @@
     "inclusi": [],
     "noleggi": {
       "Amazon Video": 499,
-      "Apple TV Store": 1299,
       "Rakuten TV": 1299,
       "Timvision": 1299
     },
@@ -366,12 +347,10 @@
     "gratis": [],
     "inclusi": [
       "Paramount Plus",
-      "Timvision",
-      "Paramount+ Amazon Channel"
+      "Paramount+ Amazon Channel",
+      "Timvision"
     ],
-    "noleggi": {
-      "Apple TV Store": null
-    },
+    "noleggi": {},
     "url": "https://www.themoviedb.org/movie/1273221-scary-movie/watch?locale=IT",
     "verifica": "2026-12-24T12:04:24+00:00"
   },
@@ -380,7 +359,6 @@
     "inclusi": [],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -392,7 +370,6 @@
     "inclusi": [],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "Rakuten TV": null
     },
     "url": "https://www.themoviedb.org/movie/1281331-the-social-reckoning/watch?locale=IT",
@@ -402,12 +379,11 @@
     "gratis": [],
     "inclusi": [
       "Amazon Prime Video",
-      "MGM Plus Amazon Channel",
-      "Amazon Prime Video with Ads"
+      "Amazon Prime Video with Ads",
+      "MGM Plus Amazon Channel"
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -419,7 +395,6 @@
     "inclusi": [],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "Rakuten TV": null
     },
     "url": "https://www.themoviedb.org/movie/1291595-insidious-out-of-the-further/watch?locale=IT",
@@ -440,7 +415,6 @@
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "Rakuten TV": null,
       "Timvision": null
     },
@@ -450,13 +424,12 @@
   "1316092": {
     "gratis": [],
     "inclusi": [
-      "Timvision",
+      "HBO Max",
       "HBO Max Amazon Channel",
-      "HBO Max"
+      "Timvision"
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -473,9 +446,9 @@
   "1317288": {
     "gratis": [],
     "inclusi": [
-      "iWonder Full Amazon channel",
+      "HBO Max",
       "HBO Max Amazon Channel",
-      "HBO Max"
+      "iWonder Full Amazon channel"
     ],
     "noleggi": {
       "Amazon Video": null,
@@ -488,10 +461,10 @@
   "1325734": {
     "gratis": [],
     "inclusi": [
-      "Timvision",
-      "iWonder Full Amazon channel",
+      "HBO Max",
       "HBO Max Amazon Channel",
-      "HBO Max"
+      "Timvision",
+      "iWonder Full Amazon channel"
     ],
     "noleggi": {
       "Amazon Video": null,
@@ -509,7 +482,6 @@
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "Rakuten TV": null
     },
     "url": "https://www.themoviedb.org/movie/1327819-hoppers/watch?locale=IT",
@@ -518,10 +490,10 @@
   "1329016": {
     "gratis": [],
     "inclusi": [
-      "Timvision",
-      "iWonder Full Amazon channel",
+      "HBO Max",
       "HBO Max Amazon Channel",
-      "HBO Max"
+      "Timvision",
+      "iWonder Full Amazon channel"
     ],
     "noleggi": {
       "Amazon Video": null,
@@ -542,7 +514,6 @@
     "gratis": [],
     "inclusi": [],
     "noleggi": {
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -553,14 +524,13 @@
     "gratis": [],
     "inclusi": [
       "Amazon Prime Video",
-      "Sky Go",
-      "Timvision",
+      "Amazon Prime Video with Ads",
       "Now TV",
-      "Amazon Prime Video with Ads"
+      "Sky Go",
+      "Timvision"
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -572,7 +542,6 @@
     "inclusi": [],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -607,7 +576,6 @@
     ],
     "noleggi": {
       "Amazon Video": 499,
-      "Apple TV Store": 599,
       "Rakuten TV": 499,
       "Timvision": 499
     },
@@ -621,7 +589,6 @@
     ],
     "noleggi": {
       "Amazon Video": 299,
-      "Apple TV Store": 299,
       "CHILI": 399,
       "Rakuten TV": 499
     },
@@ -640,7 +607,6 @@
     "inclusi": [],
     "noleggi": {
       "Amazon Video": 999,
-      "Apple TV Store": 999,
       "CHILI": 999,
       "Rakuten TV": 999
     },
@@ -652,7 +618,6 @@
     "inclusi": [],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null,
       "Timvision": null
@@ -679,7 +644,6 @@
     "inclusi": [],
     "noleggi": {
       "Amazon Video": 499,
-      "Apple TV Store": 499,
       "Rakuten TV": 499
     },
     "url": "https://www.justwatch.com/it/film/resident-evil-2026",
@@ -699,7 +663,6 @@
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "Rakuten TV": null
     },
     "url": "https://www.themoviedb.org/movie/1472638-buen-camino/watch?locale=IT",
@@ -724,7 +687,6 @@
     "inclusi": [],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -734,8 +696,8 @@
   "1517606": {
     "gratis": [],
     "inclusi": [
-      "Sky Go",
-      "Now TV"
+      "Now TV",
+      "Sky Go"
     ],
     "noleggi": {},
     "url": "https://www.themoviedb.org/movie/1517606-notte-prima-degli-esami-3-0/watch?locale=IT",
@@ -797,7 +759,6 @@
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "Rakuten TV": null,
       "Timvision": null
     },
@@ -808,16 +769,15 @@
     "gratis": [],
     "inclusi": [
       "Amazon Prime Video",
-      "Now TV",
-      "Infinity Selection Amazon Channel",
-      "HBO Max Amazon Channel",
-      "HBO Max",
       "Amazon Prime Video with Ads",
+      "HBO Max",
+      "HBO Max Amazon Channel",
+      "Infinity Selection Amazon Channel",
+      "Now TV",
       "Sony Pictures Core Amazon Channel"
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "Rakuten TV": null
     },
     "url": "https://www.themoviedb.org/movie/335787-uncharted/watch?locale=IT",
@@ -831,7 +791,6 @@
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "Rakuten TV": null,
       "Timvision": null
     },
@@ -841,15 +800,14 @@
   "335984": {
     "gratis": [],
     "inclusi": [
-      "Netflix",
       "Amazon Prime Video",
-      "Timvision",
+      "Amazon Prime Video with Ads",
       "HBO Max",
-      "Amazon Prime Video with Ads"
+      "Netflix",
+      "Timvision"
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "Rakuten TV": null
     },
     "url": "https://www.themoviedb.org/movie/335984-blade-runner-2049/watch?locale=IT",
@@ -859,15 +817,14 @@
     "gratis": [],
     "inclusi": [
       "Amazon Prime Video",
-      "Timvision",
-      "Infinity Selection Amazon Channel",
-      "HBO Max Amazon Channel",
+      "Amazon Prime Video with Ads",
       "HBO Max",
-      "Amazon Prime Video with Ads"
+      "HBO Max Amazon Channel",
+      "Infinity Selection Amazon Channel",
+      "Timvision"
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null,
       "Timvision": null
@@ -879,14 +836,13 @@
     "gratis": [],
     "inclusi": [
       "Amazon Prime Video",
-      "Sky Go",
-      "Timvision",
+      "Amazon Prime Video with Ads",
       "Now TV",
-      "Amazon Prime Video with Ads"
+      "Sky Go",
+      "Timvision"
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -903,7 +859,6 @@
     ],
     "noleggi": {
       "Amazon Video": 299,
-      "Apple TV Store": 399,
       "CHILI": 399,
       "JustWatch TV Store": 399,
       "Rakuten TV": 399,
@@ -923,7 +878,6 @@
     ],
     "noleggi": {
       "Amazon Video": 299,
-      "Apple TV Store": 399,
       "CHILI": 299
     },
     "url": "https://www.justwatch.com/it/film/train-to-busan",
@@ -934,7 +888,6 @@
     "inclusi": [],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -944,18 +897,17 @@
   "414906": {
     "gratis": [],
     "inclusi": [
-      "Netflix",
       "Amazon Prime Video",
-      "Sky Go",
-      "Timvision",
-      "Now TV",
-      "HBO Max Amazon Channel",
+      "Amazon Prime Video with Ads",
       "HBO Max",
-      "Amazon Prime Video with Ads"
+      "HBO Max Amazon Channel",
+      "Netflix",
+      "Now TV",
+      "Sky Go",
+      "Timvision"
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -974,7 +926,6 @@
     ],
     "noleggi": {
       "Amazon Video": 299,
-      "Apple TV Store": 399,
       "CHILI": 399,
       "Rakuten TV": 399
     },
@@ -988,7 +939,6 @@
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "Rakuten TV": null,
       "Timvision": null
     },
@@ -999,16 +949,15 @@
     "gratis": [],
     "inclusi": [
       "Amazon Prime Video",
-      "Sky Go",
-      "Timvision",
-      "Now TV",
-      "HBO Max Amazon Channel",
+      "Amazon Prime Video with Ads",
       "HBO Max",
-      "Amazon Prime Video with Ads"
+      "HBO Max Amazon Channel",
+      "Now TV",
+      "Sky Go",
+      "Timvision"
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "Rakuten TV": null
     },
     "url": "https://www.themoviedb.org/movie/466420-killers-of-the-flower-moon/watch?locale=IT",
@@ -1017,16 +966,15 @@
   "475557": {
     "gratis": [],
     "inclusi": [
-      "Netflix",
       "Amazon Prime Video",
-      "Timvision",
-      "HBO Max Amazon Channel",
+      "Amazon Prime Video with Ads",
       "HBO Max",
-      "Amazon Prime Video with Ads"
+      "HBO Max Amazon Channel",
+      "Netflix",
+      "Timvision"
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -1038,7 +986,6 @@
     "inclusi": [],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -1048,12 +995,11 @@
   "507086": {
     "gratis": [],
     "inclusi": [
-      "Sky Go",
-      "Now TV"
+      "Now TV",
+      "Sky Go"
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "Rakuten TV": null
     },
     "url": "https://www.themoviedb.org/movie/507086-jurassic-world-dominion/watch?locale=IT",
@@ -1075,11 +1021,10 @@
   "574475": {
     "gratis": [],
     "inclusi": [
-      "Sky Go",
-      "Now TV"
+      "Now TV",
+      "Sky Go"
     ],
     "noleggi": {
-      "Apple TV Store": null,
       "Rakuten TV": null,
       "Timvision": null
     },
@@ -1094,7 +1039,6 @@
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -1108,7 +1052,6 @@
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "Rakuten TV": null,
       "Timvision": null
     },
@@ -1122,7 +1065,6 @@
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null,
       "Timvision": null
@@ -1134,13 +1076,12 @@
     "gratis": [],
     "inclusi": [
       "Amazon Prime Video",
-      "Timvision",
-      "HBO Max Amazon Channel",
+      "Amazon Prime Video with Ads",
       "HBO Max",
-      "Amazon Prime Video with Ads"
+      "HBO Max Amazon Channel",
+      "Timvision"
     ],
     "noleggi": {
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null,
       "Timvision": null
@@ -1152,12 +1093,11 @@
     "gratis": [],
     "inclusi": [
       "Amazon Prime Video",
-      "Timvision",
-      "Amazon Prime Video with Ads"
+      "Amazon Prime Video with Ads",
+      "Timvision"
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null,
       "Timvision": null
@@ -1169,13 +1109,12 @@
     "gratis": [],
     "inclusi": [
       "Amazon Prime Video",
-      "Timvision",
+      "Amazon Prime Video with Ads",
       "MGM Plus Amazon Channel",
-      "Amazon Prime Video with Ads"
+      "Timvision"
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -1187,7 +1126,6 @@
     "inclusi": [],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null,
       "Timvision": null
@@ -1202,7 +1140,6 @@
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null,
       "Timvision": null
@@ -1218,7 +1155,6 @@
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "Rakuten TV": null,
       "Timvision": null
     },
@@ -1232,7 +1168,6 @@
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -1252,17 +1187,16 @@
     ],
     "inclusi": [
       "Amazon Prime Video",
-      "Sky Go",
-      "Now TV",
+      "Amazon Prime Video with Ads",
+      "HBO Max",
+      "HBO Max Amazon Channel",
       "MUBI",
       "MUBI Amazon Channel",
-      "HBO Max Amazon Channel",
-      "HBO Max",
-      "Amazon Prime Video with Ads"
+      "Now TV",
+      "Sky Go"
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null,
       "Timvision": null
@@ -1280,16 +1214,15 @@
   "808": {
     "gratis": [],
     "inclusi": [
-      "Netflix",
       "Amazon Prime Video",
-      "Sky Go",
-      "Timvision",
+      "Amazon Prime Video with Ads",
+      "Netflix",
       "Now TV",
-      "Amazon Prime Video with Ads"
+      "Sky Go",
+      "Timvision"
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -1304,7 +1237,6 @@
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "Rakuten TV": null,
       "Timvision": null
     },
@@ -1314,8 +1246,8 @@
   "840464": {
     "gratis": [],
     "inclusi": [
-      "Sky Go",
-      "Now TV"
+      "Now TV",
+      "Sky Go"
     ],
     "noleggi": {},
     "url": "https://www.themoviedb.org/movie/840464-greenland-2-migration/watch?locale=IT",
@@ -1324,11 +1256,10 @@
   "858024": {
     "gratis": [],
     "inclusi": [
-      "Sky Go",
-      "Now TV"
+      "Now TV",
+      "Sky Go"
     ],
     "noleggi": {
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -1347,7 +1278,6 @@
     "inclusi": [],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null
     },
     "url": "https://www.themoviedb.org/movie/872585-oppenheimer/watch?locale=IT",
@@ -1356,12 +1286,11 @@
   "889737": {
     "gratis": [],
     "inclusi": [
-      "Timvision",
-      "Now TV"
+      "Now TV",
+      "Timvision"
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null,
       "Timvision": null
@@ -1379,10 +1308,10 @@
   "911430": {
     "gratis": [],
     "inclusi": [
-      "Apple TV",
-      "Sky Go",
+      "Apple TV Amazon Channel",
+      "Apple TV+",
       "Now TV",
-      "Apple TV Amazon Channel"
+      "Sky Go"
     ],
     "noleggi": {},
     "url": "https://www.themoviedb.org/movie/911430-f1/watch?locale=IT",
@@ -1392,7 +1321,6 @@
     "gratis": [],
     "inclusi": [],
     "noleggi": {
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -1402,12 +1330,11 @@
   "937287": {
     "gratis": [],
     "inclusi": [
-      "Sky Go",
-      "Now TV"
+      "Now TV",
+      "Sky Go"
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "CHILI": null,
       "Rakuten TV": null
     },
@@ -1442,7 +1369,6 @@
     "inclusi": [],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "Rakuten TV": null
     },
     "url": "https://www.themoviedb.org/movie/967847-ghostbusters-frozen-empire/watch?locale=IT",
@@ -1453,7 +1379,6 @@
     "inclusi": [],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "Rakuten TV": null
     },
     "url": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=IT",
@@ -1466,7 +1391,6 @@
     ],
     "noleggi": {
       "Amazon Video": null,
-      "Apple TV Store": null,
       "Rakuten TV": null,
       "Timvision": null
     },

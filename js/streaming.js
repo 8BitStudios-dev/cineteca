@@ -19,6 +19,8 @@ const Streaming = (() => {
     try {
       const r = await fetch('data/streaming.json', { cache: 'no-cache' });
       dati = r.ok ? await r.json() : null;
+      // La vecchia cache mescolava noleggi e abbonamenti sotto Apple TV.
+      for (const f of dati?.film || []) f.servizi = (f.servizi || []).filter(s => s !== 'Apple TV' && s !== 'Apple TV Store');
       stato = dati?.film?.length ? 'pronto' : 'vuoto';
     } catch { stato = 'errore'; }
     render();

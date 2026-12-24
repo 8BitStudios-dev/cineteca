@@ -71,3 +71,9 @@ test('Rinvio sincronizzato per 90 giorni, annullabile e indipendente dagli scart
   a.disfaAggiunta(id);
   assert.equal(a.byId(id).user.seen,false);
 });
+
+test('Il profilo Apple TV esistente conserva la selezione del piano',async()=>{
+  const {Store:s} = await dispositivo('a');
+  s.salvaProfilo({servizi:['Apple TV','Netflix']});
+  assert.equal(s.profilo().servizi.join(','),'Apple TV+,Netflix');
+});

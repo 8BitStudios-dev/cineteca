@@ -20,6 +20,21 @@ def slug(nome):
     return re.sub('[^a-z0-9]+', '-', testo.lower()).strip('-')
 
 
+ORIGINALI = set(json.loads((Path(__file__).with_name('apple-originals.json')).read_text()))
+TITOLI = {f['tmdbId']: f.get('originalTitle') for f in json.loads((DATA / 'streaming.json').read_text())['film']}
+APPLE = {'Apple TV', 'Apple TV+', 'Apple TV Plus'}
+STORE = {'Apple TV Store', 'Apple iTunes', 'iTunes'}
+
+
+def filtra_apple(film, dati):
+    titolo = film.get('originalTitle') or TITOLI.get(film.get('tmdbId')) or film.get('title') or ''
+    originale = slug(titolo.replace('&', 'and')).replace('-', '') in ORIGINALI
+    dati['inclusi'] = sorted({'Apple TV+' if s in APPLE else s for s in dati.get('inclusi', [])
+                              if s not in STORE and (s not in APPLE or originale)})
+    dati['noleggi'] = {s: prezzo for s, prezzo in dati.get('noleggi', {}).items() if s not in APPLE | STORE}
+    return dati
+
+
 def estrai(pagina, film):
     """Verifica l'identità prima di leggere le offerte pubbliche Movie/WatchAction."""
     for blocco in re.findall(r'<script[^>]+type="application/ld\+json"[^>]*>(.*?)</script>', pagina, re.S):
@@ -91,7 +106,7 @@ def aggiorna(coppia):
             pass
     if dati:
         dati['verifica'] = dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
-    return str(film['tmdbId']), dati or precedente
+    return str(film['tmdbId']), filtra_apple(film, dati or precedente) if dati or precedente else None
 
 
 def main():
