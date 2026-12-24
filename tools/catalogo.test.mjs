@@ -37,7 +37,7 @@ test('Il catalogo conserva gli identificatori di partenza senza indicare apparte
 });
 
 test('I workflow editoriali non leggono Supabase e pubblicano solo file espliciti', () => {
-  for (const workflow of ['aggiorna', 'rassegna', 'programmazione', 'uscite']) {
+  for (const workflow of ['aggiorna', 'rassegna', 'programmazione', 'uscite', 'mazzo']) {
     const yaml = read('.github/workflows/' + workflow + '.yml');
     assert.doesNotMatch(yaml, /SUPABASE|CINETECA_(?:EMAIL|PASSWORD)|libreria-mia|git add data\/?\s*$/im);
     assert.match(yaml, /node tools\/catalogo\.test\.mjs/);
