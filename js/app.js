@@ -340,8 +340,7 @@ function avviaCineteca() {
     Swipe.invito(true);   // sta in Per te: si vede solo lì
     Coppia.invito(!cercando && filtro.status === 'casa');
     $('#lista-titolo').textContent = cercando ? 'Risultati' : { cinema: 'Al cinema', scopri: 'Scopri', casa: 'Sul divano' }[filtro.status];
-    // In Scopri il primo titolo è già «Nuovi in streaming»: il nome della scheda sta nella barra in basso.
-    $('#lista-titolo').hidden = !cercando && filtro.status === 'scopri';
+    $('.controls').hidden = scopri;
     $('#view-library').dataset.lista = cercando ? 'ricerca' : filtro.status;
     grid.hidden = scopri;
     emptyEl.hidden = scopri || films.length > 0 || cercando;
@@ -354,7 +353,7 @@ function avviaCineteca() {
         <button class="btn btn-primary" data-status="scopri">Scopri le uscite</button>`;
     }
     countEl.parentElement.hidden = scopri;
-    $('.controls-right').hidden = scopri;
+
     const etichetta = { cinema: 'da vedere al cinema', casa: 'da vedere a casa', seen: 'già visti' };
     countEl.textContent = cercando
       ? `${films.length} ${films.length === 1 ? 'risultato' : 'risultati'} in tutta la libreria`
@@ -498,6 +497,11 @@ function avviaCineteca() {
     cambiaLista(LISTE[j], dx < 0 ? 1 : -1);
   }, { passive: true });
 
+  $('#vai-streaming').addEventListener('click', () => {
+    const sezione = $('#streaming');
+    sezione.focus({preventScroll:true});
+    sezione.scrollIntoView({block:'start'});
+  });
   qInput.addEventListener('keydown', e => {
     if (e.key === 'Enter' && !e.isComposing) qInput.blur();
   });
@@ -610,7 +614,14 @@ function avviaCineteca() {
       const id = divano.dataset.divano;
       const m = Store.byId(id);
       if (!m) return;
-      // Visto: torna Sul divano da rivedere. Non visto: si sposta da casa.
+      if (m.user.seen ? m.user.rewatch : m.lista === 'casa') {
+        if (m.user.seen) Store.toggleRewatch(id);
+        else Store.rimuovi(id);
+        Avviso.mostra('Tolto dal divano', 'Annulla', () => m.user.seen
+          ? !Store.byId(id)?.user.rewatch && Store.toggleRewatch(id)
+          : Store.ripristina(id));
+        return;
+      }
       if (m.user.seen) { if (!m.user.rewatch) Store.toggleRewatch(id); }
       else Store.spostaIn(id, 'casa');
       Avviso.mostra('Messo Sul divano', 'Annulla', () => m.user.seen

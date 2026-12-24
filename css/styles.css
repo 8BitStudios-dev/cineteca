@@ -2172,3 +2172,26 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
 @media (min-width:701px) {
   .prossimo .st-fila { grid-auto-columns: minmax(230px, 250px); }
 }
+
+.scopri-testa { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:10px; }
+.scopri-testa h2 { margin:0; }
+[data-lista=ricerca] .scopri-testa { display:none; }
+#streaming { scroll-margin-top:calc(145px + env(safe-area-inset-top)); }
+@media (max-width:700px) {
+  #uscite { margin-top:0; }
+  .scopri-testa h2 { font-size:22px; letter-spacing:-.02em; }
+  #vai-streaming { font-size:14px; padding:6px 12px; min-height:44px; }
+  #streaming { scroll-margin-top:calc(64px + env(safe-area-inset-top)); }
+  #streaming .st-azioni .btn, #streaming .st-filtri button { min-height:44px; }
+  #streaming .st-fila { grid-auto-columns:minmax(148px,40vw); }
+}
+
+[data-theme=light] .d-head {
+  background:linear-gradient(to bottom,transparent,#ffffffeb 32px,#fff);
+  padding-top:36px;
+}
+.d-actions .btn-divano { min-height:44px; }
+@media (max-width:700px) {
+  #streaming .st-azioni { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); }
+  #streaming .st-azioni .btn-divano { grid-column:1/-1; height:44px; }
+}

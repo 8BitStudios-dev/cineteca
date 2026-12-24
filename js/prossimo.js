@@ -217,7 +217,7 @@ const Prossimo = (() => {
     if (!x || (!x.salvato && Store.haFilm(id))) return;
     if (btn.dataset.pxAggiungi) {
       const { arrivi, servizi, vistoIl, stimato, popularity, rango, votiAl, plot, backdrop, ...base } = x.f;
-      const aggiunto = Store.aggiungi({ ...base, cast: (x.f.castDetail || []).map(c => c.name || c) }, btn.dataset.lista, Number(btn.dataset.pxVoto));
+      const aggiunto = Store.aggiungi({ ...base, trama: base.trama || F.tramaBreve(plot || ''), cast: (x.f.castDetail || []).map(c => c.name || c) }, btn.dataset.lista, Number(btn.dataset.pxVoto));
       Avviso.mostra(`${F.esc(x.f.title)} ${btn.dataset.pxVoto ? '· ' + btn.dataset.pxVoto + '/5' : 'aggiunto'}`, 'Annulla', () => Store.disfaAggiunta(aggiunto));
     } else {
       Store.rinviaConsiglio(id);

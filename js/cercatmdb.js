@@ -17,7 +17,7 @@ const CercaTmdb = (() => {
     const m = Store.byId(Store.idDiTmdb(Number(tmdbId)) || Store.idDiTmdb(tmdbId));
     if (!m) return '';
     const giaSulDivano = m.user.seen ? m.user.rewatch : m.lista === 'casa';
-    return giaSulDivano ? F.bottoneDivano('disabled', true) : F.bottoneDivano(`data-divano="${F.esc(m.id)}"`);
+    return F.bottoneDivano(`data-divano="${F.esc(m.id)}"`, giaSulDivano);
   }
 
   Store.subscribe(() => { if (ultima) disegna(); });
