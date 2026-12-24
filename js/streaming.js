@@ -53,9 +53,11 @@ const Streaming = (() => {
   }
 
   function card({ f, miei }) {
-    const quando = f.stimato ? '' : 'Arrivato ' + F.dataBreve(new Date(arrivo(f) + 'T12:00:00'));
+    const piattaforme = filtro && filtro !== 'miei' ? [filtro] : miei.length ? miei : f.servizi;
+    const data = arrivo({ ...f, servizi:piattaforme });
+    const quando = f.stimato || !data ? '' : 'Arrivato ' + F.dataBreve(new Date(data + 'T12:00:00'));
     const trama = String(f.plot || f.trama || '').replace(/\s+/g, ' ').trim();
-    const servizi = (miei.length ? miei : f.servizi).slice(0, 3);
+    const servizi = piattaforme.slice(0, 3);
     return `<article class="st-card">
       <div class="st-poster">
         ${f.poster ? `<img loading="lazy" src="${F.esc(F.poster(f, 'w342'))}" alt="" onerror="this.remove()">` : ''}
@@ -78,17 +80,27 @@ const Streaming = (() => {
     if (!box || box.hidden) return;
     if (stato !== 'pronto') {
       box.innerHTML = stato === 'vuoto'
-        ? '' : `<h2>Nuovi in streaming</h2><p class="nota">${stato === 'errore' ? 'Novità non disponibili.' : 'Caricamento…'}</p>`;
+        ? '<h2>In streaming</h2><p class="nota">Nessuna novità disponibile.</p>' : `<h2>In streaming</h2><p class="nota">${stato === 'errore' ? 'Novità non disponibili.' : 'Caricamento…'}</p>`;
       return;
     }
     const voci = ordina(candidati());
     const servizi = [...new Set(voci.flatMap(v => v.f.servizi))];
+    if (filtro === 'miei' ? !Store.profilo()?.servizi?.length : !servizi.includes(filtro)) filtro = '';
+    const barra = box.querySelector('.st-filtri');
+    const posizione = barra?.scrollLeft || 0;
+    const fila = box.querySelector('.st-fila');
+    const scorrimento = fila?.dataset.filtro === filtro ? fila.scrollLeft : 0;
+    const attivo = barra?.contains(document.activeElement);
     const mostrate = voci.filter(v => !filtro || (filtro === 'miei' ? v.miei.length : v.f.servizi.includes(filtro))).slice(0, 24);
     const chip = (k, testo) => `<button data-st-filtro="${F.esc(k)}" aria-pressed="${filtro === k}">${testo}</button>`;
-    box.innerHTML = `<h2>Nuovi in streaming</h2>
+    box.innerHTML = `<h2>In streaming</h2>
       <div class="rubriche st-filtri" data-scorre>${chip('', 'Tutti')}${Store.profilo()?.servizi?.length ? chip('miei', 'I miei abbonamenti') : ''}${servizi.map(s => chip(s, Divano.logo(s, true))).join('')}</div>
-      <div class="st-fila" data-scorre>${mostrate.map(card).join('') || '<p class="nota">Nessuna novità per questo filtro.</p>'}</div>
+      <div class="st-fila" data-scorre data-filtro="${F.esc(filtro)}">${mostrate.map(card).join('') || '<p class="nota">Nessuna novità per questo filtro.</p>'}</div>
       <p class="nota">Abbonamenti italiani, dati TMDB e JustWatch aggiornati ogni giorno.</p>`;
+    const nuovaBarra = box.querySelector('.st-filtri');
+    nuovaBarra.scrollLeft = posizione;
+    box.querySelector('.st-fila').scrollLeft = scorrimento;
+    if (attivo) nuovaBarra.querySelector('[aria-pressed=true]')?.focus({preventScroll:true});
   }
 
   box?.addEventListener('click', e => {
@@ -101,7 +113,7 @@ const Streaming = (() => {
     if (!film || Store.haFilm(id)) return;
     if (btn.dataset.stAggiungi) {
       const { arrivi, servizi, vistoIl, stimato, popularity, backdrop, ...base } = film;
-      const aggiunto = Store.aggiungi({ ...base, cast: (film.castDetail || []).map(c => c.name) }, btn.dataset.lista);
+      const aggiunto = Store.aggiungi({ ...base, trama: base.trama || F.tramaBreve(plot || ''), cast: (film.castDetail || []).map(c => c.name) }, btn.dataset.lista);
       Avviso.mostra(`${F.esc(film.title)} aggiunto ${btn.dataset.lista === 'visto' ? 'ai visti' : 'al divano'}`, 'Annulla', () => Store.disfaAggiunta(aggiunto));
     } else {
       Store.scarta(id, film);
@@ -124,7 +136,7 @@ const Streaming = (() => {
       const apertura = visibile && box.hidden;
       box.hidden = !visibile;
       if (apertura && stato !== 'pronto' && stato !== 'caricamento') carica();
-      else render();
+      render();
     }
   };
 })();

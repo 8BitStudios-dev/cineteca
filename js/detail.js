@@ -7,10 +7,12 @@ const Detail = (() => {
   const body  = document.getElementById('sheet-body');
   let currentId = null;
   let lastFocus = null;
+  let recupero = null;
 
   /* ── apertura / chiusura ─────────────────────────────── */
   function open(id, offerte = false) {
     currentId = id;
+    recupero = null;
     lastFocus = document.activeElement;
     render();
     sheet.hidden = false;
@@ -98,6 +100,7 @@ const Detail = (() => {
       <div class="d-body">
         ${comandi(m)}
         ${inSala(m)}
+        ${trama(m)}
 
         <section class="d-section d-voto">
           <h4>Il mio voto</h4>
@@ -124,22 +127,24 @@ const Detail = (() => {
         ${m.lista === 'casa' ? Divano.mostra(m, true) : ''}
         ${perche(m)}
 
-        ${trama(m)}
 
         ${statsBlock(m)}
         ${castBlock(m)}
 
-        <!-- Cancellare è manutenzione, non lettura, ed è l’unica
-             azione da cui non si torna indietro: sta in fondo, da
-             sola, dopo tutto quello che c’è da sapere. Spostare fra
-             le liste invece è una decisione come le altre, e sta su
-             insieme agli altri comandi. -->
-        <section class="d-gestione">
+        ${m.lista === 'casa' && !u.seen ? '' : `<section class="d-gestione">
           <button class="d-elimina" data-act="elimina">🗑 Togli dalla libreria</button>
-        </section>
+        </section>`}
 
       </div>`;
 
+    const spazio = body.querySelector('[data-sinossi]');
+    if (spazio && m.tmdbId && window.Tmdb?.film) {
+      // Una sola richiesta per apertura. Un cambio di scheda invalida il riferimento DOM.
+      recupero ||= window.Tmdb.film(m.tmdbId).then(f => f?.plot).catch(() => null);
+      recupero.then(testo => {
+        if (spazio.isConnected) spazio.textContent = testo || 'Sinossi non disponibile.';
+      });
+    }
     const nuovaImg = body.querySelector('.d-hero img');
     if (vecchiaImg && nuovaImg && vecchiaImg.src === nuovaImg.src && vecchiaImg.complete)
       nuovaImg.replaceWith(vecchiaImg);
@@ -247,7 +252,7 @@ const Detail = (() => {
         ${m.listaScelta === 'cinema' ? 'Tienilo in Da vedere' : 'Rimettilo al cinema'}
       </button>` : ''}
       ${u.seen ? F.bottoneDivano('data-act="rewatch"', u.rewatch)
-        : aCasa ? F.bottoneDivano('disabled', true)
+        : aCasa ? F.bottoneDivano('data-act="togli-divano"', true, 'Togli dal divano')
         : puoSpostare ? F.bottoneDivano('data-act="sposta"') : ''}
     </div>`;
   }
@@ -364,13 +369,15 @@ const Detail = (() => {
      Altrimenti le righe di TMDB, che sono meglio di niente. */
   function trama(m) {
     const s = Schede.get(m.id);
-    const testo = s?.trama || m.plot;
-    if (!testo) return '';
+    const testo = s?.trama || m.plot || m.trama ||
+      Streaming.catalogo().find(f => f.tmdbId === m.tmdbId)?.plot ||
+      Swipe.tutti().find(f => f.tmdbId === m.tmdbId)?.trama;
+    if (!testo) return m.tmdbId && window.Tmdb?.film
+      ? '<section class="d-section"><h4>Trama</h4><p class="d-plot" data-sinossi>Caricamento…</p></section>' : '';
     const paragrafi = testo.split(/\n\s*\n/).map(x => x.trim()).filter(Boolean);
     return `<section class="d-section">
       <h4>Trama</h4>
       ${paragrafi.map(x => `<p class="d-plot">${F.esc(x)}</p>`).join('')}
-      ${s?.trama && m.tagline ? '' : ''}
     </section>`;
   }
 
@@ -484,12 +491,13 @@ const Detail = (() => {
       // sparisce), quindi qui serve il ridisegno intero.
       aggiorna();
     }
-    if (btn.dataset.act === 'elimina') {
+    if (btn.dataset.act === 'elimina' || btn.dataset.act === 'togli-divano') {
       const m = Store.byId(currentId);
+      if (btn.dataset.act === 'togli-divano' && m.user.seen) return;
       Store.rimuovi(currentId);
       close();
       // Un ripensamento capita: lascio una via d'uscita per qualche secondo.
-      Avviso.mostra(`<b>${F.esc(m.title)}</b> tolto dalla libreria`, 'Annulla',
+      Avviso.mostra(`<b>${F.esc(m.title)}</b> ${btn.dataset.act === 'togli-divano' ? 'tolto dal divano' : 'tolto dalla libreria'}`, 'Annulla',
         () => Store.ripristina(m.id));
     }
   });

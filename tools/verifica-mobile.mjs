@@ -16,6 +16,13 @@ const server = createServer(async (req,res)=>{
       film.push({tmdbId:1458099,title:'Pickpocket',genres:[],release:'2027-01-21'});
     return res.end(JSON.stringify(film));
   }
+  if (path === '/data/streaming.json') {
+    const dati = await r.json();
+    const data = giorni => new Date(Date.now()-giorni*86400000).toISOString().slice(0,10);
+    dati.film.push({tmdbId:99999881,title:'Prova piattaforme',genres:[],servizi:['Netflix','Test TV'],
+      arrivi:{Netflix:data(1),'Test TV':data(7)}});
+    return res.end(JSON.stringify(dati));
+  }
   if (nuova && ['/','/index.html','/sw.js'].includes(path))
     return res.end((await r.text()).replace(/(cineteca-v|v=)\d{12}/g,(_,p)=>p+'209912312359'));
   res.end(Buffer.from(await r.arrayBuffer()));
@@ -44,11 +51,31 @@ try {
   await ready();
   await page.evaluate(async()=>{await navigator.serviceWorker.ready});
   await page.click('.tab[data-status=scopri]');
+  await page.waitForSelector('#uscite .uscita');
+  await page.waitForSelector('#streaming .st-card');
+  assert.deepEqual(await page.locator('#view-library h2:visible').allTextContents(),['Al cinema','In streaming']);
+  await page.setViewportSize({width:320,height:710});
+  await page.screenshot({path:'/tmp/scopri.png'});
+  await page.click('#vai-streaming');
+  await page.waitForFunction(()=> {
+    const r=document.querySelector('#streaming h2').getBoundingClientRect();
+    return r.top >= document.querySelector('.topbar').getBoundingClientRect().bottom && r.bottom < innerHeight;
+  });
+  await page.screenshot({path:'/tmp/stream.png'});
+  const chip = page.locator('[data-st-filtro="Test TV"]');
+  await chip.click();
+  assert.equal(await chip.getAttribute('aria-pressed'),'true');
+  assert.equal(await page.locator('#streaming .st-loghi').innerText(),'Test TV');
+  assert.equal(await page.locator('#streaming small').innerText(),await page.evaluate(()=>
+    'Arrivato '+F.dataBreve(new Date(Streaming.catalogo().find(f=>f.tmdbId===99999881).arrivi['Test TV']+'T12:00:00'))));
+  await chip.click();
+  await page.click('.tab[data-status=scopri]');
   const ricerca = page.locator('#q');
   for (const width of [320, 375, 440]) {
     await page.setViewportSize({width,height:956});
     await ricerca.fill('Pickpocket');
     await ricerca.press('Enter');
+    assert.equal(await page.locator('#vai-streaming').isVisible(),false);
     assert.equal(await ricerca.evaluate(el=>el===document.activeElement),false);
     await page.locator('#uscite [data-aggiungi="1458099"]').first().waitFor();
     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth),width);
@@ -144,6 +171,28 @@ try {
   await page.evaluate(()=>Detail.close());
   await page.click('.avviso-azione');
   assert.equal(await page.evaluate(()=>Store.haFilm(99999991)),false);
+  await ready();
+  await page.evaluate(()=>{
+    const id = Store.aggiungi({title:'Darkest Minds',tmdbId:445651,genres:[],countries:[],
+      trama:'Dopo una malattia i sopravvissuti sviluppano superpoteri.'},'casa');
+    Store.setRating(id,4);
+    Store.setNote(id,'Da conservare');
+    Detail.open(id);
+  });
+  assert.match(await page.locator('#sheet .d-plot').first().innerText(),/superpoteri/);
+  await page.click('[data-act=togli-divano]');
+  assert.equal(await page.evaluate(()=>Store.haFilm(445651)),false);
+  await page.click('.avviso-azione');
+  assert.deepEqual(await page.evaluate(()=>{
+    const u=Store.byId(Store.idDiTmdb(445651)).user;
+    return [u.myRating,u.note,u.seen];
+  }),[4,'Da conservare',false]);
+  await page.evaluate(()=>{
+    Tmdb.film=async()=>({plot:'Sinossi recuperata'});
+    Detail.open(Store.aggiungi({tmdbId:99999882,title:'Test senza trama',genres:[],countries:[]},'casa'));
+  });
+  await page.getByText('Sinossi recuperata',{exact:true}).waitFor();
+  await page.evaluate(()=>Detail.close());
   await ready();
   await page.evaluate(()=>Coppia.apri());
   for(let i=0;i<8;i++) await page.click('[data-cp-risposta=tutto]');

@@ -59,10 +59,10 @@ const Uscite = (() => {
     let gruppo;
     const html = disponibili.slice(0, limite).map(m => {
       const orari = Store.statoSale(m) === 'in-verifica' ? 'Orari in attesa' : 'In sala oggi';
-      const periodo = Store.inProgrammazione(m) ? orari : m.release
+      const periodo = Store.inProgrammazione(m) ? '' : m.release
         ? new Date(m.release + 'T12:00:00').toLocaleDateString('it-IT', {month:'long',year:'numeric'})
         : 'Da definire';
-      const intestazione = periodo !== gruppo && !ricerca
+      const intestazione = periodo && periodo !== gruppo && !ricerca
         ? `<h3 class="mese">${F.esc(periodo)}</h3>` : '';
       gruppo = periodo;
       const immagine = F.poster(m, 'w342');
