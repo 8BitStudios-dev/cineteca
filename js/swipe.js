@@ -75,7 +75,7 @@ const Swipe = (() => {
       : `<p class="sw-fine">${film.length ? 'Hai passato tutto il mazzo. Domani potrebbero esserci nuovi film.' : 'Il mazzo non è ancora pronto: si genera con l’aggiornamento quotidiano.'}</p>`;
     stelle = 0; rivedi = false;
     aggiornaStelle();
-    dialog.querySelector('.sw-conta').textContent = `${Store.quantiSwipe()} valutati · ${coda.length} da scoprire`;
+    dialog.querySelector('.sw-conta').textContent = `${Store.quantiSwipe()} scorsi · ${coda.length} da scoprire`;
     dialog.querySelector('.sw-annulla').disabled = !storia.length;
     dialog.querySelectorAll('.sw-azioni button, .sw-stelle button').forEach(b => { b.disabled = !primo; });
     if (primo) trascinabile(pila.querySelector('.sw-carta:not(.is-dietro)'));
@@ -105,8 +105,7 @@ const Swipe = (() => {
     if (!f) return;
     let id = null;
     if (esito === 'visto') {
-      id = Store.aggiungi(perLibreria(f), 'visto');
-      if (stelle) Store.setRating(id, stelle);
+      id = Store.aggiungi(perLibreria(f), "visto", stelle);
       if (rivedi && !Store.byId(id)?.user.rewatch) Store.toggleRewatch(id);
     }
     Store.segnaSwipe(f.tmdbId, esito);
@@ -221,7 +220,7 @@ const Swipe = (() => {
     if (!visibile) return;
     const n = Store.quantiSwipe();
     invitoEl.innerHTML = `<div><strong>L’hai visto?</strong>
-      <span>${n ? `${n} film già valutati. Continua a scorrere per affinare i consigli.` : 'Scorri le copertine dal 1980 a oggi: a destra i film visti, con le stelle, a sinistra quelli no.'}</span></div>
+      <span>${n ? `${n} film già scorsi. Continua a scorrere per affinare i consigli.` : 'Scorri le copertine dal 1980 a oggi: a destra i film visti, con le stelle, a sinistra quelli no.'}</span></div>
       <button class="btn btn-primary" data-swipe>${n ? 'Continua' : 'Inizia'}</button>`;
   }
 

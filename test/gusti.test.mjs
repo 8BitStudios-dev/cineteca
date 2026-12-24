@@ -21,7 +21,7 @@ test('Pia apprende dai voti positivi e negativi',()=>{
 });
 test('Consigli motivati, tetti per fonte, profilo nuovo e fonte assente',async()=>{
   let lista = [];
-  const Store = {catalogo:()=>[],all:()=>lista,profilo:()=>({generi:['A']}),subscribe(){},scartato:()=>false,esitoSwipe:()=>null};
+  const Store = {catalogo:()=>[],all:()=>lista,profilo:()=>({generi:['A']}),subscribe(){},rinviato:()=>false,scartato:()=>false,esitoSwipe:()=>null};
   const Consiglia = modulo('consiglia','perGusto',{Store,F,Divano:{offerte:()=>null}});
   const fonte = n=>Array.from({length:7},(_,i)=>({...film(n+i),metascore:65}));
   const p = modulo('prossimo','classifica,carica',{Store,F,document,Consiglia,Divano:{offerte:()=>null},
@@ -32,7 +32,15 @@ test('Consigli motivati, tetti per fonte, profilo nuovo e fonte assente',async()
   lista = [film(10),film(2),film(3)];
   const risultati = p.classifica();
   assert.equal(risultati.length,8);
-  assert.equal(risultati.filter(x=>x.fonte==='sala').length,4);
+  assert.equal(risultati.filter(x=>x.fonte==='sala').length,2);
   assert.ok(risultati.every(x=>x.f.tmdbId!==10 && x.motivo.includes('70')));
   assert.match(Consiglia.perGusto([{genres:['A']}])[0].motivi[0],/generi/);
+});
+
+test('Il ritratto distingue frequenza e gradimento anche oltre duemila voti',()=>{
+  const lista = Array.from({length:2100},(_,i)=>({...film(i),genres:[i<2000?'Frequente':'Preferito'],
+    user:{seen:true,myRating:i<2000?2:5}}));
+  const html = modulo('gusti','ritratto',{F}).ritratto(lista,lista,null);
+  assert.match(html,/2100/);
+  assert.match(html,/Preferito<\/b> \(5,0 su 5, 100 voti\)/);
 });

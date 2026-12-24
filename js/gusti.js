@@ -39,7 +39,7 @@ const Gusti = (() => {
     const frasi = [];
     const generi = gruppi(visti, m => m.genres).sort((x, y) => y.n - x.n);
     const top = generi.slice(0, 3);
-    frasi.push(`Su ${b(visti.length)} film visti ti muovi soprattutto tra ${elenca(top.map(g => b(g.nome.toLowerCase())))}: insieme fanno ${pct(new Set(top.flatMap(g => g.film)).size, visti.length)}% di quello che guardi.`);
+    if (top.length) frasi.push(`Su ${b(visti.length)} film visti ti muovi soprattutto tra ${elenca(top.map(g => b(g.nome.toLowerCase())))}: insieme fanno ${pct(new Set(top.flatMap(g => g.film)).size, visti.length)}% di quello che guardi.`);
 
     if (votati.length >= 10) {
       const m = media(votati.map(x => x.user.myRating));
@@ -61,6 +61,10 @@ const Gusti = (() => {
 
     // Le eccezioni: un genere che di solito non ami, ma con qualche cinque stelle.
     const votGen = gruppi(votati, m => m.genres).filter(g => g.n >= 5);
+    const soglia = Math.max(5, Math.ceil(votati.length * 0.02));
+    const preferiti = votGen.filter(g => g.n >= soglia)
+      .sort((a,b) => b.media - a.media || b.n - a.n).slice(0,3);
+    if (preferiti.length) frasi.push(`I generi con i voti più alti tra quelli con almeno ${soglia} voti sono ${elenca(preferiti.map(g => b(g.nome) + ' (' + uno(g.media) + ' su 5, ' + g.n + ' voti)'))}.`);
     const ecc = votGen.filter(g => g.media < 3).map(g => ({ g, top: g.film.filter(m => m.user.myRating === 5) }))
       .find(x => x.top.length);
     if (ecc) frasi.push(`I film di genere ${ecc.g.nome.toLowerCase()} di solito non ti convincono, ma per ${elenca(ecc.top.slice(0, 2).map(m => b(m.title)))} fai un’eccezione.`);
@@ -193,7 +197,7 @@ const Gusti = (() => {
     // 17. coraggio
     const tre = new Set(gruppi(visti, m => m.genres).sort((x, y) => y.n - x.n).slice(0, 3).map(g => g.nome));
     const fuori = visti.filter(m => m.genres?.length && !m.genres.some(g => tre.has(g)));
-    add('Indice di coraggio', visti.length >= 10 && `<p>Il ${b(pct(fuori.length, visti.length) + '%')} dei tuoi film sta fuori dai tuoi tre generi preferiti.</p>`);
+    add('Indice di coraggio', visti.length >= 10 && `<p>Il ${b(pct(fuori.length, visti.length) + '%')} dei tuoi film sta fuori dai tuoi tre generi più visti.</p>`);
 
     // 18. prossimo traguardo
     const passo = visti.length < 100 ? 25 : 100;
@@ -211,6 +215,7 @@ const Gusti = (() => {
     const scarto = Consiglia.ritratto(profilo).scarto;
     return `<section class="ritratto">
       <span class="ph-kicker">Il tuo ritratto</span>
+      <p>${b(votati.length)} film votati su ${b(visti.length)} visti</p>
       ${ritratto(visti, votati, scarto)}
     </section>
     ${controCritica(votati)}

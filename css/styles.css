@@ -2163,3 +2163,12 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
   .px-gruppo .st-card:only-child { grid-column:1 / -1; }
   .prossimo .st-card.is-aperta .st-azioni { grid-column:1 / -1; flex-wrap:wrap; }
 }
+
+.prossimo .st-card .st-azioni { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; }
+.prossimo .st-card .st-azioni .btn { min-height:44px; padding:4px; white-space:normal; text-align:center; line-height:1.15; }
+.px-stelle { grid-column:1/-1; display:flex; justify-content:space-evenly; }
+.px-stelle button { flex:1; min-height:44px; font-size:26px; color:var(--ink); }
+.px-stelle button:active { color:var(--accent); }
+@media (min-width:701px) {
+  .prossimo .st-fila { grid-auto-columns: minmax(230px, 250px); }
+}

@@ -21,7 +21,7 @@ const Prossimo = (() => {
     const lista = [];
     const aggiungi = (f, fonte, salvato = false) => {
       const chiave = `${(f?.title || '').toLowerCase()}|${(f?.release || '').slice(0, 4)}`;
-      if (!f?.tmdbId || visti.has(f.tmdbId) || visti.has(chiave) || (!salvato && presenti.has(f.tmdbId)) || Store.scartato(f.tmdbId)) return;
+      if (!f?.tmdbId || visti.has(f.tmdbId) || visti.has(chiave) || (!salvato && presenti.has(f.tmdbId)) || Store.rinviato(f.tmdbId) || Store.scartato(f.tmdbId)) return;
       visti.add(f.tmdbId); visti.add(chiave);
       lista.push({ f, fonte, salvato });
     };
@@ -112,7 +112,8 @@ const Prossimo = (() => {
     };
   }
 
-  const sezioni = { sala:'🎬 Ora al cinema', streaming:'🍿 Novità Streaming', recupero:'📺 Da recuperare' };
+  const sezioni = { recupero:'📺 Da recuperare', streaming:'🍿 Novità Streaming', sala:'🎬 Ora al cinema' };
+  const limiti = { recupero:6, streaming:4, sala:2 };
   function classifica() {
     const libreria = Store.all();
     if (libreria.filter(m => m.user.seen).length < 3) return [];
@@ -124,7 +125,7 @@ const Prossimo = (() => {
       const gruppo = tutti.filter(x => x.fonte === fonte);
       const lista = gruppo.map(valuta).filter(x => x.motivo && x.punti > 0);
       const usati = new Set();
-      for (let i = 0; i < 4 && lista.length; i++) {
+      for (let i = 0; i < limiti[fonte] && lista.length; i++) {
         const valore = x => x.punti + 10 * x.temi.filter(k => !usati.has(k)).length / Math.max(1,x.temi.length);
         let primo, massimo = -Infinity;
         for (const x of lista) {
@@ -163,12 +164,14 @@ const Prossimo = (() => {
       ${Swipe.critica(f)}
       ${F.genereTrama(f)}
       <div class="st-azioni">
-        ${x.salvato ? `<button class="btn btn-primary" data-open="${F.esc(f.id)}">Apri scheda</button>${F.linkTrailer(f)}` : `
-        ${lista === 'cinema' ? `<button class="btn btn-primary" data-px-aggiungi="${f.tmdbId}" data-lista="cinema">+ Al cinema</button>`
-          : F.bottoneDivano(`data-px-aggiungi="${f.tmdbId}" data-lista="casa"`)}
-        <button class="btn btn-ghost" data-px-aggiungi="${f.tmdbId}" data-lista="visto" aria-label="Già visto">✓</button>
-        ${F.linkTrailer(f)}
-        <button class="btn btn-ghost" data-px-salta="${f.tmdbId}" aria-label="Non mi interessa">✕</button>`}
+        ${x.salvato ? `<button class="btn btn-primary" data-open="${F.esc(f.id)}">Apri scheda</button>`
+          : `<button class="btn btn-primary" data-px-aggiungi="${f.tmdbId}" data-lista="${lista}">${lista === 'cinema' ? '+ Al cinema' : '+ Sul divano'}</button>`}
+        <button class="btn btn-ghost" data-px-visto aria-expanded="false">Già visto</button>
+        ${F.linkTrailer(f, 'Trailer')}
+        <button class="btn btn-ghost" data-px-salta="${f.tmdbId}">Non mi interessa</button>
+        <div class="px-stelle" role="group" aria-label="Voto da 1 a 5 stelle" hidden>
+          ${[1,2,3,4,5].map(n => `<button data-px-aggiungi="${f.tmdbId}" data-lista="visto" data-px-voto="${n}" aria-label="${n} ${n === 1 ? 'stella' : 'stelle'}">★</button>`).join('')}
+        </div>
       </div>
     </article>`;
   }
@@ -194,18 +197,31 @@ const Prossimo = (() => {
   document.addEventListener('visibilitychange', () => { if (document.hidden) dimentica(); });
 
   document.getElementById('perte')?.addEventListener('click', e => {
+    const visto = e.target.closest('[data-px-visto]');
+    if (visto) {
+      const stelle = visto.parentElement.querySelector('.px-stelle');
+      const apri = stelle.hidden;
+      for (const altro of document.querySelectorAll('[data-px-visto][aria-expanded=true]')) {
+        altro.setAttribute('aria-expanded', 'false');
+        altro.parentElement.querySelector('.px-stelle').hidden = true;
+      }
+      stelle.hidden = !apri;
+      visto.setAttribute('aria-expanded', String(apri));
+      if (apri) stelle.scrollIntoView({block:'nearest'});
+      return;
+    }
     const btn = e.target.closest('[data-px-aggiungi], [data-px-salta]');
     if (!btn) return;
     const id = Number(btn.dataset.pxAggiungi || btn.dataset.pxSalta);
     const x = ultime.find(v => v.f.tmdbId === id);
-    if (!x || Store.haFilm(id)) return;
+    if (!x || (!x.salvato && Store.haFilm(id))) return;
     if (btn.dataset.pxAggiungi) {
       const { arrivi, servizi, vistoIl, stimato, popularity, rango, votiAl, plot, backdrop, ...base } = x.f;
-      const aggiunto = Store.aggiungi({ ...base, cast: (x.f.castDetail || []).map(c => c.name || c) }, btn.dataset.lista);
-      Avviso.mostra(`${F.esc(x.f.title)} aggiunto`, 'Annulla', () => Store.disfaAggiunta(aggiunto));
+      const aggiunto = Store.aggiungi({ ...base, cast: (x.f.castDetail || []).map(c => c.name || c) }, btn.dataset.lista, Number(btn.dataset.pxVoto));
+      Avviso.mostra(`${F.esc(x.f.title)} ${btn.dataset.pxVoto ? '· ' + btn.dataset.pxVoto + '/5' : 'aggiunto'}`, 'Annulla', () => Store.disfaAggiunta(aggiunto));
     } else {
-      Store.scarta(id, x.f);
-      Avviso.mostra('Proposta nascosta', 'Annulla', () => Store.riammetti(id));
+      Store.rinviaConsiglio(id);
+      Avviso.mostra('Nascosto dai consigli per 90 giorni', 'Annulla', () => Store.rinviaConsiglio(id, false));
     }
   });
 

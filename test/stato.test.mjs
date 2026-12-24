@@ -54,3 +54,20 @@ test('Due dispositivi sincronizzano anche il solo swipe e il suo annullamento',a
   await sync(b); await sync(a);
   assert.equal(a.Store.esitoSwipe(1),null);
 });
+
+test('Rinvio sincronizzato per 90 giorni, annullabile e indipendente dagli scarti',async()=>{
+  const {Store:a} = await dispositivo('a'), {Store:b} = await dispositivo('a');
+  const id = a.aggiungi({tmdbId:71,title:'Test'},'casa');
+  a.rinviaConsiglio(71);
+  b.fondi(a.stato());
+  const fine = b.stato().rinvii[71].quando + 90*86400000;
+  assert.ok(b.rinviato(71,fine-1) && !b.rinviato(71,fine));
+  assert.ok(!b.scartato(71) && b.haFilm(71));
+  b.rinviaConsiglio(71,false);
+  a.fondi(b.stato());
+  assert.equal(a.rinviato(71),false);
+  a.aggiungi({tmdbId:71},'visto',5);
+  assert.equal(a.byId(id).user.myRating,5);
+  a.disfaAggiunta(id);
+  assert.equal(a.byId(id).user.seen,false);
+});
