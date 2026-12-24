@@ -86,6 +86,13 @@ try {
   await ready();
   await page.waitForSelector('.px-perche');
   await page.locator('.avviso').waitFor({state:'hidden'});
+  assert.deepEqual(await page.locator('.px-gruppo > h3').allTextContents(),
+    ['🎬 Ora al cinema','🍿 Novità Streaming','📺 Da recuperare']);
+  for (const width of [320,375,440]) {
+    await page.setViewportSize({width,height:956});
+    assert.ok(await page.locator('.px-gruppo').evaluateAll(gruppi =>
+      gruppi.every(g => g.scrollWidth <= g.clientWidth && g.querySelectorAll('article').length <= 4)));
+  }
   await page.screenshot({path:'/tmp/perte.png'});
   const proposta = page.locator('[data-px-aggiungi][data-lista=casa]').first();
   const tmdb = Number(await proposta.getAttribute('data-px-aggiungi'));
