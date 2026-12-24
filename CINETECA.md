@@ -14,6 +14,8 @@ Gli orari dei cron sono in UTC e possono slittare. Sono indipendenti dai due pas
 | `programmazione.yml` | 05:05, 11:05, 17:05, 22:05, 23:05 UTC | Legge gli orari MYmovies di dieci sale tra De Angeli, centro e cintura (Merlata, Rozzano, Bicocca, Sesto) e mantiene lo storico. Se una sala è illeggibile conserva il suo ultimo cartellone; si ferma solo se falliscono tutte. |
 | `uscite.yml` | 04:35 UTC e modifiche a `tools/uscite.py` | Cerca le prossime uscite italiane a 60 giorni e i titoli delle sale e delle notizie. Verifica TMDB e cerca riscontro nel calendario MYmovies. |
 
+Per le uscite annunciate che mancano su TMDB, inserire in `data/annunci.json` una scheda con ID TMDB, titolo italiano, data ISO e link alla fonte. Il raccoglitore integra solo la finestra dei 60 giorni e conserva eventuali date future diverse di TMDB. Rimuovere gli annunci superati o annullati.
+
 Non chiamare di nuovo le API per aggiornare in blocco questi dati. Le code e i cataloghi sono generati dai workflow. Il bot gestisce anche la pulizia delle risposte obsolete. I due passaggi editoriali non cambiano la frequenza dei controlli automatici.
 
 ## Regole dell'app da preservare

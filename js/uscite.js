@@ -97,7 +97,7 @@ const Uscite = (() => {
         ${seguito ? `<p>${F.esc(seguito)}</p>` : ''}
         ${interpreti.length > 2 ? `<p>Nel cast anche ${F.esc(interpreti.slice(2).join(', '))}</p>` : ''}
         <a target="_blank" rel="noopener" href="https://www.themoviedb.org/movie/${Number(m.tmdbId)}">TMDB</a>
-        ${m.fonteIt ? ` · <a target="_blank" rel="noopener" href="${F.esc(m.fonteIt)}">Data confermata da MYmovies</a>` : ''}</details>
+        ${m.fonteIt ? ` · <a target="_blank" rel="noopener" href="${F.esc(m.fonteIt)}">Fonte della data italiana</a>` : ''}</details>
         </div>
         <div class="uscita-azioni">${lista === 'cinema' ? `<button class="btn btn-primary" data-aggiungi="${m.tmdbId}" data-lista="cinema">+ Al cinema</button>`
           : F.bottoneDivano(`data-aggiungi="${m.tmdbId}" data-lista="casa"`)}
@@ -125,7 +125,7 @@ const Uscite = (() => {
         fetch('data/uscite.json', { cache: 'no-cache' }),
         fetch('data/presentazioni.json', { cache: 'no-cache' }).catch(() => null)
       ]);
-      if (testi?.ok) presentazioni = await testi.json();
+      if (testi?.ok) presentazioni = await testi.json().catch(() => ({}));
       if (!risposta.ok) throw new Error();
       film = await risposta.json();
       stato = 'pronto';

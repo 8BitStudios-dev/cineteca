@@ -104,7 +104,6 @@ svg{ width:1em; height:1em; fill:none; stroke:currentColor; stroke-width:1.7; st
 .search svg{ width:17px; height:17px; color:var(--ink-3); flex:none; }
 .search input{ flex:1; min-width:0; background:none; border:0; outline:none; font-size:14.5px; }
 .search input::placeholder{ color:var(--ink-3); }
-.search input::-webkit-search-cancel-button{ -webkit-appearance:none; }
 .search kbd{
   flex:none; font-family:var(--ff-mono); font-size:11px; color:var(--ink-3);
   padding:2px 7px; border:1px solid var(--line); border-radius:6px;

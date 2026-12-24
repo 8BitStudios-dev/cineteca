@@ -29,7 +29,7 @@ const CercaTmdb = (() => {
     if (stato === 'carico') { box.innerHTML = titolo + '<p class="nota">Cerco nel database di TMDB…</p>'; return; }
     if (stato === 'errore') { box.innerHTML = titolo + '<p class="nota">La ricerca su TMDB non risponde. Riprova tra poco.</p>'; return; }
     if (!risultati.length) { box.innerHTML = titolo + '<p class="nota">Nessun film trovato su TMDB.</p>'; return; }
-    const oggi = new Date().toISOString().slice(0, 10);
+    const oggi = Programmazione.oggi();
     box.innerHTML = titolo + risultati.map(r => {
       const presente = Store.haFilm(r.tmdbId);
       const futuro = r.release && r.release > oggi;
@@ -71,6 +71,7 @@ const CercaTmdb = (() => {
     }
     if (testo === ultima) { disegna(); return; }
     ultima = testo; clearTimeout(timer);
+    risultati = []; stato = 'carico'; disegna();
     timer = setTimeout(() => cerca(testo), 450);
   }
 
@@ -87,7 +88,7 @@ const CercaTmdb = (() => {
       if ('rivedi' in btn.dataset && !Store.byId(aggiunto)?.user.rewatch) Store.toggleRewatch(aggiunto);
       Avviso.mostra(`${F.esc(film.title)} aggiunto`, 'Annulla', () => Store.disfaAggiunta(aggiunto));
     } catch {
-      btn.disabled = false; btn.textContent = 'Riprova';
+      btn.disabled = false; btn.textContent = 'Riprova'; return;
     }
     disegna();
   });
