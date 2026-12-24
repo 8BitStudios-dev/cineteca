@@ -24,10 +24,10 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const FILE = join(ROOT, 'data', 'classici.json');
 const API = 'https://api.themoviedb.org/3';
 
-export const PAGINE = Number(process.env.CLASSICI_PAGINE || 100);   // 20 film a pagina
+export const PAGINE = Number(process.env.CLASSICI_PAGINE || 145);   // 20 film a pagina
 // Il mazzo per voti globali è quasi tutto americano: una seconda pesca
 // prende i film di produzione italiana e li intercala, uno ogni OGNI_IT.
-const PAGINE_IT = Number(process.env.CLASSICI_PAGINE_IT || 15);
+const PAGINE_IT = Number(process.env.CLASSICI_PAGINE_IT || 20);
 const OGNI_IT = 6;
 const OMDB_MAX = Number(process.env.OMDB_MAX || 650);
 const RINNOVO_GIORNI = 90;          // i voti dei vecchi film cambiano poco
