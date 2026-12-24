@@ -1,17 +1,5 @@
-/* ══════════════════════════════════════════════════════════
-   prossimo.js — "Il tuo prossimo film"
-
-   Una sola classifica per tre provenienze: i film in sala oggi
-   nelle tue sale, le novità negli abbonamenti e i recuperi dal
-   mazzo dello swipe. Tutti passano dallo stesso profilo di gusto
-   (Consiglia.perGusto), così un film in sala e uno su Netflix si
-   confrontano sugli stessi criteri. Otto in tutto e al massimo
-   quattro per provenienza, perché la scelta resti varia. I film
-   già Sul divano restano fuori: sono già una tua scelta.
-   ══════════════════════════════════════════════════════════ */
-
+// Tre selezioni locali per Il tuo prossimo film.
 const Prossimo = (() => {
-  const QUANTI = 8, PER_FONTE = 4;
   let fonti = null;           // { sala, streaming, recuperi } dopo il caricamento
   let inCorso = null;
 
@@ -27,45 +15,127 @@ const Prossimo = (() => {
     });
   }
 
-  function candidati() {
-    const presenti = new Set(Store.all().map(m => m.tmdbId));
+  function candidati(libreria, mazzo) {
+    const presenti = new Set(libreria.map(m => m.tmdbId));
     const visti = new Set();
     const lista = [];
-    const aggiungi = (f, fonte) => {
+    const aggiungi = (f, fonte, salvato = false) => {
       const chiave = `${(f?.title || '').toLowerCase()}|${(f?.release || '').slice(0, 4)}`;
-      if (!f?.tmdbId || visti.has(f.tmdbId) || visti.has(chiave) || presenti.has(f.tmdbId) || Store.scartato(f.tmdbId)) return;
+      if (!f?.tmdbId || visti.has(f.tmdbId) || visti.has(chiave) || (!salvato && presenti.has(f.tmdbId)) || Store.scartato(f.tmdbId)) return;
       visti.add(f.tmdbId); visti.add(chiave);
-      lista.push({ f, fonte });
+      lista.push({ f, fonte, salvato });
     };
     // I voti della critica dei film in sala vengono dal mazzo, se il film c'è.
-    const mazzo = new Map(Swipe.tutti().map(f => [f.tmdbId, f]));
+
     for (const f of fonti.sala) aggiungi({ ...mazzo.get(f.tmdbId), ...f }, 'sala');
-    for (const f of fonti.streaming) aggiungi(f, 'streaming');
+    for (const f of fonti.streaming) aggiungi({ ...mazzo.get(f.tmdbId), ...f }, 'streaming');
+    for (const f of libreria) if (!f.user.seen && f.lista === 'casa') aggiungi({ ...mazzo.get(f.tmdbId), ...f }, 'recupero', true);
     for (const f of mazzo.values()) if (Store.esitoSwipe(f.tmdbId) !== 'visto') aggiungi(f, 'recupero');
     return lista;
   }
 
+  // Ogni caratteristica ha un peso limitato, anche dopo centinaia di visioni.
+  function tratti(f) {
+    const generi = f.genres || [];
+    const atmosfere = [['Horror','Thriller'], ['Fantascienza','Fantasy'],
+      ['Dramma','Romance'], ['Azione','Avventura']];
+    const temi = [...new Set([...(f.temi || []), ...generi])];
+    const persone = [f.director, ...(f.castDetail?.length ? f.castDetail : f.cast || [])
+      .slice(0,6).map(c => c.name || c)].filter(Boolean);
+    return { temi, persone, atmosfere: atmosfere.flatMap((g,i) => g.some(t => generi.includes(t)) ? [i] : []) };
+  }
+
+  function modello(libreria, mazzo) {
+    const pesi = new Map(), amati = [];
+    const ora = Date.now();
+    function registra(f, voto, recente) {
+      const t = tratti(f);
+      for (const k of [...t.temi, ...t.atmosfere, ...t.persone]) {
+        const p = pesi.get(k) || { somma:0, n:0 };
+        p.somma += voto * recente;
+        p.n += recente;
+        pesi.set(k, p);
+      }
+      if (f.user?.myRating >= 4) amati.push({ f, t, forza:voto * recente });
+    }
+    for (const m of libreria) {
+      if (!m.user.seen) continue;
+      const eta = Math.max(0, ora - Date.parse(m.user.seenAt));
+      const recente = Number.isFinite(eta) ? 0.6 + 0.4 / (1 + eta / 31536000000) : 0.7;
+      registra({...mazzo.get(m.tmdbId), ...m}, F.stelleGradimento(m.user.myRating) || 0.08, recente);
+    }
+    const esclusi = new Set();
+    for (const m of [...mazzo.values(), ...Store.catalogo(), ...Uscite.catalogo(), ...Streaming.catalogo()]) {
+      if (!Store.scartato(m.tmdbId) || esclusi.has(m.tmdbId)) continue;
+      esclusi.add(m.tmdbId);
+      registra(m, -0.3, 0.5);
+    }
+    // Limita il lavoro per candidato sui telefoni con librerie grandi.
+    const esempi = amati.sort((a,b) => b.forza - a.forza).slice(0,32);
+    const profilo = Store.profilo();
+    const peso = k => {
+      const p = pesi.get(k);
+      return p ? p.somma / (p.n + 1) : 0;
+    };
+    return x => {
+      const { f, fonte } = x;
+      const t = tratti(f);
+      let simile = 0, esempio;
+      for (const a of esempi) {
+        let comuni = 0;
+        for (const k of t.temi) if (a.t.temi.includes(k)) comuni++;
+        const regia = f.director && f.director === a.f.director;
+        const attore = t.persone.some(k => k !== f.director && a.t.persone.includes(k));
+        const affinita = a.forza * Math.min(1, 1.5 * comuni /
+          Math.max(1, t.temi.length + a.t.temi.length) + (regia ? 0.35 : attore ? 0.15 : 0));
+        if (affinita > simile) {
+          simile = affinita;
+          esempio = a.f;
+        }
+      }
+      const valore = k => peso(k) + (profilo.generi.includes(k) ? 0.35 : 0);
+      const migliore = t.temi.reduce((a,b) => valore(b) > valore(a) ? b : a, '');
+      const temi = [...t.temi, ...t.atmosfere];
+      const gusto = Math.min(1, temi.reduce((s,k) => s + valore(k),0) / Math.max(1,temi.length));
+      const persona = t.persone.reduce((a,b) => peso(b) > peso(a) ? b : a, '');
+      const cast = Math.max(0,...t.persone.map(peso)) + Math.min(0,...t.persone.map(peso));
+      const incluso = f.servizi?.some(s => profilo.servizi.includes(s)) || Divano.offerte(f)?.miei.length;
+      const disponibile = fonte === 'sala' || incluso || f.user?.pronto;
+      const qualita = F.mediaVoti(f);
+      const punti = 35 * simile + 20 * gusto + 15 * cast + (disponibile ? 10 : 0) + (qualita ?? 50) / 10;
+      const motivo = gusto < 0 && !esempio && !persona && !x.salvato ? "" : esempio && simile >= 0.2 ? 'Come «' + esempio.title + '» · ' + '★'.repeat(esempio.user.myRating)
+        : persona ? 'Hai apprezzato ' + persona
+        : migliore ? migliore + ' tra i tuoi gusti'
+        : incluso ? 'Incluso nei tuoi abbonamenti'
+        : x.salvato ? 'Scelto da te' : qualita ? 'Media voti ' + Math.round(qualita) + '/100' : '';
+      return { ...x, punti, motivo, temi:t.temi };
+    };
+  }
+
+  const sezioni = { sala:'🎬 Ora al cinema', streaming:'🍿 Novità Streaming', recupero:'📺 Da recuperare' };
   function classifica() {
-    const lista = candidati();
-    const voti = Consiglia.perGusto(lista.map(x => x.f));
-    if (!voti) return [];
-    const miei = new Set(Store.profilo()?.servizi || []);
-    const scelti = [], conta = {};
-    lista.map((x, i) => {
-      let punti = voti[i].punti;
-      // Un film in sala ha i giorni contati; uno nei tuoi abbonamenti si guarda stasera.
-      if (x.fonte === 'sala') punti += 6;
-      // Un recupero deve valere la serata: chi ha voti bassi scende, chi li ha alti sale.
-      if (x.fonte === 'recupero') punti += ((F.mediaVoti(x.f) ?? 60) - 65) / 3;
-      if (x.fonte === 'streaming' && x.f.servizi.some(s => miei.has(s))) punti += 6;
-      return { ...x, punti, positivi: voti[i].positivi, motivi: voti[i].motivi };
-    }).filter(x => x.positivi > 0 && x.motivi.length)
-      .sort((a, b) => b.punti - a.punti)
-      .forEach(x => {
-        if (scelti.length >= QUANTI || (conta[x.fonte] || 0) >= PER_FONTE) return;
-        conta[x.fonte] = (conta[x.fonte] || 0) + 1;
-        scelti.push(x);
-      });
+    const libreria = Store.all();
+    if (libreria.filter(m => m.user.seen).length < 3) return [];
+    const mazzo = new Map(Swipe.tutti().map(f => [f.tmdbId, f]));
+    const valuta = modello(libreria, mazzo);
+    const tutti = candidati(libreria, mazzo);
+    const scelti = [];
+    for (const fonte of Object.keys(sezioni)) {
+      const gruppo = tutti.filter(x => x.fonte === fonte);
+      const lista = gruppo.map(valuta).filter(x => x.motivo && x.punti > 0);
+      const usati = new Set();
+      for (let i = 0; i < 4 && lista.length; i++) {
+        const valore = x => x.punti + 10 * x.temi.filter(k => !usati.has(k)).length / Math.max(1,x.temi.length);
+        let primo, massimo = -Infinity;
+        for (const x of lista) {
+          const totale = valore(x);
+          if (totale > massimo) { primo = x; massimo = totale; }
+        }
+        scelti.push(primo);
+        primo.temi.forEach(k => usati.add(k));
+        lista.splice(lista.indexOf(primo),1);
+      }
+    }
     return scelti;
   }
 
@@ -78,12 +148,6 @@ const Prossimo = (() => {
     return 'Da recuperare';
   }
 
-  // Il motivo più specifico (regista, attore, genere…) in una riga sola.
-  function perche(x) {
-    const m = x.motivi?.[0];
-    return m ? m[0].toUpperCase() + m.slice(1) : '';
-  }
-
   function card(x) {
     const { f, fonte } = x;
     const lista = fonte === 'sala' ? 'cinema' : 'casa';
@@ -93,17 +157,18 @@ const Prossimo = (() => {
         ${f.poster ? `<img loading="lazy" src="${F.esc(F.poster(f, 'w342'))}" alt="" onerror="this.remove()">` : ''}
         ${fonte === 'streaming' ? `<span class="st-loghi">${f.servizi.slice(0, 2).map(s => Divano.logo(s)).join('')}</span>` : ''}
       </div>
-      <small>${F.esc(etichetta(x))}</small>
+      <small>${F.esc(x.salvato ? 'Sul divano' : etichetta(x))}</small>
       <h3>${F.esc(f.title)}${anno ? ` <span>${anno}</span>` : ''}</h3>
-      ${perche(x) ? `<p class="px-perche">${F.esc(perche(x))}</p>` : ''}
+      ${x.motivo ? `<p class="px-perche">${F.esc(x.motivo)}</p>` : ''}
       ${Swipe.critica(f)}
       ${F.genereTrama(f)}
       <div class="st-azioni">
+        ${x.salvato ? `<button class="btn btn-primary" data-open="${F.esc(f.id)}">Apri scheda</button>${F.linkTrailer(f)}` : `
         ${lista === 'cinema' ? `<button class="btn btn-primary" data-px-aggiungi="${f.tmdbId}" data-lista="cinema">+ Al cinema</button>`
           : F.bottoneDivano(`data-px-aggiungi="${f.tmdbId}" data-lista="casa"`)}
         <button class="btn btn-ghost" data-px-aggiungi="${f.tmdbId}" data-lista="visto" aria-label="Già visto">✓</button>
         ${F.linkTrailer(f)}
-        <button class="btn btn-ghost" data-px-salta="${f.tmdbId}" aria-label="Non mi interessa">✕</button>
+        <button class="btn btn-ghost" data-px-salta="${f.tmdbId}" aria-label="Non mi interessa">✕</button>`}
       </div>
     </article>`;
   }
@@ -112,9 +177,15 @@ const Prossimo = (() => {
   function sezione(ridisegna) {
     if (!fonti) { carica(ridisegna); return '<section class="prossimo"><h2>Il tuo prossimo film</h2><p class="nota">Sto confrontando sale, streaming e recuperi con i tuoi voti…</p></section>'; }
     ultime = classifica();
-    if (!ultime.length) return '';
+
     return `<section class="prossimo"><h2>Il tuo prossimo film</h2>
-      <div class="st-fila" data-scorre>${ultime.map(card).join('')}</div></section>`;
+      ${Object.entries(sezioni).map(([fonte, titolo]) => {
+        const gruppo = ultime.filter(x => x.fonte === fonte);
+        return `<section class="px-gruppo" aria-labelledby="px-${fonte}">
+          <h3 id="px-${fonte}">${titolo}</h3>
+          ${gruppo.length ? `<div class="st-fila" data-scorre>${gruppo.map(card).join('')}</div>`
+            : '<p class="nota">Nessun nuovo consiglio al momento.</p>'}</section>`;
+      }).join('')}</section>`;
   }
 
   // I dati cambiano durante la giornata: alla prossima apertura di Per te si ricaricano.

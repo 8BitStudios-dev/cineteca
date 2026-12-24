@@ -21,11 +21,11 @@ test('Pia apprende dai voti positivi e negativi',()=>{
 });
 test('Consigli motivati, tetti per fonte, profilo nuovo e fonte assente',async()=>{
   let lista = [];
-  const Store = {all:()=>lista,profilo:()=>({generi:['A']}),subscribe(){},scartato:()=>false,esitoSwipe:()=>null};
+  const Store = {catalogo:()=>[],all:()=>lista,profilo:()=>({generi:['A']}),subscribe(){},scartato:()=>false,esitoSwipe:()=>null};
   const Consiglia = modulo('consiglia','perGusto',{Store,F,Divano:{offerte:()=>null}});
   const fonte = n=>Array.from({length:7},(_,i)=>({...film(n+i),metascore:65}));
-  const p = modulo('prossimo','classifica,carica',{Store,F,document,Consiglia,
-    Uscite:{inSala:async()=>fonte(10)},Streaming:{novita:async()=>{throw Error()}},
+  const p = modulo('prossimo','classifica,carica',{Store,F,document,Consiglia,Divano:{offerte:()=>null},
+    Uscite:{catalogo:()=>[],inSala:async()=>fonte(10)},Streaming:{catalogo:()=>[],novita:async()=>{throw Error()}},
     Swipe:{carica:async()=>[],tutti:()=>fonte(20)}});
   await new Promise(resolve=>p.carica(resolve));
   assert.equal(p.classifica().length,0);
@@ -33,6 +33,6 @@ test('Consigli motivati, tetti per fonte, profilo nuovo e fonte assente',async()
   const risultati = p.classifica();
   assert.equal(risultati.length,8);
   assert.equal(risultati.filter(x=>x.fonte==='sala').length,4);
-  assert.ok(risultati.every(x=>x.f.tmdbId!==10 && x.motivi[0].includes('65')));
+  assert.ok(risultati.every(x=>x.f.tmdbId!==10 && x.motivo.includes('70')));
   assert.match(Consiglia.perGusto([{genres:['A']}])[0].motivi[0],/generi/);
 });

@@ -110,6 +110,7 @@ const Streaming = (() => {
 
   let attesa = null;
   return {
+    catalogo: () => dati?.film || [],
     /* Per "Il tuo prossimo film": le novità ancora da decidere. */
     async novita() {
       if (stato !== 'pronto') { attesa ||= carica().finally(() => { attesa = null; }); await attesa; }

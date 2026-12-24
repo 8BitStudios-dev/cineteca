@@ -2156,3 +2156,10 @@ dialog.coppia::backdrop { background:rgba(0,0,0,.72); }
   .prossimo .st-card:not(.is-aperta) { grid-template-rows:auto auto 1fr; }
   .prossimo .st-card:not(.is-aperta) > .st-poster { grid-row:1 / span 3; }
 }
+
+.px-gruppo + .px-gruppo { margin-top:18px; border-top:1px solid var(--line); padding-top:14px; }
+.px-gruppo > h3 { margin:0 0 9px; font-size:16px; }
+@media (max-width:700px) {
+  .px-gruppo .st-card:only-child { grid-column:1 / -1; }
+  .prossimo .st-card.is-aperta .st-azioni { grid-column:1 / -1; flex-wrap:wrap; }
+}

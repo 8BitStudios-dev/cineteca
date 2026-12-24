@@ -149,6 +149,7 @@ const Uscite = (() => {
     }
   };
   return {
+    catalogo: () => film,
     /* Per "Il tuo prossimo film": i titoli in sala che non hai in libreria. */
     async inSala() {
       await carica();
