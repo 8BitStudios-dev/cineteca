@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-25T11:55:59.684Z",
+  "preparato": "2026-12-25T16:47:34.415Z",
   "film": [
     {
       "id": "tmdb-621304",
@@ -98,37 +98,6 @@
       "tramaTmdb": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
       "motivi": [],
       "impronta": "Dune - Parte tre|419|Denis Villeneuve"
-    },
-    {
-      "id": "tmdb-1421903",
-      "tmdbId": 1421903,
-      "imdbId": "tt35514120",
-      "origine": "trailer",
-      "titolo": "Werwulf",
-      "titoloOriginale": "Werwulf",
-      "anno": "2027",
-      "uscitaItalia": "2027-01-01",
-      "regia": "Robert Eggers",
-      "generi": [
-        "Horror"
-      ],
-      "paesi": [
-        "Regno Unito",
-        "USA"
-      ],
-      "durata": 120,
-      "tagline": "Colui che degli uomini si nutre.",
-      "cast": [
-        "Aaron Taylor-Johnson (The Man)",
-        "Lily-Rose Depp (The Woman)",
-        "Willem Dafoe (The Old Hunter)",
-        "Vidal Arzoni (Young Man)",
-        "Bodhi Rae Breathnach (Girl)",
-        "Ralph Ineson (Tall Hunter)"
-      ],
-      "tramaTmdb": "Nella Gran Bretagna medievale, una creatura misteriosa si aggira per la campagna nebbiosa, trasformando il folklore locale in una realtà terrificante mentre gli abitanti del villaggio affrontano un'antica minaccia soprannaturale.",
-      "motivi": [],
-      "impronta": "Werwulf|229|Robert Eggers"
     },
     {
       "id": "tmdb-579974",
