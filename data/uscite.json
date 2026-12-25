@@ -140,7 +140,7 @@
       {
         "name": "Lewis Pullman",
         "character": "Lt. Robert 'Bob' Floyd",
-        "profile": "/ws3WR1F2DfjtLLbK8XOGHEZbX1A.jpg"
+        "profile": "/q45cC8KpViIzWfekmGbi5tXm44c.jpg"
       }
     ],
     "runtime": 131,
@@ -520,6 +520,50 @@
     "trailer": "https://www.youtube.com/watch?v=djscxQOf8bo"
   },
   {
+    "tmdbId": 1309373,
+    "title": "Il canto della foresta",
+    "originalTitle": "Le Chant des forêts",
+    "release": "2026-11-12",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "Francia"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Vincent Munier",
+    "genres": [
+      "Documentario"
+    ],
+    "cast": [
+      "Michel Munier",
+      "Simon Munier",
+      "Vincent Munier"
+    ],
+    "castDetail": [
+      {
+        "name": "Michel Munier",
+        "character": "Self",
+        "profile": null
+      },
+      {
+        "name": "Simon Munier",
+        "character": "Self",
+        "profile": null
+      },
+      {
+        "name": "Vincent Munier",
+        "character": "Self",
+        "profile": "/u8lxdHBWxwClQ9FnlOSASd1E1L9.jpg"
+      }
+    ],
+    "runtime": 99,
+    "plot": "Un nonno, suo figlio e il figlio del figlio: Michel, Vincent (il regista) e Simon. Tre maschi di età diverse che condividono l'esperienza, più che consapevoli della sua rarità, di osservare da vicinissimo la natura. Rispettandola. Nelle foreste di conifere del dipartimento francese dei Vosgi, come a una base sicura dopo le loro esplorazioni, tornano in una baita di legno illuminata solo da candele. Tra i tre si compie la trasmissione della passione per animali e ambiente, in uno scambio continuo di saperi e curiosità. Un patrimonio di storie tramandate per via orale e di esperienze, rilevazione sul campo. Per Michel la scintilla è scattata, tanti anni prima, con l'avvistamento di un gallo cedrone, razza ormai scomparsa da quei territori.",
+    "poster": "/1Ty8uGoVEc4g4W7AFPdcOzXktG3.jpg",
+    "backdrop": "/aUoZx5eljCac6fhKK4dafIvTYDY.jpg",
+    "trailer": "https://www.youtube.com/watch?v=Hg84mjAvwyQ"
+  },
+  {
     "tmdbId": 1074074,
     "title": "L'essere amato",
     "originalTitle": "El ser querido",
@@ -788,7 +832,7 @@
       {
         "name": "Mckenna Grace",
         "character": "Maysilee Donner / Merrilee Donner",
-        "profile": "/xDu93HDRDCKuzotH1Ojz2gXPjmc.jpg"
+        "profile": "/liUIubLxm7uaClq1ASwDOx0mwnq.jpg"
       },
       {
         "name": "Ralph Fiennes",
@@ -808,7 +852,7 @@
       {
         "name": "Elle Fanning",
         "character": "Effie Trinket",
-        "profile": "/ucC5faqfEYVhoC25M6Hi3znZmab.jpg"
+        "profile": "/e8CUyxQSE99y5IOfzSLtHC0B0Ch.jpg"
       },
       {
         "name": "Kieran Culkin",
@@ -1195,7 +1239,7 @@
       {
         "name": "Owen Wilson",
         "character": "Kevin Rawley",
-        "profile": "/5A46lNOwmpX77jAdhyKxU7e2Hub.jpg"
+        "profile": "/lFxHIlcywMlYpe6wkW39sfBrqag.jpg"
       }
     ],
     "runtime": 105,
@@ -2197,81 +2241,6 @@
     "poster": "/e2dtIRSnCn192o6NwiJuEvs3EwP.jpg",
     "backdrop": "/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
     "trailer": "https://www.youtube.com/watch?v=6ESrTTwDrHM"
-  },
-  {
-    "tmdbId": 1145110,
-    "title": "किंग",
-    "originalTitle": "किंग",
-    "release": "2026-12-24",
-    "releaseFonte": "IT",
-    "suggeribile": true,
-    "countries": [
-      "India"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Siddharth Anand",
-    "genres": [
-      "Azione",
-      "Thriller"
-    ],
-    "cast": [
-      "शाहरुख़ ख़ान",
-      "Suhana Khan",
-      "Deepika Padukone",
-      "Abhishek Bachchan",
-      "रानी मुखर्जी",
-      "अनिल कपूर",
-      "Jaideep Ahlawat",
-      "Raghav Juyal"
-    ],
-    "castDetail": [
-      {
-        "name": "शाहरुख़ ख़ान",
-        "character": "King / Vijay",
-        "profile": "/tKeQhSyXyzlzxNtxFq24iIvzXrC.jpg"
-      },
-      {
-        "name": "Suhana Khan",
-        "character": "Meher",
-        "profile": "/13UtaaBHz1UeX7Rm5tEQL20yI0b.jpg"
-      },
-      {
-        "name": "Deepika Padukone",
-        "character": "",
-        "profile": "/rzvvBQ0r6oiqDdzcsdTRB7jN4Rx.jpg"
-      },
-      {
-        "name": "Abhishek Bachchan",
-        "character": "",
-        "profile": "/cALtfAvfUtS0Luf8MZaSiLfFRwd.jpg"
-      },
-      {
-        "name": "रानी मुखर्जी",
-        "character": "",
-        "profile": "/t82PAPb2ZGicWvHco72V2XEh0Lo.jpg"
-      },
-      {
-        "name": "अनिल कपूर",
-        "character": "",
-        "profile": "/dwvnpiwg9m2zj0VHzlgzEotFl0G.jpg"
-      },
-      {
-        "name": "Jaideep Ahlawat",
-        "character": "",
-        "profile": "/uILn4y8EWbMdeu71laMsh8zHY0M.jpg"
-      },
-      {
-        "name": "Raghav Juyal",
-        "character": "",
-        "profile": "/ncJa8IBYfDknQLpjeciaQy6dXkH.jpg"
-      }
-    ],
-    "runtime": 197,
-    "plot": "",
-    "poster": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-    "backdrop": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
-    "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg"
   },
   {
     "tmdbId": 1493004,
@@ -3866,7 +3835,7 @@
     "runtime": 117,
     "plot": "Ricercato e costretto a tornare in azione, l'ex agente Adam Clay deve affrontare la stessa organizzazione segreta dei Beekeeper che lo ha addestrato, quando questa si ribella per prendere il controllo del governo.",
     "poster": "/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg",
-    "backdrop": "/zdZmiPdzrBlioFVvROuA57kPs4G.jpg",
+    "backdrop": "/zrjfnlSoBOdl6V5ph86tysQ6xBa.jpg",
     "trailer": "https://www.youtube.com/watch?v=5HK3wimDxBI"
   },
   {
@@ -4641,7 +4610,7 @@
       {
         "name": "Andrew Garfield",
         "character": "Sam Altman",
-        "profile": "/beO5YvbTjrr5yy8hW26KVDMSr35.jpg"
+        "profile": "/5ydZ6TluPtxlz5G8nlWMB7SGmow.jpg"
       },
       {
         "name": "Jura Borisov",
@@ -4756,7 +4725,7 @@
         "profile": "/alWQiBl9rpFIlGE19YLNUDhbovp.jpg"
       }
     ],
-    "runtime": 196,
+    "runtime": 197,
     "plot": "Marie-Lou, direttrice di un'Ehpad (Struttura di accoglienza per anziani non autosufficienti), è votata al suo lavoro e ai più fragili. Non c'è spazio per altro. Marie-Lou vuole soltanto comprendere meglio le persone ed entrare in empatia con la vecchiaia. Nella sua residenza applica un nuovo metodo chiamato \"Humanitude\" e fondato su quattro pilastri relazionali: contatto visivo, tatto, parola e verticalità. Un approccio audace che ha un impatto positivo sui residenti con disabilità fisiche e spesso affetti da disturbi neurologici ma che richiede un'attenzione costante da parte degli operatori sanitari, già oberati da responsabilità e surmenage. Le tensioni tra Marie-Lou e il personale non tardano a farsi intendere. Considerate le risorse umane disponibili, il metodo pare poco realistico. Le pressioni finanziarie fanno il resto, togliendole il sonno.",
     "poster": "/gniQjGg0LaLaiWQOqxdVJkMH0Jx.jpg",
     "backdrop": "/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
@@ -5103,7 +5072,7 @@
       {
         "name": "Sandra Hüller",
         "character": "Rose",
-        "profile": "/jQfKXVCPTH9KEnzHHU4QemCnlMe.jpg"
+        "profile": "/eytKTAVD9fP8kklbW4dMilbceig.jpg"
       },
       {
         "name": "Caro Braun",
@@ -5471,8 +5440,8 @@
       "Fantasy"
     ],
     "cast": [
-      "Bo Bragason",
       "Benjamin Evan Ainsworth",
+      "Bo Bragason",
       "Uli Latukefu",
       "Dichen Lachman",
       "Simon Helberg",
@@ -5482,14 +5451,14 @@
     ],
     "castDetail": [
       {
-        "name": "Bo Bragason",
-        "character": "Princess Zelda",
-        "profile": "/vJzgeYUitRuSigGVs4adJuoYaV2.jpg"
-      },
-      {
         "name": "Benjamin Evan Ainsworth",
         "character": "Link",
         "profile": "/y3AxpGZ2RkBIZmguo3DUH9jh64i.jpg"
+      },
+      {
+        "name": "Bo Bragason",
+        "character": "Princess Zelda",
+        "profile": "/vJzgeYUitRuSigGVs4adJuoYaV2.jpg"
       },
       {
         "name": "Uli Latukefu",
@@ -5603,81 +5572,81 @@
     "trailer": "https://www.youtube.com/watch?v=_pd1la0Ubm0"
   },
   {
-    "tmdbId": 1062722,
-    "title": "Frankenstein",
-    "originalTitle": "Frankenstein",
+    "tmdbId": 892527,
+    "title": "King - Un cucciolo da salvare",
+    "originalTitle": "King",
     "release": null,
     "releaseFonte": null,
     "suggeribile": false,
     "countries": [
-      "USA",
-      "Canada"
+      "Belgium",
+      "Francia"
     ],
     "fonteIt": null,
     "saga": null,
-    "director": "Guillermo del Toro",
+    "director": "David Moreau",
     "genres": [
-      "Dramma",
-      "Fantasy",
-      "Horror"
+      "Avventura",
+      "Commedia",
+      "Famiglia"
     ],
     "cast": [
-      "Oscar Isaac",
-      "Jacob Elordi",
-      "Christoph Waltz",
-      "Mia Goth",
-      "Felix Kammerer",
-      "Charles Dance",
-      "David Bradley",
-      "Lars Mikkelsen"
+      "Lou Lambrecht",
+      "Léo Lorléac'h",
+      "Gérard Darmon",
+      "Thibault de Montalembert",
+      "Clémentine Baert",
+      "Daniel Semporé",
+      "Alain Blazquez",
+      "Laurence Facelina"
     ],
     "castDetail": [
       {
-        "name": "Oscar Isaac",
-        "character": "Victor Frankenstein",
-        "profile": "/dW5U5yrIIPmMjRThR9KT2xH6nTz.jpg"
+        "name": "Lou Lambrecht",
+        "character": "Inès",
+        "profile": null
       },
       {
-        "name": "Jacob Elordi",
-        "character": "The Creature",
-        "profile": "/mt0Nl8IdUEuDf0Du9aT4fGWxkFp.jpg"
+        "name": "Léo Lorléac'h",
+        "character": "Alex",
+        "profile": null
       },
       {
-        "name": "Christoph Waltz",
-        "character": "Harlander",
-        "profile": "/jMvLGCVXLaBqjRLf5olyvEucZob.jpg"
+        "name": "Gérard Darmon",
+        "character": "Grand-père Inès",
+        "profile": "/nYup2VXH5zZunl0WoQFy1dTlu1s.jpg"
       },
       {
-        "name": "Mia Goth",
-        "character": "Elizabeth / Claire Frankenstein",
-        "profile": "/rwko7XVaKFcJH1dtAIIsrgLMzHb.jpg"
+        "name": "Thibault de Montalembert",
+        "character": "Paul Sauvage",
+        "profile": "/wfPsfqRmuxXlVmZUTfsOXf9nwGA.jpg"
       },
       {
-        "name": "Felix Kammerer",
-        "character": "William Frankenstein",
-        "profile": "/T12faHW0QXunSZbv6YNmDWG7bC.jpg"
+        "name": "Clémentine Baert",
+        "character": "Louise",
+        "profile": "/8i3OIMM7fKJGByNeYzOKktzF7dp.jpg"
       },
       {
-        "name": "Charles Dance",
-        "character": "Leopold Frankenstein",
-        "profile": "/28ElvRC5ftOSzZBFM0cn4XrwH36.jpg"
+        "name": "Daniel Semporé",
+        "character": "Vétérinaire douane",
+        "profile": "/g6wIKlIoyymERLTHP6DeYux0NHm.jpg"
       },
       {
-        "name": "David Bradley",
-        "character": "Blind Man",
-        "profile": "/znpkwHitb3pcaJbUmgDqG0YenYp.jpg"
+        "name": "Alain Blazquez",
+        "character": "Patient 1",
+        "profile": "/2M4dsfZ64GoVSPHKUAlV73spx8w.jpg"
       },
       {
-        "name": "Lars Mikkelsen",
-        "character": "Captain Anderson",
-        "profile": "/xw3bJxjf8yT8TS8zigEGWQYSaXH.jpg"
+        "name": "Laurence Facelina",
+        "character": "Alice",
+        "profile": "/nO0Cxg1QgJXKQdNk2otmcA0IihZ.jpg"
       }
     ],
-    "runtime": 149,
-    "plot": "Il dottor Victor Frankenstein, uno scienziato geniale ma egoista, dà vita a una creatura in un mostruoso esperimento che porterà alla rovina sia del creatore che della sua tragica creazione.",
-    "poster": "/73Lhoexx9xTjTBVsb5UUqqOzmH3.jpg",
-    "backdrop": "/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
-    "trailer": "https://www.youtube.com/watch?v=tbo4UP9HlNY"
+    "runtime": 105,
+    "plot": "King, un cucciolo di leone destinato alla tratta, scappa dall'aeroporto e si rifugia in casa di Inès, 12 anni, e Alex, 15. Fratello e sorella, i due hanno la folle idea di volerlo riportare a casa, in Africa, ma superare i controlli della dogana non è cosa da poco. Quando però Max, il nonno che hanno visto solo due volte nella loro vita, si unisce alla loro avventura, tutto diventerà possibile...",
+    "poster": "/8AjEnLO384eHcBE7pBaKPa2ejJ3.jpg",
+    "backdrop": "/nzqOOjfRb71kOwtB1dt0XBMcbTm.jpg",
+    "trailer": "https://www.youtube.com/watch?v=m17YZ747Vq4"
   },
   {
     "tmdbId": 1457866,
@@ -5693,9 +5662,9 @@
     "saga": "C'era una volta a… Hollywood - Collezione",
     "director": "David Fincher",
     "genres": [
-      "Thriller",
       "Commedia",
-      "Dramma"
+      "Dramma",
+      "Crime"
     ],
     "cast": [
       "Brad Pitt",
@@ -5711,32 +5680,32 @@
       {
         "name": "Brad Pitt",
         "character": "Cliff Booth",
-        "profile": "/ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg"
+        "profile": "/8xILyan6Oq4ExyG3doASX7EcGbS.jpg"
       },
       {
         "name": "Elizabeth Debicki",
         "character": "Karen Crosby",
-        "profile": "/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg"
+        "profile": "/rQfaJSFkOWDrANc1G6liK9O4wy3.jpg"
       },
       {
         "name": "Scott Caan",
         "character": "Charlie Peters",
-        "profile": "/hX5X4K7BfzOOGcxiNQ24EpPZrfC.jpg"
+        "profile": "/67V8YrMglGzvuTOZGpqygDhNK1z.jpg"
       },
       {
         "name": "Yahya Abdul-Mateen II",
         "character": "Hot Rod Harrison",
-        "profile": "/38D1WYFVUlcuaVvMbyFvctrDlDR.jpg"
+        "profile": "/aBDebGZs2pAucyaK4EhHVJGm0Xu.jpg"
       },
       {
         "name": "Carla Gugino",
         "character": "Toni Becka",
-        "profile": "/dAqGOsHSzlP6RhaUURX2NrwITaq.jpg"
+        "profile": "/xKPwDM7wIxi9RghhTJRDWgbkz25.jpg"
       },
       {
         "name": "Peter Weller",
         "character": "Gus Booth",
-        "profile": "/mVRJX38zabRadVPJe0XOTObVzhp.jpg"
+        "profile": "/ok3XJSPL1VFS2bYY2Y34V3qPbP6.jpg"
       },
       {
         "name": "Matt Groove",
@@ -5749,7 +5718,7 @@
         "profile": "/s8lHuO8F75rWxI0RCS9wfb56mON.jpg"
       }
     ],
-    "runtime": 141,
+    "runtime": 143,
     "plot": "Otto anni dopo gli eventi di C'era una volta a... Hollywood, Cliff Booth torna in una Los Angeles in trasformazione. Ora lavora come risolutore di problemi nell'ombra del sistema degli studi di Hollywood e si ritrova invischiato in una pericolosa rete di segreti, crimini e tradimenti che metterà alla prova tutto ciò che sa sulla lealtà e sulla sopravvivenza.",
     "poster": "/fyVW1LKytl3xWo9T6sz6fXZKC9K.jpg",
     "backdrop": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
