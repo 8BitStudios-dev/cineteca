@@ -66,3 +66,7 @@ Su schermo stretto le pillole dell'offerta sono più basse, le card dei generi (
 ## Verifica delle regressioni
 
 Dalla radice esegui `node --test` e `PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s test`. Per l’integrazione mobile avvia `node tools/serve.mjs` sulla porta 8123. In un altro terminale dell’ambiente cloud esegui `NODE_PATH=/workspace/mobile/node_modules node tools/verifica-mobile.mjs`. Il test usa Playwright 1.56.1 e Chromium (`CHROMIUM` può indicare un altro eseguibile Chromium), un profilo sintetico e un server locale che simula anche un rilascio incompleto. Lo screenshot 440 × 956 è in `/tmp/perte.png`. Non occorrono credenziali reali.
+
+## Recupera password
+
+La funzione Supabase `recupero` usa il destinatario storico privato del titolare, mantenendo lo stesso account tecnico. Applicare `supabase/recupero.sql` e distribuire `supabase/functions/recupero` con verifica JWT. Per l’invio automatico servono i segreti Edge `RESEND_API_KEY` e `CINETECA_FROM` con mittente verificato. In loro assenza il pulsante registra solo la data della richiesta di assistenza e indica che l’invio è manuale. Nessuna notifica automatica viene inviata all’operatore. Non inserire mai indirizzi personali, link di recupero o chiavi nel repository. La sessione di recupero è temporanea e separata dalla libreria.
