@@ -16,15 +16,88 @@
     el('riprova').hidden = false;
   }
   const storageKey = 'cineteca-auth-v3';
+  const richiesta = new URL(location.href);
+  const recupero = richiesta.searchParams.has('recupero');
+  const token = new URLSearchParams(richiesta.hash.slice(1)).get('recupero');
+  if (recupero) history.replaceState(null, '', url);
   let sb;
   try {
     sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
-      auth:{storageKey, persistSession:true, autoRefreshToken:true, detectSessionInUrl:false}
+      auth:{storageKey:recupero ? 'cineteca-recupero' : storageKey,
+        persistSession:!recupero, autoRefreshToken:!recupero, detectSessionInUrl:false}
     });
   } catch {
     blocca('Accesso non disponibile. Controlla la rete e la memoria del browser.');
     return;
   }
+  // Sessione di recupero isolata. La libreria si avvia solo dal normale accesso.
+  if (recupero) {
+    const nuovo = el('nuovo-accesso');
+    el('titolo-accesso').textContent = 'Scegli un nuovo codice';
+    el('annulla-recupero').onclick = () => location.replace(url);
+    if (!token) {
+      blocca('Link incompleto. Apri il link ricevuto per email.');
+      return;
+    }
+    messaggio.textContent = 'Usa almeno 8 caratteri. Film e voti resteranno al loro posto.';
+    nuovo.hidden = false;
+    let verificato = false;
+    nuovo.onsubmit = async e => {
+      e.preventDefault();
+      const password = el('nuovo-codice').value;
+      if (password.length < 8 || password !== el('conferma-codice').value) {
+        messaggio.textContent = 'Inserisci due codici uguali di almeno 8 caratteri.';
+        return;
+      }
+      const salva = nuovo.querySelector('button');
+      if (salva.disabled) return;
+      salva.disabled = true;
+      try {
+        if (!verificato) {
+          const {data,error} = await sb.auth.verifyOtp({type:'recovery',token_hash:token});
+          if (error || !data?.session || data.user?.email !== ACCESSO_EMAIL) {
+            messaggio.textContent = 'Link scaduto o non valido. Richiedi un nuovo link.';
+            return;
+          }
+          verificato = true;
+        }
+        const {error} = await sb.auth.updateUser({password});
+        if (error) {
+          messaggio.textContent = 'Codice non aggiornato. Prova un codice diverso o richiedi un nuovo link.';
+          return;
+        }
+        nuovo.reset();
+        nuovo.hidden = true;
+        el('titolo-accesso').textContent = 'Codice aggiornato';
+        messaggio.textContent = 'Ora puoi accedere a Cineteca con il nuovo codice.';
+        el('riprova').textContent = 'Vai all’accesso';
+        el('riprova').hidden = false;
+        await sb.auth.signOut({scope:'global'}).catch(() => {});
+      } catch {
+        messaggio.textContent = 'Connessione non disponibile. Riprova.';
+      } finally { salva.disabled = false; }
+    };
+    return;
+  }
+  const recupera = el('recupera');
+  recupera.onclick = async () => {
+    if (recupera.disabled) return;
+    recupera.disabled = true;
+    messaggio.textContent = 'Richiesta di recupero in corso…';
+    try {
+      const {data,error} = await sb.functions.invoke('recupero',{body:{}});
+      if (data?.assistita) {
+        messaggio.textContent = 'Richiesta registrata. L’invio è manuale. Se hai già ricevuto il link via email, aprilo per scegliere un nuovo codice. Altrimenti chiedi l’invio in chat.';
+      } else if (error?.context?.status === 429) {
+        messaggio.textContent = 'Controlla la posta e lo spam. Attendi 10 minuti prima di riprovare.';
+      } else if (error || !data?.ok) {
+        messaggio.textContent = 'Invio automatico non disponibile. Se hai ricevuto il link di recupero, aprilo dalla posta. Altrimenti richiedi assistenza.';
+      } else {
+        messaggio.textContent = 'Controlla la tua email di recupero, anche nello spam. Apri il link per scegliere un nuovo codice.';
+      }
+    } catch { messaggio.textContent = 'Richiesta non riuscita. Controlla la rete e riprova.'; }
+    finally { recupera.disabled = false; }
+  };
   /* Ricerca su tutto TMDB tramite la funzione Supabase "tmdb": la
      chiave resta sul server e risponde solo a chi ha accesso. */
   window.Tmdb = {
