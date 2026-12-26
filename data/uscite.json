@@ -140,7 +140,7 @@
       {
         "name": "Lewis Pullman",
         "character": "Lt. Robert 'Bob' Floyd",
-        "profile": "/q45cC8KpViIzWfekmGbi5tXm44c.jpg"
+        "profile": "/ws3WR1F2DfjtLLbK8XOGHEZbX1A.jpg"
       }
     ],
     "runtime": 131,
@@ -381,66 +381,80 @@
     "trailer": "https://www.youtube.com/watch?v=w_k72lFKSkc"
   },
   {
-    "tmdbId": 1583853,
-    "title": "Se domani non torno",
-    "originalTitle": "Se domani non torno",
-    "release": "2026-11-05",
+    "tmdbId": 1153576,
+    "title": "Street Fighter",
+    "originalTitle": "Street Fighter",
+    "release": "2026-10-15",
     "releaseFonte": "IT",
     "suggeribile": false,
     "countries": [
-      "Italia"
+      "Giappone",
+      "USA"
     ],
     "fonteIt": null,
     "saga": null,
-    "director": "Paola Randi",
+    "director": "Kitao Sakurai",
     "genres": [
-      "Dramma"
+      "Azione",
+      "Fantasy"
     ],
     "cast": [
-      "Sabrina Martina",
-      "Filippo Timi",
-      "Tecla Bossi",
-      "Tommaso Allione",
-      "Paolo Braghetto",
-      "Sarah Biacchi"
+      "Andrew Koji",
+      "Noah Centineo",
+      "Callina Liang",
+      "David Dastmalchian",
+      "Andrew Schulz",
+      "Cody Rhodes",
+      "Mel Jarnson",
+      "Joe Anoa'i"
     ],
     "castDetail": [
       {
-        "name": "Sabrina Martina",
-        "character": "Giulia Cecchettin",
-        "profile": "/wipWyW6DknMRg07xvRPlGbTnmsy.jpg"
+        "name": "Andrew Koji",
+        "character": "Ryu",
+        "profile": "/oU53nWLQ6wFHzERwSi1fD53LxZB.jpg"
       },
       {
-        "name": "Filippo Timi",
-        "character": "Gino Cecchettin",
-        "profile": "/jfb21HPkVokFmzOE2kT1vnlOgAa.jpg"
+        "name": "Noah Centineo",
+        "character": "Ken Masters",
+        "profile": "/p1bcst401RyxfDGykx2iQLI7CV5.jpg"
       },
       {
-        "name": "Tecla Bossi",
-        "character": "Elena Cecchettin",
-        "profile": null
+        "name": "Callina Liang",
+        "character": "Chun-Li",
+        "profile": "/kEJw8CSNyH3PTGVPOEhDJ1BIMB6.jpg"
       },
       {
-        "name": "Tommaso Allione",
-        "character": "Davide Cecchettin",
-        "profile": null
+        "name": "David Dastmalchian",
+        "character": "M. Bison",
+        "profile": "/eLafwcpL64CqzwjjSgKpO7Rv4ae.jpg"
       },
       {
-        "name": "Paolo Braghetto",
-        "character": "Fotografo",
-        "profile": null
+        "name": "Andrew Schulz",
+        "character": "Dan Hibiki",
+        "profile": "/ioK3vQ8JkL9lqzXKUCua64ixuEm.jpg"
       },
       {
-        "name": "Sarah Biacchi",
-        "character": "Inviata Mediaset",
-        "profile": null
+        "name": "Cody Rhodes",
+        "character": "Guile",
+        "profile": "/m9hfLcsQuESprcb7dJUj5lQLWCv.jpg"
+      },
+      {
+        "name": "Mel Jarnson",
+        "character": "Cammy",
+        "profile": "/8m0gnlADmLXkMkvSzDR2OhBfsCB.jpg"
+      },
+      {
+        "name": "Joe Anoa'i",
+        "character": "Akuma",
+        "profile": "/6BKc77eAUBQdL9MmgBorBc4SMdE.jpg"
       }
     ],
-    "runtime": 106,
-    "plot": "Giulia è la figlia ideale. Studia, disegna, sogna di vivere in una brughiera, colleziona scatole e regala sorrisi dolcissimi. Poi una sera scompare, inghiottita da una morte assurda: un femminicidio. Travolto dal dolore più atroce che un padre possa sopportare, Gino Cecchettin sceglie di non stare in silenzio, si interroga sugli esiti più efferati di una cultura patriarcale che ancora ci riguarda e trova le parole per ricordare chi era Giulia e cosa ha imparato da lei. In questa lunga lettera scritta insieme a Marco Franzoso, Gino ripercorre la sua storia di padre, i giorni della gioia e quelli del dolore. Commuove e invita a “costruire un’alleanza tra i sessi, anziché consolidare la prevaricazione di uno sull’altro”. Ci esorta ad ascoltare le giovani e i giovani del nostro Paese e a lavorare insieme per costruire relazioni fondate sull’empatia e sul rispetto reciproco.",
-    "poster": "/yfnAxbirYCIm1qP9ZT9LjYIj6DQ.jpg",
-    "backdrop": "/uIztlFaiWBy0tOLPPmJtFeINliV.jpg",
-    "trailer": "https://www.youtube.com/watch?v=M4T73uO9VxQ"
+    "runtime": 120,
+    "plot": "1993. Un’epoca di sale giochi, monete consumate e leggende nate a colpi di joystick. Ryu (Andrew Koji) e Ken Masters (Noah Centineo), Street Fighters un tempo inseparabili, oggi sono lontani, divisi da scelte e ferite mai rimarginate. Il destino li richiama sul ring quando la misteriosa Chun-Li (Callina Liang) li arruola per il nuovo World Warrior Tournament: un torneo spietato dove i pugni decidono il futuro e la furia riscrive il destino. Ma dietro lo spettacolo della battle royale si muove un’ombra. Una cospirazione letale che costringerà Ryu e Ken non solo a combattere tra loro, ma a guardare in faccia i demoni del passato. Perché qui non esistono seconde possibilità: se perdi, è GAME OVER.",
+    "poster": "/uKMRx1OQfzwTKtn8Wm4uIizxBzG.jpg",
+    "backdrop": "/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
+    "trailer": "https://www.youtube.com/watch?v=yO7xhQ6VKak"
   },
   {
     "tmdbId": 891621,
@@ -562,81 +576,6 @@
     "poster": "/1Ty8uGoVEc4g4W7AFPdcOzXktG3.jpg",
     "backdrop": "/aUoZx5eljCac6fhKK4dafIvTYDY.jpg",
     "trailer": "https://www.youtube.com/watch?v=Hg84mjAvwyQ"
-  },
-  {
-    "tmdbId": 1074074,
-    "title": "L'essere amato",
-    "originalTitle": "El ser querido",
-    "release": "2026-11-12",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Spagna",
-      "Francia"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Rodrigo Sorogoyen",
-    "genres": [
-      "Dramma"
-    ],
-    "cast": [
-      "Javier Bardem",
-      "Victoria Luengo",
-      "Melina Matthews",
-      "Malena Villa",
-      "Mourad Ouani",
-      "Pepa Gracia",
-      "Raúl Prieto",
-      "Pablo Gómez-Pando"
-    ],
-    "castDetail": [
-      {
-        "name": "Javier Bardem",
-        "character": "Esteban Martínez",
-        "profile": "/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg"
-      },
-      {
-        "name": "Victoria Luengo",
-        "character": "Emilia",
-        "profile": "/sITOSQWB4nzQJUfrC5Fpx1jY8E5.jpg"
-      },
-      {
-        "name": "Melina Matthews",
-        "character": "Bárbara",
-        "profile": "/bPwRAyD6DrAEj3DIzTibVDdJ51M.jpg"
-      },
-      {
-        "name": "Malena Villa",
-        "character": "Malena",
-        "profile": "/zlMqTD3FAm3bgbXnwsJ9ZcFpwT5.jpg"
-      },
-      {
-        "name": "Mourad Ouani",
-        "character": "Bilal",
-        "profile": "/s49plaLo3GtiblwzKx8eopMqvH0.jpg"
-      },
-      {
-        "name": "Pepa Gracia",
-        "character": "Pepa",
-        "profile": "/jsz9NHaXZFNuUxK1gXM4uX9L3SN.jpg"
-      },
-      {
-        "name": "Raúl Prieto",
-        "character": "Raúl",
-        "profile": "/osXhdIeQ44FTJIOOtJfP2yQ15tA.jpg"
-      },
-      {
-        "name": "Pablo Gómez-Pando",
-        "character": "Pablo",
-        "profile": "/qRhWnhF4U6as6wtk86YKMrdY8Vx.jpg"
-      }
-    ],
-    "runtime": 136,
-    "plot": "L'acclamato regista Esteban Martínez è una vera e propria leggenda, noto tanto per i suoi capolavori quanto per il suo difficile passato segnato da violenza ed eccessi. Per il suo nuovo e ambizioso progetto, decide di offrire a sua figlia Emilia un ruolo, con il pretesto di rilanciare la sua carriera di attrice ormai in stallo.",
-    "poster": "/aV3dZ2xlUoGHT0N6a47ZZOACZmv.jpg",
-    "backdrop": "/cOVksdufHNF6OHuH7D3yBSxSBbL.jpg",
-    "trailer": "https://www.youtube.com/watch?v=WzXOP2Ta848"
   },
   {
     "tmdbId": 1154730,
@@ -1020,311 +959,6 @@
     "trailer": "https://www.youtube.com/watch?v=3yTZi6aXTDo"
   },
   {
-    "tmdbId": 1708090,
-    "title": "La notte delle fragole",
-    "originalTitle": "La notte delle fragole",
-    "release": "2026-11-26",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Italia"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Alessandro Genovesi",
-    "genres": [
-      "Commedia"
-    ],
-    "cast": [
-      "Salvatore Ficarra",
-      "Valentino Picone",
-      "Vittoria Puccini",
-      "Anna Foglietta",
-      "Giulia Fiume",
-      "Enzo Casertano",
-      "Pif",
-      "Rocco Loschiavo"
-    ],
-    "castDetail": [
-      {
-        "name": "Salvatore Ficarra",
-        "character": "Salvo",
-        "profile": "/h3q5f3pg5d6JeSxxz5hxaLTJcR.jpg"
-      },
-      {
-        "name": "Valentino Picone",
-        "character": "Valentino",
-        "profile": "/f9EL4qR5WlYmme8dDzCAenQgD5.jpg"
-      },
-      {
-        "name": "Vittoria Puccini",
-        "character": "Francesca",
-        "profile": "/hLqob2uBRLwA615Jx3QStD1dqzz.jpg"
-      },
-      {
-        "name": "Anna Foglietta",
-        "character": "Elena",
-        "profile": "/nGhTLZx7CfjYojeCn1qPrrTWXF3.jpg"
-      },
-      {
-        "name": "Giulia Fiume",
-        "character": "Tania",
-        "profile": "/yCtRuSyiHAVoRING5CaiDtj4OYM.jpg"
-      },
-      {
-        "name": "Enzo Casertano",
-        "character": "Fruttivendolo",
-        "profile": "/32fQ23s2M9xjEr8KcSx5tX0Gs2w.jpg"
-      },
-      {
-        "name": "Pif",
-        "character": "Diego",
-        "profile": "/70VGX7qY2mMiYHdwfwxPUq9u3gj.jpg"
-      },
-      {
-        "name": "Rocco Loschiavo",
-        "character": "Psicanalista",
-        "profile": "/iGTowHEkbBD0AEridtY11pGxYpL.jpg"
-      }
-    ],
-    "runtime": 91,
-    "plot": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti.",
-    "poster": "/zW9saC1YPpD4VPVCyDbhsGdzjxu.jpg",
-    "backdrop": "/yVBsmVBD5DKJRX1U5PVXlVL6L35.jpg",
-    "trailer": "https://www.youtube.com/watch?v=BaevOlsiAjI"
-  },
-  {
-    "tmdbId": 1157869,
-    "title": "Storie parallele",
-    "originalTitle": "Histoires parallèles",
-    "release": "2026-11-26",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Francia",
-      "Belgium",
-      "Italia",
-      "USA",
-      "Saudi Arabia"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Asghar Farhadi",
-    "genres": [
-      "Dramma",
-      "Thriller",
-      "Mistero"
-    ],
-    "cast": [
-      "Isabelle Huppert",
-      "Virginie Efira",
-      "Vincent Cassel",
-      "Pierre Niney",
-      "Adam Bessa",
-      "Catherine Deneuve",
-      "India Hair",
-      "Véronique Ruggia Saura"
-    ],
-    "castDetail": [
-      {
-        "name": "Isabelle Huppert",
-        "character": "Sylvie",
-        "profile": "/wGG9v1Uci3sfrbjt0bRXkLrTqjY.jpg"
-      },
-      {
-        "name": "Virginie Efira",
-        "character": "Anna / Nita",
-        "profile": "/sJFBDkZ2AMAkQBsSZricrUnZv50.jpg"
-      },
-      {
-        "name": "Vincent Cassel",
-        "character": "Pierre / Nicolas",
-        "profile": "/mItyAI8nARbG9THVV9vnQgiQfEe.jpg"
-      },
-      {
-        "name": "Pierre Niney",
-        "character": "Christophe / Théo",
-        "profile": "/z1GlY8YJcBbrnPKJyr7499qDqvQ.jpg"
-      },
-      {
-        "name": "Adam Bessa",
-        "character": "Adam",
-        "profile": "/v8y5C5AA4G9Wr8ZbOZ0zbfNymIW.jpg"
-      },
-      {
-        "name": "Catherine Deneuve",
-        "character": "Céline",
-        "profile": "/7NS1KuwxTIzyMcpNGKBGlSV0Hqo.jpg"
-      },
-      {
-        "name": "India Hair",
-        "character": "Laurence",
-        "profile": "/gThHB2y6frehGeYJmOxMtkp7icc.jpg"
-      },
-      {
-        "name": "Véronique Ruggia Saura",
-        "character": "Housekeeper",
-        "profile": "/pJwDIbaLYDdwgEq15X7owYDUP67.jpg"
-      }
-    ],
-    "runtime": 139,
-    "plot": "Sylvie, una scrittrice in cerca d’ispirazione per il suo nuovo romanzo, inizia a osservare di nascosto i vicini, immaginando le loro vite. Quando assume il giovane Adam per aiutarla nella quotidianità, la sua presenza sconvolge ogni equilibrio, fino a rendere sempre più sottile il confine tra realtà e finzione.",
-    "poster": "/sKa694GSjSMACf4VkW5364qUQPv.jpg",
-    "backdrop": "/mJxnzi4GNQ5i9HGLcTwyrqCEKkl.jpg",
-    "trailer": "https://www.youtube.com/watch?v=iSvWJaFBFIM"
-  },
-  {
-    "tmdbId": 1400336,
-    "title": "Ti presento i Fotter",
-    "originalTitle": "Focker In-Law",
-    "release": "2026-11-26",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "USA"
-    ],
-    "fonteIt": null,
-    "saga": "Ti presento... - Collezione",
-    "director": "John Hamburg",
-    "genres": [
-      "Commedia",
-      "Romance"
-    ],
-    "cast": [
-      "Ben Stiller",
-      "Ariana Grande",
-      "Robert De Niro",
-      "Skyler Gisondo",
-      "Teri Polo",
-      "Beanie Feldstein",
-      "Eduardo Franco",
-      "Owen Wilson"
-    ],
-    "castDetail": [
-      {
-        "name": "Ben Stiller",
-        "character": "Greg Focker",
-        "profile": "/scgpxhI05JpdNXXfmpK6z0rPOWN.jpg"
-      },
-      {
-        "name": "Ariana Grande",
-        "character": "Olivia Jones",
-        "profile": "/d4HtCXm58GuqVJVGgDKFn0dEj8M.jpg"
-      },
-      {
-        "name": "Robert De Niro",
-        "character": "Jack Byrnes",
-        "profile": "/cT8htcckIuyI1Lqwt1CvD02ynTh.jpg"
-      },
-      {
-        "name": "Skyler Gisondo",
-        "character": "Henry Focker",
-        "profile": "/vyalCuJUUP7Ht1vMWZQzhOrscXV.jpg"
-      },
-      {
-        "name": "Teri Polo",
-        "character": "Pam Byrnes-Focker",
-        "profile": "/5Po9bp4DqDHRAPKMaZg1ycidjy3.jpg"
-      },
-      {
-        "name": "Beanie Feldstein",
-        "character": "Samantha Focker",
-        "profile": "/lyK1s3TcUKQidfVDnNPt3TAc6mI.jpg"
-      },
-      {
-        "name": "Eduardo Franco",
-        "character": "Eduardo Villalobos",
-        "profile": "/FOnx5Rg8L7xvEWkBhNoXwhELd6.jpg"
-      },
-      {
-        "name": "Owen Wilson",
-        "character": "Kevin Rawley",
-        "profile": "/lFxHIlcywMlYpe6wkW39sfBrqag.jpg"
-      }
-    ],
-    "runtime": 105,
-    "plot": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
-    "poster": "/ekWQkK9aI41TUBX4nrmKUyfW5ly.jpg",
-    "backdrop": "/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
-    "trailer": "https://www.youtube.com/watch?v=qtqQVu0ReCY"
-  },
-  {
-    "tmdbId": 1329664,
-    "title": "È andata così",
-    "originalTitle": "È andata così",
-    "release": "2026-11-26",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Albania",
-      "Italia",
-      "Spagna"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Gianni Zanasi",
-    "genres": [
-      "Commedia"
-    ],
-    "cast": [
-      "Michele Riondino",
-      "Valerio Mastandrea",
-      "Valentina Lodovini",
-      "Leonardo Lidi",
-      "Alma Giardina",
-      "Pier Luigi Pasino",
-      "Michelangelo Dalisi",
-      "Andréa Furet"
-    ],
-    "castDetail": [
-      {
-        "name": "Michele Riondino",
-        "character": "Tony",
-        "profile": "/9ipWrqJVYjZk0c2j2yDAEKZd2Fu.jpg"
-      },
-      {
-        "name": "Valerio Mastandrea",
-        "character": "Christophe",
-        "profile": "/tE7JkSuyv2N8vtEN0YypsCAxW9B.jpg"
-      },
-      {
-        "name": "Valentina Lodovini",
-        "character": "Cecilia",
-        "profile": "/huddz8gIP0hp2sg1hIEB2UGQ0sp.jpg"
-      },
-      {
-        "name": "Leonardo Lidi",
-        "character": "Guido",
-        "profile": "/ebEfmmTSHDOcXkkBRgFijC5wEj9.jpg"
-      },
-      {
-        "name": "Alma Giardina",
-        "character": "Elisa",
-        "profile": "/eYVhy5ChMs379Rd0i4S9qAWWnGU.jpg"
-      },
-      {
-        "name": "Pier Luigi Pasino",
-        "character": "",
-        "profile": "/qV2bJvJIwEUYBivQARVZ0uUO88f.jpg"
-      },
-      {
-        "name": "Michelangelo Dalisi",
-        "character": "",
-        "profile": "/uSS4iG8HJ2mM1BYXm0cVtgVJriR.jpg"
-      },
-      {
-        "name": "Andréa Furet",
-        "character": "Amanda",
-        "profile": "/sSggbYoEaBtWfhVJ4K2TNQNDDSX.jpg"
-      }
-    ],
-    "runtime": 120,
-    "plot": "Cecilia (Valentina Lodovini), determinata e appassionata, due figli a carico e tre relazioni fallite alle spalle. Per fronteggiare un’improvvisa situazione di crisi chiede aiuto agli uomini della sua vita: Christophe (Valerio Mastandrea), il suo primo grande amore e padre della sua figlia maggiore, regista teatrale che vive nel ricordo della sua sfolgorante carriera. Guido (Leonardo Lidi), padre del suo secondo figlio, ex manager promettente, che ha deciso di dare una svolta alla sua vita diventando un rider. E, infine, Tony (Michele Riondino), sedicente manager musicale, ma l’unico che l’ha sposata… per poi lasciarla per un’altra.",
-    "poster": "/IpSuXa9O1yWq38g0bzhEmlXUX6.jpg",
-    "backdrop": "/fA3I8Q5mtCWa52E2i2YHM8Bgmx9.jpg",
-    "trailer": "https://www.youtube.com/watch?v=JdC-v6sZUos"
-  },
-  {
     "tmdbId": 1585239,
     "title": "Club Kid",
     "originalTitle": "Club Kid",
@@ -1631,81 +1265,6 @@
     "trailer": "https://www.youtube.com/watch?v=-6FO0xApovs"
   },
   {
-    "tmdbId": 1408208,
-    "title": "Exit 8",
-    "originalTitle": "８番出口",
-    "release": "2026-12-10",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Giappone"
-    ],
-    "fonteIt": "https://www.mymovies.it/film/2025/exit-8/",
-    "saga": null,
-    "director": "川村元気",
-    "genres": [
-      "Horror",
-      "Mistero"
-    ],
-    "cast": [
-      "Kazunari Ninomiya",
-      "河内大和",
-      "浅沼成",
-      "花瀬琴音",
-      "小松菜奈",
-      "大塚ヒロタ",
-      "中島多羅",
-      "曽田怜央"
-    ],
-    "castDetail": [
-      {
-        "name": "Kazunari Ninomiya",
-        "character": "Lost Man",
-        "profile": "/e9MetEEFQ9QPmuxf20BajUMU7SF.jpg"
-      },
-      {
-        "name": "河内大和",
-        "character": "Walking Man",
-        "profile": "/8CUS41LVMlBH5Am2uZC3F44yyDw.jpg"
-      },
-      {
-        "name": "浅沼成",
-        "character": "The Boy",
-        "profile": "/orV4an2sD7PgLpHCulgCBDgs1bl.jpg"
-      },
-      {
-        "name": "花瀬琴音",
-        "character": "High School Student",
-        "profile": "/xSimDM5cdwBtVAa7FJ36gFyMC0p.jpg"
-      },
-      {
-        "name": "小松菜奈",
-        "character": "Lost Man's Partner",
-        "profile": "/74WvpjdZkE5kYSEHwG9E4f0gVKk.jpg"
-      },
-      {
-        "name": "大塚ヒロタ",
-        "character": "Screaming Man on Train",
-        "profile": "/fWxZgSLwAl3JAbLHoTyZDcGTI1m.jpg"
-      },
-      {
-        "name": "中島多羅",
-        "character": "Mother on Train",
-        "profile": "/6GWRQWO1NcHFoRVlp5L3ZmL69Ed.jpg"
-      },
-      {
-        "name": "曽田怜央",
-        "character": "Child",
-        "profile": "/v63pfKMiVrMidWfqhEU213pZQSS.jpg"
-      }
-    ],
-    "runtime": 95,
-    "plot": "Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui. Poi esci dall'uscita 8. Ma anche una sola svista lo riporterà al punto di partenza. Riuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito?",
-    "poster": "/7IkfaPA5v3PmACvfebQkpubHOy1.jpg",
-    "backdrop": "/3cVrg7tzSf5AgEecYWDOSAzXAeX.jpg",
-    "trailer": "https://www.youtube.com/watch?v=Jy1HIBaKivc"
-  },
-  {
     "tmdbId": 1003494,
     "title": "Il caso Marie-Claire",
     "originalTitle": "L’Affaire Marie-Claire",
@@ -1991,7 +1550,7 @@
       {
         "name": "Robert Pattinson",
         "character": "Scytale",
-        "profile": "/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
+        "profile": "/cyzRERgdQO1qXDRN8vWnaDXdIi4.jpg"
       },
       {
         "name": "Dave Whitehead",
@@ -2009,83 +1568,6 @@
     "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
     "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
     "trailer": "https://www.youtube.com/watch?v=hqO8w77vMpE"
-  },
-  {
-    "tmdbId": 947520,
-    "title": "Mary Anning - Cacciatrice di fossili",
-    "originalTitle": "Mary Anning, chasseuse de fossiles",
-    "release": "2026-12-17",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Switzerland",
-      "Belgium"
-    ],
-    "fonteIt": "https://www.mymovies.it/film/2025/mary-anning-cacciatrice-di-fossili/",
-    "saga": null,
-    "director": "Marcel Barelli",
-    "genres": [
-      "Animazione",
-      "Famiglia",
-      "Avventura"
-    ],
-    "cast": [
-      "Camille D'Hainaut",
-      "Jason Vansilliette",
-      "Alexia Depicker",
-      "Bastien Van Dyck",
-      "Johanne Pastore",
-      "Laurent Bonnet",
-      "Jean-Pierre Baudson",
-      "Claude Musungayi"
-    ],
-    "castDetail": [
-      {
-        "name": "Camille D'Hainaut",
-        "character": "Mary Anning (voice)",
-        "profile": null
-      },
-      {
-        "name": "Jason Vansilliette",
-        "character": "Joseph Anning (voice)",
-        "profile": null
-      },
-      {
-        "name": "Alexia Depicker",
-        "character": "Molly Anning (voice)",
-        "profile": "/z6lI7WH7tMvZDFIcqcnSSRts78f.jpg"
-      },
-      {
-        "name": "Bastien Van Dyck",
-        "character": "Henry (voice)",
-        "profile": null
-      },
-      {
-        "name": "Johanne Pastore",
-        "character": "Elisabeth Philpot (voice)",
-        "profile": null
-      },
-      {
-        "name": "Laurent Bonnet",
-        "character": "Richard Anning (voice)",
-        "profile": "/oO8rwBepVRgWMA8WslfSogjtrVt.jpg"
-      },
-      {
-        "name": "Jean-Pierre Baudson",
-        "character": "Reverend (voice)",
-        "profile": null
-      },
-      {
-        "name": "Claude Musungayi",
-        "character": "Capitain Curios (voice)",
-        "profile": "/aUTANcalm8S2r3cB27dw5UsZBHA.jpg"
-      }
-    ],
-    "runtime": 70,
-    "plot": "A 12 anni, Mary è un’adolescente determinata e curiosa, trascorre le sue giornate intenta a esplorare la costa alla ricerca di fossili, quelle strane pietre provenienti da un’altra epoca. È convinta che se riuscirà a svelare il segreto di un misterioso schizzo lasciatole in eredità dal padre, potrà salvare la sua famiglia dalla povertà. Quello che scoprirà renderà Mary la prima paleontologa dell’era moderna.",
-    "poster": "/9WR9LP4EH4AS5HidnnVdeP6SAal.jpg",
-    "backdrop": "/yY5BIZH3sK1h65KDd525c85gLXP.jpg",
-    "trailer": "https://www.youtube.com/watch?v=YlUSxdg8pq0"
   },
   {
     "tmdbId": 1632174,
@@ -2248,7 +1730,7 @@
     "originalTitle": "Bentornati al Sud",
     "release": "2026-12-25",
     "releaseFonte": "IT",
-    "suggeribile": true,
+    "suggeribile": false,
     "countries": [
       "Italia"
     ],
@@ -2322,7 +1804,7 @@
     "originalTitle": "Jumanji: Open World",
     "release": "2026-12-25",
     "releaseFonte": "IT",
-    "suggeribile": true,
+    "suggeribile": false,
     "countries": [
       "USA"
     ],
@@ -2392,80 +1874,6 @@
     "poster": "/bYf5PYiiN9qjuhHpj9aCU6YAv9F.jpg",
     "backdrop": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
     "trailer": "https://www.youtube.com/watch?v=j1q8fiYrJ9c"
-  },
-  {
-    "tmdbId": 1698043,
-    "title": "Salute!",
-    "originalTitle": "Salute!",
-    "release": "2026-12-25",
-    "releaseFonte": "IT",
-    "suggeribile": true,
-    "countries": [
-      "Italia"
-    ],
-    "fonteIt": "https://www.mymovies.it/film/2026/salute/",
-    "saga": null,
-    "director": "Riccardo Milani",
-    "genres": [
-      "Commedia"
-    ],
-    "cast": [
-      "Antonio Albanese",
-      "Virginia Raffaele",
-      "Francesco Paolantoni",
-      "Biagio Izzo",
-      "Emilio Solfrizzi",
-      "Leo Gullotta",
-      "Marina Confalone",
-      "Nunzio Petti"
-    ],
-    "castDetail": [
-      {
-        "name": "Antonio Albanese",
-        "character": "prof. Renzo Capovilla",
-        "profile": "/mPBvCc0sR4OKEtq1KHzOLeuL6Tw.jpg"
-      },
-      {
-        "name": "Virginia Raffaele",
-        "character": "dott.ssa Gelsomina",
-        "profile": "/fOWj56WnC2e6Hm55l1l2jGWiONK.jpg"
-      },
-      {
-        "name": "Francesco Paolantoni",
-        "character": "caposala Donato",
-        "profile": "/iXspSbOFe7HIDOHGi68hoj4kCsX.jpg"
-      },
-      {
-        "name": "Biagio Izzo",
-        "character": "caposala Salvatore",
-        "profile": "/tWdLTzbn895Yq8yiTNyW6FKVYYx.jpg"
-      },
-      {
-        "name": "Emilio Solfrizzi",
-        "character": "Fred D'Argenzo",
-        "profile": "/mKyx4eDgePON3NbdVvxC5S0Zygz.jpg"
-      },
-      {
-        "name": "Leo Gullotta",
-        "character": "Carmelo",
-        "profile": "/wn9LQjKRZxrXm6a5zyfrLs71ChM.jpg"
-      },
-      {
-        "name": "Marina Confalone",
-        "character": "Vanessa Di Sangro",
-        "profile": "/zfT4a39HmaeN3rEVetEFFRxBXzI.jpg"
-      },
-      {
-        "name": "Nunzio Petti",
-        "character": "Elia",
-        "profile": null
-      }
-    ],
-    "runtime": 97,
-    "plot": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
-    "poster": "/8pyA3EYw0peYDI64l53SvRkUb4G.jpg",
-    "backdrop": "/e8zBekBxOyhAbbQBwHAJhlwO2Z5.jpg",
-    "trailer": "https://www.youtube.com/watch?v=bRp3Zu8dhA4"
   },
   {
     "tmdbId": 1442669,
@@ -2897,39 +2305,29 @@
     ],
     "cast": [
       "Aaron Taylor-Johnson",
-      "Lily-Rose Depp",
       "Willem Dafoe",
-      "Vidal Arzoni",
-      "Bodhi Rae Breathnach",
+      "Lily-Rose Depp",
       "Ralph Ineson",
       "Ned Dennehy",
-      "Jack Morris"
+      "Jack Morris",
+      "Bodhi Rae Breathnach",
+      "Hector Byker"
     ],
     "castDetail": [
       {
         "name": "Aaron Taylor-Johnson",
-        "character": "The Man",
+        "character": "Man",
         "profile": "/pFtHhih2XEaFaD3qOFyQW6q83br.jpg"
       },
       {
-        "name": "Lily-Rose Depp",
-        "character": "The Woman",
-        "profile": "/fulxfCO2UjDTVX3lhy4mup4wXqM.jpg"
-      },
-      {
         "name": "Willem Dafoe",
-        "character": "The Old Hunter",
+        "character": "Old Hunter",
         "profile": "/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
       },
       {
-        "name": "Vidal Arzoni",
-        "character": "Young Man",
-        "profile": "/dKyVt8FvccmqrMcP19aKGlnZykI.jpg"
-      },
-      {
-        "name": "Bodhi Rae Breathnach",
-        "character": "Girl",
-        "profile": "/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg"
+        "name": "Lily-Rose Depp",
+        "character": "Woman",
+        "profile": "/9aMdogNDAHEbbB8suqRTdTN5loF.jpg"
       },
       {
         "name": "Ralph Ineson",
@@ -2945,6 +2343,16 @@
         "name": "Jack Morris",
         "character": "Young Hunter",
         "profile": "/dQbK7ZBX1ERN2zxMnyWAkBmYAfX.jpg"
+      },
+      {
+        "name": "Bodhi Rae Breathnach",
+        "character": "Girl",
+        "profile": "/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg"
+      },
+      {
+        "name": "Hector Byker",
+        "character": "Boy",
+        "profile": null
       }
     ],
     "runtime": 120,
@@ -5494,82 +4902,8 @@
     "runtime": 0,
     "plot": "",
     "poster": "/w069iIxjzkjfgGuYmzL25EFooFU.jpg",
-    "backdrop": "/zaW5nQLEloW4SHlaOjvZsxaJRzD.jpg",
+    "backdrop": "/rQZ8OYKeZFFMktP2t1vhfPd89cr.jpg",
     "trailer": "https://www.youtube.com/watch?v=yW3DHx51x-o"
-  },
-  {
-    "tmdbId": 1372443,
-    "title": "Cuore di un campione",
-    "originalTitle": "Mr. Irrelevant",
-    "release": null,
-    "releaseFonte": null,
-    "suggeribile": false,
-    "countries": [
-      "USA"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Jonathan Levine",
-    "genres": [
-      "Dramma"
-    ],
-    "cast": [
-      "David Corenswet",
-      "Isabel May",
-      "Michael Shannon",
-      "David Krumholtz",
-      "Greg Hatton",
-      "Tandi Wright",
-      "Ella Newton",
-      "Thaddeus LaGrone"
-    ],
-    "castDetail": [
-      {
-        "name": "David Corenswet",
-        "character": "John Tuggle",
-        "profile": "/yoQxpUPt3le9zY4Sab3g2ANy4CE.jpg"
-      },
-      {
-        "name": "Isabel May",
-        "character": "Katie",
-        "profile": "/RJ4djIbfvUHXCCgniiAi0ebhED.jpg"
-      },
-      {
-        "name": "Michael Shannon",
-        "character": "Bill Parcells",
-        "profile": "/6mMczfjM8CiS1WuBOgo5Xom1TcR.jpg"
-      },
-      {
-        "name": "David Krumholtz",
-        "character": "Whitey Horai",
-        "profile": "/2vaimzfyPQVxZGHbQS5M3z3tZw0.jpg"
-      },
-      {
-        "name": "Greg Hatton",
-        "character": "Ron Faye",
-        "profile": "/j0jioHCWjJJEr41Vr2vHgRRtEMx.jpg"
-      },
-      {
-        "name": "Tandi Wright",
-        "character": "Anita Faye",
-        "profile": "/xLQ9j4pJ46HZhs5jMJ87w9zjv82.jpg"
-      },
-      {
-        "name": "Ella Newton",
-        "character": "Stephanie Tuggle",
-        "profile": "/qu6BQ51nvSYW5gxY6QX1bdtQlzl.jpg"
-      },
-      {
-        "name": "Thaddeus LaGrone",
-        "character": "",
-        "profile": "/2TpH3tkWxUOMwYnbeuyayTqNYFz.jpg"
-      }
-    ],
-    "runtime": 125,
-    "plot": "Ultimo giocatore scelto dai New York Giants nel draft NFL del 1983, John Tuggle smentisce ogni pronostico dentro e fuori dal campo, lottando per l'allenatore Bill Parcells, per il suo nuovo amore e per la squadra, e dimostrando che una speranza straordinaria e la perseveranza possono superare anche le sfide più difficili.",
-    "poster": "/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
-    "backdrop": "/xhQsgJwT9vSLsqNWQCqKEgx6A1G.jpg",
-    "trailer": "https://www.youtube.com/watch?v=_pd1la0Ubm0"
   },
   {
     "tmdbId": 892527,
