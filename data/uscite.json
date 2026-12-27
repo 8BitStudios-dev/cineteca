@@ -476,8 +476,8 @@
       "Thriller"
     ],
     "cast": [
-      "Sam Rockwell",
       "John Malkovich",
+      "Sam Rockwell",
       "Steve Buscemi",
       "Mariana di Girolamo",
       "Ailín Salas",
@@ -487,14 +487,14 @@
     ],
     "castDetail": [
       {
-        "name": "Sam Rockwell",
-        "character": "Lee",
-        "profile": "/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg"
-      },
-      {
         "name": "John Malkovich",
         "character": "Chris",
         "profile": "/7GoOdGNc4ra1L0F5nJTkmIB37iu.jpg"
+      },
+      {
+        "name": "Sam Rockwell",
+        "character": "Lee",
+        "profile": "/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg"
       },
       {
         "name": "Steve Buscemi",
@@ -513,7 +513,7 @@
       },
       {
         "name": "Parker Posey",
-        "character": "Marge",
+        "character": "Margie",
         "profile": "/eWZbjpBmdW4nb2Fo3ekqABGqpzm.jpg"
       },
       {
@@ -870,7 +870,7 @@
       {
         "name": "Toni Laudadio",
         "character": "Edoardo",
-        "profile": "/jVsZVFrYx1sNvYBFWOUpL8a2MYi.jpg"
+        "profile": "/9Qf8GHVa7Cdn5ZKOkApowifCnOq.jpg"
       }
     ],
     "runtime": 93,
@@ -1030,7 +1030,7 @@
     "runtime": 122,
     "plot": "Festaiolo così incallito da trasformare la sua passione in un lavoro come organizzatore di party esclusivi, Peter passa la sua vita muovendosi tra gli angoli più cool della scena gay di New York, in una serata dopo l'altra sempre attraversate da copiose dosi di musica, sesso e stupefacenti. Un giorno però riceve la visita di una donna che vuole affidargli un bambino sui dieci anni, Arlo, a suo dire figlio di Peter. L'uomo è doppiamente incredulo, non solo per la notizia improvvisa ma perché convinto di non essere mai stato con una donna. Per non abbandonare il piccolo Arlo, Peter si mette però di impegno in questa nuova veste genitoriale, cercando di conciliare uno stile di vita edonistico e dissoluto con una responsabilità che non aveva mai avuto.",
     "poster": "/vsO8WCvIbuurrhGJyNQ7VApArOz.jpg",
-    "backdrop": "/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
+    "backdrop": "/4qs6r9Qg1OuwUcoapD1hsEx7MPz.jpg",
     "trailer": "https://www.youtube.com/watch?v=51EPh6iX0E0"
   },
   {
@@ -1112,6 +1112,84 @@
     "trailer": "https://www.youtube.com/watch?v=XevRk94SJss"
   },
   {
+    "tmdbId": 808,
+    "title": "Shrek",
+    "originalTitle": "Shrek",
+    "release": "2026-12-03",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "USA"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2001/shrek/",
+    "saga": "Shrek - Collezione",
+    "director": "Andrew Adamson",
+    "genres": [
+      "Animazione",
+      "Commedia",
+      "Fantasy",
+      "Avventura",
+      "Famiglia"
+    ],
+    "cast": [
+      "Mike Myers",
+      "Eddie Murphy",
+      "Cameron Diaz",
+      "John Lithgow",
+      "Vincent Cassel",
+      "Peter Dennis",
+      "Clive Pearse",
+      "Jim Cummings"
+    ],
+    "castDetail": [
+      {
+        "name": "Mike Myers",
+        "character": "Shrek / Blind Mouse (voice)",
+        "profile": "/gjfDl52Kk02MPgUYFjs9bOy33OY.jpg"
+      },
+      {
+        "name": "Eddie Murphy",
+        "character": "Donkey (voice)",
+        "profile": "/qgjMfefsKwSYsyCaIX46uyOXIpy.jpg"
+      },
+      {
+        "name": "Cameron Diaz",
+        "character": "Princess Fiona (voice)",
+        "profile": "/tIWUyvmJayu8gtbrzCWC0L3H8kH.jpg"
+      },
+      {
+        "name": "John Lithgow",
+        "character": "Lord Farquaad (voice)",
+        "profile": "/ajfuBSm1HuVqFJlbTmAlza62Xxr.jpg"
+      },
+      {
+        "name": "Vincent Cassel",
+        "character": "Monsieur Hood (voice)",
+        "profile": "/mItyAI8nARbG9THVV9vnQgiQfEe.jpg"
+      },
+      {
+        "name": "Peter Dennis",
+        "character": "Ogre Hunter (voice)",
+        "profile": "/A2lPsbLYrhXcKL82byfU8FAfaMY.jpg"
+      },
+      {
+        "name": "Clive Pearse",
+        "character": "Ogre Hunter (voice)",
+        "profile": "/aRwEqA2YmmymjuJ0lheFKLE6gwU.jpg"
+      },
+      {
+        "name": "Jim Cummings",
+        "character": "Captain of the Guards (voice)",
+        "profile": "/c0sQPRCM5Ri3F4gVyxPr4AcPmIq.jpg"
+      }
+    ],
+    "runtime": 89,
+    "plot": "Shrek, un orco dal cuore d'oro, insieme al suo \"destriero\" Ciuchino cerca di tornare in possesso della sua palude, ora occupata dai personaggi delle fiabe, i quali sono stati imprigionati dal perfido Lord Farquaad, tiranno della terra di Duloc. L'orco e l'inseparabile asinello devono inoltre darsi da fare per liberare una principessa sottoposta a un sortilegio e tenuta prigioniera in un castello sorvegliato da un drago.",
+    "poster": "/qqxK3j98UZ12mbRXgnAbVKAPwHu.jpg",
+    "backdrop": "/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
+    "trailer": "https://www.youtube.com/watch?v=m7kzgMeXBqM"
+  },
+  {
     "tmdbId": 1499546,
     "title": "Succederà questa notte",
     "originalTitle": "Succederà questa notte",
@@ -1170,7 +1248,7 @@
       {
         "name": "Andrea Lattanzi",
         "character": "Antonio",
-        "profile": "/ePZXTemSLsokmAI75JM87NhtYv0.jpg"
+        "profile": "/pYsXaeYgRWqeA3yJLvdiNYJfhDn.jpg"
       },
       {
         "name": "Hippolyte Girardot",
@@ -1276,7 +1354,7 @@
     ],
     "fonteIt": "https://www.mymovies.it/film/2026/il-caso-marieclaire/",
     "saga": null,
-    "director": "Lauriane Escaffre",
+    "director": "Yvo Muller",
     "genres": [
       "Storia",
       "Dramma"
@@ -1489,7 +1567,7 @@
     "runtime": 151,
     "plot": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
     "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-    "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+    "backdrop": "/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
     "trailer": "https://www.youtube.com/watch?v=tdhPMRtwRik"
   },
   {
@@ -1545,7 +1623,7 @@
       {
         "name": "Anya Taylor-Joy",
         "character": "Alia Atreides",
-        "profile": "/qYNofOjlRke2MlJVihmJmEdQI4v.jpg"
+        "profile": "/jxAbDJWvz4p1hoFpJYG5vY2dQmq.jpg"
       },
       {
         "name": "Robert Pattinson",
@@ -1568,6 +1646,83 @@
     "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
     "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
     "trailer": "https://www.youtube.com/watch?v=hqO8w77vMpE"
+  },
+  {
+    "tmdbId": 947520,
+    "title": "Mary Anning - Cacciatrice di fossili",
+    "originalTitle": "Mary Anning, chasseuse de fossiles",
+    "release": "2026-12-17",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "Switzerland",
+      "Belgium"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2025/mary-anning-cacciatrice-di-fossili/",
+    "saga": null,
+    "director": "Marcel Barelli",
+    "genres": [
+      "Animazione",
+      "Famiglia",
+      "Avventura"
+    ],
+    "cast": [
+      "Camille D'Hainaut",
+      "Jason Vansilliette",
+      "Alexia Depicker",
+      "Bastien Van Dyck",
+      "Johanne Pastore",
+      "Laurent Bonnet",
+      "Jean-Pierre Baudson",
+      "Claude Musungayi"
+    ],
+    "castDetail": [
+      {
+        "name": "Camille D'Hainaut",
+        "character": "Mary Anning (voice)",
+        "profile": null
+      },
+      {
+        "name": "Jason Vansilliette",
+        "character": "Joseph Anning (voice)",
+        "profile": null
+      },
+      {
+        "name": "Alexia Depicker",
+        "character": "Molly Anning (voice)",
+        "profile": "/z6lI7WH7tMvZDFIcqcnSSRts78f.jpg"
+      },
+      {
+        "name": "Bastien Van Dyck",
+        "character": "Henry (voice)",
+        "profile": null
+      },
+      {
+        "name": "Johanne Pastore",
+        "character": "Elisabeth Philpot (voice)",
+        "profile": null
+      },
+      {
+        "name": "Laurent Bonnet",
+        "character": "Richard Anning (voice)",
+        "profile": "/oO8rwBepVRgWMA8WslfSogjtrVt.jpg"
+      },
+      {
+        "name": "Jean-Pierre Baudson",
+        "character": "Reverend (voice)",
+        "profile": null
+      },
+      {
+        "name": "Claude Musungayi",
+        "character": "Capitain Curios (voice)",
+        "profile": "/aUTANcalm8S2r3cB27dw5UsZBHA.jpg"
+      }
+    ],
+    "runtime": 70,
+    "plot": "A 12 anni, Mary è un’adolescente determinata e curiosa, trascorre le sue giornate intenta a esplorare la costa alla ricerca di fossili, quelle strane pietre provenienti da un’altra epoca. È convinta che se riuscirà a svelare il segreto di un misterioso schizzo lasciatole in eredità dal padre, potrà salvare la sua famiglia dalla povertà. Quello che scoprirà renderà Mary la prima paleontologa dell’era moderna.",
+    "poster": "/9WR9LP4EH4AS5HidnnVdeP6SAal.jpg",
+    "backdrop": "/yY5BIZH3sK1h65KDd525c85gLXP.jpg",
+    "trailer": "https://www.youtube.com/watch?v=YlUSxdg8pq0"
   },
   {
     "tmdbId": 1632174,
@@ -1794,7 +1949,7 @@
     ],
     "runtime": 105,
     "plot": "Alberto Colombo (Claudio Bisio), ora in pensione, torna a Castellabate per aiutare l'amico Mattia Volpe (Alessandro Siani) ad aprire un B&B in un vecchio edificio storico, sfidando un gruppo di agguerriti investitori svedesi.",
-    "poster": "/9SLszcveyXSQZoaoX0XLhd0306R.jpg",
+    "poster": "/ke6Hc1yMzZ45P8mZ73DmatJGJpY.jpg",
     "backdrop": "/t8A6jGZygpx09fh6w6LloRYPpBK.jpg",
     "trailer": "https://www.youtube.com/watch?v=1-Wb7cnJSN8"
   },
@@ -2307,11 +2462,11 @@
       "Aaron Taylor-Johnson",
       "Willem Dafoe",
       "Lily-Rose Depp",
+      "Vidal Arzoni",
       "Ralph Ineson",
       "Ned Dennehy",
       "Jack Morris",
-      "Bodhi Rae Breathnach",
-      "Hector Byker"
+      "Bodhi Rae Breathnach"
     ],
     "castDetail": [
       {
@@ -2328,6 +2483,11 @@
         "name": "Lily-Rose Depp",
         "character": "Woman",
         "profile": "/9aMdogNDAHEbbB8suqRTdTN5loF.jpg"
+      },
+      {
+        "name": "Vidal Arzoni",
+        "character": "Young Man",
+        "profile": "/dKyVt8FvccmqrMcP19aKGlnZykI.jpg"
       },
       {
         "name": "Ralph Ineson",
@@ -2348,11 +2508,6 @@
         "name": "Bodhi Rae Breathnach",
         "character": "Girl",
         "profile": "/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg"
-      },
-      {
-        "name": "Hector Byker",
-        "character": "Boy",
-        "profile": null
       }
     ],
     "runtime": 120,
@@ -3279,7 +3434,7 @@
       {
         "name": "Alessandro Borghi",
         "character": "Walter Bonatti",
-        "profile": "/2rFLwvGWDJTMJDdYXfeRbml7h20.jpg"
+        "profile": "/cRnm7HQ84Ls6b91BONx0BrTUQXy.jpg"
       },
       {
         "name": "Pierre Deladonchamps",
@@ -4754,6 +4909,377 @@
     "trailer": "https://www.youtube.com/watch?v=5qdxfybLFBI"
   },
   {
+    "tmdbId": 1718823,
+    "title": "FolleMente: Capitolo II",
+    "originalTitle": "FolleMente: Capitolo II",
+    "release": "2027-02-25",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Italia"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2027/follemente-2/",
+    "saga": "FolleMente - Collezione",
+    "director": "Paolo Genovese",
+    "genres": [
+      "Commedia",
+      "Romance"
+    ],
+    "cast": [
+      "Edoardo Leo",
+      "Pilar Fogliati",
+      "Emanuela Fanelli",
+      "Maria Chiara Giannetta",
+      "Claudia Pandolfi",
+      "Vittoria Puccini",
+      "Marco Giallini",
+      "Maurizio Lastrico"
+    ],
+    "castDetail": [
+      {
+        "name": "Edoardo Leo",
+        "character": "Piero",
+        "profile": "/coKBvQI0zhAHz0DwiLEmgpaCvn4.jpg"
+      },
+      {
+        "name": "Pilar Fogliati",
+        "character": "Lara",
+        "profile": "/yO3HJiRbySpZxOIbnzhHEHNvw6K.jpg"
+      },
+      {
+        "name": "Emanuela Fanelli",
+        "character": "Trilli",
+        "profile": "/iBnInh4sJq0VQKITiHPp4R5gJWc.jpg"
+      },
+      {
+        "name": "Maria Chiara Giannetta",
+        "character": "Scheggia",
+        "profile": "/hej1rYJi1qZ5LuIylFh0gMZqOHF.jpg"
+      },
+      {
+        "name": "Claudia Pandolfi",
+        "character": "Alfa",
+        "profile": "/lAxrx6HhqEZQcJwHvP4f9iRZaxs.jpg"
+      },
+      {
+        "name": "Vittoria Puccini",
+        "character": "Giulietta",
+        "profile": "/hLqob2uBRLwA615Jx3QStD1dqzz.jpg"
+      },
+      {
+        "name": "Marco Giallini",
+        "character": "Il Professore",
+        "profile": "/pa8134Q5oVRuC1xBMsQ73mpXN1v.jpg"
+      },
+      {
+        "name": "Maurizio Lastrico",
+        "character": "Romeo",
+        "profile": "/6aulhCiLAo440asTSWQm7oHsc40.jpg"
+      }
+    ],
+    "runtime": 0,
+    "plot": "Sequel di FolleMente",
+    "poster": null,
+    "backdrop": "/vE1vwuXbaL4JFd3m6zWoaxsGFQh.jpg",
+    "trailer": null
+  },
+  {
+    "tmdbId": 1517333,
+    "title": "K-Pop - Vivi il tuo sogno",
+    "originalTitle": "K-POP: The Debut",
+    "release": "2027-02-25",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "USA"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2027/kpop-vivi-il-tuo-sogno/",
+    "saga": null,
+    "director": "Benson Lee",
+    "genres": [
+      "Musica",
+      "Commedia",
+      "Dramma"
+    ],
+    "cast": [
+      "Ji-young Yoo",
+      "성준",
+      "Silia Kapsis",
+      "Eric Nam",
+      "Renata Vaca",
+      "Tony Revolori",
+      "유지태",
+      "강소라"
+    ],
+    "castDetail": [
+      {
+        "name": "Ji-young Yoo",
+        "character": "Lizzy Lee",
+        "profile": "/hXBs0hDCHYYsYnW97FHtMRS7UEV.jpg"
+      },
+      {
+        "name": "성준",
+        "character": "Tony",
+        "profile": "/375rx6041ov9kLc6G36CGf4kwx4.jpg"
+      },
+      {
+        "name": "Silia Kapsis",
+        "character": "",
+        "profile": "/rmk5SMVcA8t9sJlwdzeHKqe43gg.jpg"
+      },
+      {
+        "name": "Eric Nam",
+        "character": "Kevin",
+        "profile": "/gEH0b5q9tupL49dmUFkjm9dnxP2.jpg"
+      },
+      {
+        "name": "Renata Vaca",
+        "character": "",
+        "profile": "/f7EYerzrIPixpjuIZz7rv6Nz5YS.jpg"
+      },
+      {
+        "name": "Tony Revolori",
+        "character": "",
+        "profile": "/tSF6XmXDikrKZbFUeoDnafXxKjT.jpg"
+      },
+      {
+        "name": "유지태",
+        "character": "",
+        "profile": "/gGGV2gc0orgssYJ0Q9MSomdYo2I.jpg"
+      },
+      {
+        "name": "강소라",
+        "character": "",
+        "profile": "/hGIvcS0fqrmXwTXhU9yIi9WdfhS.jpg"
+      }
+    ],
+    "runtime": 0,
+    "plot": "Lizzy Lee (Ji-young Yoo) è una giovane ragazza coreano-americana che ha sempre seguito la strada tracciata per lei dalla sua famiglia. Ma dietro una vita fatta di aspettative e regole si nasconde un sogno irresistibile: diventare una star del K-pop! Quando viene selezionata per partecipare a una spettacolare competizione televisiva internazionale che darà vita alla prossima girl band K-pop, Lizzy vola a Seul, pronta a inseguire la sua grande occasione. Ad attenderla ci sono ragazze di straordinario talento provenienti da tutto il mondo, sfide mozzafiato, coreografie travolgenti e una competizione agguerritissima: solo quattro di loro riusciranno a conquistare un posto nel gruppo!",
+    "poster": "/mNrV8njMKjhcfGsFNy6ahgoIJ2J.jpg",
+    "backdrop": "/iQPUeSjD4BiZH7kVxuOApfDrUDM.jpg",
+    "trailer": "https://www.youtube.com/watch?v=KmEp2ZWBFDI"
+  },
+  {
+    "tmdbId": 1000834,
+    "title": "L'uomo che poteva cambiare il mondo",
+    "originalTitle": "The Man Who Could Have Changed the World",
+    "release": "2027-02-25",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Germania",
+      "Belgium",
+      "Italia"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2026/luomo-che-poteva-cambiare-il-mondo/",
+    "saga": null,
+    "director": "Anne Paulicevich",
+    "genres": [
+      "Commedia",
+      "Storia"
+    ],
+    "cast": [
+      "Elio Germano",
+      "Linda Caridi",
+      "Edoardo Pesce",
+      "Fausto Russo Alesi",
+      "Albrecht Schuch",
+      "Maximilian Brauer",
+      "Florian Appelius",
+      "Johannes Hegemann"
+    ],
+    "castDetail": [
+      {
+        "name": "Elio Germano",
+        "character": "Ranuccio",
+        "profile": "/2Z6SHTOQ9XuKdFlFpKZ2yPCpald.jpg"
+      },
+      {
+        "name": "Linda Caridi",
+        "character": "",
+        "profile": "/4mASFO8tFr1c7fmf4ofhhKEX2s5.jpg"
+      },
+      {
+        "name": "Edoardo Pesce",
+        "character": "",
+        "profile": "/l4sfiRcFmyloNHBGyu0vWdJGdiH.jpg"
+      },
+      {
+        "name": "Fausto Russo Alesi",
+        "character": "Mussolini",
+        "profile": "/3ur2kwquax7vJujGXpWIzjHa4Ao.jpg"
+      },
+      {
+        "name": "Albrecht Schuch",
+        "character": "Hitler",
+        "profile": "/3o5h3bDVk26ZM3KyWGyRxiHBErL.jpg"
+      },
+      {
+        "name": "Maximilian Brauer",
+        "character": "",
+        "profile": "/eQzQ1GrfBDZzUXnFdJesTNUI1qN.jpg"
+      },
+      {
+        "name": "Florian Appelius",
+        "character": "",
+        "profile": "/l9sSwk8fkRYNREV3se5v5kJ0q7e.jpg"
+      },
+      {
+        "name": "Johannes Hegemann",
+        "character": "",
+        "profile": "/qPrRQrRyQvlnvGpB6n08QOQ5xfv.jpg"
+      }
+    ],
+    "runtime": 110,
+    "plot": "1938. Hitler è in visita ufficiale in Italia. Per impressionare il suo ospite, Mussolini chiama il più autorevole archeologo italiano a fare da guida tra i tesori del Bel Paese. L'uomo, distante dalle posizioni del regime, si ritrova costretto ad accompagnare i due dittatori: quattro giorni in cui la bellezza e la potenza dell’arte diventano terreno di tensioni, ambiguità e scelte che continuano a risuonare nel presente.",
+    "poster": "/fTjlTm2opY5TGRVCEBivlehUyXv.jpg",
+    "backdrop": "/nvkjh7GbQAs9JvynRdJPfd1MsFy.jpg",
+    "trailer": "https://www.youtube.com/watch?v=6o5WO-7TJyg"
+  },
+  {
+    "tmdbId": 1316999,
+    "title": "Tangles - Il filo che ci unisce",
+    "originalTitle": "Tangles",
+    "release": "2027-02-25",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "USA",
+      "Canada"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2026/tangles/",
+    "saga": null,
+    "director": "Leah Nelson",
+    "genres": [
+      "Animazione",
+      "Dramma",
+      "Commedia",
+      "Storia"
+    ],
+    "cast": [
+      "Julia Louis-Dreyfus",
+      "Abbi Jacobson",
+      "Bryan Cranston",
+      "Samira Wiley",
+      "Beanie Feldstein",
+      "Seth Rogen",
+      "Wanda Sykes",
+      "Bowen Yang"
+    ],
+    "castDetail": [
+      {
+        "name": "Julia Louis-Dreyfus",
+        "character": "Midge Leavitt (voice)",
+        "profile": "/iEfHQNrVbVFesDPjdySom9nqsFg.jpg"
+      },
+      {
+        "name": "Abbi Jacobson",
+        "character": "Sarah Leavitt (voice)",
+        "profile": "/tYTlv2MmiOjPfkOE9ywGAaqllbv.jpg"
+      },
+      {
+        "name": "Bryan Cranston",
+        "character": "Rob Leavitt (voice)",
+        "profile": "/kNyTXGkiSP8W4Gs60hF7UoxZnWN.jpg"
+      },
+      {
+        "name": "Samira Wiley",
+        "character": "Donimo (voice)",
+        "profile": "/m45A0hYcpnGckwxqs7j0I6Sp2Dj.jpg"
+      },
+      {
+        "name": "Beanie Feldstein",
+        "character": "Hannah Leavitt (voice)",
+        "profile": "/lyK1s3TcUKQidfVDnNPt3TAc6mI.jpg"
+      },
+      {
+        "name": "Seth Rogen",
+        "character": "Zach (voice)",
+        "profile": "/nYl9bvQzaPQLzlf0wf75clLN6Hi.jpg"
+      },
+      {
+        "name": "Wanda Sykes",
+        "character": "Paula (voice)",
+        "profile": "/toPTeiRGN1Ha0DaXl8587i9aHUi.jpg"
+      },
+      {
+        "name": "Bowen Yang",
+        "character": "Dale (voice)",
+        "profile": "/qzjyaEe7jjLaKSmzQ2dmtcjyCpe.jpg"
+      }
+    ],
+    "runtime": 102,
+    "plot": "Sarah vive una frenetica vita da illustratrice e attivista nella San Francisco degli anni Novanta, ma quando sua madre inizia a comportarsi in modo inconsueto si trova costretta a fare ritorno nella piccola città natale da cui era fuggita anni prima. La diagnosi non tarda ad arrivare: la memoria della madre sta svanendo. Tra continui viaggi in aereo, sorelle reticenti, litigi, una promettente nuova storia d’amore, tenerezze ritrovate e fili dei ricordi da tirare, Sarah è convinta di essere l’unica persona che sta prendendo sul serio la situazione. Di fronte a una realtà disorientante, dovrà ritrovare l’equilibrio, imparando ad accettare la bellezza imperfetta della propria famiglia, per diventare la figlia di cui hanno bisogno e la persona che merita di essere.",
+    "poster": "/xHKVQ21ZHUJAkgv3GcXcAFVic6X.jpg",
+    "backdrop": "/aPhUs8mUaqyVwgYUI5Pk4kLch9k.jpg",
+    "trailer": "https://www.youtube.com/watch?v=KLItYz5dCX8"
+  },
+  {
+    "tmdbId": 1511780,
+    "title": "Woman Unknown",
+    "originalTitle": "Kvinde ukendt",
+    "release": "2027-02-25",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Denmark",
+      "Sweden",
+      "Latvia"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2026/woman-unknown/",
+    "saga": null,
+    "director": "May el-Toukhy",
+    "genres": [
+      "Dramma",
+      "Thriller"
+    ],
+    "cast": [
+      "Mathilde Arcel",
+      "Carsten Bjørnlund",
+      "Thorbjørn Hedegaard",
+      "Marina Bouras",
+      "Mia Plantin",
+      "Sofia Nolsøe Mikkelsen"
+    ],
+    "castDetail": [
+      {
+        "name": "Mathilde Arcel",
+        "character": "Marie",
+        "profile": "/ev7ShFvkPttMVlCfQU6dvNEEzmk.jpg"
+      },
+      {
+        "name": "Carsten Bjørnlund",
+        "character": "Christian",
+        "profile": "/bzTI0oG22MtSdDFVmIZc9zQsREx.jpg"
+      },
+      {
+        "name": "Thorbjørn Hedegaard",
+        "character": "Karl",
+        "profile": null
+      },
+      {
+        "name": "Marina Bouras",
+        "character": "Esther",
+        "profile": "/rt1AiHFalbqdzJl5AmawndZYzn3.jpg"
+      },
+      {
+        "name": "Mia Plantin",
+        "character": "Johanne",
+        "profile": null
+      },
+      {
+        "name": "Sofia Nolsøe Mikkelsen",
+        "character": "Mrs. Berg",
+        "profile": "/IMldTVq89JOUO0J0vNPmnBUjUK.jpg"
+      }
+    ],
+    "runtime": 124,
+    "plot": "Marie, un'ex governante, organizza una cena sfarzosa per il suo fidanzamento con il patriarca della famiglia. Mentre i preparativi procedono, aspetti nascosti del suo passato iniziano a emergere, minacciando di compromettere i festeggiamenti.",
+    "poster": "/moWsebxgJjFB19CcZMvDjHEEbGp.jpg",
+    "backdrop": "/y0L94MzegJjIFCSEMThxZMfRHJg.jpg",
+    "trailer": null
+  },
+  {
     "tmdbId": 1297467,
     "title": "The Exorcist - I martiri",
     "originalTitle": "The Exorcist: Martyrs",
@@ -4902,85 +5428,8 @@
     "runtime": 0,
     "plot": "",
     "poster": "/w069iIxjzkjfgGuYmzL25EFooFU.jpg",
-    "backdrop": "/rQZ8OYKeZFFMktP2t1vhfPd89cr.jpg",
+    "backdrop": "/aquTdNuaS2wHOl7FPLMIRTOpIGg.jpg",
     "trailer": "https://www.youtube.com/watch?v=yW3DHx51x-o"
-  },
-  {
-    "tmdbId": 892527,
-    "title": "King - Un cucciolo da salvare",
-    "originalTitle": "King",
-    "release": null,
-    "releaseFonte": null,
-    "suggeribile": false,
-    "countries": [
-      "Belgium",
-      "Francia"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "David Moreau",
-    "genres": [
-      "Avventura",
-      "Commedia",
-      "Famiglia"
-    ],
-    "cast": [
-      "Lou Lambrecht",
-      "Léo Lorléac'h",
-      "Gérard Darmon",
-      "Thibault de Montalembert",
-      "Clémentine Baert",
-      "Daniel Semporé",
-      "Alain Blazquez",
-      "Laurence Facelina"
-    ],
-    "castDetail": [
-      {
-        "name": "Lou Lambrecht",
-        "character": "Inès",
-        "profile": null
-      },
-      {
-        "name": "Léo Lorléac'h",
-        "character": "Alex",
-        "profile": null
-      },
-      {
-        "name": "Gérard Darmon",
-        "character": "Grand-père Inès",
-        "profile": "/nYup2VXH5zZunl0WoQFy1dTlu1s.jpg"
-      },
-      {
-        "name": "Thibault de Montalembert",
-        "character": "Paul Sauvage",
-        "profile": "/wfPsfqRmuxXlVmZUTfsOXf9nwGA.jpg"
-      },
-      {
-        "name": "Clémentine Baert",
-        "character": "Louise",
-        "profile": "/8i3OIMM7fKJGByNeYzOKktzF7dp.jpg"
-      },
-      {
-        "name": "Daniel Semporé",
-        "character": "Vétérinaire douane",
-        "profile": "/g6wIKlIoyymERLTHP6DeYux0NHm.jpg"
-      },
-      {
-        "name": "Alain Blazquez",
-        "character": "Patient 1",
-        "profile": "/2M4dsfZ64GoVSPHKUAlV73spx8w.jpg"
-      },
-      {
-        "name": "Laurence Facelina",
-        "character": "Alice",
-        "profile": "/nO0Cxg1QgJXKQdNk2otmcA0IihZ.jpg"
-      }
-    ],
-    "runtime": 105,
-    "plot": "King, un cucciolo di leone destinato alla tratta, scappa dall'aeroporto e si rifugia in casa di Inès, 12 anni, e Alex, 15. Fratello e sorella, i due hanno la folle idea di volerlo riportare a casa, in Africa, ma superare i controlli della dogana non è cosa da poco. Quando però Max, il nonno che hanno visto solo due volte nella loro vita, si unisce alla loro avventura, tutto diventerà possibile...",
-    "poster": "/8AjEnLO384eHcBE7pBaKPa2ejJ3.jpg",
-    "backdrop": "/nzqOOjfRb71kOwtB1dt0XBMcbTm.jpg",
-    "trailer": "https://www.youtube.com/watch?v=m17YZ747Vq4"
   },
   {
     "tmdbId": 1457866,
@@ -4997,7 +5446,6 @@
     "director": "David Fincher",
     "genres": [
       "Commedia",
-      "Dramma",
       "Crime"
     ],
     "cast": [
@@ -5117,7 +5565,7 @@
       {
         "name": "Matt Berry",
         "character": "Francis Xavier (voice)",
-        "profile": "/1UCAuXgzQfeANlLnZFVSuq0OFhR.jpg"
+        "profile": "/pTe0ty9oATUfGm5etAPZbVrx4q6.jpg"
       },
       {
         "name": "Michelle Rodriguez",
@@ -5133,7 +5581,7 @@
     "runtime": 120,
     "plot": "Nella retrofuturistica città di Metropia, l'investigatore privato Raymond Gunn è trascinato in un caso che coinvolge alieni, omicidi e una star multimediale di nome Venus Nova.",
     "poster": "/ykRu6dOIVxJSfKqsHOG0ongVedI.jpg",
-    "backdrop": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+    "backdrop": "/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
     "trailer": "https://www.youtube.com/watch?v=JqMGVVAVYsk"
   }
 ]
