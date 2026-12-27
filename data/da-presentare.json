@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-27T01:00:26.095Z",
+  "preparato": "2026-12-27T11:34:13.556Z",
   "film": [
     {
       "id": "tmdb-621304",
@@ -98,39 +98,6 @@
       "tramaTmdb": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
       "motivi": [],
       "impronta": "Dune - Parte tre|419|Denis Villeneuve"
-    },
-    {
-      "id": "tmdb-1177369",
-      "tmdbId": 1177369,
-      "imdbId": "tt29873948",
-      "origine": "trailer",
-      "titolo": "The Legend of Zelda",
-      "titoloOriginale": "The Legend of Zelda",
-      "anno": "2027",
-      "uscitaItalia": "2027-04-29",
-      "regia": "Wes Ball",
-      "generi": [
-        "Azione",
-        "Avventura",
-        "Fantasy"
-      ],
-      "paesi": [
-        "Giappone",
-        "USA"
-      ],
-      "durata": null,
-      "tagline": "Saggezza. Forza. Coraggio.",
-      "cast": [
-        "Benjamin Evan Ainsworth (Link)",
-        "Bo Bragason (Princess Zelda)",
-        "Uli Latukefu (Ganondorf)",
-        "Dichen Lachman (Impa)",
-        "Simon Helberg (Beedle)",
-        "Sam Neill (King Rhoam)"
-      ],
-      "tramaTmdb": null,
-      "motivi": [],
-      "impronta": "The Legend of Zelda|0|Wes Ball"
     },
     {
       "id": "tmdb-522162",
