@@ -140,31 +140,11 @@
         "finoAl": "2026-12-27"
       },
       {
-        "titolo": "Il caso Marie-Claire",
-        "finoAl": "2026-12-27"
-      },
-      {
-        "titolo": "Il corsetto",
-        "finoAl": "2026-12-27"
-      },
-      {
         "titolo": "Il fuoco che ti porti dentro",
         "finoAl": "2026-12-27"
       },
       {
-        "titolo": "L'essere amato",
-        "finoAl": "2026-12-27"
-      },
-      {
-        "titolo": "La Gradiva",
-        "finoAl": "2026-12-27"
-      },
-      {
         "titolo": "La venere elettrica",
-        "finoAl": "2026-12-27"
-      },
-      {
-        "titolo": "Mustang",
         "finoAl": "2026-12-27"
       },
       {
@@ -223,14 +203,6 @@
       },
       {
         "titolo": "Scrooge e gli Spiriti del Natale",
-        "finoAl": "2026-12-27"
-      },
-      {
-        "titolo": "Succederà questa notte",
-        "finoAl": "2026-12-27"
-      },
-      {
-        "titolo": "Un Talento per il Crimine",
         "finoAl": "2026-12-27"
       }
     ],
@@ -294,10 +266,6 @@
         "finoAl": "2026-12-27"
       },
       {
-        "titolo": "Il Re dei Re - La più grande storia mai raccontata",
-        "finoAl": "2026-12-27"
-      },
-      {
         "titolo": "Jumanji - Open World",
         "finoAl": "2026-12-27"
       },
@@ -353,10 +321,6 @@
       },
       {
         "titolo": "Scrooge e gli Spiriti del Natale",
-        "finoAl": "2026-12-27"
-      },
-      {
-        "titolo": "Un Talento per il Crimine",
         "finoAl": "2026-12-27"
       }
     ]
@@ -1361,13 +1325,8 @@
         "Dune - Parte Tre",
         "Fjord",
         "I Swear - È più forte di me",
-        "Il caso Marie-Claire",
-        "Il corsetto",
         "Il fuoco che ti porti dentro",
-        "L'essere amato",
-        "La Gradiva",
         "La venere elettrica",
-        "Mustang",
         "Nella gioia e nel dolore",
         "Salute!",
         "Succederà questa notte",
@@ -1383,9 +1342,7 @@
         "Jumanji - Open World",
         "Nella gioia e nel dolore",
         "Salute!",
-        "Scrooge e gli Spiriti del Natale",
-        "Succederà questa notte",
-        "Un Talento per il Crimine"
+        "Scrooge e gli Spiriti del Natale"
       ],
       "the-space-rozzano": [
         "Avengers - Doomsday",
@@ -1404,7 +1361,6 @@
         "Dune - Parte Tre",
         "Hexe - Il regno delle streghe",
         "Hunger Games - L'alba sulla mietitura",
-        "Il Re dei Re - La più grande storia mai raccontata",
         "Jumanji - Open World",
         "King",
         "Nella gioia e nel dolore",
@@ -1420,8 +1376,7 @@
         "Jumanji - Open World",
         "Nella gioia e nel dolore",
         "Salute!",
-        "Scrooge e gli Spiriti del Natale",
-        "Un Talento per il Crimine"
+        "Scrooge e gli Spiriti del Natale"
       ]
     }
   },
@@ -1695,23 +1650,20 @@
       "Hexe - Il regno delle streghe": 5,
       "I Swear - È più forte di me": 3,
       "Il canto della foresta": 1,
-      "Il corsetto": 2,
+      "Il corsetto": 1,
       "Jumanji - Open World": 5,
       "Mary Anning - Cacciatrice di Fossili": 1,
       "Scrooge e gli Spiriti del Natale": 4,
-      "Succederà questa notte": 4,
-      "Il caso Marie-Claire": 2,
+      "Succederà questa notte": 3,
+      "Il caso Marie-Claire": 1,
       "La venere elettrica": 2,
-      "Un Talento per il Crimine": 4,
+      "Un Talento per il Crimine": 2,
       "Club Kid": 1,
       "Fjord": 1,
       "Il fuoco che ti porti dentro": 1,
-      "L'essere amato": 1,
-      "La Gradiva": 1,
-      "Mustang": 1,
       "Wild Horse Nine": 1,
       "Hunger Games - L'alba sulla mietitura": 3,
-      "Il Re dei Re - La più grande storia mai raccontata": 2,
+      "Il Re dei Re - La più grande storia mai raccontata": 1,
       "Oceania": 1,
       "King": 1
     }
