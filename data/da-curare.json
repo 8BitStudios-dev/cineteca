@@ -1,82 +1,106 @@
 {
-  "preparato": "2026-12-28T13:51:50.211Z",
+  "preparato": "2026-12-28T20:16:13.573Z",
   "articoli": [
     {
-      "link": "https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-dune-3-1236984891/",
-      "fonte": "Variety",
+      "link": "https://www.slashfilm.com/2357082/avengers-doomsday-directors-reject-robert-downey-jr-doctor-doom-stunt-casting/",
+      "fonte": "/Film",
       "lingua": "en",
-      "data": "2026-12-28T07:37:24.000Z",
-      "titolo": "Korea Box Office: ‘Avengers: Doomsday’ Retains Lead Over Christmas Weekend as ‘Dune: Part Three’ Rises",
-      "sommario": "Marvel Studios’ tentpole “Avengers: Doomsday” retained the top spot at the South Korean box office over the Christmas weekend of Dec. 25–27, commanding 58.47% of nationwide ticket revenue in its sophomore frame. According to data from KOBIS, the tracking service operated by the Korean Film Council, the superhero event ",
+      "data": "2026-12-28T17:00:00.000Z",
+      "titolo": "Avengers: Doomsday Directors Reject Claims That Robert Downey Jr. As Doctor Doom Is Stunt Casting",
+      "sommario": "Directors Anthony and Joe Russo have denied that Robert Downey Jr. being tapped to play Doctor Doom in Avengers: Doomsday was stunt casting.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Dune - Parte tre",
+        "Avengers: Doomsday",
+        "Robert Downey Jr."
+      ]
+    },
+    {
+      "link": "https://www.slashfilm.com/2357932/avengers-doomsday-box-office-marvel-secret-wars-meaning/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-28T18:19:51.000Z",
+      "titolo": "What Avengers: Doomsday's Box Office Means For Marvel's Secret Wars",
+      "sommario": "Doomsday kept raking in the dough in its second weekend at the box office, but that doesn't guarantee Avengers: Secret Wars will be a hit for Marvel.",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": [
         "Avengers: Doomsday"
       ]
     },
     {
-      "link": "https://deadline.com/2026/12/indie-film-box-office-strong-with-artificial-the-debut-1237258979/",
+      "link": "https://deadline.com/2026/12/dune-part-three-fastest-in-franchise-to-pass-imax-100-million-mark-1237259206/",
       "fonte": "Deadline",
       "lingua": "en",
-      "data": "2026-12-27T18:09:34.000Z",
-      "titolo": "‘Artificial’ Models A Top Limited Opening, Sold-Out Screenings; ‘The Debut’ Sings In Wide Release — Specialty Box Office",
-      "sommario": "It was a super indie weekend. On the second-biggest holiday box office frame on record, Neon’s Artificial by Luca Guadagnino delivered a terrific limited opening with an estimated three-day gross of $456K across five theaters for a per-screen average of $91k. The Debut had a superb holiday expansion, grossing $8 millio",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Artificial",
-        "The Debut - La grande occasione"
-      ]
-    },
-    {
-      "link": "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-150-million-1236984885/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-28T07:09:22.000Z",
-      "titolo": "China Box Office: ‘Avengers: Doomsday’ Nears $150 Million in Second Frame",
-      "sommario": "Disney’s Marvel tentpole “Avengers: Doomsday” retained the top spot at the mainland China box office during the Dec. 25–27 weekend, grossing RMB116.2 million ($17.3 million) over the three-day frame, according to data from Artisan Gateway. Following its Wednesday, Dec. 16 launch, the superhero crossover event has pushe",
+      "data": "2026-12-28T17:15:00.000Z",
+      "titolo": "‘Dune: Part Three’ Fastest In Franchise To Pass Imax $100 Million Mark",
+      "sommario": "Imax is at $116 million and counting with Denis Villeneuve’s sci-fi epic Dune: Part Three after ten days of release, making it the fastest installment of the blockbuster franchise to eclipse the $100 million mark on the giant screen. It hit the number after banking $30 million globally over the biggest Christmas weeken",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Dune - Parte tre",
-        "Avengers: Doomsday",
-        "Angry Birds 3 - Terremoto in famiglia"
+        "Dune"
       ]
     },
     {
-      "link": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/",
+      "link": "https://variety.com/2026/film/news/kit-harington-james-bond-search-white-robert-pattinson-1236985132/",
       "fonte": "Variety",
       "lingua": "en",
-      "data": "2026-12-27T16:26:13.000Z",
-      "titolo": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
-      "sommario": "Disney’s Marvel sequel “Avengers: Doomsday” dominated at the box office over the Christmas weekend with $118 million from 4,020 North American theaters. The comic book epic, along with a smattering of new releases — such as Sony’s action-comedy “Jumanji: Open World,” the Focus Features gothic thriller “Werwulf,” Paramo",
-      "sezioneProvvisoria": "notizia",
+      "data": "2026-12-28T15:32:42.000Z",
+      "titolo": "Kit Harington Calls Out James Bond Casting Search as ‘Shockingly White’ but Says Robert Pattinson Is the ‘Right Fit’: ‘There Were a Lot of White Actors on That List’",
+      "sommario": "Kit Harington was not in the running to become the next James Bond, the “Game of Thrones” actor confirmed in a new interview with The Independent, but he did find the whole search to be lacking in diversity. Robert Pattinson was ultimately selected to be 007 in the upcoming movie from director Denis Villeneuve and […]",
+      "sezioneProvvisoria": "approfondimento",
       "soggetti": [
-        "Avengers: Doomsday",
-        "Jumanji: Open World"
+        "Robert Pattinson"
       ]
     },
     {
-      "link": "https://variety.com/2026/film/news/jack-black-inde-navarrates-obsession-best-actress-oscar-1236984803/",
+      "link": "https://variety.com/2026/film/awards/aaron-taylor-johnson-werwulf-robert-pattinson-james-bond-1236984091/",
       "fonte": "Variety",
       "lingua": "en",
-      "data": "2026-12-27T20:53:30.000Z",
-      "titolo": "Jack Black Says Inde Navarrette Should Win the Best Actress Oscar for Her ‘Terrifying’ ‘Obsession’ Performance: ‘She Is the Engine of That Movie’",
-      "sommario": "Oscar nominations might not be announced for another month, but Jack Black is making his choice for best actress crystal clear. While guesting on Dana Carvey and David Spade’s “Fly on the Wall” podcast, the “School of Rock” actor named Inde Navarrette as his leading choice for best actress at the 2027 awards. “I’m gonn",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Obsession"
-      ]
-    },
-    {
-      "link": "https://deadline.com/2026/12/terrifier-david-howard-thornton-reacts-robert-eggers-criticism-1237258994/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-27T17:09:41.000Z",
-      "titolo": "‘Terrifier’s David Howard Thornton Reacts To Robert Eggers’ Criticism With Scathing ‘Werwulf’ Dig",
-      "sommario": "As Werwulf howled into theaters this weekend, Robert Eggers might have sparked a feud of modern horror icons. Following Eggers comments that “I hate a Terrifier movie,” Art the Clown himself has issued a scathing response about the subject matter of the writer/director’s latest film, which is now playing in theaters. “",
-      "sezioneProvvisoria": "notizia",
+      "data": "2026-12-28T15:00:00.000Z",
+      "titolo": "‘Werwulf’ Star Aaron Taylor-Johnson on Running Naked on All Fours, Why He’s ‘Super Excited’ for Robert Pattinson’s James Bond and Reuniting With Tom Ford for ‘Cry to Heaven’",
+      "sommario": "Merry Christmas from Aaron Taylor-Johnson! For years, the England-born actor’s name sat at or near the top of every James Bond list. Now that the tuxedo is going to his old pal Robert Pattinson, he’d like everyone to know there are no hard feelings. “I’m super excited for Rob and Denis. I think the pairing […]",
+      "sezioneProvvisoria": "approfondimento",
       "soggetti": [
         "Werwulf",
-        "Robert Eggers"
+        "Robert Pattinson"
+      ]
+    },
+    {
+      "link": "https://variety.com/2026/film/news/avengers-doomsday-dinosaurs-post-credits-scene-1236985128/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-28T16:34:33.000Z",
+      "titolo": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’",
+      "sommario": "SPOILER ALERT: This article contains spoilers for “Avengers: Doomsday,” now playing in theaters. “Avengers: Doomsday” co-director Joe Russo is explaining that shocking post-credits scene, in which dinosaurs unexpectedly show up in the MCU. The scene, in which a Red Hulk is mounted on a ferocious dinosaur with a group o",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://deadline.com/gallery/highest-grossing-movies-all-time/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-28T15:30:24.000Z",
+      "titolo": "The 66 Movies That Have Made More Than $1 Billion At The Global Box Office",
+      "sommario": "Marvel’s Avengers: Doomsday crossed the $1 billion mark at the global box office in just six days, tying with Sony/Marvel’s Spider-Man: Brand New Day as the second-fastest film in history to reach the milestone, behind 2019’s Avengers: Endgame. Christopher Nolan’s epic The Odyssey also sailed past the $1 billion mark w",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Inside Out 2",
+        "Spider-Man: Brand New Day",
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://deadline.com/lists/best-movies-2026-english-language/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-28T17:30:00.000Z",
+      "titolo": "Pete Hammond’s Top 10 English-Language Movies Of 2026",
+      "sommario": "The year-end ritual of making a Top 10 list for the entire movie year is generally a fool’s errand, at least in a year as rich as 2026 has been cinematically speaking. It is always hard to narrow it down and invent reasons as to why one movie makes your list, while another equally fine […]",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Rocky sono io",
+        "Look Back"
       ]
     },
     {
@@ -92,6 +116,30 @@
         "Avengers: Doomsday",
         "Jumanji: Open World",
         "Angry Birds 3 - Terremoto in famiglia"
+      ]
+    },
+    {
+      "link": "https://www.slashfilm.com/2358027/marvel-deadpool-wolverine-avengers-doomsday-official-look/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-28T19:13:45.000Z",
+      "titolo": "Marvel Reveals First Official Look At Deadpool And Wolverine In Avengers: Doomsday",
+      "sommario": "Now that Avengers: Doomsday has been out for two weekends, Marvel Studios is being more liberal with spoilery footage and revealed a pair of superhero cameos.",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://www.slashfilm.com/2357332/how-watch-the-hunger-games-sunrise-on-the-reaping-home/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-28T13:56:17.000Z",
+      "titolo": "How To Watch The Hunger Games: Sunrise On The Reaping At Home",
+      "sommario": "Thanks to Sunrise on the Reaping, the Hunger Games movies are going stronger than ever. Here's how to catch the smash-hit prequel at home.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Hunger Games - L'alba sulla mietitura"
       ]
     },
     {
@@ -121,6 +169,18 @@
       ]
     },
     {
+      "link": "https://deadline.com/2026/12/marlin-boots-southerland-dead-yellowstone-actor-1237259196/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-28T16:38:38.000Z",
+      "titolo": "Marlin “Boots” Southerland Dies: ‘Yellowstone’ Actor Was 80",
+      "sommario": "Marlin “Boots” Southerland, Yellowstone actor, stuntman, horseman and real-life cowboy, died on December 25, his daughter announced. “Today, Christmas Day of 2026, at 3:07 p.m., my father, the infamous cowboy, Marlin ‘Boots’ Southerland, passed away peacefully at the age of 80,” Tara Danielle wrote on Facebook. “He was",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Boots Southerland"
+      ]
+    },
+    {
       "link": "https://deadline.com/2026/12/avengers-doomsday-end-credits-scene-joe-russo-explanation-1237259109/",
       "fonte": "Deadline",
       "lingua": "en",
@@ -130,33 +190,6 @@
       "sezioneProvvisoria": "curiosita",
       "soggetti": [
         "Avengers: Doomsday"
-      ]
-    },
-    {
-      "link": "https://deadline.com/lists/clint-eastwood-javier-bardem-gemma-chan-interview/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-26T15:30:00.000Z",
-      "titolo": "The Weekend Read: Clint Eastwood Appreciation, Javier Bardem’s Bond Villain Idea, Gemma Chan On ‘Josephine’, Brad Bird Talks ‘Ray Gunn’ Utopia & ‘The Gilded Age’ Finale Breakdown",
-      "sommario": "Happy holidays and welcome to The Weekend Read, Deadline’s curated collection of the long-read stories you might have missed during the week. We lost a much-loved industry icon this week with the passing of Clint Eastwood on December 22nd. Please join us in our appreciation for his life and work, including Pete Hammond",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Dune - Parte tre",
-        "Dune",
-        "Ray Gunn",
-        "Clint Eastwood"
-      ]
-    },
-    {
-      "link": "https://deadline.com/2026/12/billie-lourd-remembers-carrie-fisher-10-years-after-death-1237259025/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-27T17:40:27.000Z",
-      "titolo": "Billie Lourd Remembers Mom Carrie Fisher 10 Years After Her Death: “My Momby’s Love Was Perfect”",
-      "sommario": "A decade after Carrie Fisher’s death, Billie Lourd paid tribute to her late mother with a heartfelt statement. On Sunday, the Artificial actress opened up about how 10 years later, her grief is “forever changing,” as she posted a Christmas tree ornament featuring a childhood photo of her and her mom. “It’s been 10 year",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Artificial"
       ]
     },
     {
@@ -170,6 +203,18 @@
       "soggetti": [
         "Toy Story 5",
         "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://variety.com/2026/tv/news/marlin-boots-southerland-dead-dies-yellowstone-1236985137/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-28T15:57:55.000Z",
+      "titolo": "Marlin ‘Boots’ Southerland, ‘Yellowstone’ and ‘No Country for Old Men’ Actor, Dies at 80",
+      "sommario": "Marlin “Boots” Southerland, an actor who starred in many Western tales like the series “Yellowstone” and films such as “Wyatt Earp” and “No Country for Old Men,” died on Christmas Day at 80 years old. His daughter Tara confirmed the news on his Facebook page. No cause of death or location was given. “Today, Christmas [",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Boots Southerland"
       ]
     },
     {
@@ -199,67 +244,15 @@
       ]
     },
     {
-      "link": "https://www.slashfilm.com/2356565/andrew-garfield-spider-man-avengers-doomsday-absence-explained/",
+      "link": "https://www.slashfilm.com/2357361/how-watch-johnny-depp-ebenezer-home/",
       "fonte": "/Film",
       "lingua": "en",
-      "data": "2026-12-26T22:45:00.000Z",
-      "titolo": "Why Andrew Garfield's Spider-Man Wasn't In Avengers: Doomsday",
-      "sommario": "Directors Anthony and Joe Russo have weighed in on Avengers: Doomsday's dramatic opening scene and why Andrew Garfield's Spider-Man isn't part of it.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Spider-Man: Brand New Day",
-        "Avengers: Doomsday"
-      ]
-    },
-    {
-      "link": "https://www.slashfilm.com/2353955/dune-part-three-godfather-homage-director-denis-villeneuve/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-26T22:00:00.000Z",
-      "titolo": "Dune: Part Three's Secret Godfather Homage Explained By Director Denis Villeneuve",
-      "sommario": "Denis Villeneuve's Dune trilogy was heavily influenced by The Godfather trilogy, and Dune: Part Three has a direct Godfather II homage some missed.",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": [
-        "Dune - Parte tre",
-        "Dune"
-      ]
-    },
-    {
-      "link": "https://deadline.com/2026/12/robert-eggers-willem-dafoe-christmas-carol-shelved-ti-west-johnny-depp-1237258945/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-27T04:30:52.000Z",
-      "titolo": "Robert Eggers Says His & Willem Dafoe’s ‘A Christmas Carol’ Was Shelved Because Ti West & Johnny Depp “Beat Us To It”",
-      "sommario": "Although Robert Eggers and Willem Dafoe scored a Christmas release date for their latest collab, it was far from the holiday classic they planned to make. The Werwulf co-writer/director recently revealed what happen to his adaptation of A Christmas Carol, which was set to star his longtime collaborator Dafoe as Ebeneze",
+      "data": "2026-12-28T14:08:22.000Z",
+      "titolo": "How To Watch Johnny Depp's Ebenezer At Home",
+      "sommario": "You can now watch Johnny Depp learn the true meaning of Christmas from your couch as Ebenezer is available to watch at home.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Werwulf",
-        "Johnny Depp",
-        "Robert Eggers"
-      ]
-    },
-    {
-      "link": "https://deadline.com/2026/12/clint-eastwood-daughter-morgan-tri-1237259098/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-28T01:25:49.000Z",
-      "titolo": "Morgan Eastwood, Clint’s Youngest Child, Remembers A Father Who Was Always There For Her",
-      "sommario": "Clint Eastwood had eight kids and spent much of their childhoods away on work, but he told People that by the time his youngest, Morgan, came along in 1996, he was a “much better” father. The Oscar winner said to the Telegraph in 2008, “My daughter takes precedence over everything. I go to all the […]",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Clint Eastwood"
-      ]
-    },
-    {
-      "link": "https://www.slashfilm.com/2356814/avengers-doomsday-directors-response-marvel-mandated-runtime-rumors/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-26T21:00:00.000Z",
-      "titolo": "Avengers: Doomsday Directors Respond To Rumors Of A Marvel-Mandated Runtime",
-      "sommario": "Avengers: Doomsday directors Anthony and Joe Russo have shot down speculation that Marvel Studios forced them to make the movie shorter than Endgame.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Avengers: Doomsday"
+        "Johnny Depp"
       ]
     },
     {
@@ -275,6 +268,58 @@
         "Avengers: Doomsday",
         "Jumanji: Open World"
       ]
+    },
+    {
+      "link": "https://variety.com/2026/film/people-news/eve-brenner-dead-mouse-detective-1236985227/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-28T20:15:10.000Z",
+      "titolo": "Eve Brenner, Voice Actress for ‘The Great Mouse Detective,’ Dies at 101",
+      "sommario": "Eve Brenner, an actress who voiced the Mouse Queen in “The Great Mouse Detective” and appeared on “Star Trek: Voyager,” died Dec. 13 in Simi Valley, California, Interact Theatre Company confirmed on social media. She was 101. Born on Sept. 24, 1925, in New York City, Brenner had a decades-spanning career across film, t",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-28T19:34:01.000Z",
+      "titolo": "Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement",
+      "sommario": "Sony Music Entertainment Japan pulled down a viral 103-minute AI “Demon Slayer” movie, which the creator said took five days and roughly $2,000 worth of credits to make. The film, which was posted on X on Dec. 26, is a fan-made imagining of the “Sunrise Countdown” arc of the highly popular “Demon Slayer” movie and […]",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": []
+    },
+    {
+      "link": "https://deadline.com/2026/12/clint-eastwood-daughter-morgan-tri-1237259098/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-28T01:25:49.000Z",
+      "titolo": "Morgan Eastwood, Clint’s Youngest Child, Remembers A Father Who Was Always There For Her",
+      "sommario": "Clint Eastwood had eight kids and spent much of their childhoods away on work, but he told People that by the time his youngest, Morgan, came along in 1996, he was a “much better” father. The Oscar winner said to the Telegraph in 2008, “My daughter takes precedence over everything. I go to all the […]",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Clint Eastwood"
+      ]
+    },
+    {
+      "link": "https://variety.com/2026/film/global/pier-paolo-pasolini-murder-investigation-2027-1236984931/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-28T14:58:44.000Z",
+      "titolo": "Pier Paolo Pasolini Murder Case New Investigation Prompts Hope Light Will Be Shed in 2027 After More Than Half a Century",
+      "sommario": "Will 2027 be the year in which the still-mysterious 1975 murder of Italian filmmaker, poet and novelist Pier Paolo Pasolini finally gets solved? Pasolini, who is considered a towering figure of contemporary European cinema – known for “The Gospel According to Matthew” and “Salò – or the 120 Days of Sodom,” among other ",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://deadline.com/gallery/julie-andrews-film-tv-career-in-photos/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-28T15:47:34.000Z",
+      "titolo": "Julie Andrews Career In Photos: From ‘Mary Poppins’ And ‘The Sound of Music’ To ‘The Princess Diaries’",
+      "sommario": "Dame Julie Andrews, star of stage and screen, is renowned for her iconic roles in Mary Poppins and The Sound of Music. Her decorated career spans film, television, and theater, earning her an Academy Award, four Golden Globes, eight Emmys, and a BAFTA Lifetime Tribute Award. Her career, spanning more than seven decades",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
     },
     {
       "link": "https://deadline.com/2026/12/horror-movies-2027-release-dates-1236690410/",
@@ -301,16 +346,6 @@
       "soggetti": []
     },
     {
-      "link": "https://www.slashfilm.com/2354762/marvel-battleworld-regions-confirmed-avengers-secret-wars/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-27T16:00:00.000Z",
-      "titolo": "Every Marvel Battleworld Region Confirmed For Avengers: Secret Wars",
-      "sommario": "It's no secret that Avengers: Secret Wars will take place on Battleworld. But here are all the regions of Doom's planet we know about so far.",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": []
-    },
-    {
       "link": "https://variety.com/2026/film/news/the-eye-lee-sinje-caitlin-fang-body-horror-the-daughter-1236984954/",
       "fonte": "Variety",
       "lingua": "en",
@@ -318,6 +353,16 @@
       "titolo": "‘The Eye’ Star Lee Sinje, ‘American Girl’ Actor Caitlin Fang Reunite for Body Horror Film ‘The Daughter,’ Now Shooting in Malaysia (EXCLUSIVE)",
       "sommario": "Malaysian actor Lee Sinje and Taiwan’s Caitlin Fang are playing a mother and her child in “The Daughter,” a Chinese-language body horror film that is now in production in Perak, Malaysia. It is the first feature from writer-director Guan Tian. The two actors, both winners at Taiwan’s Golden Horse Awards, were previousl",
       "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.slashfilm.com/2354762/marvel-battleworld-regions-confirmed-avengers-secret-wars/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-27T16:00:00.000Z",
+      "titolo": "Every Marvel Battleworld Region Confirmed For Avengers: Secret Wars",
+      "sommario": "It's no secret that Avengers: Secret Wars will take place on Battleworld. But here are all the regions of Doom's planet we know about so far.",
+      "sezioneProvvisoria": "curiosita",
       "soggetti": []
     },
     {
@@ -329,34 +374,9 @@
       "sommario": "The ‘Once Upon a Time in Hollywood’ sequel is raucous and shocking. Quentin Tarantino’s tie-in book reveals it’s also a fond farewell.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Le nuove disavventure di Cliff Booth"
+        "Le nuove disavventure di Cliff Booth",
+        "Quentin Tarantino"
       ]
-    },
-    {
-      "link": "https://deadline.com/lists/10-breakout-stars-2026-inde-navarrette-jafaar-jackson/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-26T18:30:00.000Z",
-      "titolo": "10 Of The Biggest Breakout Stars Of 2026",
-      "sommario": "From Inde Navarrette’s undeniable star power in Obsession to Anthony Ippolito as a pitch-perfect Sylvester Stallone in I Play Rocky, the spot-on Jafaar Jackson in Michael or musician-turned-first-time-actor Guitarricadelafuente in La Bola Negra, we’re witnessing a new generation of emerging stars. And from the stage to",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Obsession",
-        "Rocky sono io",
-        "La bola negra",
-        "Look Back",
-        "Sylvester Stallone"
-      ]
-    },
-    {
-      "link": "https://deadline.com/2026/12/michael-johnston-forgot-lines-brendan-fraser-the-mummy-1237259017/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-27T19:15:19.000Z",
-      "titolo": "Michael Johnston “Felt Crazy” Working With Brendan Fraser As Fan Of ‘The Mummy’, Forgot His Lines",
-      "sommario": "As Brendan Fraser returns to The Mummy franchise after nearly 20 years, his reputation as an actor has preceded him on set. Michael Johnston, who joins the Oscar winner in The Mummy: Book of the Dead, recently explained that joining the cast “felt crazy,” admitting that he even sometimes forgot his lines while watching",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": []
     },
     {
       "link": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-children-francesca-eastwood-tributes-death-1236784013/",
@@ -427,14 +447,31 @@
       "soggetti": []
     },
     {
-      "link": "https://www.slashfilm.com/2343548/robin-williams-mrs-doubtfire-line-greatest-quote-family/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-27T09:10:00.000Z",
-      "titolo": "33 Years Later, Robin Williams' Mrs. Doubtfire Line Is Still The Greatest Quote On Family",
-      "sommario": "For all of Robin Williams' antics in the film, Mrs. Doubtfire is thoughtful in its take on families and divorce, as evidenced by one of its best quotes.",
+      "link": "https://movieplayer.it/news/avengers-doomsday-frena-box-office-incassi-in-calo-seconda-settimana_172659/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-28T15:10:00.000Z",
+      "titolo": "Avengers: Doomsday frena al box office con incassi in calo del 68% nella seconda settimana",
+      "sommario": "Dopo un esordio da record, il nuovo kolossal dei Marvel Studios rallenta la sua corsa al botteghino, mettendo in discussione le ambiziose previsioni della vigilia. L'ottimo debutto di Avengers: Doomsday aveva fatto sognare in grande i Marvel Studios, che speravano ardentemente in un nuovo record al botteghino mondiale.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": []
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/dune-parte-due-dove-e-stato-girato-il-film-con-timothee-chalamet-e-zendaya-ce-anche-un-luogo-italiano",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-28T18:30:20.000Z",
+      "titolo": "Dune - Parte Due, dove è stato girato il film con Timothée Chalamet e Zendaya: c'è anche un luogo italiano",
+      "sommario": "Scopri dove è stato girato Dune - Parte Due con Timothée Chalamet: dal deserto di Abu Dhabi alla sorprendente tomba Brion in Veneto.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Dune",
+        "Dune - Parte due",
+        "Zendaya",
+        "Timothée Chalamet"
+      ]
     },
     {
       "link": "https://www.badtaste.it/articoli/avengers-doomsday-supera-15-miliardi-di-dollari-ma-il-secondo-weekend-segna-un-record-negativo",
@@ -487,6 +524,16 @@
       ]
     },
     {
+      "link": "https://movieplayer.it/news/rai-3-cancella-nino-18-giorni-docufilm-nino-dangelo_172663/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-28T17:18:33.000Z",
+      "titolo": "Rai 3 cancella Nino. 18 giorni, il docufilm su Nino D'Angelo dopo l'attacco a Cuba",
+      "sommario": "Nino D'Angelo annuncia lo stop alla messa in onda del documentario firmato da suo figlio Tony, inizialmente previsto per il 28 dicembre. Cambia il palinsesto di Rai 3: ecco cosa vedremo al suo posto. Salta la messa in onda di Nino. 18 giorni, il documentario che Toni D'Angelo ha dedicato al padre Nino. Il film, atteso ",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
       "link": "https://www.screenweek.it/werwulf-e-se-dentro-di-noi-ci-fosse-un-lupo-solo/",
       "fonte": "ScreenWeek",
       "lingua": "it",
@@ -497,6 +544,28 @@
       "soggetti": [
         "Werwulf",
         "Robert Eggers"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/capodanno-rai-1-da-palermo-sal-da-vinci-loredana-berte-serena-brancale-carl-brave-e-stadio-nel-cast",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-28T14:02:31.000Z",
+      "titolo": "Capodanno Rai 1 da Palermo: Sal Da Vinci, Loredana Bertè, Serena Brancale, Carl Brave e Stadio nel cast",
+      "sommario": "Tutte le anticipazioni su L’Anno che Verrà 2027 su Rai 1: da Sal Da Vinci a Loredana Bertè, fino a Serena Brancale, Carl Brave e Stadio, in attesa del cast ufficiale.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/dune-parte-due-le-differenze-tra-film-e-libro-cosa-cambia-rispetto-al-romanzo-di-frank-herbert",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-28T18:45:19.000Z",
+      "titolo": "Dune - Parte due, le differenze tra film e libro: cosa cambia rispetto al romanzo di Frank Herbert",
+      "sommario": "Dune - Parte due, tutte le differenze tra film e romanzo di Frank Herbert: dalla morte del Barone Harkonnen al destino di Chani.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Dune - Parte due"
       ]
     },
     {
@@ -522,18 +591,6 @@
       "soggetti": []
     },
     {
-      "link": "https://movieplayer.it/news/avengers-spider-man-cinema-anno-raggiunge-importante-traguardo_172621/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-24T11:00:55.000Z",
-      "titolo": "Il box office nel 2026 raggiunge un importante traguardo, tra Avengers e Spider-Man",
-      "sommario": "Per la prima volta dal 2019, il botteghino nordamericano ha superato la soglia dei 10 miliardi di dollari. A trainare la ripresa non sono stati soltanto i grandi franchise, ma anche il cinema indipendente e gli spettatori della Generazione Z. Due Avengers, due Spider-Man e sette anni di distanza. Il 2026 ha riportato l",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Spider-Man: Brand New Day"
-      ]
-    },
-    {
       "link": "https://movieplayer.it/news/cinquanta-sfumature-grigio-jamie-dornan-robert-pattinson-fatto-tu_172653/",
       "fonte": "MoviePlayer",
       "lingua": "it",
@@ -546,6 +603,16 @@
       ]
     },
     {
+      "link": "https://www.screenweek.it/lunicorno-il-trailer-del-film-di-michele-alhaique/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-28T15:36:56.000Z",
+      "titolo": "L'Unicorno: il trailer del film di Michele Alhaique",
+      "sommario": "",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
       "link": "https://www.everyeye.it/notizie/playstation-plus-giochi-gratis-gennaio-2027-annunciati-settimana-918705.html",
       "fonte": "Everyeye",
       "lingua": "it",
@@ -556,38 +623,26 @@
       "soggetti": []
     },
     {
-      "link": "https://www.screenweek.it/the-exorcist-i-martiri-secondo-trailer-ufficiale-del-film/",
+      "link": "https://www.screenweek.it/il-profilo-dellaltra-il-trailer-ufficiale-del-nuovo-film/",
       "fonte": "ScreenWeek",
       "lingua": "it",
-      "data": "2026-12-21T17:45:15.000Z",
-      "titolo": "The Exorcist - I Martiri: secondo trailer ufficiale del film",
+      "data": "2026-12-28T14:49:21.000Z",
+      "titolo": "Il profilo dell'altra: il trailer ufficiale del nuovo film",
       "sommario": "",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "The Exorcist: Martyrs"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/avengers-doomsday-i-russo-spiegano-la-scena-di-steve-rogers-con-il-martello-di-thor-e-insinuano-un-dubbio",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-27T08:15:54.000Z",
-      "titolo": "Avengers: Doomsday, i Russo spiegano la scena di Steve Rogers con il martello di Thor e insinuano un dubbio",
-      "sommario": "I fratelli Russo fanno chiarezza su uno dei momenti più discussi del finale di Avengers: Doomsday, spiegando perché Steve Rogers non riesca più a richiamare Mjolnir.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Avengers: Doomsday"
-      ]
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/vuole-completare-gta-6-spunta-record-mondiale-917189.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-27T20:52:00.000Z",
-      "titolo": "Quanto ci vuole per completare GTA 6? Spunta un nuovo record mondiale",
-      "sommario": "La community degli speedrunner mette alla prova la lunga campagna di GTA 6, in una sfida destinata a evolversi con nuove strategie e percorsi. Mentre molti giocatori stanno ancora esplorando Leonida , gli speedrunner hanno già trovato il modo di finire GTA 6 in meno di un giorno. A quasi un mese dal lancio, la communit",
-      "sezioneProvvisoria": "notizia",
       "soggetti": []
+    },
+    {
+      "link": "https://movieplayer.it/news/avengers-spider-man-cinema-anno-raggiunge-importante-traguardo_172621/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-24T11:00:55.000Z",
+      "titolo": "Il box office nel 2026 raggiunge un importante traguardo, tra Avengers e Spider-Man",
+      "sommario": "Per la prima volta dal 2019, il botteghino nordamericano ha superato la soglia dei 10 miliardi di dollari. A trainare la ripresa non sono stati soltanto i grandi franchise, ma anche il cinema indipendente e gli spettatori della Generazione Z. Due Avengers, due Spider-Man e sette anni di distanza. Il 2026 ha riportato l",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Spider-Man: Brand New Day"
+      ]
     },
     {
       "link": "https://www.cineblog.it/post/you-can-see-everything-cinema-gennaio-2027",
@@ -602,30 +657,14 @@
       ]
     },
     {
-      "link": "https://www.badtaste.it/articoli/avengers-doomsday-chi-e-vivo-e-chi-e-morto-il-post-di-robert-downey-jr-potrebbe-avere-la-risposta",
-      "fonte": "BadTaste",
+      "link": "https://www.everyeye.it/notizie/vuole-completare-gta-6-spunta-record-mondiale-917189.html",
+      "fonte": "Everyeye",
       "lingua": "it",
-      "data": "2026-12-27T07:15:49.000Z",
-      "titolo": "Avengers: Doomsday, chi è vivo e chi è morto? Il post di Robert Downey Jr. potrebbe avere la risposta",
-      "sommario": "Un curioso post natalizio condiviso da Robert Downey Jr. potrebbe aver anticipato il destino di alcuni personaggi di Avengers: Doomsday in vista di Secret Wars.",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": [
-        "Avengers: Doomsday",
-        "Robert Downey Jr."
-      ]
-    },
-    {
-      "link": "https://movieplayer.it/news/werwulf-conquista-rotten-tomatoes-robert-eggers-firma-horror-brutale_172622/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-24T12:00:14.000Z",
-      "titolo": "Werwulf conquista Rotten Tomatoes: Robert Eggers firma il suo horror più brutale",
-      "sommario": "Le prime recensioni di Werwulf premiano ancora una volta il talento registico di Robert Eggers: il nuovo horror medievale ottiene il 77% di giudizi positivi su Rotten Tomatoes, distinguendosi per una violenza e una cupezza senza precedenti nella filmografia dell'autore. Robert Eggers sembra intenzionato a ritagliarsi u",
+      "data": "2026-12-27T20:52:00.000Z",
+      "titolo": "Quanto ci vuole per completare GTA 6? Spunta un nuovo record mondiale",
+      "sommario": "La community degli speedrunner mette alla prova la lunga campagna di GTA 6, in una sfida destinata a evolversi con nuove strategie e percorsi. Mentre molti giocatori stanno ancora esplorando Leonida , gli speedrunner hanno già trovato il modo di finire GTA 6 in meno di un giorno. A quasi un mese dal lancio, la communit",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Werwulf",
-        "Robert Eggers"
-      ]
+      "soggetti": []
     },
     {
       "link": "https://www.screenweek.it/cinquantanni-fa-non-ci-credeva-nessuno-la-storia-vera-dietro-i-play-rocky/",
@@ -690,13 +729,13 @@
       ]
     },
     {
-      "link": "https://www.cineblog.it/post/love-me-love-me-2-ufficiale-uscita",
-      "fonte": "Cineblog",
+      "link": "https://www.badtaste.it/articoli/vicky-e-il-suo-cucciolo-come-finisce-il-film-la-scelta-di-victoria-e-il-destino-del-lupo-mystere",
+      "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-27T22:44:10.000Z",
-      "titolo": "Love Me Love Me 2 ufficiale: poster e data di uscita svelati",
-      "sommario": "Prime Video ha ufficializzato il sequel del film Love Me Love Me con la pubblicazione di un poster ufficiale e la conferma della finestra di uscita: il sec",
-      "sezioneProvvisoria": "notizia",
+      "data": "2026-12-28T20:00:17.000Z",
+      "titolo": "Vicky e il suo cucciolo, come finisce il film: il lupo muore? La scelta di Victoria e il destino di Mystère",
+      "sommario": "Come finisce Vicky e il suo cucciolo? Scopri il finale del film, la scelta di Victoria e cosa succede al lupo Mystère.",
+      "sezioneProvvisoria": "approfondimento",
       "soggetti": []
     },
     {
@@ -706,16 +745,6 @@
       "data": "2026-12-26T14:15:26.000Z",
       "titolo": "Bentornati al Sud batte gli Avengers al box office di Natale (ma il confronto con Checco Zalone è spietato)",
       "sommario": "Vittoria netta per la nuova commedia con Claudio Bisio e Alessandro Siani, terzo capitolo della saga 'Sud vs Nord', che batte sia Jumanji che gli Avengers, ma è lontana dal record assoluto che conquistò Checco Zalone un anno fa Il Natale 2026 porta poche sorprese, tutto sommato, al box office italiano. È infatti Bentor",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/benicio-del-toro-su-prime-video-prima-di-sicario-il-thriller-da-4-oscar-che-conquisto-hollywood",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-27T13:00:07.000Z",
-      "titolo": "Benicio Del Toro su Prime Video: prima di Sicario, il thriller da 4 Oscar che conquistò Hollywood",
-      "sommario": "Tre prospettive sul narcotraffico, un cast stellare e una produzione travagliata: il film di Soderbergh su Prime Video.",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
@@ -733,27 +762,35 @@
       ]
     },
     {
-      "link": "https://movieplayer.it/news/avengers-doomsday-joe-russo-replica-recensioni-negative-film-bambini_172619/",
-      "fonte": "MoviePlayer",
+      "link": "https://www.badtaste.it/articoli/vicky-e-il-suo-cucciolo-dove-e-stato-girato-il-film-i-paesaggi-francesi-che-sembrano-usciti-da-una-fiaba",
+      "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-24T10:00:17.000Z",
-      "titolo": "Avengers: Doomsday, Joe Russo replica alle recensioni negative: \"Dimenticate che sono film per bambini\"",
-      "sommario": "Di fronte alla fredda accoglienza della critica, Joe Russo ha difeso le scelte narrative di Avengers: Doomsday ricordando la natura dei cinecomic Marvel. Le sue dichiarazioni hanno però alimentato un'ulteriore polemica. Prima il film Marvel più adulto mai realizzato, ora un film destinato soprattutto a risvegliare il b",
+      "data": "2026-12-28T18:00:14.000Z",
+      "titolo": "Vicky e il suo cucciolo, dove è stato girato il film: i paesaggi francesi che sembrano usciti da una fiaba",
+      "sommario": "Scopri dove è stato girato Vicky e il suo cucciolo: dal Cantal alla valle del Mars, i suggestivi paesaggi francesi del film.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.cineblog.it/post/love-me-love-me-2-ufficiale-uscita",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-27T22:44:10.000Z",
+      "titolo": "Love Me Love Me 2 ufficiale: poster e data di uscita svelati",
+      "sommario": "Prime Video ha ufficializzato il sequel del film Love Me Love Me con la pubblicazione di un poster ufficiale e la conferma della finestra di uscita: il sec",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/avengers-doomsday-i-russo-spiegano-la-scena-di-steve-rogers-con-il-martello-di-thor-e-insinuano-un-dubbio",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-27T08:15:54.000Z",
+      "titolo": "Avengers: Doomsday, i Russo spiegano la scena di Steve Rogers con il martello di Thor e insinuano un dubbio",
+      "sommario": "I fratelli Russo fanno chiarezza su uno dei momenti più discussi del finale di Avengers: Doomsday, spiegando perché Steve Rogers non riesca più a richiamare Mjolnir.",
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
         "Avengers: Doomsday"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/se-hai-amato-elf-su-prime-video-ce-un-film-con-tom-hanks-da-riscoprire-una-toccante-favola-natalizia",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-27T11:00:17.000Z",
-      "titolo": "Se hai amato Elf, su Prime Video c'è un film con Tom Hanks da riscoprire: una toccante favola natalizia",
-      "sommario": "Su Prime Video un'avventura natalizia con Tom Hanks: un viaggio al Polo Nord da vivere con tutta la famiglia.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Tom Hanks"
       ]
     },
     {
@@ -797,14 +834,30 @@
       "soggetti": []
     },
     {
-      "link": "https://www.screenweek.it/not-alone-il-trailer-finale-del-film-illumination/",
-      "fonte": "ScreenWeek",
+      "link": "https://www.badtaste.it/articoli/avengers-doomsday-chi-e-vivo-e-chi-e-morto-il-post-di-robert-downey-jr-potrebbe-avere-la-risposta",
+      "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-21T15:28:23.000Z",
-      "titolo": "Not Alone: il trailer finale del film Illumination.",
-      "sommario": "",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": []
+      "data": "2026-12-27T07:15:49.000Z",
+      "titolo": "Avengers: Doomsday, chi è vivo e chi è morto? Il post di Robert Downey Jr. potrebbe avere la risposta",
+      "sommario": "Un curioso post natalizio condiviso da Robert Downey Jr. potrebbe aver anticipato il destino di alcuni personaggi di Avengers: Doomsday in vista di Secret Wars.",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": [
+        "Avengers: Doomsday",
+        "Robert Downey Jr."
+      ]
+    },
+    {
+      "link": "https://movieplayer.it/news/werwulf-conquista-rotten-tomatoes-robert-eggers-firma-horror-brutale_172622/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-24T12:00:14.000Z",
+      "titolo": "Werwulf conquista Rotten Tomatoes: Robert Eggers firma il suo horror più brutale",
+      "sommario": "Le prime recensioni di Werwulf premiano ancora una volta il talento registico di Robert Eggers: il nuovo horror medievale ottiene il 77% di giudizi positivi su Rotten Tomatoes, distinguendosi per una violenza e una cupezza senza precedenti nella filmografia dell'autore. Robert Eggers sembra intenzionato a ritagliarsi u",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Werwulf",
+        "Robert Eggers"
+      ]
     },
     {
       "link": "https://www.cineblog.it/post/trieste-film-festival-premi-sncci-2026",
@@ -829,22 +882,46 @@
       ]
     },
     {
+      "link": "https://www.badtaste.it/articoli/benicio-del-toro-su-prime-video-prima-di-sicario-il-thriller-da-4-oscar-che-conquisto-hollywood",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-27T13:00:07.000Z",
+      "titolo": "Benicio Del Toro su Prime Video: prima di Sicario, il thriller da 4 Oscar che conquistò Hollywood",
+      "sommario": "Tre prospettive sul narcotraffico, un cast stellare e una produzione travagliata: il film di Soderbergh su Prime Video.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://movieplayer.it/news/avengers-doomsday-joe-russo-replica-recensioni-negative-film-bambini_172619/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-24T10:00:17.000Z",
+      "titolo": "Avengers: Doomsday, Joe Russo replica alle recensioni negative: \"Dimenticate che sono film per bambini\"",
+      "sommario": "Di fronte alla fredda accoglienza della critica, Joe Russo ha difeso le scelte narrative di Avengers: Doomsday ricordando la natura dei cinecomic Marvel. Le sue dichiarazioni hanno però alimentato un'ulteriore polemica. Prima il film Marvel più adulto mai realizzato, ora un film destinato soprattutto a risvegliare il b",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/se-hai-amato-elf-su-prime-video-ce-un-film-con-tom-hanks-da-riscoprire-una-toccante-favola-natalizia",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-27T11:00:17.000Z",
+      "titolo": "Se hai amato Elf, su Prime Video c'è un film con Tom Hanks da riscoprire: una toccante favola natalizia",
+      "sommario": "Su Prime Video un'avventura natalizia con Tom Hanks: un viaggio al Polo Nord da vivere con tutta la famiglia.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Tom Hanks"
+      ]
+    },
+    {
       "link": "https://movieplayer.it/news/avengers-secret-wars-non-rinviato-fratelli-russo-sicuri-data-uscita_172620/",
       "fonte": "MoviePlayer",
       "lingua": "it",
       "data": "2026-12-24T13:00:11.000Z",
       "titolo": "Avengers: Secret Wars non sarà rinviato, perché i fratelli Russo sono così sicuri della data di uscita",
       "sommario": "Nonostante gran parte delle riprese di Avengers: Secret Wars debba ancora essere realizzata, Joe e Anthony Russo si sono detti fiduciosi di poter rispettare la data d'uscita prevista per dicembre 2027. Meno di dodici mesi per girare, montare e completare gli effetti visivi di uno dei lungometraggi più ambiziosi nella s",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.badtaste.it/recensioni/bentornati-al-sud-la-recensione-un-ritorno-in-sala-salvato-dalle-sue-stelle",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-27T16:13:03.000Z",
-      "titolo": "Bentornati al Sud, la recensione: un ritorno in sala salvato dalle sue stelle",
-      "sommario": "Alessandro Siani e Claudio Bisio tornano al cinema sotto le feste con Bentornati al Sud, la chiusura di un cerchio che si regge interamente sulle loro performance.",
       "sezioneProvvisoria": "approfondimento",
       "soggetti": []
     },
@@ -859,13 +936,13 @@
       "soggetti": []
     },
     {
-      "link": "https://www.screenweek.it/bentornati-al-sud-certi-trucchi-funzionano-una-volta-sola/",
-      "fonte": "ScreenWeek",
+      "link": "https://www.badtaste.it/recensioni/bentornati-al-sud-la-recensione-un-ritorno-in-sala-salvato-dalle-sue-stelle",
+      "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-21T14:28:20.000Z",
-      "titolo": "Bentornati al Sud: certi trucchi funzionano una volta sola",
-      "sommario": "Quattordici anni dopo l'ultimo capitolo, il trio Siani-Bisio-Miniero ci riprova, ma la debolezza delle gag è solo l'ultimo dei problemi.",
-      "sezioneProvvisoria": "notizia",
+      "data": "2026-12-27T16:13:03.000Z",
+      "titolo": "Bentornati al Sud, la recensione: un ritorno in sala salvato dalle sue stelle",
+      "sommario": "Alessandro Siani e Claudio Bisio tornano al cinema sotto le feste con Bentornati al Sud, la chiusura di un cerchio che si regge interamente sulle loro performance.",
+      "sezioneProvvisoria": "approfondimento",
       "soggetti": []
     },
     {
@@ -961,94 +1038,6 @@
       "data": "2026-12-25T18:44:00.000Z",
       "titolo": "ILL: un Natale da paura con il nuovo trailer dell'horror in arrivo nel 2027",
       "sommario": "Team Clout riapre una finestra sulla dimensione a tinte splatter di ILL con uno spaventoso trailer natalizio che ci dà appuntamento al 2027 La violenza allo stato puro dell'ultimo video di ILL fa il paio con le spaventose emozioni restituite dal nuovo trailer confezionato dal Team Clout per augurare buone feste a tutti",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://movieplayer.it/news/avengers-doomsday-sarebbe-dovuto-essere-kang-dynasty-perche-cambiato_172604/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-23T12:00:51.000Z",
-      "titolo": "Avengers: Doomsday sarebbe dovuto essere The Kang Dynasty: perché è cambiato?",
-      "sommario": "Kevin Feige ha fatto chiarezza sulle circostanze che hanno portato alla trasformazione di Avengers: The Kang Dynasty in Doomsday, rivelando che l'interesse per il Dottor Destino era maturato prima del licenziamento di Jonathan Majors. Kang il Conquistatore avrebbe dovuto raccogliere l'eredità di Thanos, diventando il g",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Avengers: Doomsday"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/re-carlo-e-idris-elba-il-nuovo-film-netflix-svela-il-vero-retroscena-della-loro-inaspettata-amicizia",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-26T15:00:56.000Z",
-      "titolo": "Re Carlo e Idris Elba: il nuovo film Netflix svela il vero retroscena della loro inaspettata amicizia",
-      "sommario": "Re Carlo e Idris Elba, Netflix racconta il loro legame speciale e le 1.500 sterline che cambiarono il futuro dell'attore.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/salute-dove-stato-girato-la-regione-che-forse-non-esiste-fa-da-sfondo-al-nuovo-film-italiano-di-natale",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-26T11:00:12.000Z",
-      "titolo": "Salute!, dov'è stato girato? La regione che \"forse non esiste\" fa da sfondo al nuovo film italiano di Natale",
-      "sommario": "Dove è stato girato Salute!, il film di Riccardo Milani con Albanese e Raffaele? Tutte le location e le curiosità dal set molisano.",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": []
-    },
-    {
-      "link": "https://movieplayer.it/news/clint-eastwood-western-horror-sottovalutato-fantasma_172607/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-23T12:00:05.000Z",
-      "titolo": "Clint Eastwood ha diretto un western sottovalutato che sembra un horror: il suo protagonista è un fantasma?",
-      "sommario": "L'attore e regista, scomparso a 96 anni, ha esplorato il lato più oscuro del West in due film che mescolano il western con atmosfere misteriose e suggestioni soprannaturali. Tra i tanti generi attraversati da Clint Eastwood (scomparso nella notte tra il 22 e il 23 dicembre a 96 anni) nel corso della sua lunghissima car",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Clint Eastwood"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/jumanji-open-world-dove-stato-girato-le-hawaii-e-il-ritorno-in-una-giungla-che-nasconde-una-sorpresa",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-25T13:00:13.000Z",
-      "titolo": "Jumanji: Open World, dov'è stato girato? Le Hawaii e il ritorno in una giungla che nasconde una sorpresa",
-      "sommario": "Jumanji Open World, da Los Angeles alle Hawaii, ecco le location dell'ultimo film con Dwayne Johnson.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Jumanji: Open World"
-      ]
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/hadouken-my-play-watch-trasforma-orologio-mini-sala-giochi-polso-street-fighter-2-918173.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-25T10:03:00.000Z",
-      "titolo": "Hadouken! My Play Watch trasforma l'orologio in una mini sala giochi da polso con Street Fighter 2",
-      "sommario": "Un gadget da polso che unisce stile rétro e funzioni essenziali: la nuova proposta a tema Street Fighter II punta sulla nostalgia dei fan. Se My Play Watch ATARI vi è piaciuto, questa versione dell'orologio a tema Street Fighter II vi farà impazzire. My Play Watch ha infatti da poco lanciato sul mercato un nuovo orolog",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Street Fighter"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/mad-max-incontra-il-far-west-su-prime-video-un-film-brutale-tra-corse-mortali-e-guerre-per-la-sopravvivenza",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-26T07:00:14.000Z",
-      "titolo": "Taken al femminile: su Prime Video, il nuovo film in cui una madre diventa un'arma letale",
-      "sommario": "Milla Jovovich è una madre pronta a tutto in un film d'azione su Prime Video tra rapimenti, inseguimenti e vendetta.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/gta-6-futuro-pc-online-mod-roleplay-take-two-registra-marchio-sixm-918530.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-25T19:13:00.000Z",
-      "titolo": "GTA 6 e il futuro tra PC, Online, mod e Roleplay: Take-Two registra il marchio SixM",
-      "sommario": "Take-Two ha depositato il marchio di SixM, un termine che sembrerebbe riallacciarsi a GTA 6 e ai futuri contenuti in arrivo tra PC, Online, mod e Roleplay Dopo aver fermato il principale porting PC non ufficiale di GTA 6 , Take-Two guarda al futuro del fenomeno videoludico del 2026 depositando il marchio di SixM , un t",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     }
