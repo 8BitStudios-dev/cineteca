@@ -75,81 +75,6 @@
     "trailer": "https://www.youtube.com/watch?v=tVbbaQDN5zs"
   },
   {
-    "tmdbId": 361743,
-    "title": "Top Gun: Maverick",
-    "originalTitle": "Top Gun: Maverick",
-    "release": "2022-05-25",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "USA"
-    ],
-    "fonteIt": null,
-    "saga": "Top Gun - Collezione",
-    "director": "Joseph Kosinski",
-    "genres": [
-      "Azione",
-      "Dramma"
-    ],
-    "cast": [
-      "Tom Cruise",
-      "Miles Teller",
-      "Jennifer Connelly",
-      "Bashir Salahuddin",
-      "Jon Hamm",
-      "Charles Parnell",
-      "Monica Barbaro",
-      "Lewis Pullman"
-    ],
-    "castDetail": [
-      {
-        "name": "Tom Cruise",
-        "character": "Capt. Pete 'Maverick' Mitchell",
-        "profile": "/maf8PhSvDCdEwjEMbYfGpojR5RP.jpg"
-      },
-      {
-        "name": "Miles Teller",
-        "character": "Lt. Bradley 'Rooster' Bradshaw",
-        "profile": "/aNXCuzvek1uLhI7TzCFNQ4E1MYJ.jpg"
-      },
-      {
-        "name": "Jennifer Connelly",
-        "character": "Penny Benjamin",
-        "profile": "/wdmcJagSRJ65AuJ4IUCzuHAdvgy.jpg"
-      },
-      {
-        "name": "Bashir Salahuddin",
-        "character": "Wo-1. Bernie 'Hondo' Coleman",
-        "profile": "/ZL5MRzjd6kWkvQXqh5mgPY1CKP.jpg"
-      },
-      {
-        "name": "Jon Hamm",
-        "character": "Adm. Beau 'Cyclone' Simpson",
-        "profile": "/mrXE5fZbEDPc7BEE5G21J6qrwzi.jpg"
-      },
-      {
-        "name": "Charles Parnell",
-        "character": "Adm. Solomon 'Warlock' Bates",
-        "profile": "/wLywO5xtR97YKtkYb57hXEFpL7j.jpg"
-      },
-      {
-        "name": "Monica Barbaro",
-        "character": "Lt. Natasha 'Phoenix' Trace",
-        "profile": "/5vwytS9o5t8EINBGOGx677iowQi.jpg"
-      },
-      {
-        "name": "Lewis Pullman",
-        "character": "Lt. Robert 'Bob' Floyd",
-        "profile": "/ws3WR1F2DfjtLLbK8XOGHEZbX1A.jpg"
-      }
-    ],
-    "runtime": 131,
-    "plot": "Dopo più di trent’anni di servizio nella Marina, il capitano Pete “Maverick” Mitchell si ritrova a essere quello che sognava, un pilota collaudatore che può spingersi oltre ogni limite, schivando l’avanzamento di carriera che metterebbe un freno alla sua libertà. Quando viene richiamato a addestrare i migliori allievi Top Gun per una missione di altissima specializzazione, Maverick incontra il tenente Bradley Bradshaw, nome in codice “Rooster”, figlio del compianto “Goose”. Alle prese con un futuro incerto e con i fantasmi del passato, Maverick deve confrontarsi con le sue paure più profonde, fino alla missione che richiederà il sacrificio ultimo di quelli che sceglieranno di parteciparvi.",
-    "poster": "/ygjXVgEALlUA5U8Ov5DhSJqJjUe.jpg",
-    "backdrop": "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
-    "trailer": "https://www.youtube.com/watch?v=95j_EVjYI_M"
-  },
-  {
     "tmdbId": 1084244,
     "title": "Toy Story 5",
     "originalTitle": "Toy Story 5",
@@ -273,7 +198,7 @@
       {
         "name": "Zendaya",
         "character": "MJ",
-        "profile": "/3WdOloHpjtjL96uVOhFRRCcYSwq.jpg"
+        "profile": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
       },
       {
         "name": "Jacob Batalon",
@@ -578,81 +503,6 @@
     "trailer": "https://www.youtube.com/watch?v=Hg84mjAvwyQ"
   },
   {
-    "tmdbId": 1154730,
-    "title": "La Gradiva",
-    "originalTitle": "La Gradiva",
-    "release": "2026-11-12",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Francia",
-      "Italia"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Marine Atlan",
-    "genres": [
-      "Dramma"
-    ],
-    "cast": [
-      "Colas Quignard",
-      "Antonia Buresi",
-      "Mitia Capellier-Audat",
-      "Suzanne Gerin",
-      "Hadya Fofana",
-      "Rouge Isaac",
-      "Lou-Ann Le Glorennec",
-      "Chamathka Warahena"
-    ],
-    "castDetail": [
-      {
-        "name": "Colas Quignard",
-        "character": "Toni",
-        "profile": "/vIY4CJLEWSXUfY6cToAN1ksjCV3.jpg"
-      },
-      {
-        "name": "Antonia Buresi",
-        "character": "Madame Mercier",
-        "profile": "/6lVl1wqOXHxlCkmcn0hyuqQsnb6.jpg"
-      },
-      {
-        "name": "Mitia Capellier-Audat",
-        "character": "James",
-        "profile": "/x4eF5Bc3MxbGegigdl3aoa2cq4N.jpg"
-      },
-      {
-        "name": "Suzanne Gerin",
-        "character": "Suzanne",
-        "profile": "/pizIn0UyhS4W1Yyv9dgalXyhlhl.jpg"
-      },
-      {
-        "name": "Hadya Fofana",
-        "character": "Angela",
-        "profile": null
-      },
-      {
-        "name": "Rouge Isaac",
-        "character": "Amaury",
-        "profile": null
-      },
-      {
-        "name": "Lou-Ann Le Glorennec",
-        "character": "Constance",
-        "profile": null
-      },
-      {
-        "name": "Chamathka Warahena",
-        "character": "Chamathka",
-        "profile": null
-      }
-    ],
-    "runtime": 145,
-    "plot": "Una classe di liceali si reca a Pompei alla scoperta delle rovine e dei corpi pietrificati dal Vesuvio. Il viaggio si trasforma in un momento unico in cui la forza della giovinezza incontra un mondo congelato nel tempo. I loro desideri cominciano ad affiorare con intensità inaspettata, conducendoli verso una frattura irreversibile.",
-    "poster": "/aFrhFiIhdf2klvXq8VFcB06b5pS.jpg",
-    "backdrop": "/afIh0heLLZ9Yne6zaxP8haQ9CRl.jpg",
-    "trailer": "https://www.youtube.com/watch?v=9vD0Euyk0a4"
-  },
-  {
     "tmdbId": 1567605,
     "title": "Scrooge e gli spiriti del Natale",
     "originalTitle": "Ebenezer",
@@ -724,7 +574,7 @@
     ],
     "runtime": 118,
     "plot": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
-    "poster": "/nlf6gq2mGlbMmk1fKtp12xOVEvI.jpg",
+    "poster": "/drg45KOBksTrv9qQA0EmNuFgHG9.jpg",
     "backdrop": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
     "trailer": "https://www.youtube.com/watch?v=FATCofGu-6k"
   },
@@ -766,7 +616,7 @@
       {
         "name": "Jesse Plemons",
         "character": "Plutarch Heavensbee",
-        "profile": "/v6WBJbm02mfzLhs8zeUzFRDtoly.jpg"
+        "profile": "/tieweg1VUZujs1du24GT9CMyAMw.jpg"
       },
       {
         "name": "Mckenna Grace",
@@ -1112,84 +962,6 @@
     "trailer": "https://www.youtube.com/watch?v=XevRk94SJss"
   },
   {
-    "tmdbId": 808,
-    "title": "Shrek",
-    "originalTitle": "Shrek",
-    "release": "2026-12-03",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "USA"
-    ],
-    "fonteIt": "https://www.mymovies.it/film/2001/shrek/",
-    "saga": "Shrek - Collezione",
-    "director": "Andrew Adamson",
-    "genres": [
-      "Animazione",
-      "Commedia",
-      "Fantasy",
-      "Avventura",
-      "Famiglia"
-    ],
-    "cast": [
-      "Mike Myers",
-      "Eddie Murphy",
-      "Cameron Diaz",
-      "John Lithgow",
-      "Vincent Cassel",
-      "Peter Dennis",
-      "Clive Pearse",
-      "Jim Cummings"
-    ],
-    "castDetail": [
-      {
-        "name": "Mike Myers",
-        "character": "Shrek / Blind Mouse (voice)",
-        "profile": "/gjfDl52Kk02MPgUYFjs9bOy33OY.jpg"
-      },
-      {
-        "name": "Eddie Murphy",
-        "character": "Donkey (voice)",
-        "profile": "/qgjMfefsKwSYsyCaIX46uyOXIpy.jpg"
-      },
-      {
-        "name": "Cameron Diaz",
-        "character": "Princess Fiona (voice)",
-        "profile": "/tIWUyvmJayu8gtbrzCWC0L3H8kH.jpg"
-      },
-      {
-        "name": "John Lithgow",
-        "character": "Lord Farquaad (voice)",
-        "profile": "/ajfuBSm1HuVqFJlbTmAlza62Xxr.jpg"
-      },
-      {
-        "name": "Vincent Cassel",
-        "character": "Monsieur Hood (voice)",
-        "profile": "/mItyAI8nARbG9THVV9vnQgiQfEe.jpg"
-      },
-      {
-        "name": "Peter Dennis",
-        "character": "Ogre Hunter (voice)",
-        "profile": "/A2lPsbLYrhXcKL82byfU8FAfaMY.jpg"
-      },
-      {
-        "name": "Clive Pearse",
-        "character": "Ogre Hunter (voice)",
-        "profile": "/aRwEqA2YmmymjuJ0lheFKLE6gwU.jpg"
-      },
-      {
-        "name": "Jim Cummings",
-        "character": "Captain of the Guards (voice)",
-        "profile": "/c0sQPRCM5Ri3F4gVyxPr4AcPmIq.jpg"
-      }
-    ],
-    "runtime": 89,
-    "plot": "Shrek, un orco dal cuore d'oro, insieme al suo \"destriero\" Ciuchino cerca di tornare in possesso della sua palude, ora occupata dai personaggi delle fiabe, i quali sono stati imprigionati dal perfido Lord Farquaad, tiranno della terra di Duloc. L'orco e l'inseparabile asinello devono inoltre darsi da fare per liberare una principessa sottoposta a un sortilegio e tenuta prigioniera in un castello sorvegliato da un drago.",
-    "poster": "/qqxK3j98UZ12mbRXgnAbVKAPwHu.jpg",
-    "backdrop": "/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
-    "trailer": "https://www.youtube.com/watch?v=m7kzgMeXBqM"
-  },
-  {
     "tmdbId": 1499546,
     "title": "Succederà questa notte",
     "originalTitle": "Succederà questa notte",
@@ -1275,7 +1047,8 @@
     "releaseFonte": "IT",
     "suggeribile": false,
     "countries": [
-      "Regno Unito"
+      "Regno Unito",
+      "Ireland"
     ],
     "fonteIt": "https://www.mymovies.it/film/2025/i-swear/",
     "saga": null,
@@ -1354,7 +1127,7 @@
     ],
     "fonteIt": "https://www.mymovies.it/film/2026/il-caso-marieclaire/",
     "saga": null,
-    "director": "Yvo Muller",
+    "director": "Lauriane Escaffre",
     "genres": [
       "Storia",
       "Dramma"
@@ -1567,7 +1340,7 @@
     "runtime": 151,
     "plot": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
     "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-    "backdrop": "/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+    "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
     "trailer": "https://www.youtube.com/watch?v=tdhPMRtwRik"
   },
   {
@@ -1608,7 +1381,7 @@
       {
         "name": "Zendaya",
         "character": "Chani",
-        "profile": "/3WdOloHpjtjL96uVOhFRRCcYSwq.jpg"
+        "profile": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
       },
       {
         "name": "Jason Momoa",
@@ -1628,7 +1401,7 @@
       {
         "name": "Robert Pattinson",
         "character": "Scytale",
-        "profile": "/cyzRERgdQO1qXDRN8vWnaDXdIi4.jpg"
+        "profile": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
       },
       {
         "name": "Dave Whitehead",
@@ -2067,7 +1840,7 @@
       {
         "name": "Anaïs Demoustier",
         "character": "Suzanne",
-        "profile": "/kObYOu3UYkNcQGg1gnl4xitwhNc.jpg"
+        "profile": "/9Gvz4dTR9ieKNXrSRMjEvhY6jrr.jpg"
       },
       {
         "name": "Gilles Lellouche",
@@ -3777,6 +3550,75 @@
     "trailer": "https://www.youtube.com/watch?v=QREXer-Rlkg"
   },
   {
+    "tmdbId": 1426957,
+    "title": "L’ultimo Re del Blues",
+    "originalTitle": "The Loneliest Man in Town",
+    "release": "2027-01-21",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Austria"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2026/lultimo-re-del-blues/",
+    "saga": null,
+    "director": "Tizza Covi",
+    "genres": [
+      "Musica",
+      "Dramma"
+    ],
+    "cast": [
+      "Alois Koch",
+      "Brigitte Meduna",
+      "Alfred Blechinger",
+      "Flurina Schneider",
+      "Sarah Morrissette",
+      "Natascha Hiermann",
+      "Ingrid Schaffernack"
+    ],
+    "castDetail": [
+      {
+        "name": "Alois Koch",
+        "character": "Al Cook",
+        "profile": "/molS4zdpVlDzrMKh8ifh4B8SHQV.jpg"
+      },
+      {
+        "name": "Brigitte Meduna",
+        "character": "Brigitte",
+        "profile": null
+      },
+      {
+        "name": "Alfred Blechinger",
+        "character": "Fredi",
+        "profile": null
+      },
+      {
+        "name": "Flurina Schneider",
+        "character": "The student",
+        "profile": null
+      },
+      {
+        "name": "Sarah Morrissette",
+        "character": "",
+        "profile": null
+      },
+      {
+        "name": "Natascha Hiermann",
+        "character": "",
+        "profile": null
+      },
+      {
+        "name": "Ingrid Schaffernack",
+        "character": "",
+        "profile": null
+      }
+    ],
+    "runtime": 86,
+    "plot": "Al Cook ha dedicato la sua vita al blues. Nella sua casa a Vienna, tra vinili, chitarre e ricordi, custodisce un'intera esistenza. Ma quando quel mondo rischia di scomparire, il passato riaffiora insieme a un ultimo sogno da inseguire.",
+    "poster": "/9QgomRywtk8abg0d0haaGZyLhCv.jpg",
+    "backdrop": "/t3ZwVqb0BFxZneoO6rXnav0QyZM.jpg",
+    "trailer": "https://www.youtube.com/watch?v=-M4x9qXC71k"
+  },
+  {
     "tmdbId": 1458099,
     "title": "Pickpocket",
     "originalTitle": "The Only Living Pickpocket in New York",
@@ -3793,13 +3635,13 @@
     ],
     "cast": [
       "John Turturro",
-      "Will Price",
-      "Steve Buscemi",
       "Giancarlo Esposito",
-      "Jamie Lee Curtis",
+      "Will Price",
       "Tatiana Maslany",
-      "Karina Arroyave",
-      "Victoria Moroles"
+      "Steve Buscemi",
+      "Lori Tan Chinn",
+      "Kelvin Han Yee",
+      "Karina Arroyave"
     ],
     "runtime": 89,
     "poster": "/cEeqxlYISHxQaNiTJqWClcFxbvI.jpg",
@@ -3814,24 +3656,14 @@
         "profile": "/6O9W9cJW0kCqMzYeLupV9oH0ftn.jpg"
       },
       {
-        "name": "Will Price",
-        "character": "Dylan",
-        "profile": "/2pch3OS2G4zkpCaASDmWGCXnKR1.jpg"
-      },
-      {
-        "name": "Steve Buscemi",
-        "character": "Ben",
-        "profile": "/n0pZumkrcZrAPMoPq684RhYnjPV.jpg"
-      },
-      {
         "name": "Giancarlo Esposito",
         "character": "Detective Warren",
         "profile": "/MJOo4QZgMAb3y8QzOUDVFQusQZ.jpg"
       },
       {
-        "name": "Jamie Lee Curtis",
-        "character": "Moira, The Boss",
-        "profile": "/eb0lIt32WwrjtCULe5z6l9eBf06.jpg"
+        "name": "Will Price",
+        "character": "Dylan",
+        "profile": "/2pch3OS2G4zkpCaASDmWGCXnKR1.jpg"
       },
       {
         "name": "Tatiana Maslany",
@@ -3839,14 +3671,24 @@
         "profile": "/mVdss3kBhKiWYWFFcrdOSAAfwC0.jpg"
       },
       {
+        "name": "Steve Buscemi",
+        "character": "Ben",
+        "profile": "/n0pZumkrcZrAPMoPq684RhYnjPV.jpg"
+      },
+      {
+        "name": "Lori Tan Chinn",
+        "character": "Gena",
+        "profile": "/i0pvjYbtcGZzVKfqknkA2eBLy1S.jpg"
+      },
+      {
+        "name": "Kelvin Han Yee",
+        "character": "Frank",
+        "profile": "/c3YRJrkBaWsdCgCeMAQMHTpyX8N.jpg"
+      },
+      {
         "name": "Karina Arroyave",
         "character": "Rosie",
         "profile": "/dsMtfSCLeL6xAQF1XHNH3QF0E97.jpg"
-      },
-      {
-        "name": "Victoria Moroles",
-        "character": "Eve",
-        "profile": "/ihnzexDHpbzBToHbT3U5LHckTcK.jpg"
       }
     ],
     "backdrop": "/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
@@ -5462,7 +5304,7 @@
       {
         "name": "Brad Pitt",
         "character": "Cliff Booth",
-        "profile": "/8xILyan6Oq4ExyG3doASX7EcGbS.jpg"
+        "profile": "/aaqbRmiOMSs392Tpkfs3mSW4eKg.jpg"
       },
       {
         "name": "Elizabeth Debicki",
@@ -5507,81 +5349,77 @@
     "trailer": "https://www.youtube.com/watch?v=WQQUOwOJ4z8"
   },
   {
-    "tmdbId": 940009,
-    "title": "Ray Gunn",
-    "originalTitle": "Ray Gunn",
+    "tmdbId": 1765072,
+    "title": "You Can See Everything",
+    "originalTitle": "You Can See Everything",
     "release": null,
     "releaseFonte": null,
     "suggeribile": false,
     "countries": [
-      "USA",
-      "Spagna"
+      "USA"
     ],
     "fonteIt": null,
     "saga": null,
-    "director": "Brad Bird",
+    "director": "Nathan Fielder",
     "genres": [
-      "Animazione",
-      "Fantascienza",
-      "Crime",
-      "Mistero"
+      "Documentario"
     ],
     "cast": [
-      "Sam Rockwell",
-      "Scarlett Johansson",
-      "Tom Waits",
-      "Bobby Cannavale",
-      "Alan Tudyk",
-      "Matt Berry",
-      "Michelle Rodriguez",
-      "Michael Chernus"
+      "Elizabeth Holmes",
+      "Nathan Fielder",
+      "Billy Evans",
+      "Amanda Seyfried",
+      "Christopher Abbott",
+      "Lance Oppenheim",
+      "Christian Rasmus Holmes IV",
+      "Noel Anne Holmes"
     ],
     "castDetail": [
       {
-        "name": "Sam Rockwell",
-        "character": "Ray Gunn (voice)",
-        "profile": "/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg"
+        "name": "Elizabeth Holmes",
+        "character": "Self",
+        "profile": "/s7ej8dZ7zncd4nPBrkBUbArnTJl.jpg"
       },
       {
-        "name": "Scarlett Johansson",
-        "character": "Venus Nova (voice)",
-        "profile": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
+        "name": "Nathan Fielder",
+        "character": "Self",
+        "profile": "/x0UOcjml8WnBfnb89QOh0iXM0w0.jpg"
       },
       {
-        "name": "Tom Waits",
-        "character": "Eye-Ra Kadok (voice)",
-        "profile": "/uxDkURjzHnaglIH2YRWUMJjoDx.jpg"
+        "name": "Billy Evans",
+        "character": "Self",
+        "profile": "/tLOCcMkylvIES7ZKFv6Dks6XmD.jpg"
       },
       {
-        "name": "Bobby Cannavale",
-        "character": "Arnold Dom (voice)",
-        "profile": "/wlp20ggyNI7x0xGUtTjC2Xl2XmD.jpg"
+        "name": "Amanda Seyfried",
+        "character": "Self / Elizabeth Holmes",
+        "profile": "/gPNOoCM0Wk2qzUMAonnFY6hI80a.jpg"
       },
       {
-        "name": "Alan Tudyk",
-        "character": "Barry Vogel (voice)",
-        "profile": "/jUuUbPuMGonFT5E2pcs4alfqaCN.jpg"
+        "name": "Christopher Abbott",
+        "character": "Billy Evans",
+        "profile": "/bE7zzh60RXydH3p632ZZSmsTlcn.jpg"
       },
       {
-        "name": "Matt Berry",
-        "character": "Francis Xavier (voice)",
-        "profile": "/pTe0ty9oATUfGm5etAPZbVrx4q6.jpg"
+        "name": "Lance Oppenheim",
+        "character": "Self",
+        "profile": "/h12zgCaZ24imkZlw0nry9T9mjGD.jpg"
       },
       {
-        "name": "Michelle Rodriguez",
-        "character": "Roz Dexler (voice)",
-        "profile": "/wVcbrae4eRqGMFZz8Eh52Dl1biP.jpg"
+        "name": "Christian Rasmus Holmes IV",
+        "character": "Self",
+        "profile": "/m27JLpdojcJXaRM9gGUaomSUz0a.jpg"
       },
       {
-        "name": "Michael Chernus",
-        "character": "Sam Stelfreeze (voice)",
-        "profile": "/tqtVxv36oQf4LlHpR3nlfUCm6M4.jpg"
+        "name": "Noel Anne Holmes",
+        "character": "Self",
+        "profile": "/ja5uFBObNtfDTCq8ETefkoxoV47.jpg"
       }
     ],
-    "runtime": 120,
-    "plot": "Nella retrofuturistica città di Metropia, l'investigatore privato Raymond Gunn è trascinato in un caso che coinvolge alieni, omicidi e una star multimediale di nome Venus Nova.",
-    "poster": "/ykRu6dOIVxJSfKqsHOG0ongVedI.jpg",
-    "backdrop": "/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
-    "trailer": "https://www.youtube.com/watch?v=JqMGVVAVYsk"
+    "runtime": 175,
+    "plot": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condannata per frode si trasforma in un sorprendente viaggio di tre anni negli abissi di una realtà sempre più inquietante e difficile da decifrare.",
+    "poster": "/lX8xPx054bii3UFju5W8SExD7ie.jpg",
+    "backdrop": "/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
+    "trailer": "https://www.youtube.com/watch?v=APL01D_3BRU"
   }
 ]
