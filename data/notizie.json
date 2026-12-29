@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-29T13:18:45.286Z",
+  "aggiornato": "2026-12-29T17:29:44.104Z",
   "curatela": false,
   "fonti": [
     "BadTaste",
@@ -20,14 +20,14 @@
   "segnalazioniPrevendita": [],
   "apertura": "https://movieplayer.it/news/avengers-doomsday-frena-box-office-incassi-in-calo-seconda-settimana_172659/",
   "ultime": [
+    "https://www.badtaste.it/articoli/il-club-dell1-francesco-vince-98mila-euro-con-una-lettera-e-spiazza-michelle-hunziker",
+    "https://www.everyeye.it/notizie/castlevania-silksong-otto-metroidvania-segnato-2026-918995.html",
+    "https://www.screenweek.it/lords-of-war-trailer-ufficiale-del-film-di-andrew-niccol/",
     "https://www.everyeye.it/notizie/resident-evil-leon-chris-invecchiano-capcom-punta-personaggi-918965.html",
     "https://movieplayer.it/news/alan-ritchson-chris-hemsworth-thor-star-reacher-indiscrezioni_172668/",
     "https://movieplayer.it/news/ascolti-tv-28-dicembre-rai-1-canale-5-chi-ha-vinto_172671/",
     "https://www.badtaste.it/articoli/nino-dangelo-salta-allultimo-minuto-il-docufilm-su-rai-3-il-cantante-svela-il-motivo-della-cancellazione",
-    "https://www.everyeye.it/notizie/attore-gta-6-videogiochi-perdita-tempo-da-adulto-non-capisco-918882.html",
-    "https://www.badtaste.it/articoli/antebellum-e-tratto-da-una-storia-vera-lincubo-del-regista-e-gli-orrori-della-schiavitu-americana",
-    "https://www.badtaste.it/articoli/dune-parte-due-le-differenze-tra-film-e-libro-cosa-cambia-rispetto-al-romanzo-di-frank-herbert",
-    "https://www.badtaste.it/articoli/dune-parte-due-dove-e-stato-girato-il-film-con-timothee-chalamet-e-zendaya-ce-anche-un-luogo-italiano"
+    "https://www.everyeye.it/notizie/attore-gta-6-videogiochi-perdita-tempo-da-adulto-non-capisco-918882.html"
   ],
   "temi": [
     {
@@ -35,7 +35,7 @@
       "tipo": "film",
       "filmId": null,
       "tmdbId": 1003596,
-      "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "backdrop": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
       "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
       "anno": "2026",
       "quante": 4,
@@ -82,22 +82,6 @@
       ]
     },
     {
-      "soggetto": "Spider-Man: Brand New Day",
-      "tipo": "film",
-      "filmId": "tmdb-969681",
-      "tmdbId": 969681,
-      "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-      "poster": "/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
-      "anno": "2026",
-      "quante": 3,
-      "testate": 2,
-      "link": [
-        "https://movieplayer.it/news/avengers-spider-man-cinema-anno-raggiunge-importante-traguardo_172621/",
-        "https://www.badtaste.it/articoli/avengers-doomsday-dentro-la-tuta-di-spider-man-ce-qualcuno-le-parole-dei-fratelli-russo-su-tom-holland",
-        "https://movieplayer.it/news/spider-man-brand-new-day-era-orrendo-confessione-tom-holland_172591/"
-      ]
-    },
-    {
       "soggetto": "Jumanji: Open World",
       "tipo": "film",
       "filmId": null,
@@ -129,18 +113,18 @@
       ]
     },
     {
-      "soggetto": "Robert Downey Jr.",
-      "tipo": "attore",
-      "filmId": null,
-      "tmdbId": null,
-      "backdrop": null,
-      "poster": null,
-      "anno": null,
+      "soggetto": "Spider-Man: Brand New Day",
+      "tipo": "film",
+      "filmId": "tmdb-969681",
+      "tmdbId": 969681,
+      "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+      "poster": "/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
+      "anno": "2026",
       "quante": 2,
       "testate": 2,
       "link": [
-        "https://www.screenweek.it/iron-man-4-cose-questa-storia-di-un-nuovo-film-con-robert-downey-jr/",
-        "https://www.badtaste.it/articoli/iron-man-4-si-fara-indizi-e-indiscrezioni-sul-ritorno-di-robert-downey-jr-ma-non-nei-panni-di-doom"
+        "https://movieplayer.it/news/avengers-spider-man-cinema-anno-raggiunge-importante-traguardo_172621/",
+        "https://www.badtaste.it/articoli/avengers-doomsday-dentro-la-tuta-di-spider-man-ce-qualcuno-le-parole-dei-fratelli-russo-su-tom-holland"
       ]
     },
     {
@@ -151,10 +135,26 @@
       "backdrop": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
       "poster": "/nhdQxDCI64rMgypYZpsF7UvbdJA.jpg",
       "anno": "2024",
-      "quante": 1,
+      "quante": 2,
       "testate": 1,
       "link": [
-        "https://www.badtaste.it/articoli/dune-parte-due-come-finisce-il-film-la-scelta-di-paul-e-il-significato-dellultima-scena-con-chani"
+        "https://www.badtaste.it/articoli/dune-parte-due-come-finisce-il-film-la-scelta-di-paul-e-il-significato-dellultima-scena-con-chani",
+        "https://www.badtaste.it/articoli/dune-parte-due-le-differenze-tra-film-e-libro-cosa-cambia-rispetto-al-romanzo-di-frank-herbert"
+      ]
+    },
+    {
+      "soggetto": "Street Fighter",
+      "tipo": "film",
+      "filmId": "tmdb-1153576",
+      "tmdbId": 1153576,
+      "backdrop": "/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
+      "poster": "/uKMRx1OQfzwTKtn8Wm4uIizxBzG.jpg",
+      "anno": "2026",
+      "quante": 2,
+      "testate": 1,
+      "link": [
+        "https://www.everyeye.it/notizie/capcom-lasciarci-spalle-street-fighter-dare-darkstalkers-4-914953.html",
+        "https://www.everyeye.it/notizie/hadouken-my-play-watch-trasforma-orologio-mini-sala-giochi-polso-street-fighter-2-918173.html"
       ]
     }
   ],
@@ -169,12 +169,12 @@
     "https://www.badtaste.it/articoli/re-carlo-e-idris-elba-il-nuovo-film-netflix-svela-il-vero-retroscena-della-loro-inaspettata-amicizia"
   ],
   "curiosita": [
+    "https://www.everyeye.it/notizie/horror-2026-titoli-terrorizzato-davvero-anno-919038.html",
+    "https://www.everyeye.it/articoli/speciale-com-e-possibile-creare-grafica-3d-nes-c64-segreti-raycasting-ia-67978.html",
     "https://www.badtaste.it/articoli/avengers-doomsday-chi-e-vivo-e-chi-e-morto-il-post-di-robert-downey-jr-potrebbe-avere-la-risposta",
     "https://www.badtaste.it/articoli/in-a-holidaze-dove-stato-girato-la-baita-in-canada-che-ha-commosso-persino-le-autrici-del-romanzo",
     "https://www.badtaste.it/articoli/la-fabbrica-di-cioccolato-780mila-litri-di-cioccolato-finto-e-40-scoiattoli-addestrati-i-segreti-del-film-di-burton",
-    "https://www.badtaste.it/articoli/la-fabbrica-di-cioccolato-johnny-depp-e-il-segreto-di-roald-dahl-lispirazione-nascosta-dietro-il-mondo-di-wonka",
-    "https://www.badtaste.it/articoli/trump-rivendica-il-suo-cameo-in-mamma-ho-riperso-laereo-macaulay-culkin-svela-la-verita-dal-set",
-    "https://www.badtaste.it/articoli/salute-dove-stato-girato-la-regione-che-forse-non-esiste-fa-da-sfondo-al-nuovo-film-italiano-di-natale"
+    "https://www.badtaste.it/articoli/la-fabbrica-di-cioccolato-johnny-depp-e-il-segreto-di-roald-dahl-lispirazione-nascosta-dietro-il-mondo-di-wonka"
   ],
   "passato": [
     "https://www.cineblog.it/post/you-can-see-everything-cinema-gennaio-2027",
@@ -184,18 +184,97 @@
   ],
   "altre": [
     "https://movieplayer.it/news/rai-3-cancella-nino-18-giorni-docufilm-nino-dangelo_172663/",
+    "https://www.badtaste.it/articoli/dune-parte-due-dove-e-stato-girato-il-film-con-timothee-chalamet-e-zendaya-ce-anche-un-luogo-italiano",
     "https://www.screenweek.it/the-debut-la-grande-occasione-paul-giamatti-il-regista-non-puo-mai-mostrare-se-stesso/",
-    "https://www.badtaste.it/articoli/avengers-doomsday-supera-15-miliardi-di-dollari-ma-il-secondo-weekend-segna-un-record-negativo",
     "https://movieplayer.it/news/forbidden-fruit-anticipazioni-28-dicembre-2-gennaio_172652/",
     "https://www.screenweek.it/lunicorno-il-trailer-del-film-di-michele-alhaique/",
     "https://www.screenweek.it/il-profilo-dellaltra-il-trailer-ufficiale-del-nuovo-film/",
-    "https://www.badtaste.it/articoli/capodanno-rai-1-da-palermo-sal-da-vinci-loredana-berte-serena-brancale-carl-brave-e-stadio-nel-cast",
-    "https://www.everyeye.it/notizie/playstation-plus-giochi-gratis-gennaio-2027-annunciati-settimana-918705.html",
+    "https://www.badtaste.it/articoli/avengers-doomsday-supera-15-miliardi-di-dollari-ma-il-secondo-weekend-segna-un-record-negativo",
     "https://www.cineblog.it/post/love-me-love-me-2-ufficiale-uscita",
-    "https://movieplayer.it/news/bentornati-al-sud-batte-avengers-box-office-natale-2026_172635/"
+    "https://www.badtaste.it/articoli/capodanno-rai-1-da-palermo-sal-da-vinci-loredana-berte-serena-brancale-carl-brave-e-stadio-nel-cast",
+    "https://www.everyeye.it/notizie/playstation-plus-giochi-gratis-gennaio-2027-annunciati-settimana-918705.html"
   ],
   "accaddeOggi": [],
   "trailer": [
+    {
+      "tmdbId": 1421903,
+      "imdbId": "tt35514120",
+      "title": "Werwulf",
+      "originalTitle": "Werwulf",
+      "release": "2027-01-01",
+      "releaseFonte": "IT",
+      "genres": [
+        "Horror"
+      ],
+      "countries": [
+        "Regno Unito",
+        "USA"
+      ],
+      "runtime": 120,
+      "plot": "Nella Gran Bretagna medievale, una creatura misteriosa si aggira per la campagna nebbiosa, trasformando il folklore locale in una realtà terrificante mentre gli abitanti del villaggio affrontano un'antica minaccia soprannaturale.",
+      "tagline": "Colui che degli uomini si nutre.",
+      "poster": "/u7qY5rIgQ3tsrD2MLksgbiqs4Ym.jpg",
+      "backdrop": "/1FJ1T657TcQFqavlf4blZayajOr.jpg",
+      "director": "Robert Eggers",
+      "cast": [
+        "Aaron Taylor-Johnson",
+        "Willem Dafoe",
+        "Lily-Rose Depp",
+        "Vidal Arzoni",
+        "Ralph Ineson"
+      ],
+      "castDetail": [
+        {
+          "name": "Aaron Taylor-Johnson",
+          "character": "Man",
+          "profile": "/pFtHhih2XEaFaD3qOFyQW6q83br.jpg"
+        },
+        {
+          "name": "Willem Dafoe",
+          "character": "Old Hunter",
+          "profile": "/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
+        },
+        {
+          "name": "Lily-Rose Depp",
+          "character": "Woman",
+          "profile": "/9aMdogNDAHEbbB8suqRTdTN5loF.jpg"
+        },
+        {
+          "name": "Vidal Arzoni",
+          "character": "Young Man",
+          "profile": "/dKyVt8FvccmqrMcP19aKGlnZykI.jpg"
+        },
+        {
+          "name": "Ralph Ineson",
+          "character": "Tall Hunter",
+          "profile": "/sn3ONJw2pJxMHiCqPwvkaiWr5mc.jpg"
+        },
+        {
+          "name": "Ned Dennehy",
+          "character": "Cave-Dwelling Friar",
+          "profile": "/gSEtkD9YwYnIPbnagDc797kMVJ2.jpg"
+        },
+        {
+          "name": "Jack Morris",
+          "character": "Young Hunter",
+          "profile": "/dQbK7ZBX1ERN2zxMnyWAkBmYAfX.jpg"
+        },
+        {
+          "name": "Bodhi Rae Breathnach",
+          "character": "Girl",
+          "profile": "/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg"
+        }
+      ],
+      "tmdbRating": 7.6,
+      "tmdbVotes": 46,
+      "popularity": 121.263,
+      "trailer": "https://www.youtube.com/watch?v=gkV-6UHbTxU",
+      "youtube": "gkV-6UHbTxU",
+      "trailerTipo": "Teaser",
+      "trailerLingua": "en",
+      "trailerPubblicato": "2026-12-28T19:00:24.000Z",
+      "origine": "trending"
+    },
     {
       "tmdbId": 1300926,
       "imdbId": "tt32557122",
@@ -270,8 +349,8 @@
           "profile": "/tS0CF1hO6sUd6GGdBnz5lkHpeaG.jpg"
         }
       ],
-      "tmdbRating": 7,
-      "tmdbVotes": 14,
+      "tmdbRating": 7.1,
+      "tmdbVotes": 17,
       "popularity": 51.1861,
       "trailer": "https://www.youtube.com/watch?v=Nfn0PShhWzU",
       "youtube": "Nfn0PShhWzU",
@@ -512,8 +591,8 @@
           "profile": "/4INvD4RYdjGCznboNgdyfWA6dpG.jpg"
         }
       ],
-      "tmdbRating": 6.83,
-      "tmdbVotes": 109,
+      "tmdbRating": 6.823,
+      "tmdbVotes": 116,
       "popularity": 205.5269,
       "trailer": "https://www.youtube.com/watch?v=5wFPepAUR3c",
       "youtube": "5wFPepAUR3c",
@@ -601,87 +680,6 @@
       "trailerLingua": "en",
       "trailerPubblicato": "2026-12-24T13:00:39.000Z",
       "origine": "in arrivo"
-    },
-    {
-      "tmdbId": 1170608,
-      "imdbId": "tt31378509",
-      "title": "Dune - Parte tre",
-      "originalTitle": "Dune: Part Three",
-      "release": "2026-12-16",
-      "releaseFonte": "IT",
-      "genres": [
-        "Fantascienza",
-        "Dramma",
-        "Azione"
-      ],
-      "countries": [
-        "USA",
-        "United Arab Emirates"
-      ],
-      "runtime": 150,
-      "plot": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
-      "tagline": "L'epica conclusione.",
-      "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
-      "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "director": "Denis Villeneuve",
-      "cast": [
-        "Timothée Chalamet",
-        "Zendaya",
-        "Jason Momoa",
-        "Florence Pugh",
-        "Anya Taylor-Joy"
-      ],
-      "castDetail": [
-        {
-          "name": "Timothée Chalamet",
-          "character": "Paul Atreides",
-          "profile": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
-        },
-        {
-          "name": "Zendaya",
-          "character": "Chani",
-          "profile": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
-        },
-        {
-          "name": "Jason Momoa",
-          "character": "Hayt / Duncan Idaho",
-          "profile": "/rsdpJXHtKDq4oAlWQyF01N4neBV.jpg"
-        },
-        {
-          "name": "Florence Pugh",
-          "character": "Empress Irulan",
-          "profile": "/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
-        },
-        {
-          "name": "Anya Taylor-Joy",
-          "character": "Alia Atreides",
-          "profile": "/qYNofOjlRke2MlJVihmJmEdQI4v.jpg"
-        },
-        {
-          "name": "Robert Pattinson",
-          "character": "Scytale",
-          "profile": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
-        },
-        {
-          "name": "Dave Whitehead",
-          "character": "Guild Navigator (voice)",
-          "profile": "/gz9c12TKVvIyAxnDZXic6JGxoVg.jpg"
-        },
-        {
-          "name": "Ida Brooke",
-          "character": "Ghanima",
-          "profile": "/e9kGzuYnYRMvRcPo0tBmIV2Phhy.jpg"
-        }
-      ],
-      "tmdbRating": 7.416,
-      "tmdbVotes": 951,
-      "popularity": 305.3892,
-      "trailer": "https://www.youtube.com/watch?v=taN2eGogGWI",
-      "youtube": "taN2eGogGWI",
-      "trailerTipo": "Teaser",
-      "trailerLingua": "en",
-      "trailerPubblicato": "2026-12-22T15:00:29.000Z",
-      "origine": "trending"
     }
   ],
   "notizie": [
@@ -701,7 +699,7 @@
           "inTitolo": true,
           "filmId": null,
           "tmdbId": 1003596,
-          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+          "backdrop": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
           "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
           "profilo": null,
           "trend": true,
@@ -712,7 +710,7 @@
       "soggettoTipo": "film",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 10.2,
+      "rilievo": 9.8,
       "riprese": 0,
       "vistoIl": "2026-12-28T20:16:12.124Z",
       "it": null,
@@ -736,7 +734,7 @@
           "inTitolo": true,
           "filmId": null,
           "tmdbId": 1003596,
-          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+          "backdrop": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
           "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
           "profilo": null,
           "trend": true,
@@ -747,7 +745,7 @@
       "soggettoTipo": "film",
       "sezione": "curiosita",
       "prevendite": false,
-      "rilievo": 8.7,
+      "rilievo": 8.4,
       "riprese": 0,
       "vistoIl": "2026-12-29T13:18:42.813Z",
       "it": null,
@@ -784,7 +782,7 @@
       "soggettoTipo": "film",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 8.4,
+      "rilievo": 8,
       "riprese": 0,
       "vistoIl": "2026-12-29T13:18:42.771Z",
       "it": null,
@@ -831,13 +829,358 @@
       "soggettoTipo": "attore",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 7.8,
+      "rilievo": 7.5,
       "riprese": 0,
       "vistoIl": "2026-12-29T13:18:42.811Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
       "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/il-club-dell1-francesco-vince-98mila-euro-con-una-lettera-e-spiazza-michelle-hunziker",
+      "titolo": "Il Club dell’1%, Francesco vince 98mila euro con una lettera e spiazza Michelle Hunziker",
+      "sommario": "Francesco Rizzi vince 98mila euro al Club dell’1% con una risposta apparentemente casuale: ecco la lettera che gli ha regalato il montepremi.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-29T15:45:21.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAyNjJcL2NsdWItZGVsbC0xLWxhLXJpc3Bvc3RhLWUtc290dG8taS12b3N0cmktb2NjaGktbWljaGVsbGUtaHVuemlrZXIuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=56b4e5f973f0d7bae0a56887adbfd4a848d3ce975e8bb7b0818897bb5f4d95f0",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 7.4,
+      "riprese": 0,
+      "vistoIl": "2026-12-29T17:29:39.901Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/horror-2026-titoli-terrorizzato-davvero-anno-919038.html",
+      "titolo": "Horror 2026: quali sono i titoli che hanno terrorizzato davvero quest'anno?",
+      "sommario": "Dal ritorno delle saghe celebri alle idee indipendenti, il 2026 offre un panorama horror ricco di generi, atmosfere e sperimentazioni. Il 2026 è stato generoso con gli appassionati di horror . Accanto ai ritorni più attesi sono arrivate produzioni indipendenti piene di idee, capaci di spaziare dall’ orrore psicologico ",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-29T17:22:00.000Z",
+      "immagine": "https://images.everyeye.it/img-notizie/horror-2026-titoli-terrorizzato-davvero-quest-anno-v4-919038-800x600.webp",
+      "categorie": [
+        "Resident Evil Requiem"
+      ],
+      "soggetti": [
+        {
+          "nome": "Resident Evil",
+          "tipo": "film",
+          "inTitolo": false,
+          "filmId": "cs-68600",
+          "tmdbId": 1423191,
+          "backdrop": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+          "poster": "/D8rnntI88rgzWKDK2yuxm25HTQ.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Resident Evil",
+      "soggettoTipo": "film",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 7.4,
+      "riprese": 0,
+      "vistoIl": "2026-12-29T17:29:39.939Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.everyeye.it/articoli/speciale-com-e-possibile-creare-grafica-3d-nes-c64-segreti-raycasting-ia-67978.html",
+      "titolo": "Com'è possibile creare grafica 3D su NES e C64? I segreti tra raycasting e IA",
+      "sommario": "L'IA affianca gli sviluppatori nella creazione di demo e motori 3D per NES, Commodore 64 e altre console storiche, spingendo al limite hardware d'epoca.",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-29T16:06:00.000Z",
+      "immagine": "https://images.everyeye.it/img-articoli/com-possibile-creare-grafica-3d-nes-c64-segreti-raycasting-ia-speciale-v9-67978-800x600.webp",
+      "categorie": [
+        "Grafica e Motori Grafici"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 6.8,
+      "riprese": 0,
+      "vistoIl": "2026-12-29T17:29:39.942Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://movieplayer.it/news/avengers-doomsday-destino-bisogno-scarlet-witch-nonostante-cuore-mondo_172657/",
+      "titolo": "Avengers: Doomsday, perché Destino ha ancora bisogno di Scarlet Witch nonostante il Cuore del Mondo di Loki",
+      "sommario": "Una teoria sul futuro del MCU suggerisce che i poteri di Wanda Maximoff potrebbero essere fondamentali per il piano del villain interpretato da Robert Downey Jr. La conquista del Multiverso potrebbe essere soltanto una tappa del ben più ambizioso progetto del Dottor Destino, come ormai abbiamo intuito. Gli eventi di Av",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-28T12:43:56.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/28/scarlet_witch_jpg_1280x720_q85.jpg",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Avengers: Doomsday",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": 1003596,
+          "backdrop": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
+          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        },
+        {
+          "nome": "Robert Downey Jr.",
+          "tipo": "attore",
+          "inTitolo": false,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Avengers: Doomsday",
+      "soggettoTipo": "film",
+      "sezione": "approfondimento",
+      "prevendite": false,
+      "rilievo": 6.6,
+      "riprese": 0,
+      "vistoIl": "2026-12-28T13:51:49.122Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/castlevania-silksong-otto-metroidvania-segnato-2026-918995.html",
+      "titolo": "Da Castlevania a Silksong: gli otto metroidvania che hanno segnato il 2026",
+      "sommario": "Tra ritorni attesi e idee indipendenti, il Metroidvania si conferma un genere versatile, capace di rinnovarsi tra esplorazione, azione ed enigmi. Per gli appassionati di Metroidvania , il 2026 ha offerto sia il ritorno di serie molto amate sia produzioni indipendenti piuttosto originali. Mappe interconnesse, esplorazio",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-29T14:01:00.000Z",
+      "immagine": "https://images.everyeye.it/img-notizie/da-castlevania-silksong-otto-metroidvania-segnato-2026-v5-918995-800x600.webp",
+      "categorie": [
+        "Hollow Knight Silksong"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 6.6,
+      "riprese": 0,
+      "vistoIl": "2026-12-29T17:29:39.948Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://movieplayer.it/news/werwulf-compositore-segreti-colonna-sonora-strumenti-medievali_172650/",
+      "titolo": "Werwulf, il compositore svela i segreti della colonna sonora: \"Strumenti medievali e monologhi interiori\"",
+      "sommario": "Dagli strumenti medievali alle sperimentazioni acustiche, Robin Carolan ha raccontato la genesi delle musiche di Werwulf, anticipando un radicale cambiamento stilistico per il prossimo adattamento shakespeariano di Robert Eggers. Creature antropomorfe con strumenti a fiato al posto del naso, illustrazioni grottesche de",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-28T09:00:46.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/28/werwulf_jpg_1280x720_q85.jpg",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Werwulf",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-1421903",
+          "tmdbId": 1421903,
+          "backdrop": "/1FJ1T657TcQFqavlf4blZayajOr.jpg",
+          "poster": "/u7qY5rIgQ3tsrD2MLksgbiqs4Ym.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2027"
+        }
+      ],
+      "soggetto": "Werwulf",
+      "soggettoTipo": "film",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 6.3,
+      "riprese": 0,
+      "vistoIl": "2026-12-28T13:51:49.128Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.screenweek.it/lords-of-war-trailer-ufficiale-del-film-di-andrew-niccol/",
+      "titolo": "Lords of War: trailer ufficiale del film di Andrew Niccol",
+      "sommario": "",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-29T13:29:12.000Z",
+      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/ErVGtKgiLts.jpg",
+      "categorie": [
+        "Trailer & Video"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 5.9,
+      "riprese": 0,
+      "vistoIl": "2026-12-29T17:29:39.888Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.screenweek.it/anything-but-ghosts-il-trailer-del-nuovo-film-di-curry-barker/",
+      "titolo": "Anything but Ghosts: il trailer del nuovo film di Curry Barker",
+      "sommario": "",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-23T17:51:55.000Z",
+      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/aaE3A3FLLrU.jpg",
+      "categorie": [
+        "Trailer & Video"
+      ],
+      "soggetti": [
+        {
+          "nome": "Curry Barker",
+          "tipo": "regista",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/A16CxGKlkQYryoxGpxzKj4Wxk83.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Curry Barker",
+      "soggettoTipo": "regista",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 5.7,
+      "riprese": 0,
+      "vistoIl": "2026-12-24T01:46:29.889Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.badtaste.it/focus/lettere-da-iwo-jima-il-testamento-morale-di-eastwood-compie-20-anni",
+      "titolo": "Lettere da Iwo Jima, il testamento morale di Eastwood compie 20 anni",
+      "sommario": "Clint Eastwood e Lettere da Iwo Jima: a vent’anni dall’uscita, perché il film di guerra visto dai giapponesi è il suo testamento morale",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-29T11:38:23.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTA0MTJcLzIwMDZfbGV0dGVyc19mcm9tX2l3b19qaW1hXzA0OC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=9e6a68998b9fd607419b5625b3159cd2391d0ccc38cff0230ab17b7f6f72e758",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Clint Eastwood",
+          "tipo": "attore",
+          "inTitolo": false,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/8TwdCfeOZH7ucRlfLZ6wObxa7cO.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Clint Eastwood",
+      "soggettoTipo": "attore",
+      "sezione": "approfondimento",
+      "prevendite": false,
+      "rilievo": 5.5,
+      "riprese": 0,
+      "vistoIl": "2026-12-29T13:18:42.800Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://movieplayer.it/news/rai-3-cancella-nino-18-giorni-docufilm-nino-dangelo_172663/",
+      "titolo": "Rai 3 cancella Nino. 18 giorni, il docufilm su Nino D'Angelo dopo l'attacco a Cuba",
+      "sommario": "Nino D'Angelo annuncia lo stop alla messa in onda del documentario firmato da suo figlio Tony, inizialmente previsto per il 28 dicembre. Cambia il palinsesto di Rai 3: ecco cosa vedremo al suo posto. Salta la messa in onda di Nino. 18 giorni, il documentario che Toni D'Angelo ha dedicato al padre Nino. Il film, atteso ",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-28T17:18:33.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/28/nino-dangelo_jpg_1280x720_q85.jpg",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 5.5,
+      "riprese": 0,
+      "vistoIl": "2026-12-28T20:16:12.123Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.screenweek.it/werwulf-e-se-dentro-di-noi-ci-fosse-un-lupo-solo/",
+      "titolo": "Werwulf: e se dentro di noi ci fosse un lupo solo?",
+      "sommario": "Robert Eggers porta all'estremo la sua ricerca sull'origine dei miti, ribaltando le narrazioni canoniche dei lupi mannari.",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-28T13:49:38.000Z",
+      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/GXz8x1_werwulf-copertina.jpg",
+      "categorie": [
+        "Cinema",
+        "Recensioni"
+      ],
+      "soggetti": [
+        {
+          "nome": "Werwulf",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-1421903",
+          "tmdbId": 1421903,
+          "backdrop": "/1FJ1T657TcQFqavlf4blZayajOr.jpg",
+          "poster": "/u7qY5rIgQ3tsrD2MLksgbiqs4Ym.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2027"
+        }
+      ],
+      "soggetto": "Werwulf",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 5.4,
+      "riprese": 0,
+      "vistoIl": "2026-12-28T13:51:49.110Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
     },
     {
       "link": "https://www.badtaste.it/articoli/dune-parte-due-dove-e-stato-girato-il-film-con-timothee-chalamet-e-zendaya-ce-anche-un-luogo-italiano",
@@ -902,7 +1245,7 @@
       "soggettoTipo": "film",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 7.199999999999999,
+      "rilievo": 5.199999999999999,
       "riprese": 0,
       "vistoIl": "2026-12-28T20:16:12.092Z",
       "it": null,
@@ -924,282 +1267,9 @@
       "soggettoTipo": "nessuno",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 7.1,
+      "rilievo": 5.1,
       "riprese": 0,
       "vistoIl": "2026-12-29T13:18:42.806Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://movieplayer.it/news/avengers-doomsday-destino-bisogno-scarlet-witch-nonostante-cuore-mondo_172657/",
-      "titolo": "Avengers: Doomsday, perché Destino ha ancora bisogno di Scarlet Witch nonostante il Cuore del Mondo di Loki",
-      "sommario": "Una teoria sul futuro del MCU suggerisce che i poteri di Wanda Maximoff potrebbero essere fondamentali per il piano del villain interpretato da Robert Downey Jr. La conquista del Multiverso potrebbe essere soltanto una tappa del ben più ambizioso progetto del Dottor Destino, come ormai abbiamo intuito. Gli eventi di Av",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-28T12:43:56.000Z",
-      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/28/scarlet_witch_jpg_1280x720_q85.jpg",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        },
-        {
-          "nome": "Robert Downey Jr.",
-          "tipo": "attore",
-          "inTitolo": false,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Avengers: Doomsday",
-      "soggettoTipo": "film",
-      "sezione": "approfondimento",
-      "prevendite": false,
-      "rilievo": 7,
-      "riprese": 0,
-      "vistoIl": "2026-12-28T13:51:49.122Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://movieplayer.it/news/werwulf-compositore-segreti-colonna-sonora-strumenti-medievali_172650/",
-      "titolo": "Werwulf, il compositore svela i segreti della colonna sonora: \"Strumenti medievali e monologhi interiori\"",
-      "sommario": "Dagli strumenti medievali alle sperimentazioni acustiche, Robin Carolan ha raccontato la genesi delle musiche di Werwulf, anticipando un radicale cambiamento stilistico per il prossimo adattamento shakespeariano di Robert Eggers. Creature antropomorfe con strumenti a fiato al posto del naso, illustrazioni grottesche de",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-28T09:00:46.000Z",
-      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/28/werwulf_jpg_1280x720_q85.jpg",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Werwulf",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-1421903",
-          "tmdbId": 1421903,
-          "backdrop": "/1FJ1T657TcQFqavlf4blZayajOr.jpg",
-          "poster": "/u7qY5rIgQ3tsrD2MLksgbiqs4Ym.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2027"
-        },
-        {
-          "nome": "Robert Eggers",
-          "tipo": "regista",
-          "inTitolo": false,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/v9ukVIUGT1vQ3KuPVLSua7FfS9s.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Werwulf",
-      "soggettoTipo": "film",
-      "sezione": "curiosita",
-      "prevendite": false,
-      "rilievo": 6.6,
-      "riprese": 0,
-      "vistoIl": "2026-12-28T13:51:49.128Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/focus/lettere-da-iwo-jima-il-testamento-morale-di-eastwood-compie-20-anni",
-      "titolo": "Lettere da Iwo Jima, il testamento morale di Eastwood compie 20 anni",
-      "sommario": "Clint Eastwood e Lettere da Iwo Jima: a vent’anni dall’uscita, perché il film di guerra visto dai giapponesi è il suo testamento morale",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-29T11:38:23.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTA0MTJcLzIwMDZfbGV0dGVyc19mcm9tX2l3b19qaW1hXzA0OC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=9e6a68998b9fd607419b5625b3159cd2391d0ccc38cff0230ab17b7f6f72e758",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Clint Eastwood",
-          "tipo": "attore",
-          "inTitolo": false,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/8TwdCfeOZH7ucRlfLZ6wObxa7cO.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Clint Eastwood",
-      "soggettoTipo": "attore",
-      "sezione": "approfondimento",
-      "prevendite": false,
-      "rilievo": 5.9,
-      "riprese": 0,
-      "vistoIl": "2026-12-29T13:18:42.800Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://movieplayer.it/news/rai-3-cancella-nino-18-giorni-docufilm-nino-dangelo_172663/",
-      "titolo": "Rai 3 cancella Nino. 18 giorni, il docufilm su Nino D'Angelo dopo l'attacco a Cuba",
-      "sommario": "Nino D'Angelo annuncia lo stop alla messa in onda del documentario firmato da suo figlio Tony, inizialmente previsto per il 28 dicembre. Cambia il palinsesto di Rai 3: ecco cosa vedremo al suo posto. Salta la messa in onda di Nino. 18 giorni, il documentario che Toni D'Angelo ha dedicato al padre Nino. Il film, atteso ",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-28T17:18:33.000Z",
-      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/28/nino-dangelo_jpg_1280x720_q85.jpg",
-      "categorie": [],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 5.8,
-      "riprese": 0,
-      "vistoIl": "2026-12-28T20:16:12.123Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.screenweek.it/werwulf-e-se-dentro-di-noi-ci-fosse-un-lupo-solo/",
-      "titolo": "Werwulf: e se dentro di noi ci fosse un lupo solo?",
-      "sommario": "Robert Eggers porta all'estremo la sua ricerca sull'origine dei miti, ribaltando le narrazioni canoniche dei lupi mannari.",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-28T13:49:38.000Z",
-      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/GXz8x1_werwulf-copertina.jpg",
-      "categorie": [
-        "Cinema",
-        "Recensioni"
-      ],
-      "soggetti": [
-        {
-          "nome": "Werwulf",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-1421903",
-          "tmdbId": 1421903,
-          "backdrop": "/1FJ1T657TcQFqavlf4blZayajOr.jpg",
-          "poster": "/u7qY5rIgQ3tsrD2MLksgbiqs4Ym.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2027"
-        },
-        {
-          "nome": "Robert Eggers",
-          "tipo": "regista",
-          "inTitolo": false,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/v9ukVIUGT1vQ3KuPVLSua7FfS9s.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Werwulf",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 5.7,
-      "riprese": 0,
-      "vistoIl": "2026-12-28T13:51:49.110Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": true
-    },
-    {
-      "link": "https://www.screenweek.it/anything-but-ghosts-il-trailer-del-nuovo-film-di-curry-barker/",
-      "titolo": "Anything but Ghosts: il trailer del nuovo film di Curry Barker",
-      "sommario": "",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-23T17:51:55.000Z",
-      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/aaE3A3FLLrU.jpg",
-      "categorie": [
-        "Trailer & Video"
-      ],
-      "soggetti": [
-        {
-          "nome": "Curry Barker",
-          "tipo": "regista",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/A16CxGKlkQYryoxGpxzKj4Wxk83.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Curry Barker",
-      "soggettoTipo": "regista",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 5.7,
-      "riprese": 0,
-      "vistoIl": "2026-12-24T01:46:29.889Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": true
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/avengers-doomsday-joe-russo-rompe-il-silenzio-sulla-scena-finale-le-cose-diventeranno-pazzesche",
-      "titolo": "Avengers: Doomsday, Joe Russo rompe il silenzio sulla scena finale: “Le cose diventeranno pazzesche”",
-      "sommario": "Avengers: Doomsday, Joe Russo spiega la scena finale con il T-Rex e l'Hulk rosso e anticipa cosa attende gli eroi in Secret Wars.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-28T10:06:29.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAzODFcL0h1bGstcm9zc28uanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=781893712ef6a4ae7f6fc6d3047fc163a753a3640ccc23c67c0fc3ea73e780e9",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Avengers: Doomsday",
-      "soggettoTipo": "film",
-      "sezione": "curiosita",
-      "prevendite": false,
-      "rilievo": 5.5,
-      "riprese": 0,
-      "vistoIl": "2026-12-28T13:51:49.107Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
@@ -1236,48 +1306,13 @@
       "soggettoTipo": "film",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 5.4,
+      "rilievo": 5,
       "riprese": 0,
       "vistoIl": "2026-12-28T13:51:49.111Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
       "fotoCercata": true
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/avengers-doomsday-supera-15-miliardi-di-dollari-ma-il-secondo-weekend-segna-un-record-negativo",
-      "titolo": "Avengers: Doomsday supera 1,5 miliardi di dollari, ma il secondo weekend segna un record negativo",
-      "sommario": "Avengers: Doomsday domina il box office natalizio superando 1,5 miliardi di dollari nel mondo, nonostante un calo record per la saga. Gli incassi di Jumanji e Dune 3.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-28T07:15:16.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDUyODRcL0F2ZW5nZXJzLURvb21zZGF5LmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=a732a49e2030c5ee76e836c2a5eb2c1055cdf51e21109515cc2195e030b3371d",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Avengers: Doomsday",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 5.4,
-      "riprese": 0,
-      "vistoIl": "2026-12-28T13:51:49.109Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDUyODRcL0F2ZW5nZXJzLURvb21zZGF5LmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=a732a49e2030c5ee76e836c2a5eb2c1055cdf51e21109515cc2195e030b3371d",
-      "fotoCercata": false
     },
     {
       "link": "https://movieplayer.it/news/forbidden-fruit-anticipazioni-28-dicembre-2-gennaio_172652/",
@@ -1293,44 +1328,9 @@
       "soggettoTipo": "nessuno",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 5.2,
-      "riprese": 0,
-      "vistoIl": "2026-12-28T13:51:49.127Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://movieplayer.it/news/cinquanta-sfumature-grigio-jamie-dornan-robert-pattinson-fatto-tu_172653/",
-      "titolo": "Cinquanta sfumature di grigio, Jamie Dornan a Robert Pattinson: \"Perché non l'hai fatto tu?\"",
-      "sommario": "Jamie Dornan ha ricordato una divertente conversazione avuta con Robert Pattinson dopo aver terminato le riprese di Cinquanta sfumature di grigio, saga letteraria nata originariamente come fanfiction di Twilight. Prima che Christian Grey assumesse le sembianze di Jamie Dornan sul grande schermo, il personaggio aveva un",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-28T11:00:48.000Z",
-      "immagine": "https://movieplayer.net-cdn.it/t/images/2015/02/11/2434_d006_00216_rv2_JPG_1280x720_q85.jpg",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Robert Pattinson",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Robert Pattinson",
-      "soggettoTipo": "attore",
-      "sezione": "approfondimento",
-      "prevendite": false,
       "rilievo": 4.8,
       "riprese": 0,
-      "vistoIl": "2026-12-28T13:51:49.125Z",
+      "vistoIl": "2026-12-28T13:51:49.127Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
@@ -1483,18 +1483,6 @@
           "profilo": null,
           "trend": true,
           "anno": "2027"
-        },
-        {
-          "nome": "Robert Eggers",
-          "tipo": "regista",
-          "inTitolo": false,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/v9ukVIUGT1vQ3KuPVLSua7FfS9s.jpg",
-          "trend": false,
-          "anno": null
         }
       ],
       "soggetto": "Werwulf",
@@ -1510,28 +1498,39 @@
       "fotoCercata": true
     },
     {
-      "link": "https://www.screenweek.it/lunicorno-il-trailer-del-film-di-michele-alhaique/",
-      "titolo": "L'Unicorno: il trailer del film di Michele Alhaique",
-      "sommario": "",
-      "fonte": "ScreenWeek",
+      "link": "https://movieplayer.it/news/cinquanta-sfumature-grigio-jamie-dornan-robert-pattinson-fatto-tu_172653/",
+      "titolo": "Cinquanta sfumature di grigio, Jamie Dornan a Robert Pattinson: \"Perché non l'hai fatto tu?\"",
+      "sommario": "Jamie Dornan ha ricordato una divertente conversazione avuta con Robert Pattinson dopo aver terminato le riprese di Cinquanta sfumature di grigio, saga letteraria nata originariamente come fanfiction di Twilight. Prima che Christian Grey assumesse le sembianze di Jamie Dornan sul grande schermo, il personaggio aveva un",
+      "fonte": "MoviePlayer",
       "lingua": "it",
-      "data": "2026-12-28T15:36:56.000Z",
-      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/5tihLeI9skI.jpg",
-      "categorie": [
-        "Trailer & Video"
+      "data": "2026-12-28T11:00:48.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2015/02/11/2434_d006_00216_rv2_JPG_1280x720_q85.jpg",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Robert Pattinson",
+          "tipo": "attore",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg",
+          "trend": false,
+          "anno": null
+        }
       ],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
+      "soggetto": "Robert Pattinson",
+      "soggettoTipo": "attore",
+      "sezione": "approfondimento",
       "prevendite": false,
-      "rilievo": 4.4,
+      "rilievo": 4.5,
       "riprese": 0,
-      "vistoIl": "2026-12-28T20:16:12.070Z",
+      "vistoIl": "2026-12-28T13:51:49.125Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
-      "fotoCercata": true
+      "fotoCercata": false
     },
     {
       "link": "https://www.cineblog.it/post/you-can-see-everything-cinema-gennaio-2027",
@@ -1620,39 +1619,28 @@
       "fotoCercata": true
     },
     {
-      "link": "https://www.badtaste.it/articoli/dune-parte-due-come-finisce-il-film-la-scelta-di-paul-e-il-significato-dellultima-scena-con-chani",
-      "titolo": "Dune – Parte due, come finisce il film? La scelta di Paul e il significato dell’ultima scena con Chani",
-      "sommario": "Come finisce Dune – Parte due: la spiegazione dell'ascesa al potere di Paul Atreides, della decisione di Chani e del collegamento con il terzo capitolo.",
-      "fonte": "BadTaste",
+      "link": "https://www.screenweek.it/lunicorno-il-trailer-del-film-di-michele-alhaique/",
+      "titolo": "L'Unicorno: il trailer del film di Michele Alhaique",
+      "sommario": "",
+      "fonte": "ScreenWeek",
       "lingua": "it",
-      "data": "2026-12-28T20:30:15.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAxMjBcL0R1bmUtUGFydGUtMi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=570f0603058ed1e8b34dda6f59d3dd7095a26224f9c1c86914e6975d3812099e",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Dune - Parte due",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-693134",
-          "tmdbId": 693134,
-          "backdrop": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-          "poster": "/nhdQxDCI64rMgypYZpsF7UvbdJA.jpg",
-          "profilo": null,
-          "trend": false,
-          "anno": "2024"
-        }
+      "data": "2026-12-28T15:36:56.000Z",
+      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/5tihLeI9skI.jpg",
+      "categorie": [
+        "Trailer & Video"
       ],
-      "soggetto": "Dune - Parte due",
-      "soggettoTipo": "film",
-      "sezione": "approfondimento",
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 4.4,
+      "rilievo": 4,
       "riprese": 0,
-      "vistoIl": "2026-12-29T03:56:55.340Z",
+      "vistoIl": "2026-12-28T20:16:12.070Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
-      "fotoCercata": false
+      "fotoCercata": true
     },
     {
       "link": "https://www.screenweek.it/il-profilo-dellaltra-il-trailer-ufficiale-del-nuovo-film/",
@@ -1670,35 +1658,13 @@
       "soggettoTipo": "nessuno",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 4.3,
+      "rilievo": 4,
       "riprese": 0,
       "vistoIl": "2026-12-28T20:16:12.071Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
       "fotoCercata": true
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/capodanno-rai-1-da-palermo-sal-da-vinci-loredana-berte-serena-brancale-carl-brave-e-stadio-nel-cast",
-      "titolo": "Capodanno Rai 1 da Palermo: Sal Da Vinci, Loredana Bertè, Serena Brancale, Carl Brave e Stadio nel cast",
-      "sommario": "Tutte le anticipazioni su L’Anno che Verrà 2027 su Rai 1: da Sal Da Vinci a Loredana Bertè, fino a Serena Brancale, Carl Brave e Stadio, in attesa del cast ufficiale.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-28T14:02:31.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAzOTJcL0wnYW5ub19jaGVfdmVycmEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=5ddfb1c9f136f5b8e88937f21ce659051c5c46f70c8c113f09f7eda2f4e9d7fa",
-      "categorie": [],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 4.3,
-      "riprese": 0,
-      "vistoIl": "2026-12-28T20:16:12.095Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
     },
     {
       "link": "https://movieplayer.it/news/ascolti-tv-28-dicembre-rai-1-canale-5-chi-ha-vinto_172671/",
@@ -1714,7 +1680,7 @@
       "soggettoTipo": "nessuno",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 4.2,
+      "rilievo": 3.9,
       "riprese": 0,
       "vistoIl": "2026-12-29T13:18:42.813Z",
       "it": null,
@@ -1723,38 +1689,73 @@
       "fotoCercata": false
     },
     {
-      "link": "https://www.badtaste.it/articoli/dune-parte-due-le-differenze-tra-film-e-libro-cosa-cambia-rispetto-al-romanzo-di-frank-herbert",
-      "titolo": "Dune - Parte due, le differenze tra film e libro: cosa cambia rispetto al romanzo di Frank Herbert",
-      "sommario": "Dune - Parte due, tutte le differenze tra film e romanzo di Frank Herbert: dalla morte del Barone Harkonnen al destino di Chani.",
+      "link": "https://www.badtaste.it/articoli/avengers-doomsday-joe-russo-rompe-il-silenzio-sulla-scena-finale-le-cose-diventeranno-pazzesche",
+      "titolo": "Avengers: Doomsday, Joe Russo rompe il silenzio sulla scena finale: “Le cose diventeranno pazzesche”",
+      "sommario": "Avengers: Doomsday, Joe Russo spiega la scena finale con il T-Rex e l'Hulk rosso e anticipa cosa attende gli eroi in Secret Wars.",
       "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-28T18:45:19.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDQ3ODRcL2R1bmUtMy1iYWR0YXN0ZS0wOTA3MjAyNi5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=33d871aedfcab778eedd073fc190513a12d6b3b480cb4857a1faacddf90a735c",
+      "data": "2026-12-28T10:06:29.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAzODFcL0h1bGstcm9zc28uanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=781893712ef6a4ae7f6fc6d3047fc163a753a3640ccc23c67c0fc3ea73e780e9",
       "categorie": [],
       "soggetti": [
         {
-          "nome": "Dune - Parte due",
+          "nome": "Avengers: Doomsday",
           "tipo": "film",
           "inTitolo": true,
-          "filmId": "tmdb-693134",
-          "tmdbId": 693134,
-          "backdrop": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-          "poster": "/nhdQxDCI64rMgypYZpsF7UvbdJA.jpg",
+          "filmId": null,
+          "tmdbId": 1003596,
+          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
           "profilo": null,
-          "trend": false,
-          "anno": "2024"
+          "trend": true,
+          "anno": "2026"
         }
       ],
-      "soggetto": "Dune - Parte due",
+      "soggetto": "Avengers: Doomsday",
       "soggettoTipo": "film",
-      "sezione": "notizia",
+      "sezione": "curiosita",
       "prevendite": false,
-      "rilievo": 4.2,
+      "rilievo": 3.5,
       "riprese": 0,
-      "vistoIl": "2026-12-28T20:16:12.091Z",
+      "vistoIl": "2026-12-28T13:51:49.107Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/avengers-doomsday-supera-15-miliardi-di-dollari-ma-il-secondo-weekend-segna-un-record-negativo",
+      "titolo": "Avengers: Doomsday supera 1,5 miliardi di dollari, ma il secondo weekend segna un record negativo",
+      "sommario": "Avengers: Doomsday domina il box office natalizio superando 1,5 miliardi di dollari nel mondo, nonostante un calo record per la saga. Gli incassi di Jumanji e Dune 3.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-28T07:15:16.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDUyODRcL0F2ZW5nZXJzLURvb21zZGF5LmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=a732a49e2030c5ee76e836c2a5eb2c1055cdf51e21109515cc2195e030b3371d",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Avengers: Doomsday",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": 1003596,
+          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Avengers: Doomsday",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 3.4000000000000004,
+      "riprese": 0,
+      "vistoIl": "2026-12-28T13:51:49.109Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDUyODRcL0F2ZW5nZXJzLURvb21zZGF5LmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=a732a49e2030c5ee76e836c2a5eb2c1055cdf51e21109515cc2195e030b3371d",
       "fotoCercata": false
     },
     {
@@ -1780,54 +1781,6 @@
       "curato": false,
       "immagineGrande": null,
       "fotoCercata": true
-    },
-    {
-      "link": "https://www.screenweek.it/the-legend-of-zelda-trailer-ufficiale-del-film-sony-pictures/",
-      "titolo": "The Legend of Zelda: trailer ufficiale del film Sony Pictures",
-      "sommario": "",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-22T14:48:12.000Z",
-      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/YnJD-dF5_z4.jpg",
-      "categorie": [
-        "Trailer & Video"
-      ],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 3.2,
-      "riprese": 0,
-      "vistoIl": "2026-12-22T17:08:24.725Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": true
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/playstation-plus-giochi-gratis-gennaio-2027-annunciati-settimana-918705.html",
-      "titolo": "PlayStation Plus: nuovi giochi gratis di gennaio 2027 annunciati questa settimana",
-      "sommario": "L'annuncio dei giochi PlayStation Plus di gennaio è vicino: cresce l'attesa per le novità in arrivo e per i titoli che lasceranno il catalogo. Manca poco all'annuncio dei nuovi giochi gratis PlayStation Plus di gennaio 2027 , in programma entro la fine di questa settimana, seguendo un calendario ormai ampiamente collau",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-28T07:39:00.000Z",
-      "immagine": "https://images.everyeye.it/img-notizie/playstation-plus-giochi-gratis-gennaio-2027-annunciati-settimana-v4-918705-800x600.webp",
-      "categorie": [
-        "PlayStation Plus"
-      ],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 3.2,
-      "riprese": 0,
-      "vistoIl": "2026-12-28T13:51:49.093Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
     },
     {
       "link": "https://www.cineblog.it/post/love-me-love-me-2-ufficiale-uscita",
@@ -1930,6 +1883,63 @@
       "fotoCercata": true
     },
     {
+      "link": "https://www.badtaste.it/articoli/dune-parte-due-come-finisce-il-film-la-scelta-di-paul-e-il-significato-dellultima-scena-con-chani",
+      "titolo": "Dune – Parte due, come finisce il film? La scelta di Paul e il significato dell’ultima scena con Chani",
+      "sommario": "Come finisce Dune – Parte due: la spiegazione dell'ascesa al potere di Paul Atreides, della decisione di Chani e del collegamento con il terzo capitolo.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-28T20:30:15.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAxMjBcL0R1bmUtUGFydGUtMi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=570f0603058ed1e8b34dda6f59d3dd7095a26224f9c1c86914e6975d3812099e",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Dune - Parte due",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-693134",
+          "tmdbId": 693134,
+          "backdrop": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+          "poster": "/nhdQxDCI64rMgypYZpsF7UvbdJA.jpg",
+          "profilo": null,
+          "trend": false,
+          "anno": "2024"
+        }
+      ],
+      "soggetto": "Dune - Parte due",
+      "soggettoTipo": "film",
+      "sezione": "approfondimento",
+      "prevendite": false,
+      "rilievo": 2.4000000000000004,
+      "riprese": 0,
+      "vistoIl": "2026-12-29T03:56:55.340Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/capodanno-rai-1-da-palermo-sal-da-vinci-loredana-berte-serena-brancale-carl-brave-e-stadio-nel-cast",
+      "titolo": "Capodanno Rai 1 da Palermo: Sal Da Vinci, Loredana Bertè, Serena Brancale, Carl Brave e Stadio nel cast",
+      "sommario": "Tutte le anticipazioni su L’Anno che Verrà 2027 su Rai 1: da Sal Da Vinci a Loredana Bertè, fino a Serena Brancale, Carl Brave e Stadio, in attesa del cast ufficiale.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-28T14:02:31.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAzOTJcL0wnYW5ub19jaGVfdmVycmEucG5nIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=5ddfb1c9f136f5b8e88937f21ce659051c5c46f70c8c113f09f7eda2f4e9d7fa",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 2.3,
+      "riprese": 0,
+      "vistoIl": "2026-12-28T20:16:12.095Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
       "link": "https://www.everyeye.it/notizie/attore-gta-6-videogiochi-perdita-tempo-da-adulto-non-capisco-918882.html",
       "titolo": "Per un attore di GTA 6 i videogiochi sono una perdita di tempo: 'Da adulto, non li capisco'",
       "sommario": "L'attore legato a GTA 6 dice di non capire il fascino dei videogiochi, pur precisando di non voler giudicare chi li apprezza. Pur vero che i videogiochi sono ad oggi fruiti da milioni di giocatori e costituiscano un segmento dell' industria dell'intrattenimento capace di far registrare record assoluti grazie a GTA 6 , ",
@@ -1945,9 +1955,68 @@
       "soggettoTipo": "nessuno",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 2.5,
+      "rilievo": 2.2,
       "riprese": 0,
       "vistoIl": "2026-12-29T03:56:55.320Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/dune-parte-due-le-differenze-tra-film-e-libro-cosa-cambia-rispetto-al-romanzo-di-frank-herbert",
+      "titolo": "Dune - Parte due, le differenze tra film e libro: cosa cambia rispetto al romanzo di Frank Herbert",
+      "sommario": "Dune - Parte due, tutte le differenze tra film e romanzo di Frank Herbert: dalla morte del Barone Harkonnen al destino di Chani.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-28T18:45:19.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDQ3ODRcL2R1bmUtMy1iYWR0YXN0ZS0wOTA3MjAyNi5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=33d871aedfcab778eedd073fc190513a12d6b3b480cb4857a1faacddf90a735c",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Dune - Parte due",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-693134",
+          "tmdbId": 693134,
+          "backdrop": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+          "poster": "/nhdQxDCI64rMgypYZpsF7UvbdJA.jpg",
+          "profilo": null,
+          "trend": false,
+          "anno": "2024"
+        }
+      ],
+      "soggetto": "Dune - Parte due",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 2.2,
+      "riprese": 0,
+      "vistoIl": "2026-12-28T20:16:12.091Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/playstation-plus-giochi-gratis-gennaio-2027-annunciati-settimana-918705.html",
+      "titolo": "PlayStation Plus: nuovi giochi gratis di gennaio 2027 annunciati questa settimana",
+      "sommario": "L'annuncio dei giochi PlayStation Plus di gennaio è vicino: cresce l'attesa per le novità in arrivo e per i titoli che lasceranno il catalogo. Manca poco all'annuncio dei nuovi giochi gratis PlayStation Plus di gennaio 2027 , in programma entro la fine di questa settimana, seguendo un calendario ormai ampiamente collau",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-28T07:39:00.000Z",
+      "immagine": "https://images.everyeye.it/img-notizie/playstation-plus-giochi-gratis-gennaio-2027-annunciati-settimana-v4-918705-800x600.webp",
+      "categorie": [
+        "PlayStation Plus"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 1.2000000000000002,
+      "riprese": 0,
+      "vistoIl": "2026-12-28T13:51:49.093Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
@@ -1967,7 +2036,7 @@
       "soggettoTipo": "nessuno",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 2.5,
+      "rilievo": 0.5,
       "riprese": 0,
       "vistoIl": "2026-12-26T15:50:42.873Z",
       "it": null,
@@ -1991,7 +2060,7 @@
       "soggettoTipo": "nessuno",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 2.3,
+      "rilievo": 0.2999999999999998,
       "riprese": 0,
       "vistoIl": "2026-12-28T01:34:42.601Z",
       "it": null,
@@ -2013,7 +2082,7 @@
       "soggettoTipo": "nessuno",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 1.9,
+      "rilievo": 0,
       "riprese": 0,
       "vistoIl": "2026-12-29T03:56:55.340Z",
       "it": null,
@@ -2035,7 +2104,7 @@
       "soggettoTipo": "nessuno",
       "sezione": "approfondimento",
       "prevendite": false,
-      "rilievo": 1.7999999999999998,
+      "rilievo": 0,
       "riprese": 0,
       "vistoIl": "2026-12-28T20:16:12.090Z",
       "it": null,
@@ -2057,7 +2126,7 @@
       "soggettoTipo": "nessuno",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 1.7000000000000002,
+      "rilievo": 0,
       "riprese": 0,
       "vistoIl": "2026-12-28T20:16:12.092Z",
       "it": null,
@@ -2092,7 +2161,7 @@
       "soggettoTipo": "film",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 1,
+      "rilievo": 0,
       "riprese": 0,
       "vistoIl": "2026-12-24T12:03:56.778Z",
       "it": null,
@@ -3669,53 +3738,6 @@
       "fotoCercata": false
     },
     {
-      "link": "https://movieplayer.it/news/spider-man-brand-new-day-era-orrendo-confessione-tom-holland_172591/",
-      "titolo": "\"Spider-Man: Brand New Day era orrendo\": la confessione di Tom Holland sulla prima versione del film",
-      "sommario": "L'attore ha raccontato cosa è successo durante la post-produzione del film Marvel, svelando le difficoltà incontrate prima di arrivare alla versione definitiva. Con oltre 2,5 miliardi di dollari incassati in tutto il mondo, Spider-Man: Brand New Day è stato uno dei grandi fenomeni cinematografici del 2026. Eppure, a po",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-22T14:19:30.000Z",
-      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/22/spider-man_brand_new_day_jpg_1280x720_q85.jpg",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Spider-Man: Brand New Day",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-969681",
-          "tmdbId": 969681,
-          "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-          "poster": "/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        },
-        {
-          "nome": "Tom Holland",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/5OK84Wn1bIEIThFKcVoaN087mLj.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Spider-Man: Brand New Day",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-22T17:08:24.746Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
       "link": "https://www.badtaste.it/articoli/la-preside-2-torna-su-rai-1-aura-di-amici-26-confermata-nel-cast-possibile-incrocio-con-il-serale",
       "titolo": "La Preside 2 torna su Rai 1: Aura di Amici 26 confermata nel cast, possibile incrocio con il Serale",
       "sommario": "Aura di Amici 26 torna in La Preside 2 accanto a Luisa Ranieri: data di uscita su Rai 1, dettagli sulle riprese e ipotesi Serale.",
@@ -4000,43 +4022,6 @@
       "fotoCercata": false
     },
     {
-      "link": "https://www.everyeye.it/notizie/the-legend-of-zelda-aspettavano-sentir-parlare-link-mistero-continua-918114.html",
-      "titolo": "The Legend of Zelda: tutti aspettavano di sentir parlare Link, ma il mistero continua",
-      "sommario": "Il primo trailer mostra Hyrule sul grande schermo, ma lascia aperto un interrogativo centrale: il film darà voce a Link? Il Nintendo Direct trasmesso questo pomeriggio ci ha finalmente permesso di ammirare la Hyrule creata per il grande schermo nel primo trailer del film live-action di The Legend of Zelda . Prosegui la",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-22T15:51:00.000Z",
-      "immagine": "https://images.everyeye.it/img-notizie/the-legend-of-zelda-aspettavano-sentir-parlare-link-mistero-continua-v4-918114-800x600.webp",
-      "categorie": [
-        "The Legend of Zelda (film)"
-      ],
-      "soggetti": [
-        {
-          "nome": "The Legend of Zelda",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1177369,
-          "backdrop": "/rQZ8OYKeZFFMktP2t1vhfPd89cr.jpg",
-          "poster": "/w069iIxjzkjfgGuYmzL25EFooFU.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2027"
-        }
-      ],
-      "soggetto": "The Legend of Zelda",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-23T11:57:53.316Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
       "link": "https://www.everyeye.it/articoli/intervista-clutch-punta-storia-ex-autori-horizon-raccontano-sfida-67915.html",
       "titolo": "Clutch punta tutto sulla storia: gli ex autori di Forza Horizon raccontano la loro nuova sfida",
       "sommario": "Maverick Games presenta Clutch, gioco di guida narrativo nato da ex sviluppatori di Forza Horizon: punta su cinema, nostalgia e gadget basati sulla fisica.",
@@ -4055,30 +4040,6 @@
       "rilievo": 0,
       "riprese": 0,
       "vistoIl": "2026-12-23T11:57:53.303Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/limited-run-games-cancella-versione-fisica-castlevania-2-giochi-novita-arrivo-918116.html",
-      "titolo": "Limited Run Games cancella la versione fisica di Castlevania e altri 2 giochi: tutte le novità in arrivo",
-      "sommario": "Scopriamo quali sono i giochi in edizione fisica cancellati da Limited Run Games e quali invece arriveranno prossimamente. Ormai da tempo, Limited Run Games è un punto di riferimento per chi ama i videogiochi in formato fisico . Negli ultimi giorni, però, pare che qualcosa sia andato storto e l'azienda ha pubblicato il",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-22T15:59:00.000Z",
-      "immagine": "https://images.everyeye.it/img-notizie/limited-run-games-cancella-versione-fisica-castlevania-2-giochi-novita-arrivo-v3-918116-800x600.webp",
-      "categorie": [
-        "Limited Run Games"
-      ],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-22T17:08:24.702Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
@@ -4136,41 +4097,6 @@
       "rilievo": 0,
       "riprese": 0,
       "vistoIl": "2026-12-23T16:49:41.446Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/iron-man-4-si-fara-indizi-e-indiscrezioni-sul-ritorno-di-robert-downey-jr-ma-non-nei-panni-di-doom",
-      "titolo": "Iron Man 4 si farà? Indizi e indiscrezioni sul ritorno di Robert Downey Jr, ma non nei panni di Doom",
-      "sommario": "Secondo indiscrezioni Marvel lavorerebbe a Iron Man 4 con Robert Downey Jr. in trattative per tornare. Tra accuse di disperazione e speranze dei fan, ecco cosa sappiamo.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-22T14:04:03.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC9sZWdhY3lcL3NpdGVzXC8xXC8yMDI0XC8wOFwvcm9iZXJ0LWRvd25leS1qci1pcm9uLW1hbi5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=d07ddeab60a4873d10cc8131fd2b2e210526ce486ef387eb5c4faee311fd07db",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Robert Downey Jr.",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Robert Downey Jr.",
-      "soggettoTipo": "attore",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-22T17:08:24.689Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,

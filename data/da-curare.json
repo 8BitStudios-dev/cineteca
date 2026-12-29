@@ -1,6 +1,18 @@
 {
-  "preparato": "2026-12-29T13:18:43.697Z",
+  "preparato": "2026-12-29T17:29:41.148Z",
   "articoli": [
+    {
+      "link": "https://variety.com/2026/film/news/spider-man-brand-new-day-disney-plus-streaming-date-1236839598/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-29T14:16:32.000Z",
+      "titolo": "‘Spider-Man: Brand New Day’ Extended Cut Starts Streaming on Netflix After Record-Breaking Theatrical Release",
+      "sommario": "“Spider-Man: Brand New Day” has officially made its streaming debut on Netflix as of Dec. 29 after its record-breaking theatrical release over the summer, which included $2.54 billion worldwide (the third highest-grossing movie in history) and $968 million in the U.S. and Canada (surpassing “Star Wars: The Force Awaken",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Spider-Man: Brand New Day"
+      ]
+    },
     {
       "link": "https://www.slashfilm.com/2357082/avengers-doomsday-directors-reject-robert-downey-jr-doctor-doom-stunt-casting/",
       "fonte": "/Film",
@@ -12,6 +24,18 @@
       "soggetti": [
         "Avengers: Doomsday",
         "Robert Downey Jr."
+      ]
+    },
+    {
+      "link": "https://deadline.com/2026/12/2027-film-festival-movie-predictions-1237249363/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-29T14:00:00.000Z",
+      "titolo": "78 Movies That Could Light Up Festivals In 2027, From Pedro Pascal’s Gay Romance To Billie Eilish’s Movie Debut & Long-Awaited ‘The Entertainment System Is Down’",
+      "sommario": "Season’s greetings. With a new year fast approaching, here is the Deadline international film team’s annual list of movies we expect to see on the festival circuit from the Berlinale onward in 2027. As ever, we’ve focused on titles that have already started filming or are in post-production and which haven’t yet been a",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Pedro Pascal"
       ]
     },
     {
@@ -51,31 +75,56 @@
       ]
     },
     {
-      "link": "https://variety.com/2026/film/news/cliff-booth-matt-groove-brad-pitt-bar-brawl-1236985317/",
-      "fonte": "Variety",
+      "link": "https://deadline.com/gallery/highest-grossing-movies-all-time/",
+      "fonte": "Deadline",
       "lingua": "en",
-      "data": "2026-12-29T00:09:01.000Z",
-      "titolo": "‘The Further Mis-Adventures of Cliff Booth’ Villain Matt Groove on His ‘Epic’ Brawl With Brad Pitt That Took 3 Weeks to Film: ‘Those Were All Real Reactions’",
-      "sommario": "SPOILER ALERT: This article contains major spoilers for “The Further Mis-Adventures of Cliff Booth” now streaming on Netflix. If anyone knows how to create a great movie villain, it’s Quentin Tarantino. There’s Colonel Hans Landa (Christoph Waltz in “Inglourious Basterds”), Bill (David Carradine in “Kill Bill”) and Cal",
+      "data": "2026-12-29T15:30:24.000Z",
+      "titolo": "The 66 Movies That Have Made More Than $1 Billion At The Global Box Office",
+      "sommario": "Marvel’s Avengers: Doomsday crossed the $1 billion mark at the global box office in just six days, tying with Sony/Marvel’s Spider-Man: Brand New Day as the second-fastest film in history to reach the milestone, behind 2019’s Avengers: Endgame. Christopher Nolan’s epic The Odyssey also sailed past the $1 billion mark w",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Le nuove disavventure di Cliff Booth",
-        "Brad Pitt",
-        "Quentin Tarantino"
+        "Inside Out 2",
+        "Spider-Man: Brand New Day",
+        "Avengers: Doomsday",
+        "Christopher Nolan"
       ]
     },
     {
-      "link": "https://deadline.com/2026/12/dune-part-three-fastest-in-franchise-to-pass-imax-100-million-mark-1237259206/",
-      "fonte": "Deadline",
+      "link": "https://www.slashfilm.com/2356884/avengers-doomsday-marvel-comics-inspiration-dc-comics-crossover/",
+      "fonte": "/Film",
       "lingua": "en",
-      "data": "2026-12-28T17:15:00.000Z",
-      "titolo": "‘Dune: Part Three’ Fastest In Franchise To Pass Imax $100 Million Mark",
-      "sommario": "Imax is at $116 million and counting with Denis Villeneuve’s sci-fi epic Dune: Part Three after ten days of release, making it the fastest installment of the blockbuster franchise to eclipse the $100 million mark on the giant screen. It hit the number after banking $30 million globally over the biggest Christmas weeken",
+      "data": "2026-12-29T17:00:00.000Z",
+      "titolo": "Avengers: Doomsday's Marvel Comics Inspiration Features A Secret DC Crossover",
+      "sommario": "The original version of Avengers: Doomsday's story from Marvel Comics featured a pastiche of the DC universe in its multiversal clash.",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705/",
+      "fonte": "Hollywood Reporter",
+      "lingua": "en",
+      "data": "2026-12-24T21:27:35.000Z",
+      "titolo": "‘Jumanji: Open World’ to Lead New Christmas Box Office Options as ‘Doomsday’ Eyes Repeat Win",
+      "sommario": "'Werwulf,' 'Mr. Irrelevant' and 'The Angry Birds Movie 3' are among the newcomers for the holiday frame.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Dune - Parte tre",
-        "Dune"
+        "Avengers: Doomsday",
+        "Jumanji: Open World",
+        "Angry Birds 3 - Terremoto in famiglia"
       ]
+    },
+    {
+      "link": "https://variety.com/lists/cannes-2027-wish-list/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-29T16:03:41.000Z",
+      "titolo": "Cannes Wish List: 17 Films We Hope to See, From Martin Scorsese and Ang Lee to Justine Triet, Damien Chazelle, Frank Ocean, Todd Haynes, Bradley Cooper and Bong Joon Ho",
+      "sommario": "Apologies to Berlin, which hasn’t even kicked off yet, but we’re already getting excited about the next edition of the Cannes Film Festival. Cannes chief Thierry Frémaux is gearing up for the festival’s 80th anniversary, which could mark a major comeback for Hollywood on the Croisette after a 2026 edition that was part",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
     },
     {
       "link": "https://www.slashfilm.com/2357523/marvel-steve-rogers-avengers-doomsday-original-plans-explained/",
@@ -102,31 +151,15 @@
       ]
     },
     {
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705/",
-      "fonte": "Hollywood Reporter",
+      "link": "https://variety.com/2026/film/news/clint-eastwood-morgan-home-videos-photos-death-1236985498/",
+      "fonte": "Variety",
       "lingua": "en",
-      "data": "2026-12-24T21:27:35.000Z",
-      "titolo": "‘Jumanji: Open World’ to Lead New Christmas Box Office Options as ‘Doomsday’ Eyes Repeat Win",
-      "sommario": "'Werwulf,' 'Mr. Irrelevant' and 'The Angry Birds Movie 3' are among the newcomers for the holiday frame.",
+      "data": "2026-12-29T16:02:13.000Z",
+      "titolo": "Clint Eastwood’s Daughter Shares Emotional Home Videos and Photos of the Icon After His Death: ‘Couldn’t Have Asked for a Better Childhood’",
+      "sommario": "Clint Eastwood’s daughter Morgan shared a series of home videos and photos on Instagram in an emotional tribute to her father, who died at 96 years old on Dec. 22. The heartfelt post included photos of the Hollywood icon dancing with Morgan at her wedding, holding her as a baby and more, plus videos of […]",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Dune - Parte tre",
-        "Avengers: Doomsday",
-        "Jumanji: Open World",
-        "Angry Birds 3 - Terremoto in famiglia"
-      ]
-    },
-    {
-      "link": "https://www.slashfilm.com/2358146/art-the-clown-actor-werwulf-director-robert-eggers-terrifier-criticism-response/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-28T20:23:52.000Z",
-      "titolo": "Art The Clown Actor Takes Aim At Werwulf Director Robert Eggers Following Terrifier Criticism",
-      "sommario": "Robert Eggers made some remarks about the Terrifier movies, prompting franchise star David Howard Thornton to lash out at the horror director and Werwulf.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Werwulf",
-        "Robert Eggers"
+        "Clint Eastwood"
       ]
     },
     {
@@ -169,16 +202,15 @@
       ]
     },
     {
-      "link": "https://deadline.com/lists/best-movies-2026-english-language/",
-      "fonte": "Deadline",
+      "link": "https://www.slashfilm.com/2358146/art-the-clown-actor-werwulf-director-robert-eggers-terrifier-criticism-response/",
+      "fonte": "/Film",
       "lingua": "en",
-      "data": "2026-12-28T17:30:00.000Z",
-      "titolo": "Pete Hammond’s Top 10 English-Language Movies Of 2026",
-      "sommario": "The year-end ritual of making a Top 10 list for the entire movie year is generally a fool’s errand, at least in a year as rich as 2026 has been cinematically speaking. It is always hard to narrow it down and invent reasons as to why one movie makes your list, while another equally fine […]",
-      "sezioneProvvisoria": "approfondimento",
+      "data": "2026-12-28T20:23:52.000Z",
+      "titolo": "Art The Clown Actor Takes Aim At Werwulf Director Robert Eggers Following Terrifier Criticism",
+      "sommario": "Robert Eggers made some remarks about the Terrifier movies, prompting franchise star David Howard Thornton to lash out at the horror director and Werwulf.",
+      "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Rocky sono io",
-        "Look Back"
+        "Werwulf"
       ]
     },
     {
@@ -191,18 +223,6 @@
       "sezioneProvvisoria": "curiosita",
       "soggetti": [
         "Avengers: Doomsday"
-      ]
-    },
-    {
-      "link": "https://deadline.com/2026/12/marlin-boots-southerland-dead-yellowstone-actor-1237259196/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-28T16:38:38.000Z",
-      "titolo": "Marlin “Boots” Southerland Dies: ‘Yellowstone’ Actor Was 80",
-      "sommario": "Marlin “Boots” Southerland, Yellowstone actor, stuntman, horseman and real-life cowboy, died on December 25, his daughter announced. “Today, Christmas Day of 2026, at 3:07 p.m., my father, the infamous cowboy, Marlin ‘Boots’ Southerland, passed away peacefully at the age of 80,” Tara Danielle wrote on Facebook. “He was",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Boots Southerland"
       ]
     },
     {
@@ -257,6 +277,16 @@
       ]
     },
     {
+      "link": "https://deadline.com/gallery/judi-denchs-career-in-photos-from-shakespeare-in-love-and-notes-on-a-scandal-to-james-bond/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-29T15:34:03.000Z",
+      "titolo": "Judi Dench’s Career In Photos: From ‘Shakespeare In Love’ And ‘Notes On A Scandal’ To ‘James Bond’",
+      "sommario": "Dame Judi Dench is widely regarded as one of Britain’s greatest performers, establishing a wide body of work across television, film, and theatre. After performing with the Royal Shakespeare Company throughout the 1960s and 1970s, Dench transitioned to television and screen acting. Dench’s international film stardom su",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
       "link": "https://www.slashfilm.com/2358467/brad-pitt-survival-movie-heart-of-the-beast-streaming-paramount-plus/",
       "fonte": "/Film",
       "lingua": "en",
@@ -293,6 +323,16 @@
       "soggetti": []
     },
     {
+      "link": "https://deadline.com/2026/12/federal-film-incentive-adam-schiff-2027-princess-bride-1237259534/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-29T10:54:34.000Z",
+      "titolo": "Adam Schiff Resurrects ‘The Princess Bride’ Quote To Prove Dedication For Passing Federal Film Incentive",
+      "sommario": "Senator Adam Schiff (D-CA) wants it to be known that he is not giving up on the federal film and TV tax incentive. Schiff leveraged The Princess Bride to stress that even before New Year’s Day, the lucrative incentive is front and center of his thinking. “The momentum we’ve built over the past few months […]",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
       "link": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-film-juror-2-jonathan-abrams-column-1236786440/",
       "fonte": "Hollywood Reporter",
       "lingua": "en",
@@ -305,16 +345,6 @@
       ]
     },
     {
-      "link": "https://deadline.com/2026/12/federal-film-incentive-adam-schiff-2027-princess-bride-1237259534/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-29T10:54:34.000Z",
-      "titolo": "Adam Schiff Resurrects ‘The Princess Bride’ Quote To Prove Dedication For Passing Federal Film Incentive",
-      "sommario": "Senator Adam Schiff (D-CA) wants it to be known that he is not giving up on the federal film and TV tax incentive. Schiff leveraged The Princess Bride to stress that even before New Year’s Day, the lucrative incentive is front and center of his thinking. “The momentum we’ve built over the past few months […]",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
       "link": "https://variety.com/2026/film/news/adam-schiff-hollywood-tax-credit-2027-1236984855/",
       "fonte": "Variety",
       "lingua": "en",
@@ -323,18 +353,6 @@
       "sommario": "Congress closed out 2026 without taking up a multibillion-dollar incentive for U.S. film and TV production. But Sen. Adam Schiff said Tuesday that the effort will resume in 2027. In a statement, Schiff quoted “The Princess Bride” to make the point that the bill can be revived. “I am disappointed that we were not able [",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
-    },
-    {
-      "link": "https://www.slashfilm.com/2357361/how-watch-johnny-depp-ebenezer-home/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-28T14:08:22.000Z",
-      "titolo": "How To Watch Johnny Depp's Ebenezer At Home",
-      "sommario": "You can now watch Johnny Depp learn the true meaning of Christmas from your couch as Ebenezer is available to watch at home.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Johnny Depp"
-      ]
     },
     {
       "link": "https://deadline.com/2026/12/the-only-living-pickpocket-in-new-york-script-noah-segan-1237258879/",
@@ -353,16 +371,6 @@
       "data": "2026-12-28T21:20:24.000Z",
       "titolo": "Eve Brenner Dies: ‘Great Mouse Detective’s Mouse Queen, Longtime TV & Film Character Actor Was 101",
       "sommario": "Eve Brenner, a longtime film and TV character actor who voiced the Mouse Queen in Disney’s The Great Mouse Detective, recurred on FX’s Baskets and had scores of other screen and stage credits has died. She was 101. Interact Theater Company, of which Brenner was a longtime member, confirmed in an Instagram post that she",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://variety.com/2026/film/people-news/eve-brenner-dead-mouse-detective-1236985227/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-28T20:15:10.000Z",
-      "titolo": "Eve Brenner, Voice Actress for ‘The Great Mouse Detective,’ Dies at 101",
-      "sommario": "Eve Brenner, an actress who voiced the Mouse Queen in “The Great Mouse Detective” and appeared on “Star Trek: Voyager,” died Dec. 13 in Simi Valley, California, Interact Theatre Company confirmed on social media. She was 101. Born on Sept. 24, 1925, in New York City, Brenner had a decades-spanning career across film, t",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
@@ -462,28 +470,35 @@
       ]
     },
     {
-      "link": "https://www.badtaste.it/articoli/dune-parte-due-dove-e-stato-girato-il-film-con-timothee-chalamet-e-zendaya-ce-anche-un-luogo-italiano",
+      "link": "https://www.badtaste.it/articoli/il-club-dell1-francesco-vince-98mila-euro-con-una-lettera-e-spiazza-michelle-hunziker",
       "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-28T18:30:20.000Z",
-      "titolo": "Dune - Parte Due, dove è stato girato il film con Timothée Chalamet e Zendaya: c'è anche un luogo italiano",
-      "sommario": "Scopri dove è stato girato Dune - Parte Due con Timothée Chalamet: dal deserto di Abu Dhabi alla sorprendente tomba Brion in Veneto.",
+      "data": "2026-12-29T15:45:21.000Z",
+      "titolo": "Il Club dell’1%, Francesco vince 98mila euro con una lettera e spiazza Michelle Hunziker",
+      "sommario": "Francesco Rizzi vince 98mila euro al Club dell’1% con una risposta apparentemente casuale: ecco la lettera che gli ha regalato il montepremi.",
       "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/horror-2026-titoli-terrorizzato-davvero-anno-919038.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-29T17:22:00.000Z",
+      "titolo": "Horror 2026: quali sono i titoli che hanno terrorizzato davvero quest'anno?",
+      "sommario": "Dal ritorno delle saghe celebri alle idee indipendenti, il 2026 offre un panorama horror ricco di generi, atmosfere e sperimentazioni. Il 2026 è stato generoso con gli appassionati di horror . Accanto ai ritorni più attesi sono arrivate produzioni indipendenti piene di idee, capaci di spaziare dall’ orrore psicologico ",
+      "sezioneProvvisoria": "curiosita",
       "soggetti": [
-        "Dune",
-        "Dune - Parte due",
-        "Zendaya",
-        "Timothée Chalamet"
+        "Resident Evil"
       ]
     },
     {
-      "link": "https://www.badtaste.it/articoli/nino-dangelo-salta-allultimo-minuto-il-docufilm-su-rai-3-il-cantante-svela-il-motivo-della-cancellazione",
-      "fonte": "BadTaste",
+      "link": "https://www.everyeye.it/articoli/speciale-com-e-possibile-creare-grafica-3d-nes-c64-segreti-raycasting-ia-67978.html",
+      "fonte": "Everyeye",
       "lingua": "it",
-      "data": "2026-12-29T08:15:36.000Z",
-      "titolo": "Nino D’Angelo, salta all’ultimo minuto il docufilm su Rai 3: il cantante svela il motivo della cancellazione",
-      "sommario": "Slitta il debutto su Rai 3 di Nino. 18 giorni, il docufilm diretto da Toni D’Angelo: il motivo del cambio di palinsesto e le parole del cantante.",
-      "sezioneProvvisoria": "notizia",
+      "data": "2026-12-29T16:06:00.000Z",
+      "titolo": "Com'è possibile creare grafica 3D su NES e C64? I segreti tra raycasting e IA",
+      "sommario": "L'IA affianca gli sviluppatori nella creazione di demo e motori 3D per NES, Commodore 64 e altre console storiche, spingendo al limite hardware d'epoca.",
+      "sezioneProvvisoria": "curiosita",
       "soggetti": []
     },
     {
@@ -500,6 +515,16 @@
       ]
     },
     {
+      "link": "https://www.everyeye.it/notizie/castlevania-silksong-otto-metroidvania-segnato-2026-918995.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-29T14:01:00.000Z",
+      "titolo": "Da Castlevania a Silksong: gli otto metroidvania che hanno segnato il 2026",
+      "sommario": "Tra ritorni attesi e idee indipendenti, il Metroidvania si conferma un genere versatile, capace di rinnovarsi tra esplorazione, azione ed enigmi. Per gli appassionati di Metroidvania , il 2026 ha offerto sia il ritorno di serie molto amate sia produzioni indipendenti piuttosto originali. Mappe interconnesse, esplorazio",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
       "link": "https://movieplayer.it/news/werwulf-compositore-segreti-colonna-sonora-strumenti-medievali_172650/",
       "fonte": "MoviePlayer",
       "lingua": "it",
@@ -508,8 +533,29 @@
       "sommario": "Dagli strumenti medievali alle sperimentazioni acustiche, Robin Carolan ha raccontato la genesi delle musiche di Werwulf, anticipando un radicale cambiamento stilistico per il prossimo adattamento shakespeariano di Robert Eggers. Creature antropomorfe con strumenti a fiato al posto del naso, illustrazioni grottesche de",
       "sezioneProvvisoria": "curiosita",
       "soggetti": [
-        "Werwulf",
-        "Robert Eggers"
+        "Werwulf"
+      ]
+    },
+    {
+      "link": "https://www.screenweek.it/lords-of-war-trailer-ufficiale-del-film-di-andrew-niccol/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-29T13:29:12.000Z",
+      "titolo": "Lords of War: trailer ufficiale del film di Andrew Niccol",
+      "sommario": "",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.screenweek.it/anything-but-ghosts-il-trailer-del-nuovo-film-di-curry-barker/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-23T17:51:55.000Z",
+      "titolo": "Anything but Ghosts: il trailer del nuovo film di Curry Barker",
+      "sommario": "",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Curry Barker"
       ]
     },
     {
@@ -543,33 +589,33 @@
       "sommario": "Robert Eggers porta all'estremo la sua ricerca sull'origine dei miti, ribaltando le narrazioni canoniche dei lupi mannari.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Werwulf",
-        "Robert Eggers"
+        "Werwulf"
       ]
     },
     {
-      "link": "https://www.screenweek.it/anything-but-ghosts-il-trailer-del-nuovo-film-di-curry-barker/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-23T17:51:55.000Z",
-      "titolo": "Anything but Ghosts: il trailer del nuovo film di Curry Barker",
-      "sommario": "",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Curry Barker"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/avengers-doomsday-joe-russo-rompe-il-silenzio-sulla-scena-finale-le-cose-diventeranno-pazzesche",
+      "link": "https://www.badtaste.it/articoli/dune-parte-due-dove-e-stato-girato-il-film-con-timothee-chalamet-e-zendaya-ce-anche-un-luogo-italiano",
       "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-28T10:06:29.000Z",
-      "titolo": "Avengers: Doomsday, Joe Russo rompe il silenzio sulla scena finale: “Le cose diventeranno pazzesche”",
-      "sommario": "Avengers: Doomsday, Joe Russo spiega la scena finale con il T-Rex e l'Hulk rosso e anticipa cosa attende gli eroi in Secret Wars.",
-      "sezioneProvvisoria": "curiosita",
+      "data": "2026-12-28T18:30:20.000Z",
+      "titolo": "Dune - Parte Due, dove è stato girato il film con Timothée Chalamet e Zendaya: c'è anche un luogo italiano",
+      "sommario": "Scopri dove è stato girato Dune - Parte Due con Timothée Chalamet: dal deserto di Abu Dhabi alla sorprendente tomba Brion in Veneto.",
+      "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Avengers: Doomsday"
+        "Dune",
+        "Dune - Parte due",
+        "Zendaya",
+        "Timothée Chalamet"
       ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/nino-dangelo-salta-allultimo-minuto-il-docufilm-su-rai-3-il-cantante-svela-il-motivo-della-cancellazione",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-29T08:15:36.000Z",
+      "titolo": "Nino D’Angelo, salta all’ultimo minuto il docufilm su Rai 3: il cantante svela il motivo della cancellazione",
+      "sommario": "Slitta il debutto su Rai 3 di Nino. 18 giorni, il docufilm diretto da Toni D’Angelo: il motivo del cambio di palinsesto e le parole del cantante.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
     },
     {
       "link": "https://www.screenweek.it/the-debut-la-grande-occasione-paul-giamatti-il-regista-non-puo-mai-mostrare-se-stesso/",
@@ -584,18 +630,6 @@
       ]
     },
     {
-      "link": "https://www.badtaste.it/articoli/avengers-doomsday-supera-15-miliardi-di-dollari-ma-il-secondo-weekend-segna-un-record-negativo",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-28T07:15:16.000Z",
-      "titolo": "Avengers: Doomsday supera 1,5 miliardi di dollari, ma il secondo weekend segna un record negativo",
-      "sommario": "Avengers: Doomsday domina il box office natalizio superando 1,5 miliardi di dollari nel mondo, nonostante un calo record per la saga. Gli incassi di Jumanji e Dune 3.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Avengers: Doomsday"
-      ]
-    },
-    {
       "link": "https://movieplayer.it/news/forbidden-fruit-anticipazioni-28-dicembre-2-gennaio_172652/",
       "fonte": "MoviePlayer",
       "lingua": "it",
@@ -604,18 +638,6 @@
       "sommario": "Yildiz scopre la relazione tra Cagatay e Kumru e prepara la sua vendetta. Intanto Dogan entra nella holding, mentre Ender cerca di rafforzare la propria posizione negli affari. Nuovi intrighi, tradimenti e colpi di scena attendono i telespettatori di Forbidden Fruit nelle puntate in onda dal 28 dicembre al 2 gennaio su",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
-    },
-    {
-      "link": "https://movieplayer.it/news/cinquanta-sfumature-grigio-jamie-dornan-robert-pattinson-fatto-tu_172653/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-28T11:00:48.000Z",
-      "titolo": "Cinquanta sfumature di grigio, Jamie Dornan a Robert Pattinson: \"Perché non l'hai fatto tu?\"",
-      "sommario": "Jamie Dornan ha ricordato una divertente conversazione avuta con Robert Pattinson dopo aver terminato le riprese di Cinquanta sfumature di grigio, saga letteraria nata originariamente come fanfiction di Twilight. Prima che Christian Grey assumesse le sembianze di Jamie Dornan sul grande schermo, il personaggio aveva un",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Robert Pattinson"
-      ]
     },
     {
       "link": "https://www.screenweek.it/cinquantanni-fa-non-ci-credeva-nessuno-la-storia-vera-dietro-i-play-rocky/",
@@ -663,19 +685,20 @@
       "sommario": "Dopo Nosferatu, Robert Eggers torna alle radici del folklore europeo, mettendo in discussione le convenzioni cinematografiche che hanno definito la figura del lupo mannaro.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Werwulf",
-        "Robert Eggers"
+        "Werwulf"
       ]
     },
     {
-      "link": "https://www.screenweek.it/lunicorno-il-trailer-del-film-di-michele-alhaique/",
-      "fonte": "ScreenWeek",
+      "link": "https://movieplayer.it/news/cinquanta-sfumature-grigio-jamie-dornan-robert-pattinson-fatto-tu_172653/",
+      "fonte": "MoviePlayer",
       "lingua": "it",
-      "data": "2026-12-28T15:36:56.000Z",
-      "titolo": "L'Unicorno: il trailer del film di Michele Alhaique",
-      "sommario": "",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
+      "data": "2026-12-28T11:00:48.000Z",
+      "titolo": "Cinquanta sfumature di grigio, Jamie Dornan a Robert Pattinson: \"Perché non l'hai fatto tu?\"",
+      "sommario": "Jamie Dornan ha ricordato una divertente conversazione avuta con Robert Pattinson dopo aver terminato le riprese di Cinquanta sfumature di grigio, saga letteraria nata originariamente come fanfiction di Twilight. Prima che Christian Grey assumesse le sembianze di Jamie Dornan sul grande schermo, il personaggio aveva un",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Robert Pattinson"
+      ]
     },
     {
       "link": "https://www.cineblog.it/post/you-can-see-everything-cinema-gennaio-2027",
@@ -703,16 +726,14 @@
       ]
     },
     {
-      "link": "https://www.badtaste.it/articoli/dune-parte-due-come-finisce-il-film-la-scelta-di-paul-e-il-significato-dellultima-scena-con-chani",
-      "fonte": "BadTaste",
+      "link": "https://www.screenweek.it/lunicorno-il-trailer-del-film-di-michele-alhaique/",
+      "fonte": "ScreenWeek",
       "lingua": "it",
-      "data": "2026-12-28T20:30:15.000Z",
-      "titolo": "Dune – Parte due, come finisce il film? La scelta di Paul e il significato dell’ultima scena con Chani",
-      "sommario": "Come finisce Dune – Parte due: la spiegazione dell'ascesa al potere di Paul Atreides, della decisione di Chani e del collegamento con il terzo capitolo.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Dune - Parte due"
-      ]
+      "data": "2026-12-28T15:36:56.000Z",
+      "titolo": "L'Unicorno: il trailer del film di Michele Alhaique",
+      "sommario": "",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
     },
     {
       "link": "https://www.screenweek.it/il-profilo-dellaltra-il-trailer-ufficiale-del-nuovo-film/",
@@ -721,16 +742,6 @@
       "data": "2026-12-28T14:49:21.000Z",
       "titolo": "Il profilo dell'altra: il trailer ufficiale del nuovo film",
       "sommario": "",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/capodanno-rai-1-da-palermo-sal-da-vinci-loredana-berte-serena-brancale-carl-brave-e-stadio-nel-cast",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-28T14:02:31.000Z",
-      "titolo": "Capodanno Rai 1 da Palermo: Sal Da Vinci, Loredana Bertè, Serena Brancale, Carl Brave e Stadio nel cast",
-      "sommario": "Tutte le anticipazioni su L’Anno che Verrà 2027 su Rai 1: da Sal Da Vinci a Loredana Bertè, fino a Serena Brancale, Carl Brave e Stadio, in attesa del cast ufficiale.",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
@@ -745,15 +756,27 @@
       "soggetti": []
     },
     {
-      "link": "https://www.badtaste.it/articoli/dune-parte-due-le-differenze-tra-film-e-libro-cosa-cambia-rispetto-al-romanzo-di-frank-herbert",
+      "link": "https://www.badtaste.it/articoli/avengers-doomsday-joe-russo-rompe-il-silenzio-sulla-scena-finale-le-cose-diventeranno-pazzesche",
       "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-28T18:45:19.000Z",
-      "titolo": "Dune - Parte due, le differenze tra film e libro: cosa cambia rispetto al romanzo di Frank Herbert",
-      "sommario": "Dune - Parte due, tutte le differenze tra film e romanzo di Frank Herbert: dalla morte del Barone Harkonnen al destino di Chani.",
+      "data": "2026-12-28T10:06:29.000Z",
+      "titolo": "Avengers: Doomsday, Joe Russo rompe il silenzio sulla scena finale: “Le cose diventeranno pazzesche”",
+      "sommario": "Avengers: Doomsday, Joe Russo spiega la scena finale con il T-Rex e l'Hulk rosso e anticipa cosa attende gli eroi in Secret Wars.",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/avengers-doomsday-supera-15-miliardi-di-dollari-ma-il-secondo-weekend-segna-un-record-negativo",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-28T07:15:16.000Z",
+      "titolo": "Avengers: Doomsday supera 1,5 miliardi di dollari, ma il secondo weekend segna un record negativo",
+      "sommario": "Avengers: Doomsday domina il box office natalizio superando 1,5 miliardi di dollari nel mondo, nonostante un calo record per la saga. Gli incassi di Jumanji e Dune 3.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Dune - Parte due"
+        "Avengers: Doomsday"
       ]
     },
     {
@@ -763,26 +786,6 @@
       "data": "2026-12-24T10:32:23.000Z",
       "titolo": "FolleMente: Capitolo II, il teaser trailer del film di Paolo Genovese",
       "sommario": "",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.screenweek.it/the-legend-of-zelda-trailer-ufficiale-del-film-sony-pictures/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-22T14:48:12.000Z",
-      "titolo": "The Legend of Zelda: trailer ufficiale del film Sony Pictures",
-      "sommario": "",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/playstation-plus-giochi-gratis-gennaio-2027-annunciati-settimana-918705.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-28T07:39:00.000Z",
-      "titolo": "PlayStation Plus: nuovi giochi gratis di gennaio 2027 annunciati questa settimana",
-      "sommario": "L'annuncio dei giochi PlayStation Plus di gennaio è vicino: cresce l'attesa per le novità in arrivo e per i titoli che lasceranno il catalogo. Manca poco all'annuncio dei nuovi giochi gratis PlayStation Plus di gennaio 2027 , in programma entro la fine di questa settimana, seguendo un calendario ormai ampiamente collau",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
@@ -821,12 +824,56 @@
       ]
     },
     {
+      "link": "https://www.badtaste.it/articoli/dune-parte-due-come-finisce-il-film-la-scelta-di-paul-e-il-significato-dellultima-scena-con-chani",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-28T20:30:15.000Z",
+      "titolo": "Dune – Parte due, come finisce il film? La scelta di Paul e il significato dell’ultima scena con Chani",
+      "sommario": "Come finisce Dune – Parte due: la spiegazione dell'ascesa al potere di Paul Atreides, della decisione di Chani e del collegamento con il terzo capitolo.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Dune - Parte due"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/capodanno-rai-1-da-palermo-sal-da-vinci-loredana-berte-serena-brancale-carl-brave-e-stadio-nel-cast",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-28T14:02:31.000Z",
+      "titolo": "Capodanno Rai 1 da Palermo: Sal Da Vinci, Loredana Bertè, Serena Brancale, Carl Brave e Stadio nel cast",
+      "sommario": "Tutte le anticipazioni su L’Anno che Verrà 2027 su Rai 1: da Sal Da Vinci a Loredana Bertè, fino a Serena Brancale, Carl Brave e Stadio, in attesa del cast ufficiale.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
       "link": "https://www.everyeye.it/notizie/attore-gta-6-videogiochi-perdita-tempo-da-adulto-non-capisco-918882.html",
       "fonte": "Everyeye",
       "lingua": "it",
       "data": "2026-12-28T20:51:00.000Z",
       "titolo": "Per un attore di GTA 6 i videogiochi sono una perdita di tempo: 'Da adulto, non li capisco'",
       "sommario": "L'attore legato a GTA 6 dice di non capire il fascino dei videogiochi, pur precisando di non voler giudicare chi li apprezza. Pur vero che i videogiochi sono ad oggi fruiti da milioni di giocatori e costituiscano un segmento dell' industria dell'intrattenimento capace di far registrare record assoluti grazie a GTA 6 , ",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/dune-parte-due-le-differenze-tra-film-e-libro-cosa-cambia-rispetto-al-romanzo-di-frank-herbert",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-28T18:45:19.000Z",
+      "titolo": "Dune - Parte due, le differenze tra film e libro: cosa cambia rispetto al romanzo di Frank Herbert",
+      "sommario": "Dune - Parte due, tutte le differenze tra film e romanzo di Frank Herbert: dalla morte del Barone Harkonnen al destino di Chani.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Dune - Parte due"
+      ]
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/playstation-plus-giochi-gratis-gennaio-2027-annunciati-settimana-918705.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-28T07:39:00.000Z",
+      "titolo": "PlayStation Plus: nuovi giochi gratis di gennaio 2027 annunciati questa settimana",
+      "sommario": "L'annuncio dei giochi PlayStation Plus di gennaio è vicino: cresce l'attesa per le novità in arrivo e per i titoli che lasceranno il catalogo. Manca poco all'annuncio dei nuovi giochi gratis PlayStation Plus di gennaio 2027 , in programma entro la fine di questa settimana, seguendo un calendario ormai ampiamente collau",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
@@ -993,60 +1040,6 @@
       "sommario": "In a Holidaze, la baita dello Utah nasconde un segreto: ecco le location canadesi del film natalizio Netflix.",
       "sezioneProvvisoria": "curiosita",
       "soggetti": []
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/la-fabbrica-di-cioccolato-johnny-depp-e-il-segreto-di-roald-dahl-lispirazione-nascosta-dietro-il-mondo-di-wonka",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-26T18:00:58.000Z",
-      "titolo": "La Fabbrica di Cioccolato, Johnny Depp e il segreto di Roald Dahl: l'ispirazione nascosta dietro il mondo di Wonka",
-      "sommario": "Scopri l'ispirazione reale de La fabbrica di cioccolato, il film del 2005 con Johnny Depp: i ricordi d'infanzia di Roald Dahl dietro il mondo di Willy Wonka.",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": [
-        "Johnny Depp"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/fatman-dove-e-stato-girato-il-film-con-mel-gibson-il-natale-piu-insolito-prende-vita-tra-i-paesaggi-innevati",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-26T19:30:21.000Z",
-      "titolo": "Fatman, dove è stato girato il film con Mel Gibson: il Natale più insolito prende vita tra i paesaggi innevati",
-      "sommario": "Scopri dove è stato girato Fatman - Caccia mortale a Babbo Natale con Mel Gibson: tutte le location tra Canada e Stati Uniti.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/2-fast-2-furious-le-auto-piu-iconiche-del-film-con-paul-walker-tutti-i-modelli-protagonisti-del-cult",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-26T19:00:23.000Z",
-      "titolo": "2 Fast 2 Furious, le auto più iconiche del film con Paul Walker: tutti i modelli protagonisti del cult",
-      "sommario": "Scopri le auto più iconiche di 2 Fast 2 Furious, dalla Nissan Skyline di Paul Walker alla Honda S2000 di Suki: tutti i modelli del film cult.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/bridgerton-sta-per-tornare-svelata-da-netflix-la-data-di-uscita-della-stagione-5",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-26T13:26:12.000Z",
-      "titolo": "Bridgerton sta per tornare: svelata da Netflix la data di uscita della stagione 5",
-      "sommario": "Netflix svela l'uscita di Bridgerton 5: otto episodi insieme, con Francesca e Michaela al centro della nuova storia d'amore. Tutti i dettagli.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/trump-rivendica-il-suo-cameo-in-mamma-ho-riperso-laereo-macaulay-culkin-svela-la-verita-dal-set",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-26T13:14:04.000Z",
-      "titolo": "Trump rivendica il suo cameo in Mamma ho riperso l'aereo, Macaulay Culkin svela la verità dal set",
-      "sommario": "Alla vigilia di Natale Trump rivendica il cameo in Mamma, ho riperso l'aereo. Culkin racconta cosa accadde sul set, mentre Columbus e Trump danno versioni opposte.",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": [
-        "Macaulay Culkin"
-      ]
     }
   ]
 }
