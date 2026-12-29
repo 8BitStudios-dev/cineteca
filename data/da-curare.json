@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-28T20:16:13.573Z",
+  "preparato": "2026-12-29T03:56:56.117Z",
   "articoli": [
     {
       "link": "https://www.slashfilm.com/2357082/avengers-doomsday-directors-reject-robert-downey-jr-doctor-doom-stunt-casting/",
@@ -15,6 +15,30 @@
       ]
     },
     {
+      "link": "https://www.slashfilm.com/2358078/jumanji-open-world-box-office-franchise-future-meaning/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-28T21:00:00.000Z",
+      "titolo": "What Jumanji: Open World's Box Office Means For The Future Of The Franchise",
+      "sommario": "Jumanji: Open World is being promoted as the end of the line, but its opening weekend box office returns suggest that might not be the case.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Jumanji: Open World"
+      ]
+    },
+    {
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/la-bola-negra-criterion-collection-1236781032/",
+      "fonte": "Hollywood Reporter",
+      "lingua": "en",
+      "data": "2026-12-28T20:36:06.000Z",
+      "titolo": "Netflix Oscar Hopeful ‘La Bola Negra’ Will Join Criterion Collection (Exclusive)",
+      "sommario": "The film, which follows three gay men whose lives are linked across generations by Federico García Lorca, will be released on Blu-Ray and 4K in 2027.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "La bola negra"
+      ]
+    },
+    {
       "link": "https://www.slashfilm.com/2357932/avengers-doomsday-box-office-marvel-secret-wars-meaning/",
       "fonte": "/Film",
       "lingua": "en",
@@ -24,6 +48,20 @@
       "sezioneProvvisoria": "curiosita",
       "soggetti": [
         "Avengers: Doomsday"
+      ]
+    },
+    {
+      "link": "https://variety.com/2026/film/news/cliff-booth-matt-groove-brad-pitt-bar-brawl-1236985317/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-29T00:09:01.000Z",
+      "titolo": "‘The Further Mis-Adventures of Cliff Booth’ Villain Matt Groove on His ‘Epic’ Brawl With Brad Pitt That Took 3 Weeks to Film: ‘Those Were All Real Reactions’",
+      "sommario": "SPOILER ALERT: This article contains major spoilers for “The Further Mis-Adventures of Cliff Booth” now streaming on Netflix. If anyone knows how to create a great movie villain, it’s Quentin Tarantino. There’s Colonel Hans Landa (Christoph Waltz in “Inglourious Basterds”), Bill (David Carradine in “Kill Bill”) and Cal",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Le nuove disavventure di Cliff Booth",
+        "Brad Pitt",
+        "Quentin Tarantino"
       ]
     },
     {
@@ -65,6 +103,18 @@
       ]
     },
     {
+      "link": "https://deadline.com/2026/12/the-liberation-guy-nattiv-carrie-coon-interview-1237252594/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-28T21:30:00.000Z",
+      "titolo": "How ‘The Liberation’ Filmmaker Guy Nattiv Investigated His Grandmother’s Life Inside A Cult",
+      "sommario": "SPOILER ALERT: The following interview contains some spoilers for The Liberation. Guy Nattiv was only 8 years old when he first visited a cult. This bizarre experience happened on a trip to see his grandmother Rita, who had absconded from her life as a bank employee, wife and mother to live in all-female cult. While […",
+      "sezioneProvvisoria": "passato",
+      "soggetti": [
+        "The Liberation"
+      ]
+    },
+    {
       "link": "https://variety.com/2026/film/news/avengers-doomsday-dinosaurs-post-credits-scene-1236985128/",
       "fonte": "Variety",
       "lingua": "en",
@@ -77,30 +127,18 @@
       ]
     },
     {
-      "link": "https://deadline.com/gallery/highest-grossing-movies-all-time/",
+      "link": "https://deadline.com/feature/book-to-movie-adaptations-1236035322/",
       "fonte": "Deadline",
       "lingua": "en",
-      "data": "2026-12-28T15:30:24.000Z",
-      "titolo": "The 66 Movies That Have Made More Than $1 Billion At The Global Box Office",
-      "sommario": "Marvel’s Avengers: Doomsday crossed the $1 billion mark at the global box office in just six days, tying with Sony/Marvel’s Spider-Man: Brand New Day as the second-fastest film in history to reach the milestone, behind 2019’s Avengers: Endgame. Christopher Nolan’s epic The Odyssey also sailed past the $1 billion mark w",
+      "data": "2026-12-29T00:40:53.000Z",
+      "titolo": "Book-To-Movie Adaptations Coming Out In 2027",
+      "sommario": "With Dune: Part Three rounding out the big book-to-movie adaptations coming out in 2026, there are many to look forward to in 2027. Suzanne Collins’ Hunger Games prequel novel, Sunrise on the Reaping, dominated at the box office after it hit theaters Nov. 20. Denis Villeneuve’s third Dune film will take elements from F",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Inside Out 2",
-        "Spider-Man: Brand New Day",
-        "Avengers: Doomsday"
-      ]
-    },
-    {
-      "link": "https://deadline.com/lists/best-movies-2026-english-language/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-28T17:30:00.000Z",
-      "titolo": "Pete Hammond’s Top 10 English-Language Movies Of 2026",
-      "sommario": "The year-end ritual of making a Top 10 list for the entire movie year is generally a fool’s errand, at least in a year as rich as 2026 has been cinematically speaking. It is always hard to narrow it down and invent reasons as to why one movie makes your list, while another equally fine […]",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Rocky sono io",
-        "Look Back"
+        "Dune - Parte tre",
+        "Hunger Games - L'alba sulla mietitura",
+        "Dune",
+        "Il regno di Orïsha"
       ]
     },
     {
@@ -116,6 +154,43 @@
         "Avengers: Doomsday",
         "Jumanji: Open World",
         "Angry Birds 3 - Terremoto in famiglia"
+      ]
+    },
+    {
+      "link": "https://www.slashfilm.com/2358244/spider-man-doctor-octopus-actor-alfred-molina-marvel-future/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-28T20:59:46.000Z",
+      "titolo": "Spider-Man's Doctor Octopus Actor Alfred Molina Gives Update On His Marvel Future",
+      "sommario": "Will Alfred Molina ever play Doctor Octopus again? The Spider-Man movie veteran seems doubtful, but other signs indicate it's an actual possibility.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Spider-Man: Brand New Day"
+      ]
+    },
+    {
+      "link": "https://www.slashfilm.com/2358146/art-the-clown-actor-werwulf-director-robert-eggers-terrifier-criticism-response/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-28T20:23:52.000Z",
+      "titolo": "Art The Clown Actor Takes Aim At Werwulf Director Robert Eggers Following Terrifier Criticism",
+      "sommario": "Robert Eggers made some remarks about the Terrifier movies, prompting franchise star David Howard Thornton to lash out at the horror director and Werwulf.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Werwulf"
+      ]
+    },
+    {
+      "link": "https://deadline.com/lists/best-movies-2026-english-language/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-28T17:30:00.000Z",
+      "titolo": "Pete Hammond’s Top 10 English-Language Movies Of 2026",
+      "sommario": "The year-end ritual of making a Top 10 list for the entire movie year is generally a fool’s errand, at least in a year as rich as 2026 has been cinematically speaking. It is always hard to narrow it down and invent reasons as to why one movie makes your list, while another equally fine […]",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Rocky sono io",
+        "Look Back"
       ]
     },
     {
@@ -151,21 +226,7 @@
       "sommario": "Robert Eggers' horror movie Werwulf is a perfectly muddy, miserable film, similar to these other notable feel-bad flicks.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Werwulf",
-        "Robert Eggers"
-      ]
-    },
-    {
-      "link": "https://www.slashfilm.com/2355841/werwulf-scene-director-robert-eggers-remove-studio-request/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-28T00:00:00.000Z",
-      "titolo": "The One Werwulf Scene The Studio Wanted Director Robert Eggers To Remove",
-      "sommario": "When the chairman of Focus Features saw an early cut of Robert Eggers' Werwulf, he asked the director to remove one moment that he deemed excessive.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Werwulf",
-        "Robert Eggers"
+        "Werwulf"
       ]
     },
     {
@@ -181,15 +242,51 @@
       ]
     },
     {
-      "link": "https://deadline.com/2026/12/avengers-doomsday-end-credits-scene-joe-russo-explanation-1237259109/",
-      "fonte": "Deadline",
+      "link": "https://www.slashfilm.com/2357421/avengers-secret-wars-directors-doomsday-questions-sequel-answer/",
+      "fonte": "/Film",
       "lingua": "en",
-      "data": "2026-12-28T03:30:42.000Z",
-      "titolo": "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”",
-      "sommario": "Joe Russo is shedding some light on the much talked about end-credits sequence from Avengers: Doomsday and how it related to the forthcoming Avengers: Secret Wars. The gist: “Things are going to get crazy.” Following the credits, the clip opens on a reptilian eyeball, and as the camera zooms out, a very Hulk-like red f",
+      "data": "2026-12-29T01:45:00.000Z",
+      "titolo": "Avengers: Secret Wars Directors Tease The Doomsday Questions The Sequel Will Answer",
+      "sommario": "According to directors Anthony and Joe Russo, Avengers: Secret Wars will answer some big questions that Doomsday raises about Steve Rogers and Doctor Doom.",
       "sezioneProvvisoria": "curiosita",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.slashfilm.com/2358467/brad-pitt-survival-movie-heart-of-the-beast-streaming-paramount-plus/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-28T23:07:32.000Z",
+      "titolo": "Brad Pitt's 101-Minute Survival Movie Is Officially Paramount+'s Biggest Streaming Hit",
+      "sommario": "In addition to his starring turn in Netflix's The Further Mis-Adventures of Cliff Booth, Brad Pitt has another streaming hit over at Paramount+ too.",
+      "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Avengers: Doomsday"
+        "Le nuove disavventure di Cliff Booth",
+        "Brad Pitt"
+      ]
+    },
+    {
+      "link": "https://www.slashfilm.com/2358400/anne-hathaway-colleen-hover-movie-verity-streaming-prime-video/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-28T22:01:09.000Z",
+      "titolo": "Anne Hathaway's Colleen Hoover Movie Is Officially Prime Video's Biggest Streaming Hit",
+      "sommario": "Despite being panned by critics, the adaptation of Colleen Hoover's Verity starring Anne Hathaway and Dakota Johnson is a streaming hit on Prime Video.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Verity",
+        "Anne Hathaway"
+      ]
+    },
+    {
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-film-juror-2-jonathan-abrams-column-1236786440/",
+      "fonte": "Hollywood Reporter",
+      "lingua": "en",
+      "data": "2026-12-28T21:38:14.000Z",
+      "titolo": "My First Produced Film Credit Was Clint Eastwood’s Last: How ‘Juror #2’ Ended Up in His Hands",
+      "sommario": "The screenwriter and producer recalls what he learned from the late film legend while working on the 2024 courtroom drama: “Listen to [the studio]. They’re smart and they’re our partners … but then do what I say.”",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Clint Eastwood"
       ]
     },
     {
@@ -218,18 +315,6 @@
       ]
     },
     {
-      "link": "https://www.slashfilm.com/2356584/avengers-doomsday-cut-namor-most-controversial-marvel-moment/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-27T18:00:00.000Z",
-      "titolo": "Avengers: Doomsday Cuts Out Namor's Most Controversial Marvel Moment Ever",
-      "sommario": "Namor is a highly controversial player in the Incursion comic book saga that inspired Avengers: Doomsday (not that you would know it from the film).",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Avengers: Doomsday"
-      ]
-    },
-    {
       "link": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/",
       "fonte": "Hollywood Reporter",
       "lingua": "en",
@@ -237,6 +322,20 @@
       "titolo": "‘Jumanji’ Devours Second-Best Franchise Opening With $56M as ‘Doomsday’ Hits $1.5B Globally",
       "sommario": "'Jumanji: Open World' took second place behind 'Avengers: Doomsday,' which scored $118 million domestically for the Christmas frame and helped Disney become this year's first studio to reach $6 billion.",
       "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Dune - Parte tre",
+        "Avengers: Doomsday",
+        "Jumanji: Open World"
+      ]
+    },
+    {
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945/",
+      "fonte": "Hollywood Reporter",
+      "lingua": "en",
+      "data": "2026-12-25T20:19:55.000Z",
+      "titolo": "‘Doomsday’ Conquers Second-Best Christmas Eve With $24M as ‘Jumanji’ Unboxes $5M in Previews",
+      "sommario": "'Avengers: Doomsday' matches a historic pace to $500 million domestically as 'Werwulf' and 'Mr. Irrelevant' also debut as holiday newcomers.",
+      "sezioneProvvisoria": "approfondimento",
       "soggetti": [
         "Dune - Parte tre",
         "Avengers: Doomsday",
@@ -256,18 +355,14 @@
       ]
     },
     {
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945/",
-      "fonte": "Hollywood Reporter",
+      "link": "https://deadline.com/2026/12/the-only-living-pickpocket-in-new-york-script-noah-segan-1237258879/",
+      "fonte": "Deadline",
       "lingua": "en",
-      "data": "2026-12-25T20:19:55.000Z",
-      "titolo": "‘Doomsday’ Conquers Second-Best Christmas Eve With $24M as ‘Jumanji’ Unboxes $5M in Previews",
-      "sommario": "'Avengers: Doomsday' matches a historic pace to $500 million domestically as 'Werwulf' and 'Mr. Irrelevant' also debut as holiday newcomers.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Dune - Parte tre",
-        "Avengers: Doomsday",
-        "Jumanji: Open World"
-      ]
+      "data": "2026-12-28T22:45:00.000Z",
+      "titolo": "‘The Only Living Pickpocket In New York’: Read The Screenplay For Noah Segan’s Bite Of A Changing Big Apple",
+      "sommario": "Deadline’s Read the Screenplay series spotlighting the scripts behind the awards season’s buzziest films continues with The Only Living Pickpocket in New York, the latest film from writer-director Noah Segan. The indie crime thriller made its world premiere at this year’s Sundance Film Festival, after which Sony Pictur",
+      "sezioneProvvisoria": "passato",
+      "soggetti": []
     },
     {
       "link": "https://variety.com/2026/film/people-news/eve-brenner-dead-mouse-detective-1236985227/",
@@ -276,6 +371,26 @@
       "data": "2026-12-28T20:15:10.000Z",
       "titolo": "Eve Brenner, Voice Actress for ‘The Great Mouse Detective,’ Dies at 101",
       "sommario": "Eve Brenner, an actress who voiced the Mouse Queen in “The Great Mouse Detective” and appeared on “Star Trek: Voyager,” died Dec. 13 in Simi Valley, California, Interact Theatre Company confirmed on social media. She was 101. Born on Sept. 24, 1925, in New York City, Brenner had a decades-spanning career across film, t",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://deadline.com/2026/12/eve-brenner-dead-great-mouse-detective-1237259324/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-28T21:20:24.000Z",
+      "titolo": "Eve Brenner Dies: ‘Great Mouse Detective’s Mouse Queen, Longtime TV & Film Character Actor Was 101",
+      "sommario": "Eve Brenner, a longtime film and TV character actor who voiced the Mouse Queen in Disney’s The Great Mouse Detective, recurred on FX’s Baskets and had scores of other screen and stage credits has died. She was 101. Interact Theater Company, of which Brenner was a longtime member, confirmed in an Instagram post that she",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://deadline.com/2026/12/bondit-media-capital-credit-facility-east-west-bank-1237259232/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-28T21:00:00.000Z",
+      "titolo": "BondIt Media Capital Closes $50 Million Credit Facility With East West Bank",
+      "sommario": "EXCLUSIVE: Indie financier BondIt Media Capital has closed a $50 million commercial bank credit facility with East West Bank, expanding the firm’s capacity to finance film, television, music and digital media and positioning it to compete for larger, more complex transactions. The East West pact follows New York invest",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
@@ -290,28 +405,6 @@
       "soggetti": []
     },
     {
-      "link": "https://deadline.com/2026/12/clint-eastwood-daughter-morgan-tri-1237259098/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-28T01:25:49.000Z",
-      "titolo": "Morgan Eastwood, Clint’s Youngest Child, Remembers A Father Who Was Always There For Her",
-      "sommario": "Clint Eastwood had eight kids and spent much of their childhoods away on work, but he told People that by the time his youngest, Morgan, came along in 1996, he was a “much better” father. The Oscar winner said to the Telegraph in 2008, “My daughter takes precedence over everything. I go to all the […]",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Clint Eastwood"
-      ]
-    },
-    {
-      "link": "https://variety.com/2026/film/global/pier-paolo-pasolini-murder-investigation-2027-1236984931/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-28T14:58:44.000Z",
-      "titolo": "Pier Paolo Pasolini Murder Case New Investigation Prompts Hope Light Will Be Shed in 2027 After More Than Half a Century",
-      "sommario": "Will 2027 be the year in which the still-mysterious 1975 murder of Italian filmmaker, poet and novelist Pier Paolo Pasolini finally gets solved? Pasolini, who is considered a towering figure of contemporary European cinema – known for “The Gospel According to Matthew” and “Salò – or the 120 Days of Sodom,” among other ",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
       "link": "https://deadline.com/gallery/julie-andrews-film-tv-career-in-photos/",
       "fonte": "Deadline",
       "lingua": "en",
@@ -320,63 +413,6 @@
       "sommario": "Dame Julie Andrews, star of stage and screen, is renowned for her iconic roles in Mary Poppins and The Sound of Music. Her decorated career spans film, television, and theater, earning her an Academy Award, four Golden Globes, eight Emmys, and a BAFTA Lifetime Tribute Award. Her career, spanning more than seven decades",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
-    },
-    {
-      "link": "https://deadline.com/2026/12/horror-movies-2027-release-dates-1236690410/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-27T21:30:00.000Z",
-      "titolo": "Horror Movies’ Next Wave: What’s Coming In 2027, From Auteur Nightmares To Indie Breakouts",
-      "sommario": "It was another strong year for horror in 2026, with the genre bringing in more than $1 billion at the domestic box office, spearheaded by indie breakouts from Curry Barker with Obsession and Kane Parsons with Backrooms, two filmmakers who honed their craft on YouTube before making their mark on the big screen. The unve",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Backrooms",
-        "The Exorcist: Martyrs",
-        "Obsession"
-      ]
-    },
-    {
-      "link": "https://www.slashfilm.com/2352491/box-office-flops-streaming-hits/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-27T16:10:00.000Z",
-      "titolo": "15 Box Office Flops That Became Streaming Hits",
-      "sommario": "Studios want movies released in theaters to bring home the bank, but all of these movies flopped at the box office before becoming hits on streaming platforms.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://variety.com/2026/film/news/the-eye-lee-sinje-caitlin-fang-body-horror-the-daughter-1236984954/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-28T12:28:17.000Z",
-      "titolo": "‘The Eye’ Star Lee Sinje, ‘American Girl’ Actor Caitlin Fang Reunite for Body Horror Film ‘The Daughter,’ Now Shooting in Malaysia (EXCLUSIVE)",
-      "sommario": "Malaysian actor Lee Sinje and Taiwan’s Caitlin Fang are playing a mother and her child in “The Daughter,” a Chinese-language body horror film that is now in production in Perak, Malaysia. It is the first feature from writer-director Guan Tian. The two actors, both winners at Taiwan’s Golden Horse Awards, were previousl",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.slashfilm.com/2354762/marvel-battleworld-regions-confirmed-avengers-secret-wars/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-27T16:00:00.000Z",
-      "titolo": "Every Marvel Battleworld Region Confirmed For Avengers: Secret Wars",
-      "sommario": "It's no secret that Avengers: Secret Wars will take place on Battleworld. But here are all the regions of Doom's planet we know about so far.",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.hollywoodreporter.com/movies/movie-features/quentin-tarantino-cliff-booth-novel-movie-biggest-mystery-1236781589/",
-      "fonte": "Hollywood Reporter",
-      "lingua": "en",
-      "data": "2026-12-24T17:15:00.000Z",
-      "titolo": "The ‘Cliff Booth’ Novel Explains the Movie’s Biggest Mystery",
-      "sommario": "The ‘Once Upon a Time in Hollywood’ sequel is raucous and shocking. Quentin Tarantino’s tie-in book reveals it’s also a fond farewell.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Le nuove disavventure di Cliff Booth",
-        "Quentin Tarantino"
-      ]
     },
     {
       "link": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-children-francesca-eastwood-tributes-death-1236784013/",
@@ -415,38 +451,6 @@
       ]
     },
     {
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-tributes-hollywood-reactions-1236782675/",
-      "fonte": "Hollywood Reporter",
-      "lingua": "en",
-      "data": "2026-12-24T04:08:21.000Z",
-      "titolo": "Clint Eastwood Remembered by Leonardo DiCaprio, Morgan Freeman, Hilary Swank and More: “A Legend and an Absolute Original”",
-      "sommario": "The prolific actor and four-time Oscar-winning director died Tuesday.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Clint Eastwood"
-      ]
-    },
-    {
-      "link": "https://www.slashfilm.com/2356589/avengers-secret-wars-production-timeline-explained-directors/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-28T01:45:00.000Z",
-      "titolo": "Avengers: Secret Wars Production Timeline Explained By Directors Amid Delay Concerns",
-      "sommario": "Despite its (extremely) tight production timeline, Avengers: Secret Wars directors Anthony and Joe Russo have a plan to finish the film on-schedule.",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.slashfilm.com/2354387/lance-henriksen-sci-fi-film-deserve-more-love-the-artifice-girl/",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-27T21:00:00.000Z",
-      "titolo": "Lance Henriksen Starred In A Timely Sci-Fi Film That Deserves More Love",
-      "sommario": "More folks need to check out this timely sci-fi film starring Lance Henriksen, which made for a fitting capstone to the late actor's career.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
       "link": "https://movieplayer.it/news/avengers-doomsday-frena-box-office-incassi-in-calo-seconda-settimana_172659/",
       "fonte": "MoviePlayer",
       "lingua": "it",
@@ -471,18 +475,6 @@
         "Dune - Parte due",
         "Zendaya",
         "Timothée Chalamet"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/avengers-doomsday-supera-15-miliardi-di-dollari-ma-il-secondo-weekend-segna-un-record-negativo",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-28T07:15:16.000Z",
-      "titolo": "Avengers: Doomsday supera 1,5 miliardi di dollari, ma il secondo weekend segna un record negativo",
-      "sommario": "Avengers: Doomsday domina il box office natalizio superando 1,5 miliardi di dollari nel mondo, nonostante un calo record per la saga. Gli incassi di Jumanji e Dune 3.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Avengers: Doomsday"
       ]
     },
     {
@@ -519,8 +511,19 @@
       "sommario": "Dagli strumenti medievali alle sperimentazioni acustiche, Robin Carolan ha raccontato la genesi delle musiche di Werwulf, anticipando un radicale cambiamento stilistico per il prossimo adattamento shakespeariano di Robert Eggers. Creature antropomorfe con strumenti a fiato al posto del naso, illustrazioni grottesche de",
       "sezioneProvvisoria": "curiosita",
       "soggetti": [
-        "Werwulf",
-        "Robert Eggers"
+        "Werwulf"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/avengers-doomsday-supera-15-miliardi-di-dollari-ma-il-secondo-weekend-segna-un-record-negativo",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-28T07:15:16.000Z",
+      "titolo": "Avengers: Doomsday supera 1,5 miliardi di dollari, ma il secondo weekend segna un record negativo",
+      "sommario": "Avengers: Doomsday domina il box office natalizio superando 1,5 miliardi di dollari nel mondo, nonostante un calo record per la saga. Gli incassi di Jumanji e Dune 3.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Avengers: Doomsday"
       ]
     },
     {
@@ -542,8 +545,19 @@
       "sommario": "Robert Eggers porta all'estremo la sua ricerca sull'origine dei miti, ribaltando le narrazioni canoniche dei lupi mannari.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Werwulf",
-        "Robert Eggers"
+        "Werwulf"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/dune-parte-due-come-finisce-il-film-la-scelta-di-paul-e-il-significato-dellultima-scena-con-chani",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-28T20:30:15.000Z",
+      "titolo": "Dune – Parte due, come finisce il film? La scelta di Paul e il significato dell’ultima scena con Chani",
+      "sommario": "Come finisce Dune – Parte due: la spiegazione dell'ascesa al potere di Paul Atreides, della decisione di Chani e del collegamento con il terzo capitolo.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Dune - Parte due"
       ]
     },
     {
@@ -557,18 +571,6 @@
       "soggetti": []
     },
     {
-      "link": "https://www.badtaste.it/articoli/dune-parte-due-le-differenze-tra-film-e-libro-cosa-cambia-rispetto-al-romanzo-di-frank-herbert",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-28T18:45:19.000Z",
-      "titolo": "Dune - Parte due, le differenze tra film e libro: cosa cambia rispetto al romanzo di Frank Herbert",
-      "sommario": "Dune - Parte due, tutte le differenze tra film e romanzo di Frank Herbert: dalla morte del Barone Harkonnen al destino di Chani.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Dune - Parte due"
-      ]
-    },
-    {
       "link": "https://www.screenweek.it/the-debut-la-grande-occasione-paul-giamatti-il-regista-non-puo-mai-mostrare-se-stesso/",
       "fonte": "ScreenWeek",
       "lingua": "it",
@@ -578,6 +580,18 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "The Debut - La grande occasione"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/dune-parte-due-le-differenze-tra-film-e-libro-cosa-cambia-rispetto-al-romanzo-di-frank-herbert",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-28T18:45:19.000Z",
+      "titolo": "Dune - Parte due, le differenze tra film e libro: cosa cambia rispetto al romanzo di Frank Herbert",
+      "sommario": "Dune - Parte due, tutte le differenze tra film e romanzo di Frank Herbert: dalla morte del Barone Harkonnen al destino di Chani.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Dune - Parte due"
       ]
     },
     {
@@ -603,16 +617,6 @@
       ]
     },
     {
-      "link": "https://www.screenweek.it/lunicorno-il-trailer-del-film-di-michele-alhaique/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-28T15:36:56.000Z",
-      "titolo": "L'Unicorno: il trailer del film di Michele Alhaique",
-      "sommario": "",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
       "link": "https://www.everyeye.it/notizie/playstation-plus-giochi-gratis-gennaio-2027-annunciati-settimana-918705.html",
       "fonte": "Everyeye",
       "lingua": "it",
@@ -623,46 +627,22 @@
       "soggetti": []
     },
     {
+      "link": "https://www.screenweek.it/lunicorno-il-trailer-del-film-di-michele-alhaique/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-28T15:36:56.000Z",
+      "titolo": "L'Unicorno: il trailer del film di Michele Alhaique",
+      "sommario": "",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
       "link": "https://www.screenweek.it/il-profilo-dellaltra-il-trailer-ufficiale-del-nuovo-film/",
       "fonte": "ScreenWeek",
       "lingua": "it",
       "data": "2026-12-28T14:49:21.000Z",
       "titolo": "Il profilo dell'altra: il trailer ufficiale del nuovo film",
       "sommario": "",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://movieplayer.it/news/avengers-spider-man-cinema-anno-raggiunge-importante-traguardo_172621/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-24T11:00:55.000Z",
-      "titolo": "Il box office nel 2026 raggiunge un importante traguardo, tra Avengers e Spider-Man",
-      "sommario": "Per la prima volta dal 2019, il botteghino nordamericano ha superato la soglia dei 10 miliardi di dollari. A trainare la ripresa non sono stati soltanto i grandi franchise, ma anche il cinema indipendente e gli spettatori della Generazione Z. Due Avengers, due Spider-Man e sette anni di distanza. Il 2026 ha riportato l",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Spider-Man: Brand New Day"
-      ]
-    },
-    {
-      "link": "https://www.cineblog.it/post/you-can-see-everything-cinema-gennaio-2027",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-27T13:41:50.000Z",
-      "titolo": "You Can See Everything torna al cinema a gennaio",
-      "sommario": "You Can See Everything torna al cinema dal 21 gennaio al 2 febbraio 2027. Il documentario di Fielder e Oppenheim riprogrammato dopo il successo di 21.400 spettatori.",
-      "sezioneProvvisoria": "passato",
-      "soggetti": [
-        "You Can See Everything"
-      ]
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/vuole-completare-gta-6-spunta-record-mondiale-917189.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-27T20:52:00.000Z",
-      "titolo": "Quanto ci vuole per completare GTA 6? Spunta un nuovo record mondiale",
-      "sommario": "La community degli speedrunner mette alla prova la lunga campagna di GTA 6, in una sfida destinata a evolversi con nuove strategie e percorsi. Mentre molti giocatori stanno ancora esplorando Leonida , gli speedrunner hanno già trovato il modo di finire GTA 6 in meno di un giorno. A quasi un mese dal lancio, la communit",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
@@ -712,8 +692,7 @@
       "sommario": "Dopo Nosferatu, Robert Eggers torna alle radici del folklore europeo, mettendo in discussione le convenzioni cinematografiche che hanno definito la figura del lupo mannaro.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Werwulf",
-        "Robert Eggers"
+        "Werwulf"
       ]
     },
     {
@@ -729,16 +708,6 @@
       ]
     },
     {
-      "link": "https://www.badtaste.it/articoli/vicky-e-il-suo-cucciolo-come-finisce-il-film-la-scelta-di-victoria-e-il-destino-del-lupo-mystere",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-28T20:00:17.000Z",
-      "titolo": "Vicky e il suo cucciolo, come finisce il film: il lupo muore? La scelta di Victoria e il destino di Mystère",
-      "sommario": "Come finisce Vicky e il suo cucciolo? Scopri il finale del film, la scelta di Victoria e cosa succede al lupo Mystère.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": []
-    },
-    {
       "link": "https://movieplayer.it/news/bentornati-al-sud-batte-avengers-box-office-natale-2026_172635/",
       "fonte": "MoviePlayer",
       "lingua": "it",
@@ -747,6 +716,18 @@
       "sommario": "Vittoria netta per la nuova commedia con Claudio Bisio e Alessandro Siani, terzo capitolo della saga 'Sud vs Nord', che batte sia Jumanji che gli Avengers, ma è lontana dal record assoluto che conquistò Checco Zalone un anno fa Il Natale 2026 porta poche sorprese, tutto sommato, al box office italiano. È infatti Bentor",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
+    },
+    {
+      "link": "https://www.cineblog.it/post/you-can-see-everything-cinema-gennaio-2027",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-27T13:41:50.000Z",
+      "titolo": "You Can See Everything torna al cinema a gennaio",
+      "sommario": "You Can See Everything torna al cinema dal 21 gennaio al 2 febbraio 2027. Il documentario di Fielder e Oppenheim riprogrammato dopo il successo di 21.400 spettatori.",
+      "sezioneProvvisoria": "passato",
+      "soggetti": [
+        "You Can See Everything"
+      ]
     },
     {
       "link": "https://www.cineblog.it/post/i-play-rocky-film-stallone-farrelly",
@@ -760,6 +741,36 @@
         "Rocky sono io",
         "Sylvester Stallone"
       ]
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/vuole-completare-gta-6-spunta-record-mondiale-917189.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-27T20:52:00.000Z",
+      "titolo": "Quanto ci vuole per completare GTA 6? Spunta un nuovo record mondiale",
+      "sommario": "La community degli speedrunner mette alla prova la lunga campagna di GTA 6, in una sfida destinata a evolversi con nuove strategie e percorsi. Mentre molti giocatori stanno ancora esplorando Leonida , gli speedrunner hanno già trovato il modo di finire GTA 6 in meno di un giorno. A quasi un mese dal lancio, la communit",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/antebellum-e-tratto-da-una-storia-vera-lincubo-del-regista-e-gli-orrori-della-schiavitu-americana",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-28T20:45:54.000Z",
+      "titolo": "Antebellum è tratto da una storia vera? L’incubo del regista e gli orrori della schiavitù americana",
+      "sommario": "Antebellum è tratto da una storia vera? L'origine del film, l'incubo di uno dei registi e il legame con la storia della schiavitù negli Stati Uniti.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/vicky-e-il-suo-cucciolo-come-finisce-il-film-la-scelta-di-victoria-e-il-destino-del-lupo-mystere",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-28T20:00:17.000Z",
+      "titolo": "Vicky e il suo cucciolo, come finisce il film: il lupo muore? La scelta di Victoria e il destino di Mystère",
+      "sommario": "Come finisce Vicky e il suo cucciolo? Scopri il finale del film, la scelta di Victoria e cosa succede al lupo Mystère.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": []
     },
     {
       "link": "https://www.badtaste.it/articoli/vicky-e-il-suo-cucciolo-dove-e-stato-girato-il-film-i-paesaggi-francesi-che-sembrano-usciti-da-una-fiaba",
@@ -782,16 +793,14 @@
       "soggetti": []
     },
     {
-      "link": "https://www.badtaste.it/articoli/avengers-doomsday-i-russo-spiegano-la-scena-di-steve-rogers-con-il-martello-di-thor-e-insinuano-un-dubbio",
-      "fonte": "BadTaste",
+      "link": "https://www.everyeye.it/notizie/attore-gta-6-videogiochi-perdita-tempo-da-adulto-non-capisco-918882.html",
+      "fonte": "Everyeye",
       "lingua": "it",
-      "data": "2026-12-27T08:15:54.000Z",
-      "titolo": "Avengers: Doomsday, i Russo spiegano la scena di Steve Rogers con il martello di Thor e insinuano un dubbio",
-      "sommario": "I fratelli Russo fanno chiarezza su uno dei momenti più discussi del finale di Avengers: Doomsday, spiegando perché Steve Rogers non riesca più a richiamare Mjolnir.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Avengers: Doomsday"
-      ]
+      "data": "2026-12-28T20:51:00.000Z",
+      "titolo": "Per un attore di GTA 6 i videogiochi sono una perdita di tempo: 'Da adulto, non li capisco'",
+      "sommario": "L'attore legato a GTA 6 dice di non capire il fascino dei videogiochi, pur precisando di non voler giudicare chi li apprezza. Pur vero che i videogiochi sono ad oggi fruiti da milioni di giocatori e costituiscano un segmento dell' industria dell'intrattenimento capace di far registrare record assoluti grazie a GTA 6 , ",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
     },
     {
       "link": "https://www.screenweek.it/follemente-capitolo-ii-il-teaser-trailer-del-film-di-paolo-genovese/",
@@ -834,6 +843,52 @@
       "soggetti": []
     },
     {
+      "link": "https://movieplayer.it/news/avengers-spider-man-cinema-anno-raggiunge-importante-traguardo_172621/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-24T11:00:55.000Z",
+      "titolo": "Il box office nel 2026 raggiunge un importante traguardo, tra Avengers e Spider-Man",
+      "sommario": "Per la prima volta dal 2019, il botteghino nordamericano ha superato la soglia dei 10 miliardi di dollari. A trainare la ripresa non sono stati soltanto i grandi franchise, ma anche il cinema indipendente e gli spettatori della Generazione Z. Due Avengers, due Spider-Man e sette anni di distanza. Il 2026 ha riportato l",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Spider-Man: Brand New Day"
+      ]
+    },
+    {
+      "link": "https://www.cineblog.it/post/trieste-film-festival-premi-sncci-2026",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-22T04:36:45.000Z",
+      "titolo": "Trieste Film Festival, ‘L’Agente Segreto’ e ‘L’Estranea’ vincono i premi SNCCI",
+      "sommario": "I premi SNCCI 2026 al Trieste Film Festival premiano L'Agente Segreto di Mendonça Filho e L'Estranea di Strippoli. Cerimonia il 15 gennaio 2027.",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.screenweek.it/addio-a-clint-eastwood-una-colonna-di-hollywood-uno-di-famiglia/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-23T09:03:30.000Z",
+      "titolo": "Addio a Clint Eastwood: una colonna di Hollywood, uno di famiglia",
+      "sommario": "Ci lascia uno dei più grandi e amati attori e registi di sempre.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Clint Eastwood"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/avengers-doomsday-i-russo-spiegano-la-scena-di-steve-rogers-con-il-martello-di-thor-e-insinuano-un-dubbio",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-27T08:15:54.000Z",
+      "titolo": "Avengers: Doomsday, i Russo spiegano la scena di Steve Rogers con il martello di Thor e insinuano un dubbio",
+      "sommario": "I fratelli Russo fanno chiarezza su uno dei momenti più discussi del finale di Avengers: Doomsday, spiegando perché Steve Rogers non riesca più a richiamare Mjolnir.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
+    },
+    {
       "link": "https://www.badtaste.it/articoli/avengers-doomsday-chi-e-vivo-e-chi-e-morto-il-post-di-robert-downey-jr-potrebbe-avere-la-risposta",
       "fonte": "BadTaste",
       "lingua": "it",
@@ -860,34 +915,22 @@
       ]
     },
     {
-      "link": "https://www.cineblog.it/post/trieste-film-festival-premi-sncci-2026",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-22T04:36:45.000Z",
-      "titolo": "Trieste Film Festival, ‘L’Agente Segreto’ e ‘L’Estranea’ vincono i premi SNCCI",
-      "sommario": "I premi SNCCI 2026 al Trieste Film Festival premiano L'Agente Segreto di Mendonça Filho e L'Estranea di Strippoli. Cerimonia il 15 gennaio 2027.",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.screenweek.it/addio-a-clint-eastwood-una-colonna-di-hollywood-uno-di-famiglia/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-23T09:03:30.000Z",
-      "titolo": "Addio a Clint Eastwood: una colonna di Hollywood, uno di famiglia",
-      "sommario": "Ci lascia uno dei più grandi e amati attori e registi di sempre.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Clint Eastwood"
-      ]
-    },
-    {
       "link": "https://www.badtaste.it/articoli/benicio-del-toro-su-prime-video-prima-di-sicario-il-thriller-da-4-oscar-che-conquisto-hollywood",
       "fonte": "BadTaste",
       "lingua": "it",
       "data": "2026-12-27T13:00:07.000Z",
       "titolo": "Benicio Del Toro su Prime Video: prima di Sicario, il thriller da 4 Oscar che conquistò Hollywood",
       "sommario": "Tre prospettive sul narcotraffico, un cast stellare e una produzione travagliata: il film di Soderbergh su Prime Video.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.screenweek.it/dieci-film-che-potreste-non-avere-visto-nel-2026/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-22T12:39:51.000Z",
+      "titolo": "Dieci film che potreste non avere visto nel 2026",
+      "sommario": "Da No Good Men a Tuner, da Tienimi presente a ChaO, ripercorriamo il 2026 attraverso dieci film che avrebbero meritato maggior attenzione.",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
@@ -923,16 +966,6 @@
       "titolo": "Avengers: Secret Wars non sarà rinviato, perché i fratelli Russo sono così sicuri della data di uscita",
       "sommario": "Nonostante gran parte delle riprese di Avengers: Secret Wars debba ancora essere realizzata, Joe e Anthony Russo si sono detti fiduciosi di poter rispettare la data d'uscita prevista per dicembre 2027. Meno di dodici mesi per girare, montare e completare gli effetti visivi di uno dei lungometraggi più ambiziosi nella s",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.screenweek.it/dieci-film-che-potreste-non-avere-visto-nel-2026/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-22T12:39:51.000Z",
-      "titolo": "Dieci film che potreste non avere visto nel 2026",
-      "sommario": "Da No Good Men a Tuner, da Tienimi presente a ChaO, ripercorriamo il 2026 attraverso dieci film che avrebbero meritato maggior attenzione.",
-      "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
     {
@@ -1008,38 +1041,6 @@
       "soggetti": [
         "Macaulay Culkin"
       ]
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/capcom-lasciarci-spalle-street-fighter-dare-darkstalkers-4-914953.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-25T22:12:00.000Z",
-      "titolo": "Capcom, è ora di lasciarci alle spalle Street Fighter e dare vita a Darkstalkers 4!",
-      "sommario": "L'iconico Picchiaduro a base di demoni e vampiri manca dalle scene con un nuovo episodio da quasi 30 anni: è ora di tornare in scena. Street Fighter rappresenta l'eccellenza di casa Capcom : Street Fighter 6 è arrivato all'Anno 4 e in generale è considerato uno dei migliori Picchiaduro in assoluto di questa generazione",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Street Fighter"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/la-fabbrica-di-cioccolato-780mila-litri-di-cioccolato-finto-e-40-scoiattoli-addestrati-i-segreti-del-film-di-burton",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-26T18:30:50.000Z",
-      "titolo": "La Fabbrica di Cioccolato, 780mila litri di cioccolato finto e 40 scoiattoli addestrati: i segreti del film di Burton",
-      "sommario": "Scopri i retroscena de La fabbrica di cioccolato: dagli scoiattoli addestrati ai 165 Umpa Lumpa interpretati da un solo attore.",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/ill-natale-paura-trailer-horror-arrivo-2027-918526.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-25T18:44:00.000Z",
-      "titolo": "ILL: un Natale da paura con il nuovo trailer dell'horror in arrivo nel 2027",
-      "sommario": "Team Clout riapre una finestra sulla dimensione a tinte splatter di ILL con uno spaventoso trailer natalizio che ci dà appuntamento al 2027 La violenza allo stato puro dell'ultimo video di ILL fa il paio con le spaventose emozioni restituite dal nuovo trailer confezionato dal Team Clout per augurare buone feste a tutti",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
     }
   ]
 }
