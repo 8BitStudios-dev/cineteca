@@ -1,6 +1,18 @@
 {
-  "preparato": "2026-12-30T12:29:43.063Z",
+  "preparato": "2026-12-30T17:15:06.477Z",
   "articoli": [
+    {
+      "link": "https://variety.com/2026/film/global/french-box-office-2026-1236986030/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-30T16:54:59.000Z",
+      "titolo": "French Box Office Bounces Back in 2026 With 18.9% Rise, Led by ‘Spider-Man: Brand New Day’",
+      "sommario": "The French box office saw a strong recovery this year with 189.8 million admissions, which represents an 18.9% rise on last year, when the total was 159.6 million. According to CNC, based on data from Rentrak running up to Dec. 28, this year’s admissions are 2.5% higher than 2024, and the best performance since the […]",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Spider-Man: Brand New Day"
+      ]
+    },
     {
       "link": "https://variety.com/2026/film/box-office/jumanji-open-world-uk-ireland-holiday-box-office-1236985976/",
       "fonte": "Variety",
@@ -43,6 +55,20 @@
       ]
     },
     {
+      "link": "https://deadline.com/2026/12/dune-part-three-china-release-dalai-lama-controversy-1237260084/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-30T13:57:07.000Z",
+      "titolo": "‘Dune: Part Three’ Set For China Cinema Release After Dalai Lama Controversy",
+      "sommario": "Dune: Part Three will screen in China. Agence France-Presse (AFP) and other outlets are reporting that the state-run China Movie Data Information Network has listed Denis Villeneuve’s movie for general release on December 31. It supports reporting from Deadline’s Anthony D’Alessandro, who wrote earlier this month that ",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Dune - Parte tre",
+        "Dune",
+        "Timothée Chalamet"
+      ]
+    },
+    {
       "link": "https://variety.com/2026/film/news/dune-part-three-china-release-dalai-lama-1236985946/",
       "fonte": "Variety",
       "lingua": "en",
@@ -70,6 +96,32 @@
       ]
     },
     {
+      "link": "https://variety.com/2026/film/global/la-bola-negra-second-biggest-spanish-hit-ever-in-spain-1236986018/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-30T16:11:06.000Z",
+      "titolo": "‘La Bola Negra’ Becomes the Second Highest-Grossing Spanish Movie of All Time in Spain",
+      "sommario": "Sustained by momentum at the Oscars, Golden Globes and Spain’s Goyas, Javier Calvo and Javier Ambrossi’s queer epic “La Bola Negra” has edged past J.A. Bayona’s “The Impossible” to become the second highest grossing local film of all time in its native Spain, according to Rentrak Spain. Admissions in Spain for “La Bola",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "La bola negra"
+      ]
+    },
+    {
+      "link": "https://deadline.com/gallery/highest-grossing-movies-all-time/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-30T15:00:24.000Z",
+      "titolo": "The 66 Movies That Have Made More Than $1 Billion At The Global Box Office",
+      "sommario": "Marvel’s Avengers: Doomsday crossed the $1 billion mark at the global box office in just six days, tying with Sony/Marvel’s Spider-Man: Brand New Day as the second-fastest film in history to reach the milestone, behind 2019’s Avengers: Endgame. Christopher Nolan’s epic The Odyssey also sailed past the $1 billion mark w",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Inside Out 2",
+        "Spider-Man: Brand New Day",
+        "Avengers: Doomsday"
+      ]
+    },
+    {
       "link": "https://deadline.com/2026/12/spider-man-brand-new-day-script-read-the-screenplay-1237259590/",
       "fonte": "Deadline",
       "lingua": "en",
@@ -83,53 +135,39 @@
       ]
     },
     {
-      "link": "https://deadline.com/2026/12/2027-film-festival-movie-predictions-1237249363/",
-      "fonte": "Deadline",
+      "link": "https://www.slashfilm.com/2360076/avengers-doomsday-natasha-romanoff-tribute-marvel/",
+      "fonte": "/Film",
       "lingua": "en",
-      "data": "2026-12-29T14:00:00.000Z",
-      "titolo": "82 Movies That Could Light Up Festivals In 2027, From Pedro Pascal’s Gay Romance To Billie Eilish’s Movie Debut & Long-Awaited ‘The Entertainment System Is Down’",
-      "sommario": "Season’s greetings. With a new year fast approaching, here is the Deadline international film team’s annual list of movies we expect to see on the festival circuit from the Berlinale onward in 2027. As ever, we’ve focused on titles that have already started filming or are in post-production and which haven’t yet been a",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Pedro Pascal"
-      ]
-    },
-    {
-      "link": "https://variety.com/2026/film/news/doctor-doom-avengers-doomsday-release-fantastic-four-movie-1236985846/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-30T00:35:17.000Z",
-      "titolo": "Original Doctor Doom Actor Who Appears in ‘Avengers: Doomsday’ Urges Fans to Sign Petition Calling for the Release of 1994’s Shelved ‘Fantastic Four’ Movie",
-      "sommario": "Before there was Robert Downey Jr., there was Joseph Culp — the original Victor Von Doom. Only his portrayal of the supervillain never officially made it to the big screen, since “The Fantastic Four,” the unreleased 1994 film in which he starred, was shelved. Now, more than 30 years later, Culp is petitioning for the [",
+      "data": "2026-12-30T16:42:20.000Z",
+      "titolo": "Avengers: Doomsday's Natasha Romanoff Tribute Officially Released By Marvel",
+      "sommario": "Marvel has released a Natasha Romanoff tribute that combines Avengers: Doomsday footage with clips from past movies featuring Scarlett Johansson's character.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Avengers: Doomsday",
-        "Robert Downey Jr."
+        "Scarlett Johansson"
       ]
     },
     {
-      "link": "https://www.slashfilm.com/2358078/jumanji-open-world-box-office-franchise-future-meaning/",
+      "link": "https://www.slashfilm.com/2359812/doctor-doom-experiments-avengers-doomsday-flashbacks-explained/",
       "fonte": "/Film",
       "lingua": "en",
-      "data": "2026-12-28T21:00:00.000Z",
-      "titolo": "What Jumanji: Open World's Box Office Means For The Future Of The Franchise",
-      "sommario": "Jumanji: Open World is being promoted as the end of the line, but its opening weekend box office returns suggest that might not be the case.",
-      "sezioneProvvisoria": "notizia",
+      "data": "2026-12-30T14:00:00.000Z",
+      "titolo": "Doctor Doom's Experiments In Avengers: Doomsday Flashbacks Explained By The Directors",
+      "sommario": "Based on the Russos' explanation for Doctor Doom's experiments in Avengers: Doomsday, fans have developed a new theory about his connection to Tony Stark.",
+      "sezioneProvvisoria": "approfondimento",
       "soggetti": [
-        "Jumanji: Open World"
+        "Avengers: Doomsday"
       ]
     },
     {
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/la-bola-negra-criterion-collection-1236781032/",
-      "fonte": "Hollywood Reporter",
+      "link": "https://deadline.com/gallery/highest-grossing-animated-movies-all-time/",
+      "fonte": "Deadline",
       "lingua": "en",
-      "data": "2026-12-28T20:36:06.000Z",
-      "titolo": "Netflix Oscar Hopeful ‘La Bola Negra’ Will Join Criterion Collection (Exclusive)",
-      "sommario": "The film, which follows three gay men whose lives are linked across generations by Federico García Lorca, will be released on Blu-Ray and 4K in 2027.",
+      "data": "2026-12-30T15:00:15.000Z",
+      "titolo": "The 30 Highest-Grossing Animated Films Of All Time At The Global Box Office",
+      "sommario": "Walt Disney Animation Studios’ Zootopia 2 roared past the $1 billion threshold at the global box office, achieving the massive milestone in just 17 days. This phenomenal pace makes it the fastest-ever billion-dollar earner among all animated MPA releases and all PG-rated films. It follows Disney’s Lilo & Stitch as the ",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "La bola negra"
-      ]
+      "soggetti": []
     },
     {
       "link": "https://www.slashfilm.com/2359265/robert-downey-jr-god-emperor-doom-marvel-avengers-doomsday-official-photo/",
@@ -145,20 +183,6 @@
       ]
     },
     {
-      "link": "https://deadline.com/gallery/highest-grossing-movies-all-time/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-29T15:30:24.000Z",
-      "titolo": "The 66 Movies That Have Made More Than $1 Billion At The Global Box Office",
-      "sommario": "Marvel’s Avengers: Doomsday crossed the $1 billion mark at the global box office in just six days, tying with Sony/Marvel’s Spider-Man: Brand New Day as the second-fastest film in history to reach the milestone, behind 2019’s Avengers: Endgame. Christopher Nolan’s epic The Odyssey also sailed past the $1 billion mark w",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Inside Out 2",
-        "Spider-Man: Brand New Day",
-        "Avengers: Doomsday"
-      ]
-    },
-    {
       "link": "https://www.slashfilm.com/2359179/aaron-taylor-johnson-robert-pattinson-james-bond-casting-reaction/",
       "fonte": "/Film",
       "lingua": "en",
@@ -171,6 +195,18 @@
       ]
     },
     {
+      "link": "https://variety.com/2026/film/news/clint-eastwood-daughter-adopted-photos-death-1236986007/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-30T15:00:42.000Z",
+      "titolo": "Clint Eastwood’s Oldest Daughter, Who Was Adopted at Birth, Shares Photos After His Death: ‘Lucky to Be Loved by a Wonderful Father’",
+      "sommario": "Clint Eastwood’s oldest child Laurie Murray, who was adopted at birth and later reconnected with her movie star father, has shared photos of the two of them a week after his death at age 96. Murray was born February 11, 1954, and put up for adoption by her mother without Eastwood’s knowledge after they separated, […]",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Clint Eastwood"
+      ]
+    },
+    {
       "link": "https://variety.com/2026/film/global/goteborg-festival-international-documentary-competition-1236985937/",
       "fonte": "Variety",
       "lingua": "en",
@@ -179,6 +215,18 @@
       "sommario": "Three doc features that have sparked glowing reviews – Khadim Dai’s “Hazara Town,” Andreas Koefoed and Eva Mulvad’s “Father’s House” and American Wyatt Maw’s “Ashland” – have made the cut of the Göteborg’s Festival’s first International Documentary Competition. Expanded from the fest’s former Nordic Documentary Competi",
       "sezioneProvvisoria": "approfondimento",
       "soggetti": []
+    },
+    {
+      "link": "https://variety.com/2026/film/global/janet-mcteer-mcgonagall-hbo-harry-potter-maggie-smith-1236985970/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2026-12-30T12:46:15.000Z",
+      "titolo": "Janet McTeer, Who Plays Professor McGonagall in ‘Harry Potter’ Series, Says She ‘Can’t Out-Maggie’ Maggie Smith, Who Played Her in Films",
+      "sommario": "Janet McTeer, who plays Professor Minerva McGonagall in HBO’s new “Harry Potter” TV series, is being candid about the challenge of stepping into the shoes of the late great Maggie Smith, who played the head of Gryffindor House in the “Harry Potter” films. “I can’t out-Maggie Maggie, I can only do Janet,” McTeer said in",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Janet McTeer"
+      ]
     },
     {
       "link": "https://deadline.com/2026/12/elizabeth-holmes-fraud-trial-latest-1237259752/",
@@ -268,18 +316,6 @@
       ]
     },
     {
-      "link": "https://variety.com/2026/film/news/clint-eastwood-final-photo-daughter-francesca-death-1236985546/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-29T18:20:46.000Z",
-      "titolo": "Francesca Eastwood Shares a Final Photo She Took of Dad Clint Eastwood Before His Death: ‘We Never Said Goodbye, Just See You Later’",
-      "sommario": "Francesca Eastwood, the daughter of Clint Eastwood and Frances Fischer, took to Instagram in the aftermath of her father’s death to share one of the final photos she took of the Hollywood icon. Clint Eastwood died at 96 years old of natural causes on Dec. 22. “This is the last photo I took on a […]",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Clint Eastwood"
-      ]
-    },
-    {
       "link": "https://deadline.com/2026/12/francesca-eastwood-last-photo-clint-eastwood-kyle-eastwood-1237259602/",
       "fonte": "Deadline",
       "lingua": "en",
@@ -292,16 +328,14 @@
       ]
     },
     {
-      "link": "https://www.slashfilm.com/2358244/spider-man-doctor-octopus-actor-alfred-molina-marvel-future/",
-      "fonte": "/Film",
+      "link": "https://variety.com/2026/film/news/women-directors-2026-study-celluloid-ceiling-1236985855/",
+      "fonte": "Variety",
       "lingua": "en",
-      "data": "2026-12-28T20:59:46.000Z",
-      "titolo": "Spider-Man's Doctor Octopus Actor Alfred Molina Gives Update On His Marvel Future",
-      "sommario": "Will Alfred Molina ever play Doctor Octopus again? The Spider-Man movie veteran seems doubtful, but other signs indicate it's an actual possibility.",
+      "data": "2026-12-30T13:00:00.000Z",
+      "titolo": "Women Accounted for 12% of Directors Working on 2026’s 250 Top-Grossing Movies, Down 6% From 2022",
+      "sommario": "Women accounted for just 12% of directors working on the 250 top-grossing domestic films of 2026, according to a report from the Center for the Study of Women in Television and Film at San Diego State University. That figure is down from 13% in 2025 and 18% in 2022. The findings were published as part […]",
       "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Spider-Man: Brand New Day"
-      ]
+      "soggetti": []
     },
     {
       "link": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-last-photo-daughter-francesca-eastwood-1236786713/",
@@ -323,36 +357,6 @@
       "titolo": "Avengers: Secret Wars Directors Tease The Doomsday Questions The Sequel Will Answer",
       "sommario": "According to directors Anthony and Joe Russo, Avengers: Secret Wars will answer some big questions that Doomsday raises about Steve Rogers and Doctor Doom.",
       "sezioneProvvisoria": "curiosita",
-      "soggetti": []
-    },
-    {
-      "link": "https://variety.com/2026/film/news/seth-rogen-mom-slams-joyce-carol-oates-unattractive-1236985654/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-29T21:32:34.000Z",
-      "titolo": "Seth Rogen’s Mom Slams Author Joyce Carol Oates for Calling Him ‘Thoroughly Unattractive’ in ‘The Invite’: ‘You Are Not a Nice Person!’",
-      "sommario": "Joyce Carol Oates may be lauded for her literary work, but she’s made an enemy for her film criticism. The author, who sometimes weighs in with movie opinions on X, wrote about “The Invite” on Dec. 28. Although Olivia Wilde’s film, which stars her, Seth Rogen, Penélope Cruz and Edward Norton as two couples who […]",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": []
-    },
-    {
-      "link": "https://variety.com/2026/film/news/writers-lab-jewish-representation-on-screen-1236985242/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-29T18:05:00.000Z",
-      "titolo": "Writers Lab Seeks to Rethink Jewish Representation on Screen",
-      "sommario": "In 2021, writer, director, producer and Jewish advocate Allison Josephs founded the Jewish Institute for Television and Cinema Hollywood Bureau to help bring more authentic, nuanced Jewish representation to the screen while pushing back on antisemitic tropes and cartoonish depictions. This year, the organization launch",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://deadline.com/gallery/judi-denchs-career-in-photos-from-shakespeare-in-love-and-notes-on-a-scandal-to-james-bond/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-29T15:34:03.000Z",
-      "titolo": "Judi Dench’s Career In Photos: From ‘Shakespeare In Love’ And ‘Notes On A Scandal’ To ‘James Bond’",
-      "sommario": "Dame Judi Dench is widely regarded as one of Britain’s greatest performers, establishing a wide body of work across television, film, and theatre. After performing with the Royal Shakespeare Company throughout the 1960s and 1970s, Dench transitioned to television and screen acting. Dench’s international film stardom su",
-      "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
     {
@@ -394,29 +398,6 @@
       ]
     },
     {
-      "link": "https://deadline.com/2026/12/federal-film-incentive-adam-schiff-2027-princess-bride-1237259534/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-29T10:54:34.000Z",
-      "titolo": "Adam Schiff Resurrects ‘The Princess Bride’ Quote To Prove Dedication For Passing Federal Film Incentive",
-      "sommario": "Senator Adam Schiff (D-CA) wants it to be known that he is not giving up on the federal film and TV tax incentive. Schiff leveraged The Princess Bride to stress that even before New Year’s Day, the lucrative incentive is front and center of his thinking. “The momentum we’ve built over the past few months […]",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://movieplayer.it/news/werwulf-nuovo-horror-robert-eggers-pubblico-non-vietato-minori_172683/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-30T11:00:37.000Z",
-      "titolo": "Werwulf, il nuovo horror di Robert Eggers sconvolge il pubblico: \"Perché non è vietato ai minori di 18 anni?\"",
-      "sommario": "La brutalità delle immagini e i contenuti espliciti del nuovo film di Robert Eggers hanno acceso un dibattito sui social riguardo alla classificazione assegnata alla pellicola, giudicata troppo permissiva da alcuni spettatori. Robert Eggers sembra aver individuato una nuova soglia oltre la quale spingere il proprio cin",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Werwulf",
-        "Robert Eggers"
-      ]
-    },
-    {
       "link": "https://movieplayer.it/news/avengers-doomsday-tony-stark-potrebbe-essere-originale-indizio-endgame_172686/",
       "fonte": "MoviePlayer",
       "lingua": "it",
@@ -430,15 +411,15 @@
       ]
     },
     {
-      "link": "https://movieplayer.it/news/avengers-doomsday-frena-box-office-incassi-in-calo-seconda-settimana_172659/",
+      "link": "https://movieplayer.it/news/werwulf-nuovo-horror-robert-eggers-pubblico-non-vietato-minori_172683/",
       "fonte": "MoviePlayer",
       "lingua": "it",
-      "data": "2026-12-28T15:10:00.000Z",
-      "titolo": "Avengers: Doomsday frena al box office con incassi in calo del 68% nella seconda settimana",
-      "sommario": "Dopo un esordio da record, il nuovo kolossal dei Marvel Studios rallenta la sua corsa al botteghino, mettendo in discussione le ambiziose previsioni della vigilia. L'ottimo debutto di Avengers: Doomsday aveva fatto sognare in grande i Marvel Studios, che speravano ardentemente in un nuovo record al botteghino mondiale.",
-      "sezioneProvvisoria": "notizia",
+      "data": "2026-12-30T11:00:37.000Z",
+      "titolo": "Werwulf, il nuovo horror di Robert Eggers sconvolge il pubblico: \"Perché non è vietato ai minori di 18 anni?\"",
+      "sommario": "La brutalità delle immagini e i contenuti espliciti del nuovo film di Robert Eggers hanno acceso un dibattito sui social riguardo alla classificazione assegnata alla pellicola, giudicata troppo permissiva da alcuni spettatori. Robert Eggers sembra aver individuato una nuova soglia oltre la quale spingere il proprio cin",
+      "sezioneProvvisoria": "approfondimento",
       "soggetti": [
-        "Avengers: Doomsday"
+        "Werwulf"
       ]
     },
     {
@@ -479,14 +460,28 @@
       ]
     },
     {
-      "link": "https://www.badtaste.it/articoli/un-professore-4-alessandro-gassmann-annuncia-quando-tornera-sul-set-e-lascia-un-indizio-sul-futuro-di-dante",
-      "fonte": "BadTaste",
+      "link": "https://www.cineblog.it/post/angry-birds-3-cinema-gennaio-2027",
+      "fonte": "Cineblog",
       "lingua": "it",
-      "data": "2026-12-30T08:30:45.000Z",
-      "titolo": "Un Professore 4, Alessandro Gassmann annuncia quando tornerà sul set e lascia un indizio sul futuro di Dante",
-      "sommario": "Alessandro Gassmann conferma quando inizieranno le riprese di Un Professore 4 e mostra un dettaglio del copione. Cosa sappiamo sul cast e sulle nuove puntate.",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": []
+      "data": "2026-12-30T13:39:27.000Z",
+      "titolo": "Angry Birds 3 torna al cinema: la saga animata sfida il mercato delle festività",
+      "sommario": "Angry Birds 3 arriva al cinema il 1° gennaio 2027 con il terzo capitolo della saga animata.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Angry Birds 3 - Terremoto in famiglia"
+      ]
+    },
+    {
+      "link": "https://movieplayer.it/news/avengers-doomsday-frena-box-office-incassi-in-calo-seconda-settimana_172659/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-28T15:10:00.000Z",
+      "titolo": "Avengers: Doomsday frena al box office con incassi in calo del 68% nella seconda settimana",
+      "sommario": "Dopo un esordio da record, il nuovo kolossal dei Marvel Studios rallenta la sua corsa al botteghino, mettendo in discussione le ambiziose previsioni della vigilia. L'ottimo debutto di Avengers: Doomsday aveva fatto sognare in grande i Marvel Studios, che speravano ardentemente in un nuovo record al botteghino mondiale.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Avengers: Doomsday"
+      ]
     },
     {
       "link": "https://movieplayer.it/news/mamma-ho-perso-aereo-macaulay-culkin-lavorare-ancora-catherine-o-hara_172682/",
@@ -549,31 +544,6 @@
       ]
     },
     {
-      "link": "https://www.everyeye.it/notizie/resident-evil-leon-chris-invecchiano-capcom-punta-personaggi-918965.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-29T13:08:00.000Z",
-      "titolo": "Resident Evil, Leon e Chris invecchiano: Capcom punta anche su nuovi personaggi",
-      "sommario": "Capcom ripensa il futuro di Resident Evil tra personaggi storici e nuove figure, con l'obiettivo di coinvolgere anche chi si avvicina ora alla saga. Parlare di Resident Evil senza farsi venire in mente due personaggi iconici come Leon e Chris sarebbe impossibile. Eppure, nel futuro del franchise Capcom , lo spazio per ",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Resident Evil"
-      ]
-    },
-    {
-      "link": "https://movieplayer.it/news/avengers-doomsday-destino-bisogno-scarlet-witch-nonostante-cuore-mondo_172657/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-28T12:43:56.000Z",
-      "titolo": "Avengers: Doomsday, perché Destino ha ancora bisogno di Scarlet Witch nonostante il Cuore del Mondo di Loki",
-      "sommario": "Una teoria sul futuro del MCU suggerisce che i poteri di Wanda Maximoff potrebbero essere fondamentali per il piano del villain interpretato da Robert Downey Jr. La conquista del Multiverso potrebbe essere soltanto una tappa del ben più ambizioso progetto del Dottor Destino, come ormai abbiamo intuito. Gli eventi di Av",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Avengers: Doomsday",
-        "Robert Downey Jr."
-      ]
-    },
-    {
       "link": "https://movieplayer.it/news/alan-ritchson-chris-hemsworth-thor-star-reacher-indiscrezioni_172668/",
       "fonte": "MoviePlayer",
       "lingua": "it",
@@ -599,6 +569,16 @@
       ]
     },
     {
+      "link": "https://www.badtaste.it/articoli/un-professore-4-alessandro-gassmann-annuncia-quando-tornera-sul-set-e-lascia-un-indizio-sul-futuro-di-dante",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-30T08:30:45.000Z",
+      "titolo": "Un Professore 4, Alessandro Gassmann annuncia quando tornerà sul set e lascia un indizio sul futuro di Dante",
+      "sommario": "Alessandro Gassmann conferma quando inizieranno le riprese di Un Professore 4 e mostra un dettaglio del copione. Cosa sappiamo sul cast e sulle nuove puntate.",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": []
+    },
+    {
       "link": "https://www.everyeye.it/articoli/speciale-com-e-possibile-creare-grafica-3d-nes-c64-segreti-raycasting-ia-67978.html",
       "fonte": "Everyeye",
       "lingua": "it",
@@ -606,16 +586,6 @@
       "titolo": "Com'è possibile creare grafica 3D su NES e C64? I segreti tra raycasting e IA",
       "sommario": "L'IA affianca gli sviluppatori nella creazione di demo e motori 3D per NES, Commodore 64 e altre console storiche, spingendo al limite hardware d'epoca.",
       "sezioneProvvisoria": "curiosita",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/castlevania-silksong-otto-metroidvania-segnato-2026-918995.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-29T14:01:00.000Z",
-      "titolo": "Da Castlevania a Silksong: gli otto metroidvania che hanno segnato il 2026",
-      "sommario": "Tra ritorni attesi e idee indipendenti, il Metroidvania si conferma un genere versatile, capace di rinnovarsi tra esplorazione, azione ed enigmi. Per gli appassionati di Metroidvania , il 2026 ha offerto sia il ritorno di serie molto amate sia produzioni indipendenti piuttosto originali. Mappe interconnesse, esplorazio",
-      "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
     {
@@ -627,8 +597,7 @@
       "sommario": "Robert Eggers porta all'estremo la sua ricerca sull'origine dei miti, ribaltando le narrazioni canoniche dei lupi mannari.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Werwulf",
-        "Robert Eggers"
+        "Werwulf"
       ]
     },
     {
@@ -657,36 +626,12 @@
       ]
     },
     {
-      "link": "https://www.screenweek.it/jumanji-open-world-il-gioco-invade-il-mondo-reale/",
-      "fonte": "ScreenWeek",
+      "link": "https://www.everyeye.it/notizie/castlevania-silksong-otto-metroidvania-segnato-2026-918995.html",
+      "fonte": "Everyeye",
       "lingua": "it",
-      "data": "2026-12-23T15:02:26.000Z",
-      "titolo": "Jumanji: Open World, il gioco invade il mondo reale",
-      "sommario": "Dagli struzzi di The Next Level agli omaggi al film con Robin Williams: come è nato il finale della trilogia.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Jumanji: Open World"
-      ]
-    },
-    {
-      "link": "https://www.screenweek.it/jumanji-open-world-chiude-la-nuova-trilogia-nel-mondo-reale/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-23T13:00:33.000Z",
-      "titolo": "Jumanji: Open World chiude la nuova trilogia nel mondo reale",
-      "sommario": "Il terzo film del reboot di Jake Kasdan si conferma un intrattenimento urlato e privo di mistero, coerente con l'attuale panorama di Hollywood.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Jumanji: Open World"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/il-club-dell1-francesco-vince-98mila-euro-con-una-lettera-e-spiazza-michelle-hunziker",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-29T15:45:21.000Z",
-      "titolo": "Il Club dell’1%, Francesco vince 98mila euro con una lettera e spiazza Michelle Hunziker",
-      "sommario": "Francesco Rizzi vince 98mila euro al Club dell’1% con una risposta apparentemente casuale: ecco la lettera che gli ha regalato il montepremi.",
+      "data": "2026-12-29T14:01:00.000Z",
+      "titolo": "Da Castlevania a Silksong: gli otto metroidvania che hanno segnato il 2026",
+      "sommario": "Tra ritorni attesi e idee indipendenti, il Metroidvania si conferma un genere versatile, capace di rinnovarsi tra esplorazione, azione ed enigmi. Per gli appassionati di Metroidvania , il 2026 ha offerto sia il ritorno di serie molto amate sia produzioni indipendenti piuttosto originali. Mappe interconnesse, esplorazio",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
@@ -701,14 +646,16 @@
       "soggetti": []
     },
     {
-      "link": "https://www.cineblog.it/post/bentornati-sud-box-office-natale",
-      "fonte": "Cineblog",
+      "link": "https://www.everyeye.it/notizie/resident-evil-leon-chris-invecchiano-capcom-punta-personaggi-918965.html",
+      "fonte": "Everyeye",
       "lingua": "it",
-      "data": "2026-12-29T18:07:49.000Z",
-      "titolo": "Bentornati al Sud batte gli Avengers: la commedia italiana domina il box office di Natale",
-      "sommario": "Bentornati al Sud batte Avengers e Jumanji al box office natalizio 2026, incassando oltre 2 milioni di euro il 25 dicembre con la commedia italiana.",
+      "data": "2026-12-29T13:08:00.000Z",
+      "titolo": "Resident Evil, Leon e Chris invecchiano: Capcom punta anche su nuovi personaggi",
+      "sommario": "Capcom ripensa il futuro di Resident Evil tra personaggi storici e nuove figure, con l'obiettivo di coinvolgere anche chi si avvicina ora alla saga. Parlare di Resident Evil senza farsi venire in mente due personaggi iconici come Leon e Chris sarebbe impossibile. Eppure, nel futuro del franchise Capcom , lo spazio per ",
       "sezioneProvvisoria": "notizia",
-      "soggetti": []
+      "soggetti": [
+        "Resident Evil"
+      ]
     },
     {
       "link": "https://www.cineblog.it/post/you-can-see-everything-cinema-gennaio-2027",
@@ -768,6 +715,29 @@
       "soggetti": []
     },
     {
+      "link": "https://www.cineblog.it/post/bentornati-sud-box-office-natale",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-29T18:07:49.000Z",
+      "titolo": "Bentornati al Sud batte gli Avengers: la commedia italiana domina il box office di Natale",
+      "sommario": "Bentornati al Sud batte Avengers e Jumanji al box office natalizio 2026, incassando oltre 2 milioni di euro il 25 dicembre con la commedia italiana.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://movieplayer.it/news/avengers-doomsday-destino-bisogno-scarlet-witch-nonostante-cuore-mondo_172657/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-28T12:43:56.000Z",
+      "titolo": "Avengers: Doomsday, perché Destino ha ancora bisogno di Scarlet Witch nonostante il Cuore del Mondo di Loki",
+      "sommario": "Una teoria sul futuro del MCU suggerisce che i poteri di Wanda Maximoff potrebbero essere fondamentali per il piano del villain interpretato da Robert Downey Jr. La conquista del Multiverso potrebbe essere soltanto una tappa del ben più ambizioso progetto del Dottor Destino, come ormai abbiamo intuito. Gli eventi di Av",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Avengers: Doomsday",
+        "Robert Downey Jr."
+      ]
+    },
+    {
       "link": "https://www.cineblog.it/post/clint-eastwood-ultimo-cowboy-dubitare",
       "fonte": "Cineblog",
       "lingua": "it",
@@ -777,19 +747,6 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Clint Eastwood"
-      ]
-    },
-    {
-      "link": "https://movieplayer.it/news/werwulf-compositore-segreti-colonna-sonora-strumenti-medievali_172650/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-28T09:00:46.000Z",
-      "titolo": "Werwulf, il compositore svela i segreti della colonna sonora: \"Strumenti medievali e monologhi interiori\"",
-      "sommario": "Dagli strumenti medievali alle sperimentazioni acustiche, Robin Carolan ha raccontato la genesi delle musiche di Werwulf, anticipando un radicale cambiamento stilistico per il prossimo adattamento shakespeariano di Robert Eggers. Creature antropomorfe con strumenti a fiato al posto del naso, illustrazioni grottesche de",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": [
-        "Werwulf",
-        "Robert Eggers"
       ]
     },
     {
@@ -843,18 +800,6 @@
       "soggetti": []
     },
     {
-      "link": "https://www.badtaste.it/focus/lettere-da-iwo-jima-il-testamento-morale-di-eastwood-compie-20-anni",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-29T11:38:23.000Z",
-      "titolo": "Lettere da Iwo Jima, il testamento morale di Eastwood compie 20 anni",
-      "sommario": "Clint Eastwood e Lettere da Iwo Jima: a vent’anni dall’uscita, perché il film di guerra visto dai giapponesi è il suo testamento morale",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Clint Eastwood"
-      ]
-    },
-    {
       "link": "https://www.screenweek.it/iron-man-4-cose-questa-storia-di-un-nuovo-film-con-robert-downey-jr/",
       "fonte": "ScreenWeek",
       "lingua": "it",
@@ -867,14 +812,27 @@
       ]
     },
     {
-      "link": "https://movieplayer.it/news/forbidden-fruit-anticipazioni-28-dicembre-2-gennaio_172652/",
-      "fonte": "MoviePlayer",
+      "link": "https://www.badtaste.it/articoli/il-club-dell1-francesco-vince-98mila-euro-con-una-lettera-e-spiazza-michelle-hunziker",
+      "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-28T09:26:54.000Z",
-      "titolo": "Forbidden Fruit, trame dal 28 dicembre al 2 gennaio: Yildiz tenta di incastrare Cagatay",
-      "sommario": "Yildiz scopre la relazione tra Cagatay e Kumru e prepara la sua vendetta. Intanto Dogan entra nella holding, mentre Ender cerca di rafforzare la propria posizione negli affari. Nuovi intrighi, tradimenti e colpi di scena attendono i telespettatori di Forbidden Fruit nelle puntate in onda dal 28 dicembre al 2 gennaio su",
+      "data": "2026-12-29T15:45:21.000Z",
+      "titolo": "Il Club dell’1%, Francesco vince 98mila euro con una lettera e spiazza Michelle Hunziker",
+      "sommario": "Francesco Rizzi vince 98mila euro al Club dell’1% con una risposta apparentemente casuale: ecco la lettera che gli ha regalato il montepremi.",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
+    },
+    {
+      "link": "https://movieplayer.it/news/werwulf-compositore-segreti-colonna-sonora-strumenti-medievali_172650/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-28T09:00:46.000Z",
+      "titolo": "Werwulf, il compositore svela i segreti della colonna sonora: \"Strumenti medievali e monologhi interiori\"",
+      "sommario": "Dagli strumenti medievali alle sperimentazioni acustiche, Robin Carolan ha raccontato la genesi delle musiche di Werwulf, anticipando un radicale cambiamento stilistico per il prossimo adattamento shakespeariano di Robert Eggers. Creature antropomorfe con strumenti a fiato al posto del naso, illustrazioni grottesche de",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": [
+        "Werwulf",
+        "Robert Eggers"
+      ]
     },
     {
       "link": "https://movieplayer.it/news/ascolti-tv-28-dicembre-rai-1-canale-5-chi-ha-vinto_172671/",
@@ -883,6 +841,38 @@
       "data": "2026-12-29T09:57:12.000Z",
       "titolo": "Ascolti TV 28 dicembre: testa a testa tra Rai 1 e Canale 5, ecco chi ha vinto la serata",
       "sommario": "La sfida della prima serata del 28 dicembre si chiude con un verdetto spaccato: il film di Rai 1 trionfa per numero di spettatori, mentre lo show di Canale 5 con Michelle Hunziker domina nello share. La serata televisiva di lunedì 28 dicembre ha visto una sfida serrata tra le ammiraglie Rai e Mediaset, con risultati di",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.screenweek.it/i-film-piu-attesi-del-2027/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-29T18:32:35.000Z",
+      "titolo": "I film più attesi del 2027",
+      "sommario": "Da Il nipote del mago ad Avengers: Secret Wars e Il Signore degli Anelli, passando per Shrek 5, il nuovo Superman e molto altro, ecco le uscite cinematografiche più attese dell'anno.",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/focus/lettere-da-iwo-jima-il-testamento-morale-di-eastwood-compie-20-anni",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-29T11:38:23.000Z",
+      "titolo": "Lettere da Iwo Jima, il testamento morale di Eastwood compie 20 anni",
+      "sommario": "Clint Eastwood e Lettere da Iwo Jima: a vent’anni dall’uscita, perché il film di guerra visto dai giapponesi è il suo testamento morale",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Clint Eastwood"
+      ]
+    },
+    {
+      "link": "https://movieplayer.it/news/forbidden-fruit-anticipazioni-28-dicembre-2-gennaio_172652/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-28T09:26:54.000Z",
+      "titolo": "Forbidden Fruit, trame dal 28 dicembre al 2 gennaio: Yildiz tenta di incastrare Cagatay",
+      "sommario": "Yildiz scopre la relazione tra Cagatay e Kumru e prepara la sua vendetta. Intanto Dogan entra nella holding, mentre Ender cerca di rafforzare la propria posizione negli affari. Nuovi intrighi, tradimenti e colpi di scena attendono i telespettatori di Forbidden Fruit nelle puntate in onda dal 28 dicembre al 2 gennaio su",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
@@ -936,16 +926,6 @@
       "titolo": "Il lupo e il leone, dove vivono ora? Dopo il film, Walter e Paddington hanno preso strade diverse",
       "sommario": "Walter e Paddington sono cresciuti insieme in Canada, ma dopo il film il loro destino ha preso una direzione inaspettata.",
       "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.screenweek.it/i-film-piu-attesi-del-2027/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-29T18:32:35.000Z",
-      "titolo": "I film più attesi del 2027",
-      "sommario": "Da Il nipote del mago ad Avengers: Secret Wars e Il Signore degli Anelli, passando per Shrek 5, il nuovo Superman e molto altro, ecco le uscite cinematografiche più attese dell'anno.",
-      "sezioneProvvisoria": "curiosita",
       "soggetti": []
     },
     {
@@ -1048,6 +1028,26 @@
       "data": "2026-12-28T07:39:00.000Z",
       "titolo": "PlayStation Plus: nuovi giochi gratis di gennaio 2027 annunciati questa settimana",
       "sommario": "L'annuncio dei giochi PlayStation Plus di gennaio è vicino: cresce l'attesa per le novità in arrivo e per i titoli che lasceranno il catalogo. Manca poco all'annuncio dei nuovi giochi gratis PlayStation Plus di gennaio 2027 , in programma entro la fine di questa settimana, seguendo un calendario ormai ampiamente collau",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://movieplayer.it/news/bentornati-al-sud-batte-avengers-box-office-natale-2026_172635/",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-26T14:15:26.000Z",
+      "titolo": "Bentornati al Sud batte gli Avengers al box office di Natale (ma il confronto con Checco Zalone è spietato)",
+      "sommario": "Vittoria netta per la nuova commedia con Claudio Bisio e Alessandro Siani, terzo capitolo della saga 'Sud vs Nord', che batte sia Jumanji che gli Avengers, ma è lontana dal record assoluto che conquistò Checco Zalone un anno fa Il Natale 2026 porta poche sorprese, tutto sommato, al box office italiano. È infatti Bentor",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/vuole-completare-gta-6-spunta-record-mondiale-917189.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-27T20:52:00.000Z",
+      "titolo": "Quanto ci vuole per completare GTA 6? Spunta un nuovo record mondiale",
+      "sommario": "La community degli speedrunner mette alla prova la lunga campagna di GTA 6, in una sfida destinata a evolversi con nuove strategie e percorsi. Mentre molti giocatori stanno ancora esplorando Leonida , gli speedrunner hanno già trovato il modo di finire GTA 6 in meno di un giorno. A quasi un mese dal lancio, la communit",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     }
