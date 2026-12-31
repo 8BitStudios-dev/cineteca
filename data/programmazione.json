@@ -107,15 +107,11 @@
     "mexico": [
       {
         "titolo": "La venere elettrica",
-        "finoAl": "2026-12-30"
+        "finoAl": "2026-12-31"
       },
       {
         "titolo": "The Debut - La grande occasione",
-        "finoAl": "2026-12-30"
-      },
-      {
-        "titolo": "Un Talento per il Crimine",
-        "finoAl": "2026-12-30"
+        "finoAl": "2026-12-31"
       }
     ],
     "anteo-palazzo": [
@@ -1736,6 +1732,12 @@
         "Succederà questa notte",
         "Un Talento per il Crimine"
       ]
+    },
+    "2026-12-31": {
+      "mexico": [
+        "La venere elettrica",
+        "The Debut - La grande occasione"
+      ]
     }
   },
   "storico": {
@@ -2097,19 +2099,23 @@
       "Scrooge e gli Spiriti del Natale": 4,
       "Succederà questa notte": 4,
       "Il caso Marie-Claire": 1,
-      "La venere elettrica": 3,
-      "The Debut - La grande occasione": 3,
-      "Un Talento per il Crimine": 3,
+      "La venere elettrica": 2,
       "Club Kid": 1,
       "Fjord": 1,
       "Il fuoco che ti porti dentro": 1,
       "L'essere amato": 1,
       "La Gradiva": 1,
       "Mustang": 1,
+      "The Debut - La grande occasione": 2,
+      "Un Talento per il Crimine": 2,
       "Wild Horse Nine": 1,
       "Hunger Games - L'alba sulla mietitura": 3,
       "Il Re dei Re - La più grande storia mai raccontata": 2,
       "King": 1
+    },
+    "2026-12-31": {
+      "La venere elettrica": 1,
+      "The Debut - La grande occasione": 1
     }
   }
 }
