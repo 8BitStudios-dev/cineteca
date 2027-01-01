@@ -1,6 +1,37 @@
 {
-  "preparato": "2027-01-01T02:03:40.187Z",
+  "preparato": "2027-01-01T13:22:48.681Z",
   "film": [
+    {
+      "id": "tmdb-1520592",
+      "tmdbId": 1520592,
+      "imdbId": "tt33085567",
+      "origine": "trailer",
+      "titolo": "River",
+      "titoloOriginale": "River",
+      "anno": "2027",
+      "uscitaItalia": "2027-01-15",
+      "regia": "Joshua Giuliano",
+      "generi": [
+        "Horror",
+        "Thriller"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 93,
+      "tagline": null,
+      "cast": [
+        "Jane Levy (Lucy)",
+        "Jessica Rothe (Carla)",
+        "Max Mattern (Drew)",
+        "Dane DiLiegro (The Man)",
+        "Mickey Dolan (Charlie)",
+        "Addison Smith (Young Carla)"
+      ],
+      "tramaTmdb": null,
+      "motivi": [],
+      "impronta": "River|0|Joshua Giuliano"
+    },
     {
       "id": "tmdb-1421903",
       "tmdbId": 1421903,
@@ -256,38 +287,6 @@
       "tramaTmdb": "Yuri Orlov, il più famoso trafficante d'armi al mondo, scopre di avere un figlio, Anton, che cerca di superare il padre mettendo in piedi un esercito di mercenari per combattere nei conflitti mediorientali che vedono coinvolta l'America, dando così il via a una rivalità tra padre e figlio.",
       "motivi": [],
       "impronta": "Lords of War|290|Andrew Niccol"
-    },
-    {
-      "id": "tmdb-1391239",
-      "tmdbId": 1391239,
-      "imdbId": "tt34718200",
-      "origine": "trailer",
-      "titolo": "The Debut - La grande occasione",
-      "titoloOriginale": "The Debut",
-      "anno": "2027",
-      "uscitaItalia": "2027-01-01",
-      "regia": "Jesse Eisenberg",
-      "generi": [
-        "Musica",
-        "Commedia",
-        "Dramma"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 105,
-      "tagline": "Certe cose succedono quando meno te lo aspetti",
-      "cast": [
-        "Julianne Moore (Mona Friedman)",
-        "Paul Giamatti (Jerry Blankenbuehler)",
-        "Halle Bailey (Stef Mercer)",
-        "Colton Ryan (Zachary Feldman)",
-        "Eldar İsgəndərov (Piotr)",
-        "K. Todd Freeman (Martin Reed)"
-      ],
-      "tramaTmdb": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica.",
-      "motivi": [],
-      "impronta": "The Debut - La grande occasione|380|Jesse Eisenberg"
     },
     {
       "id": "tmdb-1955",
