@@ -88,6 +88,10 @@
     ],
     "ariosto": [
       {
+        "titolo": "Cambiare l'acqua ai fiori",
+        "finoAl": "2027-01-01"
+      },
+      {
         "titolo": "I Swear - È più forte di me",
         "finoAl": "2027-01-01"
       },
@@ -116,15 +120,15 @@
         "finoAl": "2027-01-01"
       },
       {
+        "titolo": "Cambiare l'acqua ai fiori",
+        "finoAl": "2027-01-01"
+      },
+      {
         "titolo": "Club Kid",
         "finoAl": "2027-01-01"
       },
       {
         "titolo": "Dune - Parte Tre",
-        "finoAl": "2027-01-01"
-      },
-      {
-        "titolo": "Fjord",
         "finoAl": "2027-01-01"
       },
       {
@@ -228,6 +232,10 @@
         "finoAl": "2027-01-01"
       },
       {
+        "titolo": "Cambiare l'acqua ai fiori",
+        "finoAl": "2027-01-01"
+      },
+      {
         "titolo": "Dune - Parte Tre",
         "finoAl": "2027-01-01"
       },
@@ -271,6 +279,10 @@
       },
       {
         "titolo": "Bentornati al Sud",
+        "finoAl": "2027-01-01"
+      },
+      {
+        "titolo": "Cambiare l'acqua ai fiori",
         "finoAl": "2027-01-01"
       },
       {
@@ -1861,6 +1873,7 @@
         "Werwulf"
       ],
       "ariosto": [
+        "Cambiare l'acqua ai fiori",
         "I Swear - È più forte di me",
         "Nella gioia e nel dolore",
         "The Debut - La grande occasione"
@@ -1871,9 +1884,9 @@
       ],
       "anteo-palazzo": [
         "Bentornati al Sud",
+        "Cambiare l'acqua ai fiori",
         "Club Kid",
         "Dune - Parte Tre",
-        "Fjord",
         "I Swear - È più forte di me",
         "Il fuoco che ti porti dentro",
         "La Gradiva",
@@ -1902,6 +1915,7 @@
         "Angry Birds 3 - Terremoto in famiglia",
         "Avengers - Doomsday",
         "Bentornati al Sud",
+        "Cambiare l'acqua ai fiori",
         "Dune - Parte Tre",
         "Hexe - Il regno delle streghe",
         "Jumanji - Open World",
@@ -1915,6 +1929,7 @@
         "Angry Birds 3 - Terremoto in famiglia",
         "Avengers - Doomsday",
         "Bentornati al Sud",
+        "Cambiare l'acqua ai fiori",
         "Dune - Parte Tre",
         "Hexe - Il regno delle streghe",
         "Jumanji - Open World",
@@ -2355,10 +2370,10 @@
       "Il Re dei Re - La più grande storia mai raccontata": 1,
       "The Debut - La grande occasione": 8,
       "Werwulf": 5,
+      "Cambiare l'acqua ai fiori": 4,
       "I Swear - È più forte di me": 2,
       "La venere elettrica": 2,
       "Club Kid": 1,
-      "Fjord": 1,
       "Il fuoco che ti porti dentro": 1,
       "La Gradiva": 1,
       "Un Talento per il Crimine": 1,
