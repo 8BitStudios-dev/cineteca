@@ -107,11 +107,11 @@
     "mexico": [
       {
         "titolo": "La venere elettrica",
-        "finoAl": "2027-01-01"
+        "finoAl": "2027-01-02"
       },
       {
         "titolo": "The Debut - La grande occasione",
-        "finoAl": "2027-01-01"
+        "finoAl": "2027-01-02"
       }
     ],
     "anteo-palazzo": [
@@ -362,116 +362,6 @@
     ]
   },
   "storicoSale": {
-    "2026-12-18": {
-      "notorious-gloria": [
-        "Hunger Games - L'alba sulla mietitura",
-        "Nella gioia e nel dolore",
-        "Scrooge e gli Spiriti del Natale",
-        "Se domani non torno"
-      ],
-      "citylife-anteo": [
-        "Avengers - Doomsday",
-        "Dune - Parte Tre",
-        "Hexe - Il regno delle streghe",
-        "Hunger Games - L'alba sulla mietitura",
-        "Il canto della foresta",
-        "Il corsetto",
-        "L'essere amato",
-        "La notte delle fragole",
-        "Mary Anning - Cacciatrice di Fossili",
-        "Nella gioia e nel dolore",
-        "Scrooge e gli Spiriti del Natale",
-        "Succederà questa notte",
-        "Wild Horse Nine"
-      ],
-      "ducale": [
-        "Avengers - Doomsday",
-        "Dune - Parte Tre",
-        "Fjord",
-        "Il Re dei Re - La più grande storia mai raccontata",
-        "Nella gioia e nel dolore",
-        "Succederà questa notte"
-      ],
-      "ariosto": [
-        "Fjord",
-        "Il fuoco che ti porti dentro",
-        "Nella gioia e nel dolore",
-        "Succederà questa notte"
-      ],
-      "mexico": [
-        "I Swear - È più forte di me",
-        "Nella gioia e nel dolore",
-        "Succederà questa notte"
-      ],
-      "anteo-palazzo": [
-        "Club Kid",
-        "Dune - Parte Tre",
-        "Fjord",
-        "I Swear - È più forte di me",
-        "Il caso Marie-Claire",
-        "Il corsetto",
-        "Il fuoco che ti porti dentro",
-        "L'essere amato",
-        "La Gradiva",
-        "Nella gioia e nel dolore",
-        "Succederà questa notte",
-        "Un Talento per il Crimine",
-        "Wild Horse Nine",
-        "È andata così"
-      ],
-      "notorious-merlata": [
-        "Avengers - Doomsday",
-        "Dune - Parte Tre",
-        "Exit 8",
-        "Hexe - Il regno delle streghe",
-        "Hunger Games - L'alba sulla mietitura",
-        "I Swear - È più forte di me",
-        "Nella gioia e nel dolore",
-        "Se domani non torno",
-        "Succederà questa notte",
-        "Un Talento per il Crimine"
-      ],
-      "the-space-rozzano": [
-        "Avengers - Doomsday",
-        "Dune - Parte Tre",
-        "Exit 8",
-        "Hexe - Il regno delle streghe",
-        "La notte delle fragole",
-        "Nella gioia e nel dolore",
-        "Succederà questa notte"
-      ],
-      "uci-bicocca": [
-        "Avengers - Doomsday",
-        "Dune - Parte Tre",
-        "Exit 8",
-        "Hexe - Il regno delle streghe",
-        "Hunger Games - L'alba sulla mietitura",
-        "I Swear - È più forte di me",
-        "Il Re dei Re - La più grande storia mai raccontata",
-        "La notte delle fragole",
-        "Nella gioia e nel dolore",
-        "Puella Magi Madoka Magica the Movie - Il Risveglio di Walpurgisnacht",
-        "Scrooge e gli Spiriti del Natale",
-        "Succederà questa notte",
-        "Ti presento i Fotter",
-        "Un Talento per il Crimine"
-      ],
-      "notorious-sesto": [
-        "Avengers - Doomsday",
-        "Dune - Parte Tre",
-        "Exit 8",
-        "Hexe - Il regno delle streghe",
-        "Hunger Games - L'alba sulla mietitura",
-        "I Swear - È più forte di me",
-        "La notte delle fragole",
-        "Nella gioia e nel dolore",
-        "Scrooge e gli Spiriti del Natale",
-        "Se domani non torno",
-        "Succederà questa notte",
-        "Ti presento i Fotter",
-        "Un Talento per il Crimine"
-      ]
-    },
     "2026-12-19": {
       "notorious-gloria": [
         "Hunger Games - L'alba sulla mietitura",
@@ -1951,37 +1841,15 @@
         "The Debut - La grande occasione",
         "Werwulf"
       ]
+    },
+    "2027-01-02": {
+      "mexico": [
+        "La venere elettrica",
+        "The Debut - La grande occasione"
+      ]
     }
   },
   "storico": {
-    "2026-12-18": {
-      "Hunger Games - L'alba sulla mietitura": 5,
-      "Nella gioia e nel dolore": 10,
-      "Scrooge e gli Spiriti del Natale": 4,
-      "Se domani non torno": 3,
-      "Avengers - Doomsday": 6,
-      "Dune - Parte Tre": 7,
-      "Hexe - Il regno delle streghe": 5,
-      "Il canto della foresta": 1,
-      "Il corsetto": 2,
-      "L'essere amato": 2,
-      "La notte delle fragole": 4,
-      "Mary Anning - Cacciatrice di Fossili": 1,
-      "Succederà questa notte": 9,
-      "Wild Horse Nine": 2,
-      "Fjord": 3,
-      "Il Re dei Re - La più grande storia mai raccontata": 2,
-      "Il fuoco che ti porti dentro": 2,
-      "I Swear - È più forte di me": 5,
-      "Club Kid": 1,
-      "Il caso Marie-Claire": 1,
-      "La Gradiva": 1,
-      "Un Talento per il Crimine": 4,
-      "È andata così": 1,
-      "Exit 8": 4,
-      "Puella Magi Madoka Magica the Movie - Il Risveglio di Walpurgisnacht": 1,
-      "Ti presento i Fotter": 2
-    },
     "2026-12-19": {
       "Hunger Games - L'alba sulla mietitura": 4,
       "Nella gioia e nel dolore": 10,
@@ -2368,17 +2236,21 @@
       "Scrooge e gli Spiriti del Natale": 1,
       "Succederà questa notte": 2,
       "Il Re dei Re - La più grande storia mai raccontata": 1,
-      "The Debut - La grande occasione": 8,
+      "The Debut - La grande occasione": 7,
       "Werwulf": 5,
       "Cambiare l'acqua ai fiori": 4,
       "I Swear - È più forte di me": 2,
-      "La venere elettrica": 2,
       "Club Kid": 1,
       "Il fuoco che ti porti dentro": 1,
       "La Gradiva": 1,
+      "La venere elettrica": 1,
       "Un Talento per il Crimine": 1,
       "Wild Horse Nine": 1,
       "Hexe - Il regno delle streghe": 2
+    },
+    "2027-01-02": {
+      "La venere elettrica": 1,
+      "The Debut - La grande occasione": 1
     }
   }
 }
